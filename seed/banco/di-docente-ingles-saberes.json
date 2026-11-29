@@ -12,7 +12,9 @@
     ],
     "correcta": "A",
     "explicacion": "Los Estándares de Inglés (Guía 22) toman como referencia el Marco Común Europeo de Referencia para las Lenguas, con sus niveles de desempeño (A1, A2, B1…). No se basan en un examen específico ni en el currículo de otro país, y los Estándares de Lenguaje se refieren a la lengua castellana.",
-    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "C",
     "explicacion": "Los Estándares de Inglés plantean que, al terminar la educación media, los estudiantes alcancen el nivel B1 (pre-intermedio) del Marco Común Europeo. El A1 corresponde a los primeros grados, mientras que B2 y C1 son niveles superiores que se esperan, por ejemplo, de los docentes de inglés.",
-    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "D",
     "explicacion": "Los Estándares de Inglés organizan los desempeños en habilidades de comprensión (escucha y lectura) y de producción (escritura, monólogos y conversación). Las demás opciones mencionan componentes del sistema lingüístico o técnicas de enseñanza, no las habilidades de la propuesta.",
-    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "B",
     "explicacion": "«Since 2019» indica una acción que empezó en el pasado y continúa hasta el presente, por lo que se usa el present perfect: «I have lived in Bogotá since 2019». El simple past («lived») indicaría una acción terminada, y el presente simple o continuo no se combina con «since» para expresar esa duración.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -72,7 +80,9 @@
     ],
     "correcta": "D",
     "explicacion": "Es un primer condicional, que expresa una situación posible en el futuro: «if» + presente simple, y en la oración principal «will» + verbo base: «we will cancel». «Would cancel» corresponde al segundo condicional (situaciones hipotéticas) y «would have cancelled» al tercero (situaciones pasadas no realizadas).",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -87,13 +97,15 @@
     ],
     "correcta": "A",
     "explicacion": "La voz pasiva se forma con el verbo «to be» en el mismo tiempo de la oración activa (aquí, pasado: «was») y el participio del verbo principal («written»); el agente se introduce con «by». «Is written» cambia el tiempo verbal, y las otras opciones alteran el sentido o la estructura.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
     "module": "disciplinar",
     "dificultad": 3,
-    "enunciado": "¿Cuál es el estilo indirecto (reported speech) de «I am tired», dijo Laura?",
+    "enunciado": "Laura dijo: «I am tired». ¿Cuál es el estilo indirecto (reported speech) de su frase?",
     "opciones": [
       "Laura said that I am tired.",
       "Laura said that she was tired.",
@@ -102,7 +114,9 @@
     ],
     "correcta": "B",
     "explicacion": "En el estilo indirecto, el pronombre cambia según quien reporta («I» → «she») y el tiempo verbal retrocede un paso cuando el verbo introductor está en pasado («am» → «was»). «Told» exige un objeto («told me that…»), por lo que «Laura told that…» es incorrecto.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -117,7 +131,9 @@
     ],
     "correcta": "C",
     "explicacion": "«Actually» es un falso amigo: no significa «actualmente» (que en inglés es «currently» o «nowadays»), sino «en realidad» o «de hecho». Es un error frecuente de los hablantes de español.",
-    "fuentes": "English vocabulary: false cognates"
+    "fuentes": "English vocabulary: false cognates",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -132,7 +148,9 @@
     ],
     "correcta": "C",
     "explicacion": "«Embarrassed» significa «avergonzado» o «apenado». Es un falso amigo frecuente: «embarazada» en inglés es «pregnant».",
-    "fuentes": "English vocabulary: false cognates"
+    "fuentes": "English vocabulary: false cognates",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -147,7 +165,9 @@
     ],
     "correcta": "A",
     "explicacion": "La terminación «-ed» se pronuncia /t/ después de sonidos sordos (como /tʃ/ en «watch»), /d/ después de sonidos sonoros (como en «played») e /ɪd/ después de /t/ o /d/ (como en «wanted»). Por eso «watched» se pronuncia con /t/ final.",
-    "fuentes": "English pronunciation: -ed endings"
+    "fuentes": "English pronunciation: -ed endings",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -162,7 +182,9 @@
     ],
     "correcta": "B",
     "explicacion": "«Must» expresa obligación, como la que impone una ley. «Might» y «could» expresan posibilidad, y «would» se usa en condicionales o peticiones corteses.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -177,7 +199,9 @@
     ],
     "correcta": "D",
     "explicacion": "En este contexto, el phrasal verb «look up» significa buscar información, por ejemplo en un diccionario. «Look after» significa cuidar y «look up to» significa admirar; mirar hacia arriba sería el sentido literal, que no corresponde aquí.",
-    "fuentes": "English phrasal verbs"
+    "fuentes": "English phrasal verbs",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -192,7 +216,9 @@
     ],
     "correcta": "B",
     "explicacion": "«Who» introduce oraciones de relativo que se refieren a personas, como «the teacher». «Which» se usa para cosas, «where» para lugares y «whose» indica posesión.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -207,7 +233,9 @@
     ],
     "correcta": "C",
     "explicacion": "Los adjetivos largos, de tres o más sílabas como «interesting», forman el comparativo con «more» + adjetivo: «more interesting than». «Most interesting» es el superlativo, y las formas con «-er» no se usan con este adjetivo.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -222,7 +250,9 @@
     ],
     "correcta": "A",
     "explicacion": "El past continuous («was watching») describe una acción en progreso en el pasado que fue interrumpida por otra acción puntual, expresada en simple past («rang»). Las otras formas no expresan esa relación entre las dos acciones.",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -237,7 +267,9 @@
     ],
     "correcta": "D",
     "explicacion": "En presente simple, la negación con la tercera persona del singular se forma con «doesn't» + verbo en forma base: «She doesn't like». «Don't» se usa con I, you, we y they, y después de «doesn't» el verbo no lleva «-s».",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -252,13 +284,15 @@
     ],
     "correcta": "A",
     "explicacion": "Es un segundo condicional, que expresa una situación hipotética en el presente: «if» + simple past («had»), y en la oración principal «would» + verbo base. «Have» y «will have» corresponden al primer condicional, y «would have» no se usa en la cláusula con «if».",
-    "fuentes": "English grammar"
+    "fuentes": "English grammar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "Choose the correct option: «Please, ____ your homework before Friday.»",
+    "enunciado": "Choose the correct option: «Please ____ your homework before Friday.»",
     "opciones": [
       "make",
       "take",
@@ -267,7 +301,9 @@
     ],
     "correcta": "C",
     "explicacion": "En inglés, la colocación correcta es «do homework». «Make» se combina con otros sustantivos (make a mistake, make a decision), y «take» y «have» no forman esta colocación.",
-    "fuentes": "English vocabulary: collocations"
+    "fuentes": "English vocabulary: collocations",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
@@ -282,13 +318,15 @@
     ],
     "correcta": "D",
     "explicacion": "«Milk» es un sustantivo incontable, por lo que en oraciones negativas se usa «much». «Many», «a few» y «several» se usan con sustantivos contables en plural.",
-    "fuentes": "English language: countable and uncountable nouns"
+    "fuentes": "English language: countable and uncountable nouns",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ingles-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "Según los Estándares de Inglés del Ministerio, ¿qué nivel del Marco Común Europeo se espera que alcancen los estudiantes en los primeros grados de la básica primaria?",
+    "enunciado": "Según los Estándares de Inglés del Ministerio, ¿qué nivel del Marco Común Europeo corresponde a los estudiantes de los grados primero a tercero?",
     "opciones": [
       "B1",
       "A1",
@@ -296,7 +334,9 @@
       "C1"
     ],
     "correcta": "B",
-    "explicacion": "Los Estándares proponen que en los primeros grados de la básica primaria los estudiantes se ubiquen en el nivel A1 (principiante y básico), y que avancen progresivamente hasta B1 al finalizar la educación media. B2 y C1 son niveles superiores.",
-    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+    "explicacion": "Los Estándares ubican a los estudiantes de los grados primero a tercero en el nivel A1 (principiante) y proponen que avancen progresivamente hasta B1 al finalizar la educación media. B2 y C1 son niveles superiores.",
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]

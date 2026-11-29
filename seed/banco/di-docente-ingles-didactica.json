@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza al enfoque comunicativo en la enseñanza del inglés?",
+    "opciones": [
+      "El uso de la lengua en situaciones significativas, con énfasis en comunicar mensajes",
+      "La traducción de textos literarios y el estudio de las reglas gramaticales en la lengua materna",
+      "La repetición mecánica de diálogos y estructuras hasta formar hábitos lingüísticos correctos",
+      "La memorización de listas de vocabulario sin relación con ningún contexto de uso"
+    ],
+    "correcta": "A",
+    "explicacion": "El enfoque comunicativo propone aprender la lengua usándola para comunicarse en situaciones con sentido, con énfasis en la fluidez y en la negociación de significados. La traducción y el estudio de reglas corresponden al método gramática-traducción, la repetición mecánica al método audiolingüe, y la memorización descontextualizada no es propia de ninguno de esos enfoques comunicativos.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el aprendizaje basado en tareas (Task-Based Learning), ¿qué es una tarea?",
+    "opciones": [
+      "Un ejercicio de completar espacios en blanco con la forma correcta del verbo",
+      "La lista de deberes que los estudiantes deben resolver en casa cada semana",
+      "Una actividad en la que se usa la lengua para lograr un resultado, como planear un viaje",
+      "Una prueba escrita al final de la unidad para comprobar el vocabulario aprendido"
+    ],
+    "correcta": "C",
+    "explicacion": "En el aprendizaje basado en tareas, una tarea es una actividad centrada en el significado en la que los estudiantes usan la lengua para alcanzar un resultado comunicativo, como resolver un problema o planear un viaje. Los ejercicios de completar, los deberes o las pruebas no son tareas en este sentido.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un colegio decide enseñar algunos temas de ciencias naturales en inglés, de modo que los estudiantes aprendan a la vez el contenido y la lengua. ¿Qué enfoque está aplicando?",
+    "opciones": [
+      "El método gramática-traducción",
+      "El método audiolingüe",
+      "La respuesta física total (TPR)",
+      "El aprendizaje integrado de contenidos y lengua extranjera (CLIL o AICLE)"
+    ],
+    "correcta": "D",
+    "explicacion": "CLIL (Content and Language Integrated Learning), o AICLE en español, integra la enseñanza de contenidos de otras áreas con el aprendizaje de la lengua extranjera. La gramática-traducción y el método audiolingüe se centran solo en la lengua, y TPR asocia el lenguaje con movimientos físicos.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para enseñar vocabulario a niños de primero, una docente da órdenes en inglés como «stand up», «touch your nose» o «jump», y los niños responden con movimientos. ¿Qué método está usando?",
+    "opciones": [
+      "El método gramática-traducción",
+      "La respuesta física total (Total Physical Response)",
+      "El aprendizaje integrado de contenidos",
+      "El método directo"
+    ],
+    "correcta": "B",
+    "explicacion": "La respuesta física total, propuesta por James Asher, asocia la comprensión de la lengua con respuestas corporales a órdenes, lo que resulta especialmente adecuado para niños pequeños. Los demás no se basan en el movimiento como respuesta a la lengua escuchada: el método directo enseña solo en la lengua extranjera, con énfasis en la oralidad, pero sin esa asociación con acciones físicas.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según la hipótesis del input de Stephen Krashen, ¿qué tipo de input favorece la adquisición de una lengua?",
+    "opciones": [
+      "Un input muy por encima del nivel del aprendiz, para que se esfuerce más",
+      "Un input exactamente igual al nivel que ya domina el aprendiz",
+      "Un input escrito exclusivamente en la lengua materna del aprendiz",
+      "Un input comprensible, ligeramente por encima del nivel actual del aprendiz (i + 1)"
+    ],
+    "correcta": "D",
+    "explicacion": "Krashen plantea que la adquisición ocurre cuando el aprendiz recibe input comprensible que está un poco por encima de su nivel actual, lo que expresa como «i + 1». Un input demasiado difícil no se comprende, uno igual a su nivel no aporta nada nuevo y el input en la lengua materna no expone a la lengua meta.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según Krashen, el filtro afectivo alto dificulta la adquisición de una lengua. ¿Qué práctica del docente ayuda a reducirlo?",
+    "opciones": [
+      "Corregir en público cada error de pronunciación de los estudiantes",
+      "Calificar con nota todas las intervenciones orales de la clase",
+      "Crear un ambiente de confianza en el que equivocarse sea parte del aprendizaje",
+      "Exigir que los estudiantes hablen solo cuando no cometan errores"
+    ],
+    "correcta": "C",
+    "explicacion": "El filtro afectivo se relaciona con la ansiedad, la motivación y la confianza: un ambiente seguro, en el que el error se ve como parte del aprendizaje, lo reduce. Corregir en público cada error, calificar cada intervención o exigir perfección aumentan la ansiedad y elevan el filtro.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante dice «Yesterday I go to the park». La docente responde: «Oh, you went to the park yesterday? Nice!». ¿Qué técnica de corrección está usando?",
+    "opciones": [
+      "La reformulación (recast)",
+      "La corrección explícita con explicación gramatical",
+      "La traducción a la lengua materna",
+      "La repetición del error para que el estudiante lo note"
+    ],
+    "correcta": "A",
+    "explicacion": "La reformulación o recast consiste en devolver al estudiante su enunciado de forma correcta, sin interrumpir la comunicación ni señalar explícitamente el error. La corrección explícita explica la regla, la traducción usa la lengua materna y la repetición del error con entonación es otra técnica (elicitación).",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza a una actividad de vacío de información (information gap)?",
+    "opciones": [
+      "El docente da toda la información y los estudiantes la copian en el cuaderno",
+      "Cada estudiante tiene datos que el otro no tiene y deben comunicarse para completarlos",
+      "Los estudiantes leen el mismo texto y responden las mismas preguntas en silencio",
+      "Los estudiantes memorizan un diálogo y lo representan frente al curso"
+    ],
+    "correcta": "B",
+    "explicacion": "En una actividad de vacío de información, los estudiantes tienen datos distintos y necesitan comunicarse para completar la tarea, lo que genera una necesidad real de usar la lengua. Copiar, leer en silencio la misma información o representar un diálogo memorizado no generan ese vacío.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué secuencia corresponde al modelo de clase PPP?",
+    "opciones": [
+      "Práctica, presentación y producción",
+      "Presentación, producción y práctica",
+      "Presentación, práctica y producción",
+      "Producción, práctica y presentación"
+    ],
+    "correcta": "C",
+    "explicacion": "El modelo PPP organiza la clase en tres momentos: la presentación de una estructura o vocabulario nuevo, la práctica controlada y la producción más libre por parte de los estudiantes. El orden importa: la producción libre llega al final, después de presentar y practicar la estructura; las demás opciones alteran esa secuencia.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene el uso de materiales auténticos, como canciones, avisos o videos reales, en la clase de inglés?",
+    "opciones": [
+      "Garantizan que todos los estudiantes comprendan cada palabra desde el inicio",
+      "Exponen a los estudiantes a la lengua tal como se usa en contextos reales",
+      "Reemplazan por completo la necesidad de planear la clase",
+      "Evitan que los estudiantes tengan contacto con la cultura de otros países"
+    ],
+    "correcta": "B",
+    "explicacion": "Los materiales auténticos muestran la lengua en uso real, con su variedad y su contexto cultural, lo que aumenta la motivación y prepara para la comunicación. No garantizan la comprensión total (requieren mediación del docente), no reemplazan la planeación y, al contrario, acercan a otras culturas.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el uso más adecuado de la lengua materna en la clase de inglés?",
+    "opciones": [
+      "Usarla durante toda la clase, para que los estudiantes no se sientan perdidos",
+      "Prohibirla por completo y sancionar a quien la use en cualquier momento",
+      "Usarla solo para traducir palabra por palabra todos los textos de la clase",
+      "Usarla de forma puntual, por ejemplo para aclarar instrucciones complejas"
+    ],
+    "correcta": "D",
+    "explicacion": "La lengua materna puede ser un apoyo cuando se usa de manera puntual y con un propósito (aclarar una instrucción, comparar estructuras), sin reemplazar la exposición a la lengua extranjera. Usarla todo el tiempo, prohibirla con sanciones o traducirlo todo no favorece el aprendizaje.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué instrumento es el más adecuado para evaluar la producción oral de los estudiantes en una presentación en inglés?",
+    "opciones": [
+      "Una rúbrica con criterios de fluidez, pronunciación, vocabulario y gramática",
+      "Un examen escrito de selección múltiple sobre el tema de la presentación",
+      "Un dictado de las palabras más difíciles que se usaron en la presentación",
+      "La traducción al español del guion que preparó cada estudiante"
+    ],
+    "correcta": "A",
+    "explicacion": "La producción oral se evalúa mejor con una rúbrica que describa criterios como fluidez, pronunciación, vocabulario, precisión y organización. Un examen escrito, un dictado o una traducción no evalúan la habilidad de hablar.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para trabajar la comprensión de lectura en inglés con un texto corto, ¿qué estrategia es la más adecuada antes de leer?",
+    "opciones": [
+      "Predecir el contenido a partir del título y las imágenes y activar el vocabulario conocido",
+      "Traducir todo el texto al español antes de leerlo por primera vez",
+      "Buscar en el diccionario todas las palabras del texto antes de leerlo",
+      "Leerlo en voz alta frente al curso sin ninguna preparación previa"
+    ],
+    "correcta": "A",
+    "explicacion": "Las actividades de prelectura, como predecir el contenido a partir del título y las imágenes y activar vocabulario conocido, preparan la comprensión. Traducir todo, buscar cada palabra o leer en voz alta sin preparación no favorecen la comprensión global del texto.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia hay entre las estrategias de lectura skimming y scanning?",
+    "opciones": [
+      "Skimming busca un dato específico; scanning busca la idea general del texto",
+      "Skimming busca la idea general del texto; scanning busca un dato específico",
+      "Skimming es leer en voz alta; scanning es leer en silencio",
+      "Skimming es traducir el texto; scanning es resumirlo en español"
+    ],
+    "correcta": "B",
+    "explicacion": "El skimming es una lectura rápida para captar la idea general del texto, mientras que el scanning es una búsqueda rápida de información específica, como una fecha o un nombre. Ninguna de las dos se define por leer en voz alta o por traducir.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para enseñar vocabulario nuevo a estudiantes de sexto?",
+    "opciones": [
+      "Dictar listas de veinte palabras con su traducción para memorizar cada semana",
+      "Pedir que copien cada palabra diez veces en el cuaderno con buena letra",
+      "Evaluar el vocabulario solo con traducciones palabra por palabra",
+      "Presentarlo en contexto, con imágenes y ejemplos, y usarlo en actividades comunicativas"
+    ],
+    "correcta": "D",
+    "explicacion": "El vocabulario se aprende mejor cuando se presenta en contexto, con apoyos visuales y ejemplos, y se usa en situaciones comunicativas que permiten recordarlo. Las listas para memorizar, las planas o las traducciones aisladas no favorecen su uso real.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso es especialmente adecuado para enseñar inglés a niños de preescolar y primeros grados?",
+    "opciones": [
+      "Explicaciones gramaticales detalladas en el tablero",
+      "Textos académicos largos con preguntas de comprensión",
+      "Canciones, rimas y cuentos con apoyo visual y gestual",
+      "Ejercicios escritos de traducción del español al inglés"
+    ],
+    "correcta": "C",
+    "explicacion": "Las canciones, las rimas y los cuentos, con apoyos visuales y gestuales, aprovechan la forma en que los niños pequeños aprenden: a través del juego, la repetición significativa y el movimiento. Las explicaciones gramaticales, los textos académicos o la traducción no corresponden a su etapa de desarrollo.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué rasgo caracteriza al método audiolingüe?",
+    "opciones": [
+      "La integración de contenidos de otras áreas con la lengua extranjera",
+      "La repetición de patrones y diálogos para formar hábitos lingüísticos",
+      "La realización de tareas comunicativas con un resultado concreto",
+      "La lectura y traducción de textos literarios clásicos"
+    ],
+    "correcta": "B",
+    "explicacion": "El método audiolingüe, basado en el conductismo, se centra en la repetición de patrones (drills) y diálogos para formar hábitos correctos. La integración de contenidos corresponde a CLIL, las tareas comunicativas al aprendizaje basado en tareas y la traducción de textos al método gramática-traducción.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una docente nota que sus estudiantes de noveno dominan las reglas gramaticales en los exámenes, pero no logran mantener una conversación sencilla en inglés. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Dedicar más tiempo a explicar reglas gramaticales con ejemplos en el tablero",
+      "Aplicar más exámenes escritos de gramática para reforzar lo aprendido",
+      "Aumentar la interacción oral con propósitos comunicativos y retroalimentación",
+      "Pedir que memoricen diálogos completos para recitarlos en la clase"
+    ],
+    "correcta": "C",
+    "explicacion": "Conocer las reglas no garantiza la competencia comunicativa: los estudiantes necesitan oportunidades frecuentes de usar la lengua oralmente con propósitos reales y recibir retroalimentación. Más explicaciones o exámenes de gramática no desarrollan la conversación, y recitar diálogos memorizados no es interactuar.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes mejoren su pronunciación en inglés, ¿qué práctica es la más adecuada?",
+    "opciones": [
+      "Leer en voz alta textos largos frente al curso sin ninguna preparación",
+      "Escribir la transcripción fonética de cada palabra del vocabulario",
+      "Evitar la práctica oral hasta que los estudiantes dominen la gramática",
+      "Escuchar modelos auténticos y practicar en contexto los sonidos difíciles"
+    ],
+    "correcta": "D",
+    "explicacion": "La pronunciación mejora con la exposición a modelos auténticos, la práctica de los sonidos difíciles en contextos significativos y la retroalimentación. La lectura en público sin preparación genera ansiedad, la transcripción fonética no es necesaria para todos y aplazar la práctica oral retrasa el aprendizaje.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ingles-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente pide a sus estudiantes de décimo que escriban un correo en inglés a estudiantes de otro país con los que mantienen un intercambio. ¿Qué desarrolla principalmente esta actividad?",
+    "opciones": [
+      "La escritura con un propósito y un destinatario reales",
+      "La memorización de las reglas de ortografía del inglés",
+      "La traducción literal de textos del español al inglés",
+      "La caligrafía en lengua extranjera en el cuaderno"
+    ],
+    "correcta": "A",
+    "explicacion": "Escribir a destinatarios reales con un propósito comunicativo auténtico motiva a los estudiantes y desarrolla la escritura como práctica social. No se trata de memorizar reglas, traducir literalmente ni practicar caligrafía.",
+    "fuentes": "Didáctica de las lenguas extranjeras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

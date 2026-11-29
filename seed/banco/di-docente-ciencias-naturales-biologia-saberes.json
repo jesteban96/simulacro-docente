@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué organelo celular es el principal responsable de la respiración celular y de la producción de ATP?",
+    "opciones": [
+      "El ribosoma",
+      "El aparato de Golgi",
+      "La mitocondria",
+      "La vacuola"
+    ],
+    "correcta": "C",
+    "explicacion": "La mitocondria realiza la respiración celular aerobia, en la que se obtiene la mayor parte del ATP de la célula. Los ribosomas sintetizan proteínas, el aparato de Golgi modifica y empaca moléculas, y la vacuola almacena sustancias.",
+    "fuentes": "Biología celular"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué estructura celular está presente en las células vegetales, pero no en las células animales?",
+    "opciones": [
+      "La membrana plasmática",
+      "La pared celular de celulosa",
+      "El núcleo",
+      "Las mitocondrias"
+    ],
+    "correcta": "B",
+    "explicacion": "Las células vegetales tienen pared celular de celulosa y cloroplastos, ausentes en las células animales. La membrana plasmática, el núcleo y las mitocondrias están presentes en ambos tipos de células eucariotas.",
+    "fuentes": "Biología celular"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si se cruzan dos plantas heterocigotas para el color de la flor (Aa), donde el alelo A (morado) es dominante sobre a (blanco), ¿qué proporción fenotípica se espera en la descendencia?",
+    "opciones": [
+      "1 morada : 1 blanca",
+      "Todas moradas",
+      "1 morada : 2 intermedias : 1 blanca",
+      "3 moradas : 1 blanca"
+    ],
+    "correcta": "D",
+    "explicacion": "El cruce Aa × Aa produce los genotipos AA, Aa, Aa y aa en proporción 1:2:1. Como A es dominante, AA y Aa son moradas y aa es blanca: la proporción fenotípica es 3:1. La proporción 1:1 corresponde a un cruce Aa × aa, y la de 1:2:1 en el fenotipo se daría con dominancia incompleta.",
+    "fuentes": "Genética mendeliana"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es una diferencia fundamental entre la mitosis y la meiosis?",
+    "opciones": [
+      "La mitosis produce dos células idénticas; la meiosis produce cuatro células con la mitad de los cromosomas",
+      "La mitosis ocurre solo en las plantas; la meiosis ocurre solo en los animales",
+      "La mitosis produce gametos; la meiosis produce células del cuerpo",
+      "La mitosis duplica el número de cromosomas; la meiosis lo mantiene igual"
+    ],
+    "correcta": "A",
+    "explicacion": "La mitosis genera dos células hijas genéticamente idénticas a la madre (con el mismo número de cromosomas) y sirve para el crecimiento y la reparación. La meiosis produce cuatro células haploides, con la mitad de los cromosomas, y da origen a los gametos. Ambas ocurren en plantas y animales.",
+    "fuentes": "Reproducción celular"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propuso Charles Darwin como mecanismo principal de la evolución de las especies?",
+    "opciones": [
+      "La selección natural de las variaciones que favorecen la supervivencia y la reproducción",
+      "La herencia de los caracteres adquiridos por el uso o desuso de los órganos",
+      "La creación independiente e inmutable de cada una de las especies",
+      "La generación espontánea de los seres vivos a partir de materia inerte"
+    ],
+    "correcta": "A",
+    "explicacion": "Darwin propuso la selección natural: entre las variaciones de una población, las que favorecen la supervivencia y la reproducción tienden a transmitirse y a hacerse más frecuentes. La herencia de los caracteres adquiridos fue la propuesta de Lamarck, y el fijismo y la generación espontánea son ideas que la biología moderna descartó.",
+    "fuentes": "Evolución"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una cadena alimentaria, ¿qué porcentaje aproximado de la energía de un nivel trófico pasa al siguiente nivel?",
+    "opciones": [
+      "Alrededor del 90 %",
+      "Alrededor del 50 %",
+      "Alrededor del 10 %",
+      "El 100 %"
+    ],
+    "correcta": "C",
+    "explicacion": "Según la regla del 10 %, solo cerca de la décima parte de la energía de un nivel trófico se transfiere al siguiente; el resto se pierde principalmente como calor en el metabolismo. Por eso las cadenas alimentarias tienen pocos eslabones.",
+    "fuentes": "Ecología: flujo de energía"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué sustancias necesitan las plantas como materia prima para realizar la fotosíntesis?",
+    "opciones": [
+      "Oxígeno y glucosa, con energía química",
+      "Nitrógeno y sales minerales, sin necesidad de luz",
+      "Oxígeno y agua, con energía del suelo",
+      "Dióxido de carbono y agua, con energía de la luz"
+    ],
+    "correcta": "D",
+    "explicacion": "En la fotosíntesis, las plantas usan dióxido de carbono y agua, con la energía de la luz captada por la clorofila, para producir glucosa y liberar oxígeno. El oxígeno y la glucosa son productos, no materias primas, y las sales minerales no son los reactivos de este proceso.",
+    "fuentes": "Fisiología vegetal: fotosíntesis"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el ciclo del nitrógeno, ¿qué organismos transforman el nitrógeno atmosférico en compuestos que las plantas pueden aprovechar?",
+    "opciones": [
+      "Los hongos descomponedores de la hojarasca",
+      "Algunas bacterias fijadoras de nitrógeno",
+      "Los animales herbívoros de los ecosistemas",
+      "Las plantas a través de sus hojas"
+    ],
+    "correcta": "B",
+    "explicacion": "Algunas bacterias, como las del género Rhizobium asociadas a las raíces de las leguminosas, fijan el nitrógeno atmosférico y lo transforman en compuestos que las plantas pueden absorber. Las plantas no pueden usar directamente el nitrógeno del aire, y los hongos y los herbívoros cumplen otros papeles en el ciclo.",
+    "fuentes": "Ciclos biogeoquímicos"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al colocar una célula en una solución con mayor concentración de sales que su interior, la célula pierde agua. ¿Cómo se llama este proceso?",
+    "opciones": [
+      "Ósmosis",
+      "Fagocitosis",
+      "Transporte activo de sodio",
+      "Mitosis"
+    ],
+    "correcta": "A",
+    "explicacion": "La ósmosis es el paso de agua a través de una membrana semipermeable desde la zona de menor concentración de solutos hacia la de mayor concentración. En una solución hipertónica, el agua sale de la célula. La fagocitosis es la ingestión de partículas, el transporte activo requiere energía y la mitosis es una división celular.",
+    "fuentes": "Transporte celular"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la función principal de las enzimas en los seres vivos?",
+    "opciones": [
+      "Almacenar la información genética de la célula",
+      "Transportar oxígeno a todos los tejidos del cuerpo",
+      "Formar la pared celular de las células vegetales",
+      "Acelerar las reacciones químicas sin consumirse en ellas"
+    ],
+    "correcta": "D",
+    "explicacion": "Las enzimas son catalizadores biológicos, casi siempre proteínas, que aceleran las reacciones químicas al disminuir su energía de activación, sin consumirse. La información genética está en el ADN, el transporte de oxígeno lo hace la hemoglobina y la pared vegetal está formada por celulosa.",
+    "fuentes": "Bioquímica: enzimas"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Por qué los virus no se consideran células?",
+    "opciones": [
+      "Porque son más grandes que cualquier bacteria conocida",
+      "Porque tienen núcleo y organelos membranosos",
+      "Porque no tienen metabolismo propio y solo se replican dentro de una célula hospedera",
+      "Porque realizan la fotosíntesis como las plantas"
+    ],
+    "correcta": "C",
+    "explicacion": "Los virus están formados por material genético rodeado de una cubierta de proteínas, no tienen metabolismo propio y solo pueden replicarse dentro de una célula hospedera. Son mucho más pequeños que las bacterias, no tienen núcleo ni organelos y no realizan fotosíntesis.",
+    "fuentes": "Microbiología"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Por qué se considera a Colombia un país megadiverso?",
+    "opciones": [
+      "Porque tiene la mayor extensión territorial de América del Sur",
+      "Porque alberga una proporción muy alta de las especies del planeta en relación con su territorio",
+      "Porque todas sus especies son exclusivas y no existen en otros países",
+      "Porque su territorio está cubierto en su totalidad por selva tropical"
+    ],
+    "correcta": "B",
+    "explicacion": "Colombia es uno de los países megadiversos porque concentra una gran proporción de la biodiversidad del planeta, favorecida por su posición tropical, sus tres cordilleras y su variedad de ecosistemas. No es el país más extenso de Suramérica, no todas sus especies son endémicas y su territorio incluye ecosistemas muy variados.",
+    "fuentes": "Biodiversidad de Colombia"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué bases nitrogenadas se aparean entre sí en la molécula de ADN?",
+    "opciones": [
+      "Adenina con guanina y timina con citosina",
+      "Adenina con uracilo y guanina con citosina",
+      "Adenina con timina y guanina con citosina",
+      "Adenina con citosina y guanina con timina"
+    ],
+    "correcta": "C",
+    "explicacion": "En el ADN, la adenina se aparea con la timina y la guanina con la citosina, mediante puentes de hidrógeno. En el ARN, la timina se reemplaza por uracilo, que se aparea con la adenina.",
+    "fuentes": "Genética molecular"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué órgano del cuerpo humano es el principal responsable de filtrar la sangre y producir la orina?",
+    "opciones": [
+      "El hígado",
+      "El páncreas",
+      "El bazo",
+      "El riñón"
+    ],
+    "correcta": "D",
+    "explicacion": "Los riñones filtran la sangre, eliminan los desechos y el exceso de agua y sales, y producen la orina. El hígado cumple funciones metabólicas y de desintoxicación, el páncreas produce enzimas digestivas y hormonas, y el bazo participa en la defensa inmunitaria.",
+    "fuentes": "Fisiología humana"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La relación entre las abejas y las flores, en la que las abejas obtienen néctar y las plantas son polinizadas, es un ejemplo de:",
+    "opciones": [
+      "Mutualismo",
+      "Parasitismo",
+      "Depredación",
+      "Competencia"
+    ],
+    "correcta": "A",
+    "explicacion": "En el mutualismo, las dos especies se benefician: las abejas obtienen alimento y las plantas logran su polinización. En el parasitismo una especie se beneficia a costa de la otra, en la depredación una se alimenta de la otra y en la competencia ambas se perjudican por un recurso limitado.",
+    "fuentes": "Ecología: relaciones entre especies"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Cuando la temperatura corporal sube durante el ejercicio, el cuerpo produce sudor, que al evaporarse enfría la piel. Este mecanismo es un ejemplo de:",
+    "opciones": [
+      "Retroalimentación positiva que aumenta la temperatura",
+      "Homeostasis mediante retroalimentación negativa",
+      "Adaptación evolutiva adquirida durante la vida",
+      "Respiración celular anaerobia en los músculos"
+    ],
+    "correcta": "B",
+    "explicacion": "La homeostasis mantiene estable el medio interno. La sudoración contrarresta el aumento de temperatura y la devuelve a su valor normal: es una retroalimentación negativa, porque la respuesta se opone al cambio. La retroalimentación positiva amplificaría el cambio, y el mecanismo no es una adaptación evolutiva adquirida ni respiración anaerobia.",
+    "fuentes": "Fisiología humana: homeostasis"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el orden correcto de las categorías taxonómicas, de la más general a la más específica?",
+    "opciones": [
+      "Reino, filo, clase, orden, familia, género y especie",
+      "Especie, género, familia, orden, clase, filo y reino",
+      "Reino, clase, filo, familia, orden, especie y género",
+      "Filo, reino, orden, clase, género, familia y especie"
+    ],
+    "correcta": "A",
+    "explicacion": "Las categorías taxonómicas, de la más general a la más específica, son reino, filo (o división), clase, orden, familia, género y especie. La segunda opción presenta el orden inverso y las otras alteran la secuencia.",
+    "fuentes": "Taxonomía"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En los Estándares Básicos de Competencias en Ciencias Naturales, ¿en qué entornos se organizan los conocimientos propios de las ciencias naturales?",
+    "opciones": [
+      "Entorno urbano, entorno rural y entorno virtual",
+      "Entorno vivo, entorno físico y ciencia, tecnología y sociedad",
+      "Entorno familiar, entorno escolar y entorno comunitario",
+      "Entorno marino, entorno terrestre y entorno aéreo"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Estándares de Ciencias Naturales organizan los conocimientos en el entorno vivo (procesos biológicos), el entorno físico (procesos químicos y físicos) y ciencia, tecnología y sociedad. Las demás opciones no corresponden a esa organización.",
+    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006)"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ecosistema de alta montaña, propio de los Andes, cumple una función fundamental en la regulación del agua que abastece a muchas ciudades colombianas?",
+    "opciones": [
+      "El desierto",
+      "La sabana",
+      "El manglar",
+      "El páramo"
+    ],
+    "correcta": "D",
+    "explicacion": "Los páramos, ubicados en la alta montaña andina, capturan, almacenan y regulan el agua, por lo que son fuente de los ríos que abastecen a muchas ciudades del país. Los desiertos y las sabanas no cumplen esa función reguladora en la alta montaña, y los manglares son ecosistemas costeros.",
+    "fuentes": "Ecología: ecosistemas de Colombia"
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "El daltonismo es un rasgo recesivo ligado al cromosoma X. Si una mujer portadora (XᴰXᵈ) tiene hijos con un hombre de visión normal (XᴰY), ¿qué probabilidad tiene cada hijo varón de ser daltónico?",
+    "opciones": [
+      "25 %",
+      "100 %",
+      "50 %",
+      "0 %"
+    ],
+    "correcta": "C",
+    "explicacion": "Los hijos varones reciben el cromosoma Y del padre y uno de los dos cromosomas X de la madre. Como la madre es portadora (XᴰXᵈ), cada hijo varón tiene un 50 % de probabilidad de recibir Xᵈ y ser daltónico. El 25 % es la probabilidad sobre el total de los hijos (de cualquier sexo), no sobre los varones.",
+    "fuentes": "Genética humana"
+  }
+]
