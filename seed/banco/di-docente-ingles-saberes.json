@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿En qué marco de referencia internacional se basan los Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés del Ministerio de Educación?",
+    "opciones": [
+      "El Marco Común Europeo de Referencia para las Lenguas",
+      "El examen TOEFL de Estados Unidos",
+      "Los Estándares Básicos de Competencias del Lenguaje",
+      "El currículo nacional de inglés del Reino Unido"
+    ],
+    "correcta": "A",
+    "explicacion": "Los Estándares de Inglés (Guía 22) toman como referencia el Marco Común Europeo de Referencia para las Lenguas, con sus niveles de desempeño (A1, A2, B1…). No se basan en un examen específico ni en el currículo de otro país, y los Estándares de Lenguaje se refieren a la lengua castellana.",
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué nivel de desempeño en inglés, según el Marco Común Europeo, plantean los Estándares del Ministerio como meta para los estudiantes al terminar el grado once?",
+    "opciones": [
+      "A1",
+      "B2",
+      "B1",
+      "C1"
+    ],
+    "correcta": "C",
+    "explicacion": "Los Estándares de Inglés plantean que, al terminar la educación media, los estudiantes alcancen el nivel B1 (pre-intermedio) del Marco Común Europeo. El A1 corresponde a los primeros grados, mientras que B2 y C1 son niveles superiores que se esperan, por ejemplo, de los docentes de inglés.",
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué habilidades de la lengua organizan los Estándares Básicos de Competencias en Inglés?",
+    "opciones": [
+      "Gramática, vocabulario, ortografía y caligrafía",
+      "Traducción, dictado, memorización y repetición",
+      "Fonética, morfología, sintaxis y semántica",
+      "Escucha, lectura, escritura, monólogos y conversación"
+    ],
+    "correcta": "D",
+    "explicacion": "Los Estándares de Inglés organizan los desempeños en habilidades de comprensión (escucha y lectura) y de producción (escritura, monólogos y conversación). Las demás opciones mencionan componentes del sistema lingüístico o técnicas de enseñanza, no las habilidades de la propuesta.",
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct option: «I ____ in Bogotá since 2019.»",
+    "opciones": [
+      "lived",
+      "have lived",
+      "am living",
+      "live"
+    ],
+    "correcta": "B",
+    "explicacion": "«Since 2019» indica una acción que empezó en el pasado y continúa hasta el presente, por lo que se usa el present perfect: «I have lived in Bogotá since 2019». El simple past («lived») indicaría una acción terminada, y el presente simple o continuo no se combina con «since» para expresar esa duración.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct option: «If it rains tomorrow, we ____ the school trip.»",
+    "opciones": [
+      "would cancel",
+      "cancelled",
+      "would have cancelled",
+      "will cancel"
+    ],
+    "correcta": "D",
+    "explicacion": "Es un primer condicional, que expresa una situación posible en el futuro: «if» + presente simple, y en la oración principal «will» + verbo base: «we will cancel». «Would cancel» corresponde al segundo condicional (situaciones hipotéticas) y «would have cancelled» al tercero (situaciones pasadas no realizadas).",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la forma pasiva de la oración «The students wrote the report»?",
+    "opciones": [
+      "The report was written by the students.",
+      "The report is written by the students.",
+      "The report has written the students.",
+      "The students were written by the report."
+    ],
+    "correcta": "A",
+    "explicacion": "La voz pasiva se forma con el verbo «to be» en el mismo tiempo de la oración activa (aquí, pasado: «was») y el participio del verbo principal («written»); el agente se introduce con «by». «Is written» cambia el tiempo verbal, y las otras opciones alteran el sentido o la estructura.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuál es el estilo indirecto (reported speech) de «I am tired», dijo Laura?",
+    "opciones": [
+      "Laura said that I am tired.",
+      "Laura said that she was tired.",
+      "Laura said that she is tiring.",
+      "Laura told that she was tired."
+    ],
+    "correcta": "B",
+    "explicacion": "En el estilo indirecto, el pronombre cambia según quien reporta («I» → «she») y el tiempo verbal retrocede un paso cuando el verbo introductor está en pasado («am» → «was»). «Told» exige un objeto («told me that…»), por lo que «Laura told that…» es incorrecto.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La palabra inglesa «actually» significa:",
+    "opciones": [
+      "actualmente",
+      "actualizar",
+      "en realidad",
+      "acción"
+    ],
+    "correcta": "C",
+    "explicacion": "«Actually» es un falso amigo: no significa «actualmente» (que en inglés es «currently» o «nowadays»), sino «en realidad» o «de hecho». Es un error frecuente de los hablantes de español.",
+    "fuentes": "English vocabulary: false cognates"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué significa la palabra inglesa «embarrassed»?",
+    "opciones": [
+      "embarazada",
+      "embarcado",
+      "avergonzado",
+      "embargado"
+    ],
+    "correcta": "C",
+    "explicacion": "«Embarrassed» significa «avergonzado» o «apenado». Es un falso amigo frecuente: «embarazada» en inglés es «pregnant».",
+    "fuentes": "English vocabulary: false cognates"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo se pronuncia la terminación «-ed» en el verbo «watched»?",
+    "opciones": [
+      "/t/",
+      "/d/",
+      "/ɪd/",
+      "No se pronuncia"
+    ],
+    "correcta": "A",
+    "explicacion": "La terminación «-ed» se pronuncia /t/ después de sonidos sordos (como /tʃ/ en «watch»), /d/ después de sonidos sonoros (como en «played») e /ɪd/ después de /t/ o /d/ (como en «wanted»). Por eso «watched» se pronuncia con /t/ final.",
+    "fuentes": "English pronunciation: -ed endings"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct modal verb: «You ____ wear a helmet when you ride a motorcycle. It is the law.»",
+    "opciones": [
+      "might",
+      "must",
+      "could",
+      "would"
+    ],
+    "correcta": "B",
+    "explicacion": "«Must» expresa obligación, como la que impone una ley. «Might» y «could» expresan posibilidad, y «would» se usa en condicionales o peticiones corteses.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la oración «Look up the word in the dictionary», ¿qué significa «look up»?",
+    "opciones": [
+      "mirar hacia arriba",
+      "cuidar a alguien",
+      "admirar a alguien",
+      "buscar (información)"
+    ],
+    "correcta": "D",
+    "explicacion": "En este contexto, el phrasal verb «look up» significa buscar información, por ejemplo en un diccionario. «Look after» significa cuidar y «look up to» significa admirar; mirar hacia arriba sería el sentido literal, que no corresponde aquí.",
+    "fuentes": "English phrasal verbs"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct relative pronoun: «The teacher ____ gave us the book is from Medellín.»",
+    "opciones": [
+      "which",
+      "who",
+      "where",
+      "whose"
+    ],
+    "correcta": "B",
+    "explicacion": "«Who» introduce oraciones de relativo que se refieren a personas, como «the teacher». «Which» se usa para cosas, «where» para lugares y «whose» indica posesión.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Choose the correct comparative form: «This book is ____ than the other one.»",
+    "opciones": [
+      "interestinger",
+      "most interesting",
+      "more interesting",
+      "more interestinger"
+    ],
+    "correcta": "C",
+    "explicacion": "Los adjetivos largos, de tres o más sílabas como «interesting», forman el comparativo con «more» + adjetivo: «more interesting than». «Most interesting» es el superlativo, y las formas con «-er» no se usan con este adjetivo.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct option: «She ____ TV when the phone rang.»",
+    "opciones": [
+      "was watching",
+      "watched",
+      "has watched",
+      "is watching"
+    ],
+    "correcta": "A",
+    "explicacion": "El past continuous («was watching») describe una acción en progreso en el pasado que fue interrumpida por otra acción puntual, expresada en simple past («rang»). Las otras formas no expresan esa relación entre las dos acciones.",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes oraciones es gramaticalmente correcta?",
+    "opciones": [
+      "She don't like coffee.",
+      "She doesn't likes coffee.",
+      "She not like coffee.",
+      "She doesn't like coffee."
+    ],
+    "correcta": "D",
+    "explicacion": "En presente simple, la negación con la tercera persona del singular se forma con «doesn't» + verbo en forma base: «She doesn't like». «Don't» se usa con I, you, we y they, y después de «doesn't» el verbo no lleva «-s».",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Choose the correct option: «If I ____ more time, I would learn another language.»",
+    "opciones": [
+      "had",
+      "have",
+      "will have",
+      "would have"
+    ],
+    "correcta": "A",
+    "explicacion": "Es un segundo condicional, que expresa una situación hipotética en el presente: «if» + simple past («had»), y en la oración principal «would» + verbo base. «Have» y «will have» corresponden al primer condicional, y «would have» no se usa en la cláusula con «if».",
+    "fuentes": "English grammar"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct option: «Please, ____ your homework before Friday.»",
+    "opciones": [
+      "make",
+      "take",
+      "do",
+      "have"
+    ],
+    "correcta": "C",
+    "explicacion": "En inglés, la colocación correcta es «do homework». «Make» se combina con otros sustantivos (make a mistake, make a decision), y «take» y «have» no forman esta colocación.",
+    "fuentes": "English vocabulary: collocations"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Choose the correct option: «There isn't ____ milk in the fridge.»",
+    "opciones": [
+      "many",
+      "a few",
+      "several",
+      "much"
+    ],
+    "correcta": "D",
+    "explicacion": "«Milk» es un sustantivo incontable, por lo que en oraciones negativas se usa «much». «Many», «a few» y «several» se usan con sustantivos contables en plural.",
+    "fuentes": "English language: countable and uncountable nouns"
+  },
+  {
+    "topic": "di-docente-ingles-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según los Estándares de Inglés del Ministerio, ¿qué nivel del Marco Común Europeo se espera que alcancen los estudiantes en los primeros grados de la básica primaria?",
+    "opciones": [
+      "B1",
+      "A1",
+      "B2",
+      "C1"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Estándares proponen que en los primeros grados de la básica primaria los estudiantes se ubiquen en el nivel A1 (principiante y básico), y que avancen progresivamente hasta B1 al finalizar la educación media. B2 y C1 son niveles superiores.",
+    "fuentes": "MEN, Guía 22: Estándares Básicos de Competencias en Lenguas Extranjeras: Inglés (2006)"
+  }
+]

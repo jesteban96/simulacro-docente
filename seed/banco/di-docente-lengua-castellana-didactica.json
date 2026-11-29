@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Desde un enfoque de la escritura como proceso, ¿cuál es la secuencia más adecuada para que los estudiantes produzcan un texto?",
+    "opciones": [
+      "Planear, escribir un borrador, revisar con retroalimentación y editar la versión final",
+      "Escribir el texto completo en clase y entregarlo de inmediato para la calificación",
+      "Copiar un texto modelo y cambiarle algunas palabras para que parezca propio",
+      "Corregir primero la ortografía de cada oración antes de pensar qué se va a decir"
+    ],
+    "correcta": "A",
+    "explicacion": "Escribir es un proceso que incluye planear (propósito, destinatario, ideas), textualizar un borrador, revisarlo con retroalimentación y editar la versión final. Entregar sin revisar, copiar un modelo o empezar por la ortografía desconocen ese proceso.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la forma más adecuada de enseñar la gramática en la clase de lengua castellana?",
+    "opciones": [
+      "Memorizar las definiciones de las categorías gramaticales para un examen escrito",
+      "Analizar oraciones aisladas del libro de texto, sin relación con ningún escrito",
+      "Reflexionar sobre las estructuras de la lengua a partir de los textos que los estudiantes leen y escriben",
+      "Eliminarla del área, porque no tiene ninguna relación con la comprensión ni la producción"
+    ],
+    "correcta": "C",
+    "explicacion": "La reflexión gramatical tiene sentido cuando se vincula con la lectura y la escritura: por ejemplo, revisar la concordancia o los conectores de un texto propio. Memorizar definiciones o analizar oraciones aisladas no mejora el uso de la lengua, y eliminar la gramática desconoce su aporte a la producción de textos.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente quiere que sus estudiantes de octavo desarrollen el gusto por la lectura literaria. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Asignar un libro obligatorio por mes con un examen de preguntas sobre los detalles",
+      "Pedir que lean el resumen de cada obra para ganar tiempo en el periodo",
+      "Calificar la cantidad de páginas leídas por cada estudiante durante la semana",
+      "Crear un club de lectura en el que eligen entre varios títulos y conversan sobre lo leído"
+    ],
+    "correcta": "D",
+    "explicacion": "Un club de lectura, con posibilidad de elegir y espacios para conversar sobre las obras, construye una comunidad de lectores y favorece el gusto por la literatura. Los controles de lectura sobre detalles, los resúmenes y la calificación por páginas convierten la lectura en una obligación y no promueven la experiencia literaria.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la competencia oral argumentativa de los estudiantes de grado décimo?",
+    "opciones": [
+      "La lectura en voz alta de un texto argumentativo escrito por otra persona",
+      "Un debate preparado sobre un tema de interés, con roles, turnos y argumentos basados en evidencias",
+      "La memorización de un discurso famoso para recitarlo frente al curso",
+      "Una conversación libre sin preparación previa ni reglas de participación"
+    ],
+    "correcta": "B",
+    "explicacion": "El debate preparado exige investigar, construir argumentos, escuchar al otro y responder con razones, dentro de reglas claras. Leer un texto ajeno o recitar un discurso memorizado no desarrolla la argumentación propia, y una conversación sin preparación ni reglas no garantiza el trabajo con argumentos.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para evaluar los ensayos de los estudiantes de undécimo, ¿qué instrumento ofrece la información más útil para mejorar?",
+    "opciones": [
+      "Una nota global sin comentarios, basada en la impresión general del docente",
+      "Una rúbrica con criterios como tesis, argumentos, organización, cohesión y convenciones",
+      "El conteo del número de errores ortográficos de cada texto entregado",
+      "La extensión del texto, medida por el número de páginas escritas"
+    ],
+    "correcta": "B",
+    "explicacion": "Una rúbrica con criterios explícitos permite valorar las distintas dimensiones del texto y dar retroalimentación precisa sobre qué mejorar. Una nota global, el conteo de errores ortográficos o la extensión no informan al estudiante sobre la calidad de su argumentación ni de su escritura.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente propone a sus estudiantes analizar varios titulares de prensa sobre una misma noticia, publicados por medios distintos. ¿Qué desarrolla principalmente esta actividad?",
+    "opciones": [
+      "La memorización de los hechos más importantes de la actualidad nacional",
+      "La ortografía de los nombres propios que aparecen en las noticias",
+      "La lectura crítica de los medios de comunicación y de sus formas de presentar la información",
+      "La caligrafía, al copiar los titulares en el cuaderno de manera ordenada"
+    ],
+    "correcta": "C",
+    "explicacion": "Comparar cómo distintos medios titulan la misma noticia permite reconocer enfoques, intenciones y sesgos, lo que desarrolla la lectura crítica de los medios, uno de los ámbitos de los Estándares de Lenguaje. No busca memorizar hechos, practicar ortografía de nombres ni caligrafía.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece más la comprensión inferencial durante la lectura de un cuento?",
+    "opciones": [
+      "Hacer preguntas sobre las intenciones de los personajes y lo que el texto sugiere sin decirlo",
+      "Preguntar por el nombre del autor y el año en que se publicó el cuento",
+      "Pedir que copien las oraciones que contienen las palabras desconocidas",
+      "Preguntar solo por los datos que aparecen literalmente en el texto"
+    ],
+    "correcta": "A",
+    "explicacion": "La comprensión inferencial implica deducir información que no está explícita, como las intenciones de los personajes, las causas de los hechos o el sentido de una expresión. Los datos de publicación, la copia de oraciones o las preguntas literales no exigen inferir.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes de séptimo van a escribir un texto para el periódico escolar. ¿Qué decisión es la más importante en la etapa de planeación?",
+    "opciones": [
+      "Elegir el tipo y el tamaño de la letra que usarán en la versión final",
+      "Contar cuántas palabras debe tener cada uno de los párrafos del texto",
+      "Corregir de antemano los errores de ortografía que podrían cometer",
+      "Definir el propósito, el destinatario y el tipo de texto que van a escribir"
+    ],
+    "correcta": "D",
+    "explicacion": "En la planeación, el escritor define para qué escribe, para quién y qué tipo de texto conviene, y a partir de ahí organiza sus ideas. La letra, el número de palabras por párrafo o la ortografía se atienden en etapas posteriores de edición y revisión.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Al trabajar un poema en clase, ¿qué actividad acerca más a los estudiantes a la experiencia literaria?",
+    "opciones": [
+      "Leerlo en voz alta, conversar sobre las emociones e imágenes que evoca y relacionarlo con sus experiencias",
+      "Copiarlo en el cuaderno y subrayar todos los sustantivos y los verbos que aparecen",
+      "Contar las sílabas de cada verso y escribir la rima sin hablar del poema",
+      "Memorizarlo para recitarlo en la izada de bandera sin conversar sobre él"
+    ],
+    "correcta": "A",
+    "explicacion": "La lectura en voz alta y la conversación sobre las imágenes, las emociones y los sentidos del poema permiten vivirlo como experiencia estética. El análisis gramatical aislado, el conteo de sílabas sin interpretación o la recitación sin comprensión dejan de lado lo literario.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de noveno entrega un texto con muchas ideas buenas, pero desordenadas y sin conectores. ¿Qué retroalimentación es la más adecuada?",
+    "opciones": [
+      "Ponerle una nota baja y pedirle que escriba un texto nuevo sobre otro tema",
+      "Reconocer sus ideas y sugerirle organizarlas en párrafos con conectores",
+      "Que el docente reescriba el texto completo para mostrarle cómo debió hacerlo",
+      "Felicitarlo por sus ideas y dejar el texto tal como lo entregó"
+    ],
+    "correcta": "B",
+    "explicacion": "Una retroalimentación útil reconoce lo logrado (las ideas) y orienta con precisión qué mejorar (organización y cohesión), para que el estudiante reescriba su propio texto. Una nota baja sin orientación, la reescritura por parte del docente o la felicitación sin sugerencias no lo ayudan a avanzar.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para trabajar la ortografía en la secundaria?",
+    "opciones": [
+      "Dictar listas de palabras sueltas cada semana y calificar los errores",
+      "Hacer planas de diez veces cada palabra que los estudiantes escriban mal",
+      "Memorizar todas las reglas ortográficas antes de permitirles escribir textos",
+      "Revisar la ortografía en los textos que los estudiantes producen, con reflexión sobre las reglas"
+    ],
+    "correcta": "D",
+    "explicacion": "La ortografía se aprende mejor en contexto: al revisar los propios escritos, reflexionando sobre las reglas y sus excepciones. Los dictados de palabras sueltas, las planas como castigo o la memorización previa de reglas desvinculan la ortografía de la escritura real.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente lee con sus estudiantes un cuento y luego una canción que trata el mismo tema, y les pide comparar cómo cada texto lo aborda. ¿Qué aspecto trabaja principalmente?",
+    "opciones": [
+      "La memorización de la letra de la canción para cantarla en clase",
+      "La ortografía de las palabras que aparecen en la canción",
+      "La intertextualidad y la comparación entre textos de distintos géneros",
+      "La biografía del autor del cuento y del compositor de la canción"
+    ],
+    "correcta": "C",
+    "explicacion": "Relacionar y comparar textos que dialogan entre sí, aunque sean de géneros distintos, desarrolla la intertextualidad y la lectura crítica. La memorización, la ortografía o las biografías no son el propósito central de la actividad.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica favorece más el uso de la biblioteca escolar por parte de los estudiantes?",
+    "opciones": [
+      "Usar la biblioteca solo como espacio de castigo para los estudiantes indisciplinados",
+      "Mantener los libros bajo llave para evitar que se dañen o se pierdan",
+      "Llevar a los estudiantes una vez al año para que conozcan dónde queda",
+      "Visitas periódicas con actividades de exploración, búsqueda de información y lectura libre"
+    ],
+    "correcta": "D",
+    "explicacion": "La biblioteca se integra al aprendizaje cuando los estudiantes la visitan con frecuencia para explorar, buscar información y leer por gusto. Usarla como castigo, mantener los libros inaccesibles o visitarla una vez al año impide que se apropien de ella.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una docente quiere que los estudiantes de grado once escriban ensayos argumentativos de mejor calidad. ¿Qué secuencia didáctica es la más adecuada?",
+    "opciones": [
+      "Explicar la definición de ensayo y pedir que entreguen uno terminado en la clase siguiente",
+      "Analizar ensayos modelo, escribir un borrador y revisarlo con pares y con la docente",
+      "Dictar un ensayo completo para que los estudiantes lo copien y lo estudien en casa",
+      "Pedir que busquen un ensayo en internet sobre el tema y lo presenten con su nombre"
+    ],
+    "correcta": "B",
+    "explicacion": "Una secuencia didáctica para escribir ensayos combina la lectura de modelos, el análisis de su estructura (tesis, argumentos, conclusión), la escritura de borradores y la revisión con pares y con el docente. Definir y exigir un producto terminado, dictar o permitir el plagio no desarrolla la escritura argumentativa.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al leer una novela con el curso, ¿qué actividad favorece más la interpretación del texto?",
+    "opciones": [
+      "Responder un cuestionario con los nombres de los personajes de cada capítulo",
+      "Ver la película basada en la novela para no tener que leerla completa",
+      "Escribir un diario de lectura con preguntas, hipótesis y reflexiones sobre lo leído",
+      "Copiar en el cuaderno las primeras páginas de cada capítulo de la novela"
+    ],
+    "correcta": "C",
+    "explicacion": "El diario de lectura invita a los estudiantes a registrar sus preguntas, hipótesis e interpretaciones a medida que leen, lo que profundiza la comprensión. Los cuestionarios de datos, reemplazar la lectura por la película o copiar páginas no promueven la interpretación.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la lectura de imágenes y otros sistemas simbólicos, como propone el área de lenguaje?",
+    "opciones": [
+      "Analizar una caricatura política: qué representa, qué critica y qué recursos usa",
+      "Colorear un dibujo siguiendo las instrucciones del docente",
+      "Copiar las imágenes del libro de texto en el cuaderno",
+      "Decorar el salón con imágenes alusivas a la fecha patria"
+    ],
+    "correcta": "A",
+    "explicacion": "Analizar una caricatura exige interpretar los elementos visuales, su relación con el contexto y su intención crítica, lo que desarrolla la lectura de otros sistemas simbólicos. Colorear, copiar imágenes o decorar no implican interpretación.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con dislexia tiene dificultades para leer los textos largos del curso. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Eximirlo de todas las actividades de lectura del área durante el año",
+      "Darle el texto en audio o con apoyos visuales, y más tiempo, sin cambiar el propósito",
+      "Pedirle que lea en voz alta frente al curso para que practique más",
+      "Asignarle una nota mínima en las actividades de lectura del periodo"
+    ],
+    "correcta": "B",
+    "explicacion": "Los ajustes razonables, como el texto en audio, los apoyos visuales o el tiempo adicional, eliminan barreras sin rebajar el propósito de aprendizaje. Eximirlo, exponerlo a leer en público o asignarle una nota mínima lo excluyen o lo afectan.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente invita a un escritor de la región a conversar con los estudiantes sobre su obra. ¿Qué aprendizaje favorece principalmente esta actividad?",
+    "opciones": [
+      "Memorizar la biografía del autor para un examen final de literatura",
+      "Reemplazar la lectura de las obras por la entrevista con el autor",
+      "Aprender las normas de ortografía que usa el escritor en sus textos",
+      "Valorar la literatura como práctica cultural viva, cercana a su contexto"
+    ],
+    "correcta": "D",
+    "explicacion": "El encuentro con un autor de la región acerca a los estudiantes a la literatura como práctica viva, vinculada a su cultura y su contexto, y motiva la lectura de su obra. No se trata de memorizar biografías, sustituir la lectura ni aprender ortografía.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué uso de las tecnologías digitales favorece más la producción escrita de los estudiantes?",
+    "opciones": [
+      "Copiar y pegar información de internet para entregar trabajos más rápido",
+      "Escribir solo con el corrector automático, sin revisar el contenido del texto",
+      "Publicar en un blog del curso textos revisados, con comentarios entre pares",
+      "Reemplazar todas las actividades de escritura por videos tomados de internet"
+    ],
+    "correcta": "C",
+    "explicacion": "Publicar en un blog con lectores reales da un propósito auténtico a la escritura y promueve la revisión y la retroalimentación entre pares. Copiar y pegar, depender del corrector o reemplazar la escritura por videos no desarrolla la producción de textos.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-lengua-castellana-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para comenzar una unidad sobre el texto argumentativo con estudiantes de octavo, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Partir de una norma del colegio y pedir razones a favor o en contra",
+      "Dictar la definición y la estructura del texto argumentativo para que la memoricen",
+      "Entregar un texto académico extenso sobre filosofía del lenguaje para que lo resuman",
+      "Pedir que escriban un ensayo completo sin ninguna explicación previa"
+    ],
+    "correcta": "A",
+    "explicacion": "Partir de una situación cercana en la que los estudiantes ya tienen opiniones y deben justificarlas activa sus saberes previos y da sentido a la argumentación. Dictar definiciones, usar textos muy complejos o exigir un ensayo sin preparación no son buenos puntos de partida.",
+    "fuentes": "Didáctica de la lengua castellana y la literatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

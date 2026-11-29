@@ -12,7 +12,9 @@
     ],
     "correcta": "C",
     "explicacion": "Los Lineamientos proponen superar el enfoque centrado en la gramática normativa y orientar el área hacia la significación: el lenguaje como medio para construir sentido y comunicarse, retomando y ampliando el enfoque semántico-comunicativo. Las demás opciones describen enfoques que los Lineamientos buscan superar o que no corresponden a su propuesta.",
-    "fuentes": "MEN, Lineamientos Curriculares de Lengua Castellana (1998)"
+    "fuentes": "MEN, Lineamientos Curriculares de Lengua Castellana (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "D",
     "explicacion": "La función conativa o apelativa se centra en el receptor y busca influir en su conducta, como en las órdenes y peticiones. La referencial informa sobre la realidad, la poética se centra en la forma del mensaje y la metalingüística usa el lenguaje para hablar del propio lenguaje.",
-    "fuentes": "Jakobson, funciones del lenguaje"
+    "fuentes": "Jakobson, funciones del lenguaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "B",
     "explicacion": "La función metalingüística aparece cuando el lenguaje se usa para hablar del propio código, como al explicar la categoría gramatical de una palabra. La fática busca mantener abierto el canal de comunicación, la expresiva manifiesta los sentimientos del emisor y la conativa busca influir en el receptor.",
-    "fuentes": "Jakobson, funciones del lenguaje"
+    "fuentes": "Jakobson, funciones del lenguaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "A",
     "explicacion": "La metáfora identifica un término real con otro imaginario sin usar un nexo comparativo: los ojos «son» luceros. Si dijera «tus ojos son como luceros» sería un símil. La hipérbole exagera, la onomatopeya imita sonidos y la anáfora repite palabras al inicio de versos u oraciones.",
-    "fuentes": "Figuras literarias"
+    "fuentes": "Figuras literarias",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -72,22 +80,26 @@
     ],
     "correcta": "A",
     "explicacion": "La hipérbole es una exageración intencional para dar énfasis, como decir «un millón de veces». La personificación atribuye cualidades humanas a seres inanimados, la metáfora identifica dos términos y la aliteración repite sonidos.",
-    "fuentes": "Figuras literarias"
+    "fuentes": "Figuras literarias",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "¿Qué novela del escritor colombiano Gabriel García Márquez es considerada una de las obras más representativas del realismo mágico?",
+    "enunciado": "¿Qué novela de Gabriel García Márquez, publicada en 1967 y considerada una de las obras cumbre del realismo mágico, narra la historia de la familia Buendía en Macondo?",
     "opciones": [
-      "La vorágine",
-      "María",
+      "El amor en los tiempos del cólera",
+      "Crónica de una muerte anunciada",
       "Cien años de soledad",
-      "Rayuela"
+      "El otoño del patriarca"
     ],
     "correcta": "C",
-    "explicacion": "Cien años de soledad (1967), de Gabriel García Márquez, es una de las obras más emblemáticas del realismo mágico latinoamericano. La vorágine es de José Eustasio Rivera, María de Jorge Isaacs y Rayuela del argentino Julio Cortázar.",
-    "fuentes": "Literatura colombiana y latinoamericana"
+    "explicacion": "Cien años de soledad (1967) narra varias generaciones de la familia Buendía en el pueblo de Macondo y es una de las obras más emblemáticas del realismo mágico. Crónica de una muerte anunciada es de 1981, El otoño del patriarca de 1975 y El amor en los tiempos del cólera de 1985.",
+    "fuentes": "Literatura colombiana y latinoamericana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -102,7 +114,9 @@
     ],
     "correcta": "B",
     "explicacion": "La vorágine (1924), de José Eustasio Rivera, narra la vida en los llanos y la selva y denuncia la explotación de los caucheros. María es de Jorge Isaacs, La marquesa de Yolombó de Tomás Carrasquilla y El coronel no tiene quien le escriba de Gabriel García Márquez.",
-    "fuentes": "Literatura colombiana y latinoamericana"
+    "fuentes": "Literatura colombiana y latinoamericana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -117,7 +131,9 @@
     ],
     "correcta": "D",
     "explicacion": "María (1867), de Jorge Isaacs, es una de las obras más representativas del romanticismo en Hispanoamérica, por su idealización del amor y de la naturaleza y su tono sentimental. El realismo mágico, el modernismo y las vanguardias son movimientos posteriores.",
-    "fuentes": "Literatura colombiana y latinoamericana"
+    "fuentes": "Literatura colombiana y latinoamericana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -132,7 +148,9 @@
     ],
     "correcta": "A",
     "explicacion": "El género dramático comprende las obras escritas para ser representadas, construidas sobre todo con diálogos y acotaciones, como la tragedia y la comedia. El lírico expresa sentimientos y emociones, el narrativo cuenta hechos mediante un narrador y el ensayo es un texto argumentativo de reflexión.",
-    "fuentes": "Géneros literarios"
+    "fuentes": "Géneros literarios",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -147,7 +165,9 @@
     ],
     "correcta": "C",
     "explicacion": "El sujeto es «Los estudiantes de grado once», y su núcleo es el sustantivo «estudiantes», que concuerda en número y persona con el verbo. «De grado once» es un complemento del núcleo, «organizaron» es el núcleo del predicado y «feria» forma parte del complemento directo.",
-    "fuentes": "Gramática del español"
+    "fuentes": "Gramática del español",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -162,7 +182,9 @@
     ],
     "correcta": "B",
     "explicacion": "La tilde diacrítica distingue palabras que se escriben igual: «tú» con tilde es pronombre personal (tú sabes) y «tu» sin tilde es determinante posesivo (tu hermano). Solo la primera oración usa correctamente ambas formas.",
-    "fuentes": "Ortografía: tilde diacrítica"
+    "fuentes": "Ortografía: tilde diacrítica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -177,7 +199,9 @@
     ],
     "correcta": "D",
     "explicacion": "«Sin embargo» introduce una idea que contrasta con la anterior. «Por lo tanto» expresa consecuencia, «además» agrega información en el mismo sentido y «por ejemplo» introduce una ilustración.",
-    "fuentes": "Cohesión textual: conectores"
+    "fuentes": "Cohesión textual: conectores",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -192,7 +216,9 @@
     ],
     "correcta": "B",
     "explicacion": "La variación diatópica es la que se da según el lugar o región de los hablantes, como entre el Caribe y el altiplano. La diastrática depende del grupo social, la diafásica de la situación comunicativa (formal o informal) y la diacrónica del cambio de la lengua a lo largo del tiempo.",
-    "fuentes": "Sociolingüística: variación lingüística"
+    "fuentes": "Sociolingüística: variación lingüística",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -200,14 +226,16 @@
     "dificultad": 2,
     "enunciado": "La palabra «banco», que puede significar «asiento» o «entidad financiera», es un ejemplo de:",
     "opciones": [
-      "polisemia u homonimia",
+      "polisemia",
       "sinonimia",
       "antonimia",
       "hiperonimia"
     ],
     "correcta": "A",
-    "explicacion": "Cuando una misma forma tiene varios significados se habla de polisemia (si los significados están relacionados) u homonimia (si tienen orígenes distintos). La sinonimia es la igualdad de significado entre palabras distintas, la antonimia la oposición y la hiperonimia la relación entre un término general y otros más específicos.",
-    "fuentes": "Semántica: relaciones entre palabras"
+    "explicacion": "La polisemia es la propiedad de una palabra de tener varios significados relacionados entre sí, como «banco»: ambos sentidos comparten origen (las mesas o bancos en los que se cambiaba dinero). Si los significados tuvieran orígenes distintos, se hablaría de homonimia. La sinonimia es la igualdad de significado entre palabras distintas, la antonimia la oposición y la hiperonimia la relación entre un término general y otros más específicos.",
+    "fuentes": "Semántica: relaciones entre palabras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -222,7 +250,9 @@
     ],
     "correcta": "C",
     "explicacion": "El texto argumentativo defiende una tesis con argumentos para convencer o persuadir. El descriptivo presenta las características de algo, el narrativo cuenta hechos y el instructivo indica pasos para realizar una tarea.",
-    "fuentes": "Tipologías textuales"
+    "fuentes": "Tipologías textuales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -237,7 +267,9 @@
     ],
     "correcta": "D",
     "explicacion": "El argumento de autoridad apoya una tesis en la opinión de una persona o institución reconocida en el tema. El de causa y efecto muestra consecuencias, el analógico compara situaciones semejantes y el de ejemplificación usa casos concretos.",
-    "fuentes": "Argumentación: tipos de argumentos"
+    "fuentes": "Argumentación: tipos de argumentos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -252,7 +284,9 @@
     ],
     "correcta": "D",
     "explicacion": "El narrador cuenta los hechos desde su propia experiencia, con verbos en primera persona («caminé», «sentí»): es un narrador en primera persona, protagonista. El omnisciente narra en tercera persona y conoce todo, el testigo observa desde fuera y el de segunda persona se dirige a un «tú».",
-    "fuentes": "Literatura: narrador"
+    "fuentes": "Literatura: narrador",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -260,29 +294,33 @@
     "dificultad": 2,
     "enunciado": "Según los Lineamientos Curriculares de Lengua Castellana, ¿cuál de los siguientes es uno de los ejes alrededor de los cuales se organiza el trabajo del área?",
     "opciones": [
-      "La memorización de las normas de la Real Academia Española",
-      "El estudio cronológico de los autores de la literatura europea",
+      "La historia de la lengua española desde sus orígenes latinos",
+      "El estudio de la literatura por periodos y movimientos",
       "Los procesos de interpretación y producción de textos",
-      "La práctica de la caligrafía y la letra cursiva en el cuaderno"
+      "El dominio de la norma ortográfica y la acentuación"
     ],
     "correcta": "C",
-    "explicacion": "Los Lineamientos organizan el trabajo en ejes como los procesos de construcción de sistemas de significación, los procesos de interpretación y producción de textos, los procesos culturales y estéticos asociados al lenguaje (la literatura), los principios de interacción y la ética de la comunicación, y los procesos de desarrollo del pensamiento. Las demás opciones no son ejes de esa propuesta.",
-    "fuentes": "MEN, Lineamientos Curriculares de Lengua Castellana (1998)"
+    "explicacion": "Los Lineamientos organizan el trabajo en ejes como los procesos de construcción de sistemas de significación, los procesos de interpretación y producción de textos, los procesos culturales y estéticos asociados al lenguaje (la literatura), los principios de interacción y la ética de la comunicación, y los procesos de desarrollo del pensamiento. Las demás opciones pueden ser contenidos del área, pero no son los ejes que proponen los Lineamientos.",
+    "fuentes": "MEN, Lineamientos Curriculares de Lengua Castellana (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
     "module": "disciplinar",
-    "dificultad": 1,
-    "enunciado": "En la oración «Ayer compramos libros nuevos para la biblioteca», ¿cuál es el verbo?",
+    "dificultad": 2,
+    "enunciado": "En la oración «Ayer los estudiantes entregaron el informe a la rectora», ¿cuál es el complemento directo?",
     "opciones": [
-      "ayer",
-      "compramos",
-      "libros",
-      "nuevos"
+      "a la rectora",
+      "el informe",
+      "los estudiantes",
+      "ayer"
     ],
     "correcta": "B",
-    "explicacion": "El verbo es «compramos», que expresa la acción y es el núcleo del predicado. «Ayer» es un adverbio de tiempo, «libros» un sustantivo y «nuevos» un adjetivo.",
-    "fuentes": "Gramática del español"
+    "explicacion": "El complemento directo recibe directamente la acción del verbo: lo que se entregó es «el informe» (puede reemplazarse por «lo»: «lo entregaron»). «A la rectora» es el complemento indirecto (se reemplaza por «le»), «los estudiantes» es el sujeto y «ayer» un complemento circunstancial de tiempo.",
+    "fuentes": "Gramática del español",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-lengua-castellana-saberes",
@@ -297,6 +335,8 @@
     ],
     "correcta": "A",
     "explicacion": "La personificación atribuye cualidades o acciones humanas a seres inanimados: el viento «acaricia» y tiene «manos». La hipérbole es una exageración, la antítesis contrapone ideas opuestas y el hipérbaton altera el orden lógico de las palabras.",
-    "fuentes": "Figuras literarias"
+    "fuentes": "Figuras literarias",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]
