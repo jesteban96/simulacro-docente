@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según la Guía 34 del Ministerio de Educación, ¿cuáles son las cuatro áreas de gestión de una institución educativa?",
+    "opciones": [
+      "Directiva, académica, administrativa y financiera, y de la comunidad",
+      "Pedagógica, disciplinaria, financiera y de infraestructura",
+      "Curricular, evaluativa, convivencial y tecnológica",
+      "Rectoral, docente, estudiantil y familiar"
+    ],
+    "correcta": "A",
+    "explicacion": "La Guía 34 organiza la gestión institucional en cuatro áreas: directiva, académica, administrativa y financiera, y de la comunidad. Cada una agrupa procesos y componentes que se autoevalúan para formular el plan de mejoramiento. Las demás opciones no corresponden a esa organización.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Guía 34, ¿cuáles son las etapas de la ruta del mejoramiento institucional?",
+    "opciones": [
+      "Planeación, ejecución, premiación y cierre del año escolar",
+      "Diagnóstico externo, sanción a los responsables y reestructuración",
+      "Autoevaluación institucional, elaboración del plan de mejoramiento y seguimiento permanente",
+      "Inscripción, matrícula, evaluación y promoción de los estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "La Guía 34 plantea la ruta del mejoramiento en tres etapas: la autoevaluación institucional, la elaboración del plan de mejoramiento y el seguimiento permanente a los resultados de ese plan. Las demás opciones no describen esa ruta.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes procesos pertenece al área de gestión directiva, según la Guía 34?",
+    "opciones": [
+      "Diseño pedagógico curricular",
+      "Administración de la planta física y de los recursos",
+      "Prevención de riesgos",
+      "Direccionamiento estratégico y horizonte institucional"
+    ],
+    "correcta": "D",
+    "explicacion": "La gestión directiva incluye procesos como el direccionamiento estratégico y el horizonte institucional, la gestión estratégica, el gobierno escolar, la cultura institucional, el clima escolar y las relaciones con el entorno. El diseño pedagógico es de la gestión académica, la planta física de la administrativa y la prevención de riesgos de la gestión de la comunidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué elementos componen el horizonte institucional de un establecimiento educativo?",
+    "opciones": [
+      "El presupuesto, la nómina y el inventario de bienes",
+      "La misión, la visión, los principios y los valores institucionales",
+      "El horario, la asignación académica y el calendario escolar",
+      "Los resultados de las pruebas de Estado de los últimos años"
+    ],
+    "correcta": "B",
+    "explicacion": "El horizonte institucional expresa la identidad y el rumbo de la institución: su misión, su visión, sus principios y valores, y sus metas. El presupuesto, el horario o los resultados en pruebas son insumos o componentes de otros procesos, no el horizonte institucional.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 715 de 2001, ¿cuál es una de las funciones del rector o director de una institución educativa oficial?",
+    "opciones": [
+      "Nombrar a los docentes de la institución sin necesidad de concurso",
+      "Fijar el salario de los docentes según los resultados de sus estudiantes",
+      "Definir el calendario académico de todas las instituciones del municipio",
+      "Realizar la evaluación anual del desempeño de los docentes, directivos docentes y administrativos a su cargo"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 715 de 2001 asigna al rector, entre otras funciones, realizar la evaluación anual del desempeño de los docentes, directivos docentes y administrativos a su cargo. El nombramiento en carrera se hace por concurso, los salarios los fija el Gobierno nacional y el calendario académico lo define la entidad territorial certificada.",
+    "fuentes": "Ley 715 de 2001, art. 10"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 715 de 2001, ¿con qué periodicidad mínima debe el rector rendir un informe al consejo directivo de la institución?",
+    "opciones": [
+      "Al menos cada seis meses",
+      "Una vez cada tres años",
+      "Solo cuando el consejo lo solicite por escrito",
+      "Al finalizar el periodo de gobierno del rector"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 715 de 2001 establece que el rector debe rendir un informe al consejo directivo al menos cada seis meses. Es una función de rendición de cuentas periódica, que no depende de una solicitud del consejo ni del final de su gestión.",
+    "fuentes": "Ley 715 de 2001, art. 10"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un rector asume la dirección de una institución con bajos resultados y un clima laboral tenso. ¿Cuál es la primera acción más adecuada?",
+    "opciones": [
+      "Cambiar de inmediato a todos los coordinadores y jefes de área",
+      "Hacer un diagnóstico participativo con los distintos estamentos para identificar fortalezas y problemas",
+      "Imponer un nuevo reglamento interno sin consultar a la comunidad",
+      "Esperar los resultados del año siguiente antes de tomar cualquier decisión"
+    ],
+    "correcta": "B",
+    "explicacion": "Un diagnóstico participativo permite comprender la situación, construir confianza y orientar decisiones con información. Los cambios masivos sin análisis, las imposiciones sin consulta o la espera pasiva no responden a los problemas y pueden agravar el clima laboral.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza un liderazgo directivo centrado en lo pedagógico?",
+    "opciones": [
+      "Se dedica principalmente a la gestión de trámites administrativos y financieros",
+      "Delega toda la responsabilidad académica en los coordinadores de la institución",
+      "Pone el aprendizaje en el centro de las decisiones y acompaña el trabajo de aula",
+      "Se concentra en mantener la disciplina y el orden en los descansos"
+    ],
+    "correcta": "C",
+    "explicacion": "El liderazgo pedagógico orienta la gestión hacia el aprendizaje: acompaña y retroalimenta las prácticas de aula, promueve el trabajo colaborativo de los docentes y usa la información de los resultados para mejorar. Concentrarse en lo administrativo, delegar todo lo académico o limitarse a la disciplina no corresponde a ese liderazgo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece el funcionamiento del gobierno escolar en una institución?",
+    "opciones": [
+      "Que el rector tome todas las decisiones y los órganos del gobierno escolar solo las firmen",
+      "Reunir a los órganos del gobierno escolar solo cuando hay un problema grave",
+      "Elegir a los representantes según la recomendación del rector",
+      "Elecciones transparentes, información a la comunidad y seguimiento a sus decisiones"
+    ],
+    "correcta": "D",
+    "explicacion": "Un gobierno escolar fuerte requiere procesos democráticos y transparentes, información a la comunidad y seguimiento a las decisiones de sus órganos (consejo directivo, consejo académico, entre otros). Concentrar las decisiones en el rector, reunirse solo ante crisis o elegir por recomendación del directivo lo debilitan.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la autoevaluación institucional, según la Guía 34?",
+    "opciones": [
+      "Una evaluación externa que realiza la secretaría de educación para sancionar a la institución",
+      "Una prueba escrita que presentan los docentes al final de cada año",
+      "Un proceso en el que la institución analiza su gestión para identificar fortalezas y aspectos por mejorar",
+      "La revisión de las notas de los estudiantes por parte del consejo académico"
+    ],
+    "correcta": "C",
+    "explicacion": "La autoevaluación institucional es el proceso por el que la propia institución recoge, sistematiza y analiza información sobre su desempeño en las áreas de gestión, para identificar fortalezas y oportunidades de mejoramiento y elaborar el plan de mejoramiento. No es una evaluación externa sancionatoria, una prueba a los docentes ni una revisión de notas.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al formular el plan de mejoramiento institucional, ¿qué debe contener cada acción?",
+    "opciones": [
+      "Solo el nombre de la acción y la fecha en que se presentará el informe",
+      "Objetivos, metas, responsables, recursos, plazos e indicadores de seguimiento",
+      "Los nombres de los docentes que causaron los problemas identificados",
+      "La lista de los recursos que se pedirán a la secretaría de educación"
+    ],
+    "correcta": "B",
+    "explicacion": "El plan de mejoramiento organiza las acciones con objetivos, metas, responsables, recursos, cronograma e indicadores que permitan hacer seguimiento a su cumplimiento. No se reduce a nombres y fechas, no busca culpables y no es solo una lista de solicitudes de recursos.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción fortalece el clima escolar desde la gestión directiva?",
+    "opciones": [
+      "Promover espacios de diálogo, reconocimiento y trabajo colaborativo entre los miembros de la comunidad",
+      "Aumentar las sanciones a los docentes que expresen desacuerdos",
+      "Reducir al mínimo la comunicación entre directivos y docentes",
+      "Tomar las decisiones sin consultar para evitar debates en las reuniones"
+    ],
+    "correcta": "A",
+    "explicacion": "El clima escolar mejora cuando hay comunicación abierta, reconocimiento, participación y colaboración entre estudiantes, docentes, familias y directivos. Sancionar los desacuerdos, limitar la comunicación o decidir sin consultar deteriora la confianza y el clima institucional.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un rector quiere que los docentes se apropien del Proyecto Educativo Institucional (PEI). ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Entregar a cada docente una copia impresa del PEI al inicio del año",
+      "Revisar el PEI de forma participativa y ligarlo a las prácticas cotidianas",
+      "Pedir a los docentes que memoricen la misión y la visión institucionales",
+      "Encargar a un consultor externo la redacción de un nuevo PEI"
+    ],
+    "correcta": "B",
+    "explicacion": "La apropiación del PEI se logra cuando la comunidad participa en su construcción y revisión, y cuando sus principios se ven reflejados en las decisiones y prácticas cotidianas. Entregar copias, memorizar la misión o encargarlo a un externo no generan esa apropiación.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué significa la rendición de cuentas en la gestión de una institución educativa oficial?",
+    "opciones": [
+      "Presentar los estados financieros únicamente ante la Contraloría",
+      "Publicar la lista de estudiantes que reprobaron el año escolar",
+      "Explicar a los docentes las razones de las sanciones disciplinarias",
+      "Informar de manera transparente a la comunidad sobre la gestión, los recursos y los resultados"
+    ],
+    "correcta": "D",
+    "explicacion": "La rendición de cuentas es la práctica de informar de manera transparente a la comunidad educativa sobre la gestión institucional, el uso de los recursos y los resultados obtenidos, y abrir espacios para el diálogo. No se reduce a los organismos de control ni consiste en publicar datos de estudiantes o sanciones.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al proceso de relaciones con el entorno de la gestión directiva?",
+    "opciones": [
+      "Establecer alianzas con entidades del sector productivo, universidades y organizaciones de la comunidad",
+      "Prohibir el ingreso de personas externas a la institución en cualquier caso",
+      "Limitar las relaciones de la institución a la secretaría de educación",
+      "Evitar la participación en redes o mesas de trabajo del municipio"
+    ],
+    "correcta": "A",
+    "explicacion": "Las relaciones con el entorno incluyen las alianzas y los vínculos con autoridades, entidades, empresas, universidades y organizaciones, que amplían las oportunidades de los estudiantes y fortalecen el PEI. Cerrarse al entorno o limitarse a la secretaría desaprovecha esas posibilidades.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En la institución hay un conflicto entre dos grupos de docentes por la distribución de la carga académica. ¿Cuál es la actuación más adecuada del rector?",
+    "opciones": [
+      "Asignar la carga según su criterio personal y no dar explicaciones",
+      "Favorecer al grupo de docentes con más antigüedad en la institución",
+      "Escuchar a las partes, explicar los criterios de asignación y buscar acuerdos",
+      "Esperar a que el conflicto se resuelva solo con el paso del tiempo"
+    ],
+    "correcta": "C",
+    "explicacion": "El rector debe gestionar el conflicto con diálogo, criterios transparentes y apego a la normatividad, buscando acuerdos que privilegien el interés de los estudiantes. Decidir sin explicar, favorecer a un grupo por antigüedad o esperar sin actuar deteriora el clima y la confianza.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué uso de los resultados de las pruebas externas es el más adecuado desde la gestión directiva?",
+    "opciones": [
+      "Publicarlos con los nombres de los docentes cuyos cursos obtuvieron los peores puntajes",
+      "Analizarlos con los docentes para orientar acciones del plan de mejoramiento",
+      "Usarlos solo para compararse con otras instituciones en la publicidad",
+      "Ignorarlos, porque no reflejan lo que ocurre en la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "Los resultados externos son un insumo para la autoevaluación: analizados con los docentes, permiten identificar dificultades y orientar acciones del plan de mejoramiento. Exponer a los docentes, usarlos solo como publicidad o ignorarlos desaprovecha esa información.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza a la cultura institucional, como proceso de la gestión directiva?",
+    "opciones": [
+      "Los valores, creencias y prácticas que comparte la comunidad educativa",
+      "El listado de los eventos culturales y artísticos que organiza la institución durante el año",
+      "El reglamento de uso de la biblioteca y de los espacios culturales del colegio",
+      "La programación de las celebraciones patrias y religiosas del calendario escolar"
+    ],
+    "correcta": "A",
+    "explicacion": "La cultura institucional se refiere a los valores, creencias, prácticas, mecanismos de comunicación y formas de reconocimiento que comparte la comunidad educativa y que le dan identidad. No se reduce a los eventos culturales, a un reglamento ni a un calendario de celebraciones.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un coordinador propone una innovación pedagógica que podría mejorar los resultados, pero varios docentes se resisten. ¿Qué debe hacer el rector?",
+    "opciones": [
+      "Imponer la innovación a todos los docentes desde el día siguiente",
+      "Rechazar la propuesta para evitar conflictos con los docentes",
+      "Socializar la propuesta, escuchar las preocupaciones y pilotearla con voluntarios",
+      "Sancionar a los docentes que no estén de acuerdo con la innovación"
+    ],
+    "correcta": "C",
+    "explicacion": "La gestión del cambio requiere dar a conocer la propuesta, escuchar las preocupaciones, construir confianza y probarla con quienes deseen participar, para luego ampliar lo que funcione. Imponerla, rechazarla por temor al conflicto o sancionar a quienes disienten no favorece la innovación.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  },
+  {
+    "topic": "di-dir-directiva",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica de comunicación institucional es la más adecuada desde la gestión directiva?",
+    "opciones": [
+      "Comunicar las decisiones solo de manera verbal en las reuniones de profesores",
+      "Informar a la comunidad únicamente cuando se presenta una crisis",
+      "Dejar que cada docente informe a las familias según su propio criterio",
+      "Definir canales claros y oportunos para informar a los estamentos y recibir sus inquietudes"
+    ],
+    "correcta": "D",
+    "explicacion": "Una comunicación institucional efectiva establece canales claros, oportunos y de doble vía con todos los estamentos. Limitarse a lo verbal, comunicar solo en crisis o dejar la información a criterio de cada docente genera confusión y desconfianza.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+  }
+]

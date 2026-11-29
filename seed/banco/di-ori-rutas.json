@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una estudiante de séptimo le cuenta al orientador que un familiar la ha tocado de forma sexual. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Citar al familiar a la institución para confrontarlo y escuchar su versión de los hechos",
+      "Pedirle que repita el relato varias veces frente a distintos docentes para verificarlo",
+      "Escucharla sin juzgar, protegerla y reportar de inmediato a las autoridades",
+      "Esperar a reunir más pruebas antes de informar a cualquier autoridad"
+    ],
+    "correcta": "C",
+    "explicacion": "Ante una presunta violencia sexual, se escucha con calma, sin juzgar ni interrogar en exceso, se protege a la estudiante y se reporta de inmediato a las autoridades competentes (ICBF, Policía de Infancia y Adolescencia, Fiscalía) y se activa la ruta. Confrontar al presunto agresor la pone en riesgo, hacerle repetir el relato la revictimiza y esperar pruebas no es tarea de la institución.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el protocolo para situaciones tipo III del Decreto 1965 de 2013, ¿a qué autoridad debe ponerse en conocimiento la situación?",
+    "opciones": [
+      "A la Policía Nacional, a través de la Policía de Infancia y Adolescencia",
+      "A la secretaría de educación, para que inicie un proceso disciplinario",
+      "Al consejo de padres, para que decida si se denuncia o no",
+      "Al personero estudiantil, para que medie entre las partes"
+    ],
+    "correcta": "A",
+    "explicacion": "Las situaciones tipo III constituyen presuntos delitos; el protocolo exige ponerlas en conocimiento de la Policía Nacional (Policía de Infancia y Adolescencia), además de informar a las familias y convocar al comité escolar de convivencia. La secretaría, el consejo de padres o el personero no son las autoridades competentes para estos casos.",
+    "fuentes": "Decreto 1965 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante llega con marcas de golpes y cuenta que su padre lo castiga con una correa. ¿Qué autoridad es competente para adoptar medidas de protección y restablecimiento de derechos?",
+    "opciones": [
+      "El rector, mediante una sanción al padre de familia",
+      "El docente director de grupo, mediante un acta de compromiso",
+      "La junta de acción comunal del barrio donde vive el estudiante",
+      "El comisario de familia o el defensor de familia del ICBF"
+    ],
+    "correcta": "D",
+    "explicacion": "La violencia intrafamiliar contra un niño se pone en conocimiento de las autoridades administrativas competentes, como el comisario de familia o el defensor de familia del ICBF, que pueden adoptar medidas de protección y de restablecimiento de derechos. La institución reporta y acompaña, pero no sanciona a los padres ni resuelve el caso con un acta.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué línea nacional del ICBF permite reportar situaciones de riesgo o vulneración de derechos de niños, niñas y adolescentes?",
+    "opciones": [
+      "La línea 123",
+      "La línea 141",
+      "La línea 155",
+      "La línea 122"
+    ],
+    "correcta": "B",
+    "explicacion": "La línea 141 del ICBF es gratuita y permite reportar situaciones de maltrato, abuso o cualquier vulneración de derechos de niños, niñas y adolescentes. La línea 123 es la de emergencias, la 155 orienta a mujeres víctimas de violencia y la 122 corresponde a la Fiscalía.",
+    "fuentes": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué regula la Ley 1146 de 2007?",
+    "opciones": [
+      "La prevención de la violencia sexual y la atención integral de niños, niñas y adolescentes abusados sexualmente",
+      "El sistema nacional de convivencia escolar y la ruta de atención integral",
+      "La educación inclusiva de los estudiantes con discapacidad",
+      "La evaluación de los aprendizajes y la promoción de los estudiantes"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 1146 de 2007 expide normas para la prevención de la violencia sexual y la atención integral de niños, niñas y adolescentes abusados sexualmente, e incluye obligaciones para las instituciones educativas. La convivencia escolar se regula en la Ley 1620 de 2013, la inclusión en el Decreto 1421 de 2017 y la evaluación en el Decreto 1290 de 2009.",
+    "fuentes": "Ley 1146 de 2007",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al recibir el relato de un estudiante sobre una posible situación de abuso, ¿qué práctica evita su revictimización?",
+    "opciones": [
+      "Pedirle que cuente lo ocurrido a cada docente que deba enterarse del caso",
+      "Hacerle preguntas detalladas para verificar que esté diciendo la verdad",
+      "Pedirle que escriba lo sucedido varias veces para comparar las versiones",
+      "Escuchar una sola vez y no pedirle que repita el relato a otras personas"
+    ],
+    "correcta": "D",
+    "explicacion": "Para evitar la revictimización, se escucha el relato una sola vez, se registra con las palabras del estudiante y no se le pide repetirlo ante otras personas; la investigación corresponde a las autoridades. Hacerlo contar varias veces, interrogarlo para verificar o pedirle varias versiones aumenta el daño.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un orientador identifica que una estudiante de quince años está embarazada. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Pedirle que se retire de la institución hasta después del nacimiento del bebé",
+      "Acompañarla, garantizar su permanencia y orientarla a servicios de salud",
+      "Informar la situación a todos los docentes y estudiantes de su curso",
+      "Esperar a que la familia busque ayuda por su propia cuenta"
+    ],
+    "correcta": "B",
+    "explicacion": "La institución debe garantizar el derecho a la educación y la permanencia de la estudiante embarazada, acompañarla y orientarla hacia los servicios de salud y, si se identifica una vulneración de derechos, hacia las autoridades de protección. Pedirle que se retire es discriminatorio, divulgar la situación vulnera su intimidad y esperar sin actuar la deja sin apoyo.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de once años trabaja todas las noches en una plaza de mercado y llega muy cansado al colegio. ¿Qué debe hacer la institución?",
+    "opciones": [
+      "Permitirle llegar tarde todos los días para que pueda descansar",
+      "Exigirle a la familia que el estudiante trabaje solo los fines de semana",
+      "Reportar la situación a las autoridades competentes, porque puede tratarse de trabajo infantil",
+      "Considerarlo un asunto privado de la familia en el que no se debe intervenir"
+    ],
+    "correcta": "C",
+    "explicacion": "Un niño de once años no puede trabajar: la edad mínima de admisión al trabajo es de 15 años, y la Ley 1098 de 2006 obliga a las instituciones educativas a reportar las peores formas de trabajo infantil. Ajustar el horario o negociar con la familia no protege sus derechos, y no es un asunto privado.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente detecta que un estudiante consume sustancias psicoactivas en el colegio. Desde la ruta de atención, ¿qué es lo más adecuado?",
+    "opciones": [
+      "Expulsarlo de inmediato de la institución para proteger a los demás",
+      "Publicar la situación en el grupo de padres para alertar a las familias",
+      "Remitirlo a orientación, informar a la familia y articular la atención con el sistema de salud",
+      "Ignorar la situación si el estudiante mantiene un buen rendimiento académico"
+    ],
+    "correcta": "C",
+    "explicacion": "El consumo de sustancias es ante todo un asunto de salud pública: se remite a orientación, se informa a la familia y se articula la atención con los servicios de salud, además de aplicar lo previsto en el manual de convivencia. La expulsión inmediata vulnera el debido proceso, divulgar el caso afecta su intimidad e ignorarlo lo deja sin atención.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué debe hacer el orientador después de activar la ruta de atención para un caso de acoso escolar?",
+    "opciones": [
+      "Dar por terminado el caso, porque ya se informó al comité de convivencia",
+      "Hacer seguimiento al caso y verificar que las medidas acordadas se cumplan",
+      "Esperar a que el estudiante afectado vuelva a consultar si la situación sigue",
+      "Archivar el caso para no volver a mencionarlo en la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "El seguimiento es un componente de la Ruta de Atención Integral: se verifica que las medidas se cumplan y que la situación del estudiante mejore. Dar el caso por terminado al reportarlo, esperar a que el estudiante vuelva o archivarlo sin seguimiento deja sin garantía la protección.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante cuenta que un grupo armado ilegal le ha ofrecido dinero para que se una a ellos. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Proteger al estudiante, informar a la familia y reportar de inmediato a las autoridades competentes",
+      "Aconsejarle que no acepte y no comentar el asunto con nadie más",
+      "Pedirle que averigüe más información sobre el grupo antes de reportarlo",
+      "Sugerirle que cambie de colegio para alejarse del grupo armado"
+    ],
+    "correcta": "A",
+    "explicacion": "El reclutamiento de menores es un delito y una grave vulneración de derechos: se protege al estudiante, se informa a la familia y se reporta de inmediato a las autoridades competentes (ICBF, Policía de Infancia y Adolescencia, Fiscalía). Guardar silencio, pedirle que indague o sugerirle cambiar de colegio lo dejan expuesto.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Para qué sirve el Sistema de Información Unificado de Convivencia Escolar creado por la Ley 1620 de 2013?",
+    "opciones": [
+      "Para publicar en internet la lista de estudiantes que cometieron faltas",
+      "Para registrar las notas de los estudiantes en cada periodo académico",
+      "Para inscribir a los aspirantes al concurso de méritos docente",
+      "Para registrar y hacer seguimiento a casos de acoso y violencia escolar"
+    ],
+    "correcta": "D",
+    "explicacion": "El Sistema de Información Unificado de Convivencia Escolar permite identificar, registrar y hacer seguimiento a los casos de acoso, violencia escolar y vulneración de derechos sexuales y reproductivos de los estudiantes, con reserva de la información. No es una lista pública, un registro de notas ni un sistema de inscripción a concursos.",
+    "fuentes": "Ley 1620 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un estudiante revela que fue víctima de abuso sexual por parte de un docente de la institución. ¿Cuál es la actuación más adecuada del orientador?",
+    "opciones": [
+      "Hablar primero con el docente señalado para conocer su versión antes de reportar",
+      "Pedir al estudiante que no cuente nada hasta que el rector investigue el caso",
+      "Proteger al estudiante, informar a la familia y reportar de inmediato",
+      "Esperar a que la familia decida si quiere o no presentar una denuncia"
+    ],
+    "correcta": "C",
+    "explicacion": "La presunta violencia sexual de un docente contra un estudiante es un delito que debe reportarse de inmediato a las autoridades, además de proteger al estudiante e informar a la familia y a las directivas. Hablar primero con el señalado, pedir silencio o dejar la decisión a la familia no garantizan la protección y pueden obstaculizar la investigación.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al documentar un caso atendido en la ruta de convivencia, ¿qué debe tener en cuenta el orientador?",
+    "opciones": [
+      "Escribir sus opiniones personales sobre la personalidad de los estudiantes involucrados",
+      "Dejar el registro en un lugar visible para que los docentes lo consulten libremente",
+      "Evitar dejar cualquier registro escrito para no comprometer a la institución",
+      "Registrar los hechos con objetividad y guardar la información con reserva"
+    ],
+    "correcta": "D",
+    "explicacion": "La documentación de los casos debe ser objetiva (hechos, actuaciones, acuerdos) y manejarse con reserva, porque contiene información sensible. Las opiniones personales sobre los estudiantes no corresponden, la información no debe quedar a la vista de cualquiera y no registrar nada impide el seguimiento.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una estudiante manifiesta ideas de autolesión, pero su familia se niega a llevarla a valoración médica. ¿Qué debe hacer la institución?",
+    "opciones": [
+      "Respetar la decisión de la familia y no hacer nada más al respecto",
+      "Explicar el riesgo a la familia y, si persiste, reportar a protección",
+      "Llevar a la estudiante al médico sin informar a la familia",
+      "Sancionar a la estudiante por poner en riesgo su integridad"
+    ],
+    "correcta": "B",
+    "explicacion": "Cuando la vida o la salud de una estudiante está en riesgo y la familia no actúa, la institución debe insistir en la atención y, si persiste la negativa, reportar a las autoridades de protección (defensor o comisario de familia) para garantizar sus derechos. No actuar la deja en riesgo, actuar a espaldas de la familia no es el procedimiento y sancionarla es inadecuado.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿A qué número se debe llamar ante una emergencia que pone en riesgo inminente la vida de un estudiante dentro de la institución?",
+    "opciones": [
+      "Al 123, la línea nacional de emergencias",
+      "Al 141, la línea del ICBF",
+      "Al número de la secretaría de educación",
+      "Al número del rector de la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "Ante una emergencia con riesgo inminente para la vida se llama al 123, la línea nacional de emergencias, que coordina la atención inmediata. La línea 141 del ICBF es para reportar vulneraciones de derechos, y la secretaría o el rector no prestan atención de emergencias.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el papel de la institución educativa frente a una situación de violencia sexual que conoce?",
+    "opciones": [
+      "Reportar, proteger y acompañar, sin asumir la investigación",
+      "Investigar los hechos y decidir si el presunto agresor es culpable",
+      "Mediar entre el estudiante y el presunto agresor para que lleguen a un acuerdo",
+      "Decidir junto con la familia si conviene o no informar a las autoridades"
+    ],
+    "correcta": "A",
+    "explicacion": "La institución tiene la obligación de reportar, proteger y acompañar al estudiante, y de activar la ruta; la investigación y el juzgamiento corresponden a las autoridades competentes. La mediación entre víctima y agresor no procede en casos de violencia sexual, y el reporte no es opcional.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante cuenta que un compañero lo amenaza por redes sociales con publicar fotos íntimas si no le da dinero. ¿Cómo se clasifica esta situación?",
+    "opciones": [
+      "Como una situación tipo I, porque ocurre por fuera de la institución",
+      "Como una situación tipo III, porque constituye un presunto delito",
+      "Como una situación tipo II, porque ocurre por redes sociales",
+      "Como un conflicto menor que deben resolver los dos estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "Amenazar con publicar fotos íntimas para obtener dinero constituye un presunto delito (extorsión y violencia sexual digital), por lo que es una situación tipo III que se pone en conocimiento de la Policía de Infancia y Adolescencia. Que ocurra por redes o fuera del colegio no la convierte en tipo I o II, ni en un conflicto menor.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica es la más adecuada para que los docentes conozcan la ruta de atención de la institución?",
+    "opciones": [
+      "Entregarles un documento extenso con la ley completa para que lo lean solos",
+      "Informarles la ruta solo cuando se presenta un caso grave en la institución",
+      "Socializar la ruta con todos los docentes, con casos prácticos",
+      "Dejar que cada docente decida cómo actuar según su criterio personal"
+    ],
+    "correcta": "C",
+    "explicacion": "Socializar la ruta con todos los docentes, con ejemplos y contactos claros, permite que sepan identificar y reportar las situaciones a tiempo. Entregar solo el texto de la ley, informarla cuando ya ocurrió un caso grave o dejarla a criterio personal genera respuestas tardías o inadecuadas.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-rutas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de primaria presenta signos de descuido grave: llega sin comer, con ropa sucia y sin útiles durante semanas. ¿Qué debe hacer la institución?",
+    "opciones": [
+      "Castigar al estudiante por no traer los útiles escolares",
+      "Darle comida a escondidas sin informar a nadie de la situación",
+      "Considerarlo normal en familias de bajos recursos y no intervenir",
+      "Indagar, citar a la familia y, si hay negligencia, reportar a protección"
+    ],
+    "correcta": "D",
+    "explicacion": "Los signos persistentes de descuido pueden indicar negligencia, una forma de maltrato: se indaga con prudencia, se cita a la familia y, si se confirma la vulneración, se reporta a las autoridades de protección; además pueden gestionarse apoyos como la alimentación escolar. Castigar al niño, actuar en secreto o normalizar la situación no protegen sus derechos.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

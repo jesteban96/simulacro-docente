@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué establece la Ley 2025 de 2020 en relación con las familias?",
+    "opciones": [
+      "La obligación de que los padres asistan a todas las clases de sus hijos durante el año",
+      "La creación del sistema nacional de convivencia escolar y la ruta de atención integral",
+      "Lineamientos para implementar escuelas para padres, madres y cuidadores en las instituciones de preescolar, básica y media",
+      "El régimen de sanciones para los padres que no paguen los derechos académicos"
+    ],
+    "correcta": "C",
+    "explicacion": "La Ley 2025 de 2020 establece lineamientos para la implementación de escuelas para padres, madres de familia y cuidadores en las instituciones educativas de preescolar, básica y media. No obliga a asistir a las clases, no crea el sistema de convivencia (que corresponde a la Ley 1620 de 2013) ni establece sanciones económicas.",
+    "fuentes": "Ley 2025 de 2020",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1286 de 2005, ¿cómo está integrado el consejo de padres de familia de una institución?",
+    "opciones": [
+      "Por mínimo uno y máximo tres padres de familia por cada grado que ofrezca la institución",
+      "Por todos los padres de familia de la institución que deseen participar",
+      "Por el rector, los coordinadores y dos representantes de los docentes",
+      "Por un padre de familia elegido por toda la comunidad educativa"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto 1286 de 2005 dispone que el consejo de padres está integrado por mínimo uno y máximo tres padres de familia por cada uno de los grados que ofrezca la institución, elegidos para cada año escolar. No lo integran todos los padres, ni los directivos o los docentes, ni un único representante.",
+    "fuentes": "Decreto 1286 de 2005 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1286 de 2005, ¿qué diferencia hay entre el consejo de padres y la asociación de padres de familia?",
+    "opciones": [
+      "El consejo de padres es una entidad privada con ánimo de lucro; la asociación es un órgano del gobierno escolar",
+      "El consejo de padres es un órgano de participación de la institución; la asociación es una entidad jurídica que se constituye por decisión libre de los padres",
+      "No hay diferencia: son dos nombres para la misma instancia de participación",
+      "La asociación de padres reemplaza al consejo de padres en las instituciones oficiales"
+    ],
+    "correcta": "B",
+    "explicacion": "El consejo de padres es un órgano de participación de los padres en el establecimiento, mientras que la asociación de padres es una entidad jurídica sin ánimo de lucro que se constituye por la decisión libre y voluntaria de los padres de familia. No son lo mismo y una no reemplaza a la otra.",
+    "fuentes": "Decreto 1286 de 2005 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Código de la Infancia y la Adolescencia, ¿quiénes son corresponsables de la atención, el cuidado y la protección de los niños, niñas y adolescentes?",
+    "opciones": [
+      "Únicamente la familia del niño",
+      "Únicamente la institución educativa",
+      "El ICBF y la Policía Nacional",
+      "La familia, la sociedad y el Estado"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1098 de 2006 establece que la familia, la sociedad y el Estado son corresponsables en la atención, el cuidado y la protección de los niños, niñas y adolescentes. La institución educativa hace parte de esa corresponsabilidad, pero no es la única responsable.",
+    "fuentes": "Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué característica debe tener una escuela de padres para que logre la participación de las familias?",
+    "opciones": [
+      "Partir de las necesidades e intereses de las familias, con metodologías participativas y horarios accesibles",
+      "Consistir en conferencias largas en las que los padres solo escuchan al experto",
+      "Realizarse una sola vez al año, en horario laboral y con asistencia obligatoria",
+      "Centrarse en informar a los padres sobre las faltas de sus hijos"
+    ],
+    "correcta": "A",
+    "explicacion": "Las escuelas de padres son más efectivas cuando responden a las necesidades reales de las familias, usan metodologías participativas (talleres, diálogo de saberes) y se programan en horarios en los que puedan asistir. Las conferencias pasivas, los encuentros únicos en horario laboral o la centración en las faltas reducen la participación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un curso hay familias monoparentales, familias extensas, familias con padres del mismo sexo y familias reconstituidas. ¿Qué actitud es la más adecuada del orientador?",
+    "opciones": [
+      "Organizar las actividades solo para las familias formadas por papá, mamá e hijos",
+      "Pedir a los estudiantes que no hablen en clase sobre cómo está formada su familia",
+      "Reconocer y respetar la diversidad de las familias y evitar actividades que asuman un único modelo familiar",
+      "Recomendar a las familias que se ajusten al modelo de familia tradicional"
+    ],
+    "correcta": "C",
+    "explicacion": "La diversidad familiar es una realidad que la escuela debe reconocer y respetar; las actividades deben incluir a todas las formas de familia. Organizarlas para un único modelo, silenciar a los estudiantes o recomendar a las familias que cambien su conformación es excluyente y discriminatorio.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una madre pide orientación porque su hijo de ocho años desobedece constantemente en la casa. ¿Qué recomendación es la más adecuada?",
+    "opciones": [
+      "Usar el castigo físico cuando el niño desobedezca, para que aprenda a respetar",
+      "Ceder a todo lo que el niño pide para evitar los conflictos en la casa",
+      "Amenazarlo con sacarlo del colegio si no cambia su comportamiento",
+      "Establecer normas claras y consistentes, con afecto, y consecuencias proporcionales y formativas"
+    ],
+    "correcta": "D",
+    "explicacion": "Las pautas de crianza positivas combinan afecto con límites claros y consistentes, y consecuencias proporcionales que enseñan. El castigo físico vulnera los derechos del niño, ceder a todo no le da los límites que necesita y las amenazas generan miedo sin enseñar.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "El orientador considera necesario hacer una visita domiciliaria a la familia de un estudiante que ha dejado de asistir. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Llegar sin avisar para ver cómo vive realmente la familia del estudiante",
+      "Coordinarla con la institución, informar a la familia y respetar su intimidad durante la visita",
+      "Ir acompañado de varios estudiantes del curso para que convenzan al compañero",
+      "Hacer la visita solo, sin informar a las directivas de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "La visita domiciliaria debe ser una acción institucional, coordinada, informada a la familia y con respeto por su intimidad; su propósito es comprender la situación y acompañar. Llegar sin avisar, involucrar a otros estudiantes o actuar sin conocimiento de las directivas no es adecuado.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia fortalece mejor la articulación de la institución con la comunidad para la protección de los estudiantes?",
+    "opciones": [
+      "Resolver todas las situaciones dentro de la institución, sin acudir a otras entidades",
+      "Acudir a las entidades externas solo cuando un caso sale en los medios",
+      "Construir una red con entidades como la comisaría de familia, el ICBF, el sector salud y la Policía",
+      "Delegar en las familias la búsqueda de apoyos fuera de la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "Una red interinstitucional con las entidades de protección, salud, justicia y bienestar facilita la atención oportuna y el seguimiento de los casos. Resolverlo todo internamente, acudir solo ante la presión de los medios o trasladar la responsabilidad a las familias dificulta la protección de los estudiantes.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "A la institución llega un estudiante de una familia migrante que no conoce el sistema educativo colombiano. ¿Qué acción del orientador es la más adecuada?",
+    "opciones": [
+      "Acoger a la familia, explicarle el funcionamiento de la institución y orientarla sobre los apoyos disponibles",
+      "Pedirle a la familia que regularice primero todos sus documentos antes de recibir orientación",
+      "Asignarle al estudiante tareas adicionales para que se adapte rápidamente",
+      "Esperar a que la familia aprenda por su cuenta cómo funciona el colegio"
+    ],
+    "correcta": "A",
+    "explicacion": "Acoger a las familias migrantes, explicarles cómo funciona la institución y orientarlas sobre los apoyos disponibles facilita la integración y la permanencia del estudiante. Condicionar la orientación a los documentos, recargar al estudiante o dejar a la familia sola dificultan su adaptación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente y una madre de familia tienen un conflicto por la valoración de un estudiante, y el diálogo entre ellos se ha deteriorado. ¿Qué puede hacer el orientador?",
+    "opciones": [
+      "Darle la razón a la madre para evitar que presente una queja formal",
+      "Facilitar un espacio de diálogo entre las partes, con escucha y búsqueda de acuerdos",
+      "Darle la razón al docente porque es parte del equipo de la institución",
+      "Recomendar a la madre que cambie a su hijo de institución"
+    ],
+    "correcta": "B",
+    "explicacion": "El orientador puede facilitar el diálogo como un tercero que escucha a las dos partes y ayuda a construir acuerdos, sin tomar partido. Dar la razón a una de las partes sin analizar la situación o sugerir el retiro del estudiante no resuelve el conflicto.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica mejora la comunicación entre la institución y las familias?",
+    "opciones": [
+      "Comunicarse con las familias solo cuando hay problemas de comportamiento",
+      "Enviar circulares con lenguaje técnico difícil de comprender",
+      "Informar a las familias por medio de los estudiantes, sin confirmar que llegue la información",
+      "Usar canales claros y oportunos, y ofrecer espacios para que las familias expresen sus inquietudes"
+    ],
+    "correcta": "D",
+    "explicacion": "Una buena comunicación usa canales claros y oportunos, con un lenguaje comprensible, y abre espacios para que las familias pregunten y participen. Comunicarse solo ante problemas, usar lenguaje técnico o depender de que los estudiantes transmitan la información debilita la relación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una familia en situación de desplazamiento forzado llega a la institución. ¿Qué es lo más adecuado desde la orientación?",
+    "opciones": [
+      "Pedirle al estudiante que no cuente su historia para no afectar a sus compañeros",
+      "Acoger al estudiante, valorar su situación socioemocional y orientar a la familia sobre las rutas de atención a víctimas",
+      "Ubicar al estudiante en un grado inferior hasta que demuestre su nivel",
+      "Exigirle a la familia los documentos completos antes de darle el cupo"
+    ],
+    "correcta": "B",
+    "explicacion": "Las familias víctimas de desplazamiento requieren una acogida sensible, atención a la situación emocional del estudiante y orientación sobre las rutas de atención y reparación a víctimas. Silenciar al estudiante, bajarlo de grado sin valoración o condicionar el cupo a los documentos vulneran sus derechos.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de participación de las familias en el gobierno escolar favorece más la vida institucional?",
+    "opciones": [
+      "Una participación informada y activa a través del consejo de padres y su representación en el consejo directivo",
+      "Una participación limitada a firmar las circulares y los informes de notas",
+      "Una participación en la que las familias deciden el plan de estudios de cada área",
+      "Una participación únicamente en las celebraciones y eventos culturales"
+    ],
+    "correcta": "A",
+    "explicacion": "Las familias participan en la institución a través del consejo de padres y de su representación en el consejo directivo, entre otros espacios; una participación informada y activa fortalece la gestión escolar. Limitarla a firmar documentos o a los eventos la empobrece, y el plan de estudios es competencia de otras instancias.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "El orientador quiere diseñar los talleres de la escuela de padres del año. ¿Cuál es el punto de partida más adecuado?",
+    "opciones": [
+      "Repetir los temas que se trabajaron en los años anteriores",
+      "Escoger los temas que el orientador considera más importantes sin consultar",
+      "Identificar con las familias sus necesidades e intereses mediante encuestas o encuentros",
+      "Copiar la programación de la escuela de padres de otra institución"
+    ],
+    "correcta": "C",
+    "explicacion": "La programación de la escuela de padres debe responder a las necesidades e intereses reales de las familias, que pueden identificarse con encuestas, grupos focales o encuentros. Repetir temas, decidir sin consultar o copiar otra programación reduce la pertinencia y la participación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una madre cuenta al orientador que su pareja la agrede físicamente en presencia de sus hijos. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Decirle que es un asunto privado de la pareja en el que el colegio no interviene",
+      "Recomendarle que no denuncie para evitar problemas mayores en su familia",
+      "Citar al agresor al colegio para hablar con él sobre su comportamiento",
+      "Escucharla, orientarla sobre las rutas de atención y valorar la situación de los hijos"
+    ],
+    "correcta": "D",
+    "explicacion": "La violencia intrafamiliar afecta a la madre y a los niños que la presencian; el orientador escucha, orienta sobre las rutas de atención (comisaría de familia, línea 155, Fiscalía) y valora la situación de los hijos para activar su protección si es necesario. Considerarlo privado, desalentar la denuncia o confrontar al agresor puede aumentar el riesgo.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción favorece el vínculo entre la escuela y la comunidad en una institución rural?",
+    "opciones": [
+      "Mantener a la comunidad alejada de la escuela para no interferir en las clases",
+      "Vincular a la comunidad en proyectos escolares, como la huerta o la recuperación de saberes tradicionales",
+      "Abrir la escuela a la comunidad solo para las reuniones de entrega de notas",
+      "Pedir a la comunidad que financie todos los proyectos de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "Involucrar a la comunidad en proyectos con sentido, como la huerta escolar o la recuperación de saberes tradicionales, fortalece el vínculo, enriquece el aprendizaje y hace de la escuela un centro de la vida comunitaria. Mantenerla alejada, limitar su presencia o trasladarle la financiación no construye esa relación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un padre de familia se niega a asistir a las citaciones de la institución. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Sancionar al estudiante cada vez que su padre no asista a una citación",
+      "Dejar de convocar al padre y asumir que no le interesa su hijo",
+      "Publicar en una cartelera los nombres de los padres que no asisten",
+      "Indagar las razones y ofrecer alternativas, como otros horarios o una llamada"
+    ],
+    "correcta": "D",
+    "explicacion": "Antes de concluir que hay desinterés, conviene conocer las razones de la ausencia (horarios de trabajo, transporte, experiencias previas) y ofrecer alternativas flexibles. Sancionar al estudiante, renunciar a la comunicación o exponer públicamente a los padres no favorece su vinculación.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué enfoque es el más adecuado para trabajar con las familias desde la orientación escolar?",
+    "opciones": [
+      "Un enfoque en el que la institución dicta a las familias lo que deben hacer",
+      "Un enfoque en el que la familia asume sola toda la responsabilidad educativa",
+      "Un enfoque de corresponsabilidad, con la familia como aliada en la formación",
+      "Un enfoque en el que la institución evita relacionarse con las familias"
+    ],
+    "correcta": "C",
+    "explicacion": "La relación con las familias se basa en la corresponsabilidad: familia e institución son aliadas en la formación de los estudiantes, con diálogo y respeto mutuo. Imponer, trasladar toda la responsabilidad a la familia o evitar el contacto debilita esa alianza.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-ori-familias",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una estudiante pide al orientador que no le cuente a su familia que tiene bajo rendimiento académico, porque teme que la castiguen. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Explorar su temor y preparar con ella una conversación de apoyo con la familia",
+      "Ocultar la información a la familia durante todo el año escolar",
+      "Informar a la familia de inmediato sin hablar antes con la estudiante",
+      "Decirle a la estudiante que su temor es exagerado y que no debe preocuparse"
+    ],
+    "correcta": "A",
+    "explicacion": "La familia tiene derecho a conocer el proceso académico de su hija, pero el orientador puede trabajar el temor de la estudiante y preparar con ella una conversación con la familia centrada en el apoyo; si se identifica riesgo de maltrato, se activa la ruta. Ocultar la información, informar sin hablar con ella o minimizar su temor no es adecuado.",
+    "fuentes": "Orientación escolar: trabajo con familias y comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
