@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según las Orientaciones pedagógicas para la filosofía en la educación media del MEN, ¿cuáles son las competencias específicas que se busca desarrollar en el área?",
+    "opciones": [
+      "Las competencias interpretativa, propositiva y comunicativa",
+      "Las competencias lógica, retórica y memorística",
+      "Las competencias ciudadana, laboral y tecnológica",
+      "Las competencias crítica, dialógica y creativa"
+    ],
+    "correcta": "D",
+    "explicacion": "El Documento 14 del MEN plantea que la enseñanza de la filosofía en la media desarrolla tres competencias específicas: la crítica, la dialógica y la creativa. Las demás combinaciones mezclan competencias genéricas o de otras áreas, o no corresponden a ese documento.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué significa desarrollar la competencia dialógica en la clase de filosofía?",
+    "opciones": [
+      "Que el estudiante memorice los diálogos de Platón para recitarlos",
+      "Que argumente sus posiciones y considere los argumentos de los demás",
+      "Que el estudiante hable mucho en clase, aunque no argumente",
+      "Que el estudiante siempre esté de acuerdo con la opinión del docente"
+    ],
+    "correcta": "B",
+    "explicacion": "La competencia dialógica implica argumentar las propias posiciones y reconocer, comprender y valorar los argumentos de los otros en un intercambio respetuoso. No se trata de memorizar diálogos, de hablar sin argumentar ni de coincidir con el docente.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere iniciar el estudio de la ética con estudiantes de décimo. ¿Qué punto de partida es el más adecuado?",
+    "opciones": [
+      "Un dilema moral cercano, para que discutan qué harían y por qué",
+      "La lectura completa de la Ética a Nicómaco antes de cualquier discusión",
+      "Un resumen de la biografía de los principales filósofos morales",
+      "Una lista de definiciones de ética y moral para memorizar"
+    ],
+    "correcta": "A",
+    "explicacion": "Partir de un dilema moral cercano motiva a los estudiantes, hace visibles sus razones y abre el camino a la reflexión sistemática con los autores. Empezar con una obra completa, con biografías o con definiciones dificulta la apropiación del problema filosófico.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece el desarrollo de la competencia crítica en filosofía?",
+    "opciones": [
+      "Aceptar las ideas de los grandes filósofos porque son autoridades reconocidas",
+      "Resumir un texto filosófico sin emitir ningún juicio sobre él",
+      "Examinar los supuestos y la solidez de los argumentos, incluso los propios",
+      "Elegir siempre la postura de la mayoría del curso"
+    ],
+    "correcta": "C",
+    "explicacion": "La competencia crítica implica examinar supuestos, evaluar la solidez de los argumentos y someter a examen las propias creencias. Aceptar por autoridad, resumir sin juicio o seguir a la mayoría no desarrollan el pensamiento crítico.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza a una comunidad de indagación en el aula de filosofía?",
+    "opciones": [
+      "El docente expone la doctrina y los estudiantes toman apuntes en silencio",
+      "Los estudiantes formulan preguntas y las exploran juntos dialogando",
+      "Cada estudiante investiga solo y entrega un informe sin compartirlo",
+      "Los estudiantes votan para decidir cuál es la respuesta correcta"
+    ],
+    "correcta": "B",
+    "explicacion": "En una comunidad de indagación, propuesta en la tradición de la filosofía para niños de Matthew Lipman, los estudiantes formulan preguntas y las exploran colectivamente mediante el diálogo argumentado, con el docente como mediador. No es una exposición magistral, un trabajo aislado ni una votación sobre la verdad.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante afirma en clase: «En filosofía todo es opinión, así que todas las respuestas valen igual». ¿Cuál es la respuesta más adecuada del docente?",
+    "opciones": [
+      "Darle la razón para no desmotivarlo en la clase",
+      "Decirle que está equivocado y pasar al siguiente tema",
+      "Mostrar que las posiciones se distinguen por la calidad de sus razones",
+      "Explicarle que la única respuesta correcta es la del libro"
+    ],
+    "correcta": "C",
+    "explicacion": "El docente puede aprovechar la intervención para mostrar que, aunque en filosofía hay diversidad de posiciones, no todas son igualmente valiosas: se distinguen por la solidez de sus razones y argumentos. Darle la razón, descalificarlo sin explicar o apelar al libro no favorece la reflexión.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de texto es más adecuado para trabajar con estudiantes de décimo que se inician en la filosofía?",
+    "opciones": [
+      "Fragmentos breves de textos originales, con preguntas guía",
+      "Obras completas de autores contemporáneos de alta complejidad técnica",
+      "Solo resúmenes de manuales, sin contacto con los textos de los filósofos",
+      "Textos en su lengua original, para conocer el vocabulario técnico"
+    ],
+    "correcta": "A",
+    "explicacion": "Los fragmentos breves de textos originales, con preguntas orientadoras, permiten el contacto directo con el pensamiento de los filósofos en un nivel adecuado. Las obras completas muy técnicas pueden desbordar a los estudiantes, los resúmenes impiden el contacto con las fuentes y los textos en lengua original no son pertinentes en la media.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para evaluar la competencia argumentativa en filosofía?",
+    "opciones": [
+      "Una prueba de selección múltiple sobre fechas y nombres de filósofos",
+      "Un cuestionario de definiciones para completar con el texto guía",
+      "Una exposición de la biografía de un filósofo",
+      "Un ensayo que defienda una tesis y responda a objeciones"
+    ],
+    "correcta": "D",
+    "explicacion": "El ensayo argumentativo, con una tesis, argumentos y respuesta a objeciones, permite evidenciar la capacidad de argumentar. Las pruebas sobre fechas y nombres, los cuestionarios de definiciones o las biografías evalúan memoria, no argumentación.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propone el Documento 14 del MEN sobre la relación entre la enseñanza de la filosofía y la historia de la filosofía?",
+    "opciones": [
+      "Que la filosofía debe enseñarse solo como una sucesión cronológica de autores y escuelas",
+      "Que puede organizarse por problemas, sin reducirse a un recorrido histórico",
+      "Que la historia de la filosofía no tiene ningún lugar en la educación media",
+      "Que solo deben estudiarse los filósofos colombianos"
+    ],
+    "correcta": "B",
+    "explicacion": "Las orientaciones del MEN favorecen una enseñanza centrada en problemas filosóficos, que recurre a los autores y a la historia como herramientas para pensar esos problemas, sin reducirse a un recorrido cronológico. No excluyen la historia de la filosofía ni limitan el estudio a autores colombianos.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar el problema del conocimiento, un docente presenta ilusiones ópticas a sus estudiantes. ¿Qué pregunta filosófica permite abordar mejor esta actividad?",
+    "opciones": [
+      "¿Podemos confiar en los sentidos como fuente de conocimiento verdadero?",
+      "¿Cuántas ilusiones ópticas existen en el mundo?",
+      "¿Qué artista inventó la primera ilusión óptica?",
+      "¿Cuál es la ilusión óptica más difícil de resolver?"
+    ],
+    "correcta": "A",
+    "explicacion": "Las ilusiones ópticas permiten problematizar la confiabilidad de los sentidos, un problema central de la epistemología que conecta con autores como Descartes o los empiristas. Las demás preguntas son de dato o de curiosidad y no plantean un problema filosófico.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia ayuda a desarrollar la competencia creativa en filosofía?",
+    "opciones": [
+      "Pedir que reproduzcan exactamente la posición de un autor estudiado",
+      "Prohibir que los estudiantes expresen ideas propias en sus trabajos",
+      "Evaluar solo la fidelidad de los resúmenes a los textos",
+      "Pedir que propongan soluciones nuevas y argumentadas a problemas"
+    ],
+    "correcta": "D",
+    "explicacion": "La competencia creativa implica producir ideas propias, imaginar alternativas y proponer soluciones argumentadas a problemas filosóficos o de la vida cotidiana. Reproducir posiciones, prohibir ideas propias o evaluar solo resúmenes no la desarrollan.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere enseñar las falacias argumentativas. ¿Qué actividad es la más significativa?",
+    "opciones": [
+      "Memorizar la lista de nombres en latín de todas las falacias",
+      "Copiar del tablero las definiciones de cada falacia",
+      "Identificar falacias en debates, publicidad o redes sociales",
+      "Leer un manual de lógica sin aplicarlo a ningún ejemplo"
+    ],
+    "correcta": "C",
+    "explicacion": "Identificar falacias en discursos reales, como debates, publicidad o redes sociales, permite comprender su funcionamiento y desarrollar el pensamiento crítico frente a la información. Memorizar nombres, copiar definiciones o leer sin aplicar no permite reconocerlas en contexto.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En un debate filosófico, dos estudiantes empiezan a descalificarse personalmente. ¿Qué debe hacer el docente?",
+    "opciones": [
+      "Suspender el debate y no volver a realizar actividades de discusión",
+      "Dejar que continúen, porque la confrontación es parte de la filosofía",
+      "Decidir quién tiene la razón para terminar la discusión",
+      "Reconducir la discusión hacia los argumentos y señalar la falacia"
+    ],
+    "correcta": "D",
+    "explicacion": "El docente debe reconducir la discusión hacia los argumentos, recordar las reglas del diálogo y aprovechar la situación para mostrar la falacia ad hominem. Suspender las discusiones, permitir los ataques personales o zanjar el debate con su autoridad no favorece el diálogo filosófico.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué relación puede establecer el docente de filosofía con otras áreas del currículo?",
+    "opciones": [
+      "Abordar problemas filosóficos de las ciencias, el arte o la política",
+      "Mantener la filosofía aislada para preservar su especificidad",
+      "Usar la clase de filosofía para reforzar los contenidos de matemáticas",
+      "Limitarse a temas que no tengan relación con otras asignaturas"
+    ],
+    "correcta": "A",
+    "explicacion": "La filosofía puede dialogar con otras áreas abordando problemas como la naturaleza del conocimiento científico, el sentido del arte o la justicia, lo que enriquece la formación integral. Aislarla, usarla para reforzar otra área o evitar toda relación desaprovecha su carácter reflexivo.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad ayuda a los estudiantes a relacionar la filosofía política con su realidad?",
+    "opciones": [
+      "Memorizar las fechas de publicación de las obras de los filósofos políticos",
+      "Analizar con conceptos filosóficos un problema de su comunidad",
+      "Copiar el índice del Leviatán de Hobbes",
+      "Ver un documental sobre la Grecia antigua sin discusión"
+    ],
+    "correcta": "B",
+    "explicacion": "Aplicar conceptos de la filosofía política, como justicia, poder o contrato social, al análisis de un problema de su comunidad permite comprender su vigencia y relevancia. Memorizar fechas, copiar índices o ver un documental sin discusión no establece esa relación.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el papel más adecuado del docente de filosofía en el aula?",
+    "opciones": [
+      "Transmitir la doctrina correcta que los estudiantes deben aceptar",
+      "Limitarse a dictar los contenidos del programa",
+      "Problematizar y acompañar la construcción de argumentos",
+      "Dejar que los estudiantes discutan sin ninguna orientación"
+    ],
+    "correcta": "C",
+    "explicacion": "El docente de filosofía problematiza, plantea preguntas, orienta la lectura de los textos y acompaña la construcción y evaluación de argumentos. No transmite una doctrina, no se limita a dictar y tampoco abandona la orientación del diálogo.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que sus estudiantes comprendan el problema mente-cuerpo. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Dictar la definición de dualismo y pedir que la repitan en el examen",
+      "Mostrar un video sobre el funcionamiento del cerebro sin discusión",
+      "Pedir que copien la biografía de Descartes",
+      "Plantear un experimento mental y contrastar respuestas con autores"
+    ],
+    "correcta": "D",
+    "explicacion": "Los experimentos mentales permiten problematizar, discutir posibles respuestas y luego contrastarlas con las posiciones de autores como Descartes, lo que favorece la comprensión. Dictar definiciones, ver un video sin discusión o copiar biografías no promueve la reflexión filosófica.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene escribir ensayos filosóficos en la educación media?",
+    "opciones": [
+      "Exige organizar el pensamiento y sostener una tesis por escrito",
+      "Permite copiar fragmentos de internet sin necesidad de pensar",
+      "Reduce el trabajo del docente, que no necesita retroalimentar",
+      "Evita que los estudiantes tengan que leer textos filosóficos"
+    ],
+    "correcta": "A",
+    "explicacion": "El ensayo filosófico exige organizar las ideas, plantear y sostener una tesis y desarrollar argumentos, por lo que fortalece el pensamiento y la escritura. No justifica la copia, requiere retroalimentación del docente y se apoya en la lectura de textos filosóficos.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué tipo de preguntas son más propias de la reflexión filosófica?",
+    "opciones": [
+      "Preguntas sobre datos exactos que se encuentran en el libro",
+      "Preguntas abiertas sobre el sentido o el fundamento de algo",
+      "Preguntas que se responden con un sí o un no sin explicación",
+      "Preguntas sobre las fechas de nacimiento de los filósofos"
+    ],
+    "correcta": "B",
+    "explicacion": "Las preguntas filosóficas son abiertas e indagan por el sentido, el fundamento o la justificación de algo (¿qué es la justicia?, ¿podemos conocer?). Las preguntas de dato, las de respuesta cerrada o las biográficas no son propiamente filosóficas.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al planear una unidad sobre la libertad, ¿qué secuencia es la más coherente con un enfoque por problemas?",
+    "opciones": [
+      "Leer las biografías de los autores, memorizar sus tesis y presentar un examen",
+      "Ver una película sobre la libertad y calificar la asistencia",
+      "Plantear el problema, explorar ideas previas, estudiar autores y argumentar",
+      "Dictar las definiciones de libertad de cada autor en orden cronológico"
+    ],
+    "correcta": "C",
+    "explicacion": "Un enfoque por problemas parte de una pregunta, explora las ideas previas de los estudiantes, recurre a los autores para profundizar y culmina en la construcción de una posición argumentada. Las biografías, la asistencia o el dictado cronológico no organizan la unidad alrededor de un problema.",
+    "fuentes": "MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

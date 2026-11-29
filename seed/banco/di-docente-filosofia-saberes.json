@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué filósofo griego es conocido por su método de diálogo basado en preguntas, la mayéutica?",
+    "opciones": [
+      "Aristóteles",
+      "Heráclito",
+      "Epicuro",
+      "Sócrates"
+    ],
+    "correcta": "D",
+    "explicacion": "La mayéutica es el método socrático: mediante preguntas, Sócrates ayudaba a su interlocutor a reconocer su ignorancia y a «dar a luz» el conocimiento. Aristóteles sistematizó la lógica, Heráclito pensó el cambio y el devenir, y Epicuro propuso una ética del placer moderado.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la alegoría de la caverna, ¿qué representan las sombras que ven los prisioneros?",
+    "opciones": [
+      "Las apariencias del mundo sensible, que se confunden con la realidad",
+      "Las Ideas perfectas que existen fuera de la caverna",
+      "Los recuerdos de una vida anterior del alma",
+      "El conocimiento verdadero que alcanza el filósofo"
+    ],
+    "correcta": "A",
+    "explicacion": "En la alegoría de Platón, las sombras representan las apariencias del mundo sensible, que los prisioneros toman por la realidad. Las Ideas están representadas por los objetos del exterior iluminados por el sol, y el conocimiento verdadero es el que alcanza quien sale de la caverna.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes razonamientos es un silogismo válido?",
+    "opciones": [
+      "Algunos estudiantes son deportistas; Ana es deportista; luego, Ana es estudiante",
+      "Todo mamífero es vertebrado; el perro es mamífero; luego, el perro es vertebrado",
+      "Todos los peces nadan; Pedro nada; luego, Pedro es un pez",
+      "Ningún ave es mamífero; ningún mamífero es pez; luego, ningún ave es pez"
+    ],
+    "correcta": "B",
+    "explicacion": "El primer razonamiento es válido: si todos los mamíferos son vertebrados y los perros son mamíferos, se sigue necesariamente que los perros son vertebrados. En los demás, la conclusión no se sigue: que Ana sea deportista no implica que sea estudiante, que Pedro nade no implica que sea pez, y de dos premisas negativas no se obtiene una conclusión válida.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué afirmación expresa el núcleo del racionalismo de Descartes?",
+    "opciones": [
+      "Todo conocimiento procede de la experiencia sensible",
+      "El conocimiento verdadero es imposible y debemos suspender el juicio",
+      "La razón, con ideas claras y distintas, es la fuente del conocimiento seguro",
+      "La verdad depende de lo que resulte útil en la práctica"
+    ],
+    "correcta": "C",
+    "explicacion": "Descartes, figura del racionalismo moderno, busca un conocimiento indudable a partir de la razón y de las ideas claras y distintas, como el «pienso, luego existo». La segunda opción describe el empirismo, la tercera el escepticismo y la cuarta el pragmatismo.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué sostiene el empirismo de John Locke sobre el origen del conocimiento?",
+    "opciones": [
+      "Nacemos con ideas innatas que la razón descubre por sí misma",
+      "La mente es una tabla rasa y las ideas provienen de la experiencia",
+      "El conocimiento es una revelación divina que no requiere de los sentidos",
+      "Solo podemos conocer las Ideas eternas mediante la reminiscencia"
+    ],
+    "correcta": "B",
+    "explicacion": "Locke sostiene que la mente es inicialmente como una tabla rasa y que todas las ideas proceden de la experiencia, por sensación o reflexión. Las ideas innatas son propias del racionalismo, la revelación no es el fundamento de su teoría y la reminiscencia es una tesis platónica.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué plantea el imperativo categórico de Kant?",
+    "opciones": [
+      "Calcular las consecuencias de la acción para maximizar el bienestar",
+      "Actuar según lo que produce placer y evita el dolor",
+      "Obrar de modo que la máxima de la acción pueda valer como ley universal",
+      "Seguir las costumbres de la propia comunidad sin cuestionarlas"
+    ],
+    "correcta": "C",
+    "explicacion": "El imperativo categórico kantiano manda obrar según una máxima que se pueda querer como ley universal; es un deber incondicionado. La mayor felicidad para el mayor número es el principio del utilitarismo, la búsqueda del placer corresponde al hedonismo y seguir costumbres sin cuestionarlas no es una ética racional autónoma.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué rama de la filosofía estudia el problema de qué es el ser y cuáles son los rasgos más generales de la realidad?",
+    "opciones": [
+      "La estética",
+      "La lógica",
+      "La filosofía política",
+      "La ontología o metafísica"
+    ],
+    "correcta": "D",
+    "explicacion": "La ontología o metafísica se ocupa del ser en cuanto ser y de los rasgos más generales de la realidad. La estética estudia lo bello y la experiencia artística, la lógica las formas válidas del razonamiento y la filosofía política el poder, el Estado y la justicia.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué plantea el utilitarismo de autores como Jeremy Bentham y John Stuart Mill?",
+    "opciones": [
+      "Es correcta la acción que produce la mayor felicidad al mayor número",
+      "Es correcta la acción hecha por puro deber, sin mirar sus consecuencias",
+      "La moral depende exclusivamente de la voluntad de Dios",
+      "No existen acciones correctas ni incorrectas"
+    ],
+    "correcta": "A",
+    "explicacion": "El utilitarismo evalúa las acciones por sus consecuencias: es correcta la que produce el mayor bienestar para el mayor número. La ética del deber sin atender consecuencias es la de Kant, la moral fundada solo en la voluntad divina es otra posición, y negar toda corrección moral es una forma de nihilismo.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué falacia comete quien dice: «La propuesta de Juan sobre el reciclaje no sirve, porque Juan saca malas notas»?",
+    "opciones": [
+      "Falacia de la falsa causa",
+      "Falacia de la pendiente resbaladiza",
+      "Falacia ad hominem",
+      "Falacia de apelación a la mayoría"
+    ],
+    "correcta": "C",
+    "explicacion": "La falacia ad hominem ataca a la persona en lugar de discutir su argumento: las notas de Juan no tienen relación con la validez de su propuesta. La falsa causa atribuye una relación causal sin fundamento, la pendiente resbaladiza anuncia una cadena de consecuencias exageradas y la apelación a la mayoría da algo por cierto porque muchos lo creen.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según Aristóteles, ¿en qué consiste la virtud moral?",
+    "opciones": [
+      "En seguir los impulsos naturales sin ningún control racional",
+      "En el conocimiento de las Ideas eternas del mundo inteligible",
+      "En la renuncia total a los placeres del cuerpo",
+      "En un hábito de elegir el término medio entre dos extremos viciosos"
+    ],
+    "correcta": "D",
+    "explicacion": "Para Aristóteles, la virtud moral es un hábito que lleva a elegir el término medio entre el exceso y el defecto, como la valentía entre la temeridad y la cobardía. No consiste en seguir los impulsos, el conocimiento de las Ideas es una tesis platónica y la renuncia total a los placeres se acerca más al ascetismo.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propone Thomas Hobbes sobre el origen del Estado?",
+    "opciones": [
+      "El Estado surge de manera natural, porque el ser humano es un animal político",
+      "Los individuos pactan ceder su poder a un soberano para salir de la guerra de todos contra todos",
+      "El Estado es una creación divina a la que el ser humano debe obedecer sin razones",
+      "El Estado debe desaparecer para que la humanidad viva en libertad"
+    ],
+    "correcta": "B",
+    "explicacion": "Hobbes plantea que en el estado de naturaleza hay una guerra de todos contra todos, y que los individuos pactan ceder su poder a un soberano (el Leviatán) para garantizar la paz y la seguridad. La naturaleza política del ser humano es una tesis aristotélica, el origen divino no es su fundamento y la desaparición del Estado es una idea anarquista.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el problema central de la epistemología?",
+    "opciones": [
+      "Las fuentes, los límites y la justificación del conocimiento",
+      "La definición de lo bello en el arte",
+      "La organización justa de la sociedad",
+      "La existencia de Dios y el sentido de la vida"
+    ],
+    "correcta": "A",
+    "explicacion": "La epistemología o teoría del conocimiento se ocupa de qué es conocer, cuáles son sus fuentes y límites, y cómo se justifica una creencia como conocimiento. Lo bello es tema de la estética, la organización justa de la sociedad de la filosofía política, y la existencia de Dios de la filosofía de la religión o la metafísica.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué afirma la frase de Sartre «la existencia precede a la esencia»?",
+    "opciones": [
+      "Que la naturaleza humana está definida antes de que la persona nazca",
+      "Que la existencia humana carece de libertad y está determinada",
+      "Que el ser humano primero existe y luego se define por sus elecciones",
+      "Que solo existe lo que puede ser percibido por los sentidos"
+    ],
+    "correcta": "C",
+    "explicacion": "Para el existencialismo de Sartre, el ser humano no tiene una esencia previa: primero existe y luego se hace a sí mismo mediante sus elecciones, por lo que es libre y responsable. La segunda opción expresa la tesis contraria, la tercera niega la libertad que Sartre afirma y la cuarta se acerca al empirismo de Berkeley.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Si es verdad que «si llueve, entonces la calle se moja» y se sabe que la calle no está mojada, ¿qué se puede concluir válidamente?",
+    "opciones": [
+      "Que llovió",
+      "Que la calle está seca porque hizo sol",
+      "No se puede concluir nada",
+      "Que no llovió"
+    ],
+    "correcta": "D",
+    "explicacion": "Se trata del modus tollens: si p implica q y no se da q, entonces no se da p; por lo tanto, no llovió. Concluir que llovió contradice las premisas, la causa del sol no se sigue de ellas y sí es posible concluir algo de forma válida.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué corriente filosófica, asociada a Marx, explica la historia a partir de las condiciones materiales y las relaciones de producción?",
+    "opciones": [
+      "El materialismo histórico",
+      "El idealismo trascendental",
+      "El estoicismo",
+      "La fenomenología"
+    ],
+    "correcta": "A",
+    "explicacion": "El materialismo histórico explica el desarrollo de la historia y de las sociedades a partir de las condiciones materiales de vida y de las relaciones de producción. El idealismo trascendental es la filosofía de Kant, el estoicismo una escuela ética antigua y la fenomenología el método de Husserl para describir la experiencia.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la diferencia entre un argumento deductivo y uno inductivo?",
+    "opciones": [
+      "En el deductivo se parte de casos particulares; en el inductivo, de leyes universales",
+      "En el deductivo la conclusión es necesaria; en el inductivo, solo probable",
+      "El deductivo se usa solo en matemáticas; el inductivo solo en la vida cotidiana",
+      "El deductivo siempre es verdadero; el inductivo siempre es falso"
+    ],
+    "correcta": "B",
+    "explicacion": "En un argumento deductivo válido, si las premisas son verdaderas, la conclusión es necesariamente verdadera; en el inductivo, las premisas hacen probable la conclusión. Asociar siempre la inducción a lo particular y la deducción a lo general es una simplificación, ambos se usan en distintos campos y su validez no equivale a la verdad o falsedad de la conclusión.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tema central abordó Michel Foucault en su obra?",
+    "opciones": [
+      "La demostración racional de la existencia de Dios",
+      "Las relaciones entre saber y poder en las instituciones disciplinarias",
+      "La clasificación de los seres vivos en géneros y especies",
+      "La construcción de un sistema lógico basado en silogismos"
+    ],
+    "correcta": "B",
+    "explicacion": "Foucault analizó las relaciones entre saber y poder y cómo instituciones como la prisión, la escuela o el hospital disciplinan a los individuos. La demostración de la existencia de Dios es tema de la escolástica, la clasificación de seres vivos de la biología y los silogismos de la lógica aristotélica.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué plantea la duda metódica de Descartes?",
+    "opciones": [
+      "Dudar de todo lo que admita duda, para hallar una verdad indudable",
+      "Que nunca es posible alcanzar ningún conocimiento verdadero",
+      "Que solo se debe confiar en lo que dicen las autoridades",
+      "Que la experiencia sensible es la única fuente de certeza"
+    ],
+    "correcta": "A",
+    "explicacion": "La duda metódica es un procedimiento: Descartes duda de todo lo que pueda ponerse en cuestión para encontrar una verdad indudable, que halla en el «pienso, luego existo». No es un escepticismo absoluto, no apela a las autoridades y desconfía precisamente de los sentidos.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué plantea la teoría de la justicia de John Rawls con la idea del «velo de ignorancia»?",
+    "opciones": [
+      "Ignorar las desigualdades sociales para mantener el orden establecido",
+      "Que la justicia depende de la voluntad del gobernante de turno",
+      "Elegir principios de justicia sin saber qué lugar se ocupará en la sociedad",
+      "Que los ciudadanos no deben conocer las leyes que los rigen"
+    ],
+    "correcta": "C",
+    "explicacion": "Rawls propone que los principios de justicia se elijan en una posición original, bajo un velo de ignorancia que impide saber qué lugar se ocupará en la sociedad, lo que favorece principios imparciales. No busca ignorar las desigualdades, no hace depender la justicia del gobernante ni propone desconocer las leyes.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-filosofia-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué estudia la estética como rama de la filosofía?",
+    "opciones": [
+      "Las formas válidas de los razonamientos",
+      "El origen y los límites del conocimiento",
+      "Los principios del buen gobierno",
+      "Lo bello, el arte y la experiencia estética"
+    ],
+    "correcta": "D",
+    "explicacion": "La estética estudia lo bello, el arte y la experiencia estética. Las formas válidas del razonamiento son objeto de la lógica, el conocimiento de la epistemología y el buen gobierno de la filosofía política.",
+    "fuentes": "Filosofía: historia y problemas de la filosofía; MEN, Documento 14: Orientaciones pedagógicas para la filosofía en la educación media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
