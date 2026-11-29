@@ -12,7 +12,9 @@
     ],
     "correcta": "C",
     "explicacion": "La mitocondria realiza la respiración celular aerobia, en la que se obtiene la mayor parte del ATP de la célula. Los ribosomas sintetizan proteínas, el aparato de Golgi modifica y empaca moléculas, y la vacuola almacena sustancias.",
-    "fuentes": "Biología celular"
+    "fuentes": "Biología celular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "B",
     "explicacion": "Las células vegetales tienen pared celular de celulosa y cloroplastos, ausentes en las células animales. La membrana plasmática, el núcleo y las mitocondrias están presentes en ambos tipos de células eucariotas.",
-    "fuentes": "Biología celular"
+    "fuentes": "Biología celular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "D",
     "explicacion": "El cruce Aa × Aa produce los genotipos AA, Aa, Aa y aa en proporción 1:2:1. Como A es dominante, AA y Aa son moradas y aa es blanca: la proporción fenotípica es 3:1. La proporción 1:1 corresponde a un cruce Aa × aa, y la de 1:2:1 en el fenotipo se daría con dominancia incompleta.",
-    "fuentes": "Genética mendeliana"
+    "fuentes": "Genética mendeliana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "A",
     "explicacion": "La mitosis genera dos células hijas genéticamente idénticas a la madre (con el mismo número de cromosomas) y sirve para el crecimiento y la reparación. La meiosis produce cuatro células haploides, con la mitad de los cromosomas, y da origen a los gametos. Ambas ocurren en plantas y animales.",
-    "fuentes": "Reproducción celular"
+    "fuentes": "Reproducción celular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -72,7 +80,9 @@
     ],
     "correcta": "A",
     "explicacion": "Darwin propuso la selección natural: entre las variaciones de una población, las que favorecen la supervivencia y la reproducción tienden a transmitirse y a hacerse más frecuentes. La herencia de los caracteres adquiridos fue la propuesta de Lamarck, y el fijismo y la generación espontánea son ideas que la biología moderna descartó.",
-    "fuentes": "Evolución"
+    "fuentes": "Evolución",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -83,11 +93,13 @@
       "Alrededor del 90 %",
       "Alrededor del 50 %",
       "Alrededor del 10 %",
-      "El 100 %"
+      "Alrededor del 1 %"
     ],
     "correcta": "C",
     "explicacion": "Según la regla del 10 %, solo cerca de la décima parte de la energía de un nivel trófico se transfiere al siguiente; el resto se pierde principalmente como calor en el metabolismo. Por eso las cadenas alimentarias tienen pocos eslabones.",
-    "fuentes": "Ecología: flujo de energía"
+    "fuentes": "Ecología: flujo de energía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -102,7 +114,9 @@
     ],
     "correcta": "D",
     "explicacion": "En la fotosíntesis, las plantas usan dióxido de carbono y agua, con la energía de la luz captada por la clorofila, para producir glucosa y liberar oxígeno. El oxígeno y la glucosa son productos, no materias primas, y las sales minerales no son los reactivos de este proceso.",
-    "fuentes": "Fisiología vegetal: fotosíntesis"
+    "fuentes": "Fisiología vegetal: fotosíntesis",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -117,7 +131,9 @@
     ],
     "correcta": "B",
     "explicacion": "Algunas bacterias, como las del género Rhizobium asociadas a las raíces de las leguminosas, fijan el nitrógeno atmosférico y lo transforman en compuestos que las plantas pueden absorber. Las plantas no pueden usar directamente el nitrógeno del aire, y los hongos y los herbívoros cumplen otros papeles en el ciclo.",
-    "fuentes": "Ciclos biogeoquímicos"
+    "fuentes": "Ciclos biogeoquímicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -132,7 +148,9 @@
     ],
     "correcta": "A",
     "explicacion": "La ósmosis es el paso de agua a través de una membrana semipermeable desde la zona de menor concentración de solutos hacia la de mayor concentración. En una solución hipertónica, el agua sale de la célula. La fagocitosis es la ingestión de partículas, el transporte activo requiere energía y la mitosis es una división celular.",
-    "fuentes": "Transporte celular"
+    "fuentes": "Transporte celular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -147,7 +165,9 @@
     ],
     "correcta": "D",
     "explicacion": "Las enzimas son catalizadores biológicos, casi siempre proteínas, que aceleran las reacciones químicas al disminuir su energía de activación, sin consumirse. La información genética está en el ADN, el transporte de oxígeno lo hace la hemoglobina y la pared vegetal está formada por celulosa.",
-    "fuentes": "Bioquímica: enzimas"
+    "fuentes": "Bioquímica: enzimas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -162,7 +182,9 @@
     ],
     "correcta": "C",
     "explicacion": "Los virus están formados por material genético rodeado de una cubierta de proteínas, no tienen metabolismo propio y solo pueden replicarse dentro de una célula hospedera. Son mucho más pequeños que las bacterias, no tienen núcleo ni organelos y no realizan fotosíntesis.",
-    "fuentes": "Microbiología"
+    "fuentes": "Microbiología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -177,7 +199,9 @@
     ],
     "correcta": "B",
     "explicacion": "Colombia es uno de los países megadiversos porque concentra una gran proporción de la biodiversidad del planeta, favorecida por su posición tropical, sus tres cordilleras y su variedad de ecosistemas. No es el país más extenso de Suramérica, no todas sus especies son endémicas y su territorio incluye ecosistemas muy variados.",
-    "fuentes": "Biodiversidad de Colombia"
+    "fuentes": "Biodiversidad de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -192,7 +216,9 @@
     ],
     "correcta": "C",
     "explicacion": "En el ADN, la adenina se aparea con la timina y la guanina con la citosina, mediante puentes de hidrógeno. En el ARN, la timina se reemplaza por uracilo, que se aparea con la adenina.",
-    "fuentes": "Genética molecular"
+    "fuentes": "Genética molecular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -207,13 +233,15 @@
     ],
     "correcta": "D",
     "explicacion": "Los riñones filtran la sangre, eliminan los desechos y el exceso de agua y sales, y producen la orina. El hígado cumple funciones metabólicas y de desintoxicación, el páncreas produce enzimas digestivas y hormonas, y el bazo participa en la defensa inmunitaria.",
-    "fuentes": "Fisiología humana"
+    "fuentes": "Fisiología humana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "La relación entre las abejas y las flores, en la que las abejas obtienen néctar y las plantas son polinizadas, es un ejemplo de:",
+    "enunciado": "La relación entre las abejas y las flores que visitan para alimentarse de su néctar es un ejemplo de:",
     "opciones": [
       "Mutualismo",
       "Parasitismo",
@@ -222,7 +250,9 @@
     ],
     "correcta": "A",
     "explicacion": "En el mutualismo, las dos especies se benefician: las abejas obtienen alimento y las plantas logran su polinización. En el parasitismo una especie se beneficia a costa de la otra, en la depredación una se alimenta de la otra y en la competencia ambas se perjudican por un recurso limitado.",
-    "fuentes": "Ecología: relaciones entre especies"
+    "fuentes": "Ecología: relaciones entre especies",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -237,7 +267,9 @@
     ],
     "correcta": "B",
     "explicacion": "La homeostasis mantiene estable el medio interno. La sudoración contrarresta el aumento de temperatura y la devuelve a su valor normal: es una retroalimentación negativa, porque la respuesta se opone al cambio. La retroalimentación positiva amplificaría el cambio, y el mecanismo no es una adaptación evolutiva adquirida ni respiración anaerobia.",
-    "fuentes": "Fisiología humana: homeostasis"
+    "fuentes": "Fisiología humana: homeostasis",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -252,7 +284,9 @@
     ],
     "correcta": "A",
     "explicacion": "Las categorías taxonómicas, de la más general a la más específica, son reino, filo (o división), clase, orden, familia, género y especie. La segunda opción presenta el orden inverso y las otras alteran la secuencia.",
-    "fuentes": "Taxonomía"
+    "fuentes": "Taxonomía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -267,7 +301,9 @@
     ],
     "correcta": "B",
     "explicacion": "Los Estándares de Ciencias Naturales organizan los conocimientos en el entorno vivo (procesos biológicos), el entorno físico (procesos químicos y físicos) y ciencia, tecnología y sociedad. Las demás opciones no corresponden a esa organización.",
-    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006)"
+    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -275,14 +311,16 @@
     "dificultad": 2,
     "enunciado": "¿Qué ecosistema de alta montaña, propio de los Andes, cumple una función fundamental en la regulación del agua que abastece a muchas ciudades colombianas?",
     "opciones": [
-      "El desierto",
-      "La sabana",
+      "El bosque seco tropical",
+      "La sabana inundable",
       "El manglar",
       "El páramo"
     ],
     "correcta": "D",
-    "explicacion": "Los páramos, ubicados en la alta montaña andina, capturan, almacenan y regulan el agua, por lo que son fuente de los ríos que abastecen a muchas ciudades del país. Los desiertos y las sabanas no cumplen esa función reguladora en la alta montaña, y los manglares son ecosistemas costeros.",
-    "fuentes": "Ecología: ecosistemas de Colombia"
+    "explicacion": "Los páramos, ubicados en la alta montaña andina, capturan, almacenan y regulan el agua, por lo que son fuente de los ríos que abastecen a muchas ciudades del país. El bosque seco tropical y las sabanas inundables son ecosistemas de tierras bajas, y los manglares son ecosistemas costeros.",
+    "fuentes": "Ecología: ecosistemas de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-naturales-biologia-saberes",
@@ -297,6 +335,8 @@
     ],
     "correcta": "C",
     "explicacion": "Los hijos varones reciben el cromosoma Y del padre y uno de los dos cromosomas X de la madre. Como la madre es portadora (XᴰXᵈ), cada hijo varón tiene un 50 % de probabilidad de recibir Xᵈ y ser daltónico. El 25 % es la probabilidad sobre el total de los hijos (de cualquier sexo), no sobre los varones.",
-    "fuentes": "Genética humana"
+    "fuentes": "Genética humana",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]

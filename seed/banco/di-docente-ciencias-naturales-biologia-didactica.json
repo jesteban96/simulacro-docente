@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Muchos estudiantes creen que las plantas obtienen su alimento del suelo, a través de las raíces. ¿Qué estrategia es la más adecuada para trabajar esta idea previa?",
+    "opciones": [
+      "Decirles que su idea es incorrecta y dictarles la definición de fotosíntesis",
+      "Poner a prueba su idea con una experiencia y discutir los resultados obtenidos",
+      "Ignorar la idea previa y avanzar directamente con el contenido del libro de texto",
+      "Calificar con nota baja a los estudiantes que mantengan esa idea en el examen"
+    ],
+    "correcta": "B",
+    "explicacion": "Las ideas previas son persistentes: para modificarlas, conviene ponerlas a prueba con experiencias y discutir cuando los resultados no coinciden con lo esperado, lo que genera un cambio conceptual. Corregir con una definición, ignorarlas o sancionarlas no las transforma.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes es una pregunta investigable adecuada para que los estudiantes de séptimo diseñen un experimento?",
+    "opciones": [
+      "¿Por qué existen los seres vivos en el planeta Tierra?",
+      "¿Cuál es el animal más bonito de la selva amazónica?",
+      "¿Cómo influye la cantidad de luz en el crecimiento de las plántulas de frijol?",
+      "¿Qué es la vida y cuál es su sentido para los seres humanos?"
+    ],
+    "correcta": "C",
+    "explicacion": "Una pregunta investigable plantea una relación entre variables que puede ponerse a prueba con observaciones o experimentos, como la luz y el crecimiento. Las preguntas sobre el origen o el sentido de la vida son demasiado amplias para un experimento escolar, y «el más bonito» depende de juicios estéticos.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes van a comparar el crecimiento de plantas regadas con agua y con agua con jabón. ¿Qué condición es indispensable para que el experimento sea válido?",
+    "opciones": [
+      "Mantener iguales las demás variables, como el tipo de planta y la luz",
+      "Usar una planta distinta en cada grupo para tener más variedad de resultados",
+      "Cambiar varias variables a la vez para obtener resultados más rápido",
+      "Medir el crecimiento solo en el grupo regado con agua y jabón"
+    ],
+    "correcta": "A",
+    "explicacion": "Para atribuir las diferencias a la variable que se estudia (el jabón), las demás variables deben mantenerse constantes y debe existir un grupo de control. Cambiar el tipo de planta o varias variables a la vez, o medir solo un grupo, impide sacar conclusiones.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica es la más adecuada para el uso del microscopio en el laboratorio escolar?",
+    "opciones": [
+      "Empezar con el objetivo de mayor aumento para ver de inmediato los detalles",
+      "Mover la platina con fuerza hacia el objetivo para enfocar más rápido",
+      "Limpiar los lentes con cualquier papel o tela que se tenga a la mano",
+      "Empezar con el objetivo de menor aumento, enfocar y luego pasar a los de mayor aumento"
+    ],
+    "correcta": "D",
+    "explicacion": "Se empieza con el objetivo de menor aumento, que tiene mayor campo de visión, para ubicar la muestra y enfocar, y luego se pasa a los de mayor aumento. Comenzar con el mayor aumento dificulta ubicar la muestra, mover la platina con fuerza puede dañar la placa o el lente y los lentes se limpian con papel especial.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente quiere que sus estudiantes comprendan la estructura de la célula. ¿Qué uso de los modelos es el más adecuado?",
+    "opciones": [
+      "Presentar el modelo como si fuera una copia exacta de cómo se ve una célula",
+      "Calificar el modelo solo por lo bonito y colorido que haya quedado",
+      "Construir modelos de la célula y discutir en qué se parecen y en qué se diferencian de una célula real",
+      "Evitar los modelos porque pueden generar confusión en los estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "Los modelos son representaciones útiles, pero tienen límites: discutir en qué se parecen y en qué no a la realidad ayuda a comprenderla sin generar ideas erróneas. Presentarlos como copias exactas, calificarlos por la estética o evitarlos desaprovecha su potencial.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para la clase de anatomía animal, ¿cuál es la práctica más adecuada desde el punto de vista ético?",
+    "opciones": [
+      "Usar modelos, simulaciones o material de origen certificado",
+      "Capturar animales silvestres del entorno escolar para observarlos en el laboratorio",
+      "Disecar animales vivos para que los estudiantes observen su funcionamiento",
+      "Pedir a los estudiantes que traigan de su casa animales para la práctica"
+    ],
+    "correcta": "A",
+    "explicacion": "La bioética en la enseñanza exige evitar el daño innecesario a los animales: los modelos, las simulaciones o el material de origen legal y certificado permiten aprender anatomía. Capturar fauna silvestre, disecar animales vivos o pedir animales a los estudiantes es inadecuado e incluso puede ser ilegal.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué actividad desarrolla mejor la observación y el registro en una salida de campo a un humedal cercano?",
+    "opciones": [
+      "Que los estudiantes tomen fotografías sin anotar ninguna información",
+      "Que los estudiantes escuchen la explicación del guía sin tomar notas",
+      "Que los estudiantes recojan muestras de todas las plantas que encuentren",
+      "Registrar en un cuaderno de campo observaciones, dibujos, datos y preguntas"
+    ],
+    "correcta": "D",
+    "explicacion": "El cuaderno de campo permite registrar observaciones, datos, dibujos y preguntas, lo que desarrolla habilidades científicas y sirve de base para el análisis posterior. Las fotos sin registro, la escucha pasiva o la recolección indiscriminada, que además daña el ecosistema, no cumplen ese propósito.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al enseñar la teoría de la evolución, algunos estudiantes expresan creencias religiosas que la contradicen. ¿Cuál es la actuación más adecuada del docente?",
+    "opciones": [
+      "Evitar el tema de la evolución para no generar conflictos en el aula",
+      "Explicar la teoría y sus evidencias, respetando las creencias de los estudiantes",
+      "Decirles a los estudiantes que sus creencias religiosas son falsas",
+      "Presentar la evolución como una opinión más, sin evidencias que la respalden"
+    ],
+    "correcta": "B",
+    "explicacion": "El docente debe enseñar la evolución como una teoría científica respaldada por evidencias, distinguiendo el conocimiento científico de las creencias personales, que se respetan. Omitir el tema, descalificar las creencias o presentar la evolución como una simple opinión no corresponde a la enseñanza de las ciencias.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad promueve mejor la argumentación científica en una clase sobre la deforestación?",
+    "opciones": [
+      "Copiar del tablero una lista de las causas de la deforestación",
+      "Analizar datos de cobertura boscosa y construir conclusiones sustentadas en esas evidencias",
+      "Hacer una cartelera con imágenes de bosques y frases sobre la naturaleza",
+      "Responder un cuestionario de definiciones sobre los tipos de bosque"
+    ],
+    "correcta": "B",
+    "explicacion": "La argumentación científica implica sustentar afirmaciones con evidencias y razonamientos; analizar datos reales para construir conclusiones la desarrolla. Copiar listas, hacer carteleras o responder definiciones no exige argumentar.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo puede articularse la clase de biología con el Proyecto Ambiental Escolar (PRAE)?",
+    "opciones": [
+      "Dedicando una sola clase al año a celebrar el día del medio ambiente",
+      "Dejando el PRAE a cargo exclusivamente del área de ciencias sociales",
+      "Investigando con los estudiantes un problema ambiental local y proponiendo acciones para atenderlo",
+      "Pidiendo a los estudiantes que memoricen la definición de ecosistema"
+    ],
+    "correcta": "C",
+    "explicacion": "El PRAE busca que la institución aborde problemas ambientales de su contexto; la clase de biología puede aportar investigando un problema local y proponiendo acciones, de forma interdisciplinaria. Una celebración aislada, delegarlo en otra área o memorizar definiciones no lo articulan.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente aborda la educación para la sexualidad en la clase de biología con estudiantes de noveno. ¿Qué enfoque es el más adecuado?",
+    "opciones": [
+      "Un enfoque basado solo en la descripción anatómica de los órganos reproductores",
+      "Un enfoque basado en el miedo, centrado en mostrar las consecuencias negativas",
+      "Evitar el tema y remitir todas las preguntas de los estudiantes a sus familias",
+      "Un enfoque de derechos, que combine información científica con la reflexión sobre decisiones responsables"
+    ],
+    "correcta": "D",
+    "explicacion": "La educación para la sexualidad se aborda desde un enfoque de derechos humanos sexuales y reproductivos, que integra información científica con la construcción de ciudadanía y la toma de decisiones responsables. Limitarse a la anatomía, usar el miedo o evitar el tema no cumple ese propósito.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al evaluar una práctica de laboratorio de biología, ¿qué aspecto es el más importante?",
+    "opciones": [
+      "Que los estudiantes expliquen sus resultados y los relacionen con el fenómeno estudiado",
+      "Que el informe tenga una portada y una presentación muy llamativas",
+      "Que todos los grupos obtengan exactamente los mismos resultados",
+      "Que los estudiantes copien la guía de laboratorio en el informe"
+    ],
+    "correcta": "A",
+    "explicacion": "Lo más valioso es que los estudiantes interpreten sus resultados, los expliquen y los relacionen con los conceptos, incluso cuando no son los esperados. La presentación, la coincidencia entre grupos o la copia de la guía no evidencian comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué recurso aprovecha mejor la biodiversidad del entorno para la enseñanza de la biología?",
+    "opciones": [
+      "El estudio exclusivo de especies de otros continentes que aparecen en el libro",
+      "La memorización de nombres científicos sin relación con el entorno",
+      "El estudio de las especies del entorno local, como las aves o las plantas del barrio",
+      "La observación de láminas de animales sin conexión con la vida real"
+    ],
+    "correcta": "C",
+    "explicacion": "Estudiar las especies del entorno local hace el aprendizaje significativo, aprovecha la biodiversidad del país y fomenta el cuidado del territorio. Limitarse a especies lejanas, memorizar nombres o usar láminas descontextualizadas pierde esa oportunidad.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante pregunta por qué no existe una vacuna contra el resfriado común. ¿Qué respuesta del docente promueve más el pensamiento científico?",
+    "opciones": [
+      "Invitarlo a investigar en fuentes confiables cómo varían los virus del resfriado",
+      "Responderle que la pregunta no hace parte del tema de la clase de hoy",
+      "Decirle que la ciencia todavía no sabe nada sobre los virus del resfriado",
+      "Pedirle que no haga preguntas que no estén en el libro de texto"
+    ],
+    "correcta": "A",
+    "explicacion": "Convertir la pregunta en una oportunidad de indagación en fuentes confiables desarrolla el pensamiento científico y la curiosidad. Desestimarla, dar una respuesta falsa o desalentar las preguntas desaprovecha el interés del estudiante.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para enseñar el concepto de ecosistema, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Copiar la definición de ecosistema del libro de texto en el cuaderno",
+      "Construir un terrario o estudiar un espacio del colegio e identificar sus componentes y relaciones",
+      "Hacer una sopa de letras con los nombres de los seres vivos",
+      "Memorizar la lista de los ecosistemas del mundo para el examen"
+    ],
+    "correcta": "B",
+    "explicacion": "Construir un terrario o estudiar un espacio real permite identificar los factores bióticos y abióticos y sus interacciones, lo que da sentido al concepto de ecosistema. Copiar definiciones, hacer sopas de letras o memorizar listas no desarrolla esa comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Los resultados de un experimento de los estudiantes no coinciden con lo que dice el libro de texto. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Decirles que su experimento está mal y que copien los resultados del libro",
+      "Cambiar los datos del informe para que coincidan con lo que dice el libro",
+      "Ignorar el experimento y pasar al siguiente tema del programa",
+      "Analizar posibles errores y variables no controladas, y repetir si es necesario"
+    ],
+    "correcta": "D",
+    "explicacion": "Un resultado inesperado es una oportunidad para aprender cómo funciona la ciencia: revisar el procedimiento, identificar errores o variables no controladas y repetir. Copiar o alterar los datos es deshonesto, y descartar el experimento desaprovecha el aprendizaje.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para enseñar la clasificación de los seres vivos a estudiantes de sexto?",
+    "opciones": [
+      "Que memoricen los cinco reinos y sus características para recitarlos en clase",
+      "Que copien un cuadro con la clasificación completa desde el libro de texto",
+      "Que propongan criterios para clasificar organismos y los comparen con la clasificación científica",
+      "Que respondan un cuestionario sobre los nombres científicos de las especies"
+    ],
+    "correcta": "C",
+    "explicacion": "Proponer criterios propios de clasificación y contrastarlos con la clasificación científica ayuda a comprender que clasificar es organizar según características, y por qué la ciencia usa ciertos criterios. Memorizar, copiar cuadros o aprender nombres científicos no desarrolla esa comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué uso de las tecnologías favorece mejor el aprendizaje de los procesos biológicos que no se pueden observar directamente, como la división celular?",
+    "opciones": [
+      "Videos largos sin pausa, mientras los estudiantes copian lo que dice el narrador",
+      "Presentaciones con mucho texto que el docente lee en voz alta",
+      "Páginas de internet que los estudiantes copian para entregar sus tareas",
+      "Simulaciones y animaciones interactivas, acompañadas de preguntas y discusión"
+    ],
+    "correcta": "D",
+    "explicacion": "Las simulaciones y animaciones interactivas permiten visualizar procesos invisibles o muy rápidos, y su potencial aumenta cuando se acompañan de preguntas y discusión. Ver videos sin pausa, leer diapositivas o copiar páginas no promueve la comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para trabajar la nutrición humana con estudiantes de octavo, ¿qué actividad conecta mejor la biología con la vida cotidiana?",
+    "opciones": [
+      "Analizar las etiquetas nutricionales de alimentos que consumen y discutir sus hábitos alimentarios",
+      "Memorizar los nombres de todas las vitaminas y minerales del cuerpo",
+      "Copiar la pirámide alimenticia del libro de texto en el cuaderno",
+      "Responder un examen sobre las partes del sistema digestivo"
+    ],
+    "correcta": "A",
+    "explicacion": "Analizar las etiquetas de alimentos reales y discutir los propios hábitos relaciona los contenidos con decisiones cotidianas sobre la salud. Memorizar nombres, copiar esquemas o responder un examen sobre partes del sistema no hacen esa conexión.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-biologia-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué medida es la más adecuada para garantizar la seguridad en el laboratorio de biología?",
+    "opciones": [
+      "Permitir que cada estudiante decida si usa o no los elementos de protección",
+      "Fijar normas claras, usar protección y manejar bien los residuos biológicos",
+      "Desechar todos los residuos de las prácticas en la basura común del salón",
+      "Hacer las prácticas sin supervisión para que los estudiantes sean autónomos"
+    ],
+    "correcta": "B",
+    "explicacion": "La seguridad en el laboratorio exige normas claras, uso de elementos de protección (bata, guantes, gafas) y una disposición adecuada de los residuos biológicos, bajo la supervisión del docente. Dejar la protección a criterio de cada uno, botar los residuos en la basura común o trabajar sin supervisión genera riesgos.",
+    "fuentes": "Didáctica de las ciencias naturales: biología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

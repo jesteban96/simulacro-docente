@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Muchos estudiantes creen que para que un objeto siga moviéndose siempre es necesario aplicarle una fuerza. ¿Cómo se caracteriza esta idea en la didáctica de la física?",
+    "opciones": [
+      "Es una idea alternativa, cercana a la física aristotélica, que debe trabajarse para lograr un cambio conceptual",
+      "Es una idea correcta que coincide con la primera ley de Newton y no requiere intervención",
+      "Es un error de cálculo que se corrige practicando más ejercicios numéricos",
+      "Es una idea que solo tienen los estudiantes con dificultades de aprendizaje"
+    ],
+    "correcta": "A",
+    "explicacion": "La creencia de que el movimiento requiere una fuerza constante es una idea alternativa muy extendida, similar a la física aristotélica, y contradice la primera ley de Newton (inercia). No es un error de cálculo ni exclusiva de algunos estudiantes: requiere estrategias de cambio conceptual.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿En qué consiste la estrategia didáctica «predecir, observar y explicar» (POE)?",
+    "opciones": [
+      "El docente explica el fenómeno, los estudiantes lo ven en un video y luego predicen sus aplicaciones",
+      "Los estudiantes observan una demostración, copian la explicación del libro y la memorizan",
+      "El docente presenta la fórmula, los estudiantes la aplican y luego explican el procedimiento",
+      "Los estudiantes predicen qué pasará en una experiencia, la observan y explican las diferencias con su predicción"
+    ],
+    "correcta": "D",
+    "explicacion": "En la estrategia POE, los estudiantes primero predicen y justifican qué ocurrirá, luego observan la experiencia y finalmente explican las coincidencias o diferencias con su predicción, lo que hace visibles y pone a prueba sus ideas previas. Las demás opciones no siguen esa secuencia.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar la idea de que los objetos más pesados caen más rápido, una docente deja caer al mismo tiempo, desde la misma altura, una pelota de tenis y una piedra de tamaño similar. ¿Qué busca principalmente con esta experiencia?",
+    "opciones": [
+      "Que los estudiantes memoricen el valor de la aceleración de la gravedad",
+      "Que los estudiantes contrasten su idea previa con lo que observan y la revisen",
+      "Que los estudiantes calculen la masa exacta de cada uno de los objetos",
+      "Que los estudiantes comprueben que la piedra siempre llega primero al suelo"
+    ],
+    "correcta": "B",
+    "explicacion": "Al ver que ambos objetos llegan prácticamente al mismo tiempo, los estudiantes enfrentan su idea previa con la evidencia, lo que favorece el cambio conceptual. La experiencia no busca memorizar valores, medir masas ni confirmar la idea errónea.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes usan las palabras «calor» y «temperatura» como si significaran lo mismo. ¿Qué actividad ayuda mejor a diferenciarlas?",
+    "opciones": [
+      "Memorizar las definiciones de calor y temperatura del libro de texto",
+      "Convertir temperaturas entre grados Celsius, Fahrenheit y kelvin",
+      "Comparar cuánto tardan en calentarse, con la misma fuente, una taza y una olla de agua a igual temperatura",
+      "Copiar la fórmula del calor específico y resolver diez ejercicios"
+    ],
+    "correcta": "C",
+    "explicacion": "Comparar volúmenes distintos de agua que alcanzan la misma temperatura con cantidades diferentes de energía muestra que temperatura (estado térmico) y calor (energía transferida) no son lo mismo. Memorizar definiciones, convertir escalas o aplicar fórmulas no aborda la confusión conceptual.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué ventaja tienen las simulaciones interactivas, como las de PhET, en la enseñanza de la física?",
+    "opciones": [
+      "Permiten manipular variables y observar fenómenos difíciles de reproducir en el aula",
+      "Reemplazan por completo la necesidad de hacer experimentos reales",
+      "Eliminan la necesidad de que el docente oriente la actividad",
+      "Garantizan que todos los estudiantes comprendan sin esfuerzo"
+    ],
+    "correcta": "A",
+    "explicacion": "Las simulaciones permiten variar parámetros, ver de inmediato sus efectos y explorar fenómenos que son difíciles, costosos o peligrosos de reproducir. Complementan, pero no reemplazan, la experimentación real, y requieren la orientación del docente para que se conviertan en aprendizaje.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para enseñar el movimiento rectilíneo, ¿qué actividad desarrolla mejor la interpretación de gráficas?",
+    "opciones": [
+      "Que copien del tablero la gráfica de posición contra tiempo de un ejemplo",
+      "Que memoricen la forma de las gráficas de cada tipo de movimiento",
+      "Que los estudiantes se desplacen siguiendo una gráfica de posición contra tiempo y luego la interpreten",
+      "Que resuelvan ejercicios numéricos sin construir ni leer ninguna gráfica"
+    ],
+    "correcta": "C",
+    "explicacion": "Relacionar el propio movimiento con una gráfica de posición contra tiempo ayuda a comprender qué representan la pendiente y la forma de la curva. Copiar gráficas, memorizar formas o resolver ejercicios sin gráficas no desarrolla su interpretación.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una institución no cuenta con laboratorio de física. ¿Qué estrategia es la más adecuada para que los estudiantes experimenten?",
+    "opciones": [
+      "Suspender las actividades experimentales hasta que la institución tenga laboratorio",
+      "Diseñar experiencias con materiales de bajo costo, como botellas, resortes, cronómetros del celular y reglas",
+      "Limitar la clase a la lectura de experimentos descritos en el libro de texto",
+      "Pedir a los estudiantes que compren equipos de laboratorio profesionales"
+    ],
+    "correcta": "B",
+    "explicacion": "Muchos fenómenos físicos pueden estudiarse con materiales cotidianos y de bajo costo, e incluso con los sensores del celular, lo que mantiene la experimentación sin depender de un laboratorio. Suspender, limitarse a leer o exigir compras costosas a las familias no es adecuado.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al explicar la corriente eléctrica, una docente usa la analogía del agua que circula por tuberías. ¿Qué precaución debe tener?",
+    "opciones": [
+      "Presentar la analogía como si fuera una descripción exacta del fenómeno",
+      "Evitar cualquier analogía porque siempre generan confusiones",
+      "Usar la analogía solo en la evaluación final, sin explicarla antes",
+      "Discutir con los estudiantes los alcances y los límites de la analogía"
+    ],
+    "correcta": "D",
+    "explicacion": "Las analogías ayudan a comprender, pero tienen límites: discutir en qué se parecen y en qué no el modelo hidráulico y el circuito evita que los estudiantes formen ideas erróneas. Presentarla como exacta o evitar las analogías desaprovecha o distorsiona su valor didáctico.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué aporta la historia de la ciencia, por ejemplo el debate entre las ideas de Aristóteles y Galileo sobre el movimiento, a la clase de física?",
+    "opciones": [
+      "Sirve solo para que los estudiantes memoricen fechas y nombres de científicos",
+      "Reemplaza la necesidad de trabajar con fenómenos y experimentos reales",
+      "Demuestra que los científicos del pasado no sabían nada sobre el movimiento",
+      "Muestra que el conocimiento científico se construye y cambia, y permite discutir ideas parecidas a las de los estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "La historia de la ciencia muestra cómo se construyen y se transforman las ideas científicas, y permite relacionar las ideas alternativas de los estudiantes con concepciones históricas. No se reduce a fechas, no reemplaza la experimentación y no se trata de descalificar a los científicos del pasado.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente nota que sus estudiantes resuelven bien los problemas numéricos de dinámica, pero no saben explicar por qué un objeto acelera. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Incluir preguntas conceptuales y situaciones cotidianas que exijan explicar los fenómenos con sus palabras",
+      "Aumentar el número de ejercicios numéricos para que dominen mejor las fórmulas",
+      "Eliminar los problemas numéricos y trabajar solo con definiciones",
+      "Asignar una nota más alta a los ejercicios numéricos que a los conceptuales"
+    ],
+    "correcta": "A",
+    "explicacion": "Resolver problemas numéricos no garantiza comprender los conceptos; las preguntas conceptuales y las situaciones cotidianas obligan a explicar el fenómeno y revelan la comprensión real. Más ejercicios del mismo tipo, eliminar los problemas o premiar solo el cálculo no resuelven la dificultad.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué proyecto integra mejor los conceptos de física con el trabajo práctico de los estudiantes de décimo?",
+    "opciones": [
+      "Hacer una cartelera con las biografías de los físicos más famosos",
+      "Diseñar, construir y probar un cohete de agua, analizando las variables que afectan su alcance",
+      "Copiar del libro las leyes de Newton y sus ejemplos clásicos",
+      "Ver un documental sobre el espacio sin ninguna actividad posterior"
+    ],
+    "correcta": "B",
+    "explicacion": "Un proyecto como el cohete de agua permite aplicar las leyes de Newton, la presión y el análisis de variables, y exige diseñar, probar y mejorar. Las biografías, la copia de leyes o un documental sin actividad no integran los conceptos con la práctica.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al enseñar el tema de ondas, ¿qué recurso es el más adecuado para que los estudiantes visualicen la propagación?",
+    "opciones": [
+      "Una lámina con la definición de onda escrita en letras grandes",
+      "Un cuestionario con la clasificación de las ondas para memorizar",
+      "Un resorte largo o una cuerda en la que puedan generar y observar ondas transversales y longitudinales",
+      "Una lista de fórmulas de las ondas sin ejemplos ni situaciones"
+    ],
+    "correcta": "C",
+    "explicacion": "Generar ondas en un resorte o una cuerda permite observar la diferencia entre ondas transversales y longitudinales, la amplitud, la longitud de onda y la frecuencia. Las definiciones, los cuestionarios o las listas de fórmulas no permiten visualizar la propagación.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica es indispensable al realizar experiencias con circuitos eléctricos en clase?",
+    "opciones": [
+      "Conectar los circuitos directamente a la red eléctrica de 120 V para mayor realismo",
+      "Permitir que los estudiantes manipulen los cables con las manos mojadas",
+      "Trabajar con fuentes de bajo voltaje, como pilas, y verificar las conexiones antes de energizar",
+      "Dejar los circuitos conectados durante toda la jornada sin supervisión"
+    ],
+    "correcta": "C",
+    "explicacion": "La seguridad exige usar fuentes de bajo voltaje en el aula, revisar las conexiones antes de conectar la fuente y supervisar el trabajo. Conectar a la red de 120 V, manipular cables con las manos mojadas o dejar circuitos sin supervisión implica riesgos de electrocución o incendio.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia ayuda más a que los estudiantes comprendan el significado físico de las fórmulas?",
+    "opciones": [
+      "Memorizar las fórmulas y despejar todas las variables posibles",
+      "Resolver los ejercicios del libro siguiendo siempre el mismo procedimiento",
+      "Escribir las fórmulas en una tarjeta para usarlas durante el examen",
+      "Analizar qué pasa con una magnitud cuando cambia otra y contrastarlo con situaciones reales"
+    ],
+    "correcta": "D",
+    "explicacion": "Analizar cómo varía una magnitud al cambiar otra (por ejemplo, qué pasa con la presión si el área disminuye) y vincularlo con situaciones reales da sentido físico a las fórmulas. Memorizarlas, aplicarlas mecánicamente o tenerlas a la mano no desarrolla esa comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para iniciar el tema de energía, ¿qué situación es más adecuada para contextualizarlo?",
+    "opciones": [
+      "Leer la definición de energía en un diccionario y copiarla en el cuaderno",
+      "Analizar las transformaciones de energía en una bicicleta, una licuadora o un panel solar",
+      "Memorizar las unidades de energía en el Sistema Internacional",
+      "Resolver un ejercicio de energía potencial sin contexto"
+    ],
+    "correcta": "B",
+    "explicacion": "Partir de objetos y situaciones cotidianas, como una bicicleta o un panel solar, permite identificar transformaciones de energía y da sentido al concepto. Copiar definiciones, memorizar unidades o resolver ejercicios sin contexto no conectan el tema con la experiencia de los estudiantes.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la capacidad de estimación en física?",
+    "opciones": [
+      "Estimar órdenes de magnitud, como cuántos litros de agua consume el colegio en un día, y luego verificarlos",
+      "Calcular resultados con diez cifras decimales en todos los ejercicios",
+      "Usar siempre la calculadora para evitar razonar sobre los resultados",
+      "Copiar los valores exactos de las constantes físicas del libro de texto"
+    ],
+    "correcta": "A",
+    "explicacion": "Estimar órdenes de magnitud de situaciones reales y luego verificarlos desarrolla el sentido numérico y la capacidad de juzgar si un resultado es razonable. El exceso de decimales, el uso mecánico de la calculadora o la copia de constantes no desarrollan la estimación.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En un trabajo cooperativo sobre el movimiento de un péndulo, ¿qué organización favorece más el aprendizaje de todos los integrantes?",
+    "opciones": [
+      "Dejar que el estudiante más aventajado haga las mediciones y los demás observen",
+      "Pedir que cada integrante haga su propio informe sin compartir información",
+      "Calificar solo el informe final, sin importar quién participó en él",
+      "Asignar roles rotativos (medidor, registrador, analista, vocero) y exigir que todos expliquen los resultados"
+    ],
+    "correcta": "D",
+    "explicacion": "Los roles rotativos y la exigencia de que todos puedan explicar los resultados aseguran la participación y la responsabilidad individual dentro del grupo. Delegar en el más aventajado, trabajar aislados o calificar solo el producto final no garantizan el aprendizaje de todos.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de pregunta evalúa mejor la comprensión conceptual de la primera ley de Newton?",
+    "opciones": [
+      "«Si en el espacio una nave apaga sus motores, ¿qué pasa con su movimiento? Explica por qué»",
+      "«Escribe el enunciado de la primera ley de Newton tal como aparece en el libro»",
+      "«¿En qué año publicó Newton sus leyes del movimiento?»",
+      "«Calcula la fuerza si la masa es 2 kg y la aceleración es 3 m/s²»"
+    ],
+    "correcta": "A",
+    "explicacion": "Pedir que se prediga y explique una situación nueva exige aplicar la idea de inercia, lo que evalúa comprensión. Repetir el enunciado o una fecha evalúa memoria, y el cálculo de F = m × a corresponde a la segunda ley, no a la primera.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué estrategia conecta mejor la física con el contexto de los estudiantes?",
+    "opciones": [
+      "Estudiar solo los ejemplos de los libros traducidos de otros países",
+      "Analizar la física de situaciones de su entorno, como el deporte, la música o el transporte",
+      "Evitar los ejemplos cotidianos para no distraer a los estudiantes",
+      "Trabajar exclusivamente con problemas abstractos sin situaciones"
+    ],
+    "correcta": "B",
+    "explicacion": "Analizar fenómenos del entorno, como el movimiento en el deporte, el sonido de los instrumentos o el transporte, hace la física significativa y motiva a los estudiantes. Limitarse a ejemplos ajenos o abstractos dificulta que vean su utilidad.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Después de una práctica de laboratorio, los datos de un grupo muestran mucha dispersión. ¿Qué es lo más formativo?",
+    "opciones": [
+      "Descartar los datos del grupo y pedirles los resultados de otro grupo",
+      "Corregir los datos para que se ajusten a la teoría antes del informe",
+      "Analizar con ellos las fuentes de error, la precisión de las medidas y la conveniencia de repetirlas",
+      "Calificar con nota baja al grupo por no obtener los datos esperados"
+    ],
+    "correcta": "C",
+    "explicacion": "La dispersión de los datos es una oportunidad para aprender sobre errores de medición, precisión y repetibilidad, aspectos centrales del trabajo científico. Descartar, alterar o sancionar los datos impide ese aprendizaje y, en el caso de alterarlos, es deshonesto.",
+    "fuentes": "Didáctica de las ciencias naturales: física",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

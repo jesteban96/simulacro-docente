@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes afirman que al disolver azúcar en agua el azúcar «desaparece». ¿Qué estrategia es la más adecuada para trabajar esta idea?",
+    "opciones": [
+      "Decirles que su idea es incorrecta y dictarles la definición de solución",
+      "Pedirles que memoricen la clasificación de las mezclas homogéneas",
+      "Ignorar la idea, porque se corregirá sola en grados superiores",
+      "Pesar antes y después de disolverlo y explicarlo con un modelo de partículas"
+    ],
+    "correcta": "D",
+    "explicacion": "Comprobar que la masa total se conserva y explicarlo con un modelo de partículas (el azúcar se dispersa entre las moléculas de agua) ayuda a cambiar la idea de que la sustancia desaparece. Corregir con una definición, memorizar clasificaciones o ignorarla no modifica la concepción.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según Johnstone, los fenómenos químicos pueden representarse en tres niveles. ¿Cuáles son?",
+    "opciones": [
+      "Teórico, práctico y experimental",
+      "Macroscópico, submicroscópico y simbólico",
+      "Atómico, molecular y celular",
+      "Cualitativo, cuantitativo y estadístico"
+    ],
+    "correcta": "B",
+    "explicacion": "Johnstone propuso que la química se trabaja en tres niveles: el macroscópico (lo que se observa), el submicroscópico (partículas, átomos y moléculas) y el simbólico (fórmulas y ecuaciones). Muchas dificultades de los estudiantes surgen al pasar de un nivel a otro.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante cree que cuando se quema una vela, la cera «se acaba» y su materia desaparece. ¿Qué actividad favorece mejor el cambio conceptual?",
+    "opciones": [
+      "Analizar qué productos se forman y cómo la materia se transforma en gases",
+      "Explicar que la vela se derrite y por eso pierde masa sin que nada se transforme",
+      "Pedir que copien la ecuación de la combustión sin relacionarla con el fenómeno",
+      "Encender y apagar la vela varias veces sin discutir lo que ocurre"
+    ],
+    "correcta": "A",
+    "explicacion": "Identificar los productos de la combustión (dióxido de carbono y vapor de agua) muestra que la materia no desaparece, sino que se transforma, lo que se relaciona con la conservación de la masa. Hablar solo de fusión, copiar la ecuación sin vincularla o repetir la experiencia sin discusión no cambian la idea.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué norma de seguridad es fundamental al preparar una dilución de un ácido concentrado en el laboratorio?",
+    "opciones": [
+      "Agregar el agua al ácido de una sola vez para que se mezclen rápido",
+      "Mezclar el ácido y el agua en un recipiente cerrado y agitar con fuerza",
+      "Agregar siempre el ácido al agua, lentamente, y nunca el agua al ácido",
+      "Oler el ácido para verificar su concentración antes de diluirlo"
+    ],
+    "correcta": "C",
+    "explicacion": "La dilución de ácidos concentrados libera mucho calor; agregar el ácido al agua lentamente evita salpicaduras y ebullición violenta. Agregar el agua al ácido, mezclar en recipientes cerrados u oler los reactivos son prácticas peligrosas.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para enseñar el concepto de reactivo limitante, una docente usa la analogía de preparar sándwiches con un número limitado de panes y tajadas de queso. ¿Qué precaución didáctica debe tener?",
+    "opciones": [
+      "Relacionar luego la analogía con una reacción real y discutir sus límites",
+      "Presentar la analogía como si fuera una explicación química completa",
+      "Evitar cualquier cálculo para no complicar a los estudiantes",
+      "Usar solo la analogía, sin llegar nunca a las ecuaciones químicas"
+    ],
+    "correcta": "A",
+    "explicacion": "Las analogías ayudan a comprender, pero deben conectarse con el fenómeno químico y discutirse sus límites (por ejemplo, las proporciones de una ecuación). Presentarlas como explicación completa o no pasar nunca a las ecuaciones reales impide que los estudiantes transfieran la idea.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué actividad es adecuada para introducir el concepto de pH con materiales de bajo costo?",
+    "opciones": [
+      "Memorizar la escala de pH y la lista de ácidos y bases fuertes",
+      "Copiar del tablero la definición de ácido y de base de Arrhenius",
+      "Preparar un indicador con repollo morado y probarlo en sustancias de la casa",
+      "Resolver ejercicios de cálculo de pH con logaritmos desde el comienzo"
+    ],
+    "correcta": "C",
+    "explicacion": "El repollo morado contiene pigmentos que cambian de color según la acidez; usarlo como indicador con sustancias cotidianas permite explorar ácidos y bases de forma concreta y motivadora. Memorizar, copiar definiciones o empezar por los cálculos con logaritmos no son buenos puntos de partida.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica corresponde a los principios de la química verde en el laboratorio escolar?",
+    "opciones": [
+      "Desechar todos los residuos químicos por el lavamanos con abundante agua",
+      "Usar pocos reactivos, preferir los menos peligrosos y disponer bien los residuos",
+      "Usar grandes cantidades de reactivos para que los resultados sean más visibles",
+      "Guardar los residuos de las prácticas en recipientes sin rotular"
+    ],
+    "correcta": "B",
+    "explicacion": "La química verde busca reducir el impacto ambiental y los riesgos: trabajar a microescala, sustituir sustancias peligrosas y gestionar correctamente los residuos. Verterlos por el desagüe, usar más reactivos de los necesarios o almacenarlos sin rotular son prácticas inadecuadas.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes comprendan la estructura de las moléculas, ¿qué recurso es el más adecuado?",
+    "opciones": [
+      "Memorizar las fórmulas de las moléculas sin representar su estructura",
+      "Copiar del libro de texto las imágenes de las moléculas más conocidas",
+      "Leer las definiciones de enlace químico y responder un cuestionario",
+      "Construir modelos moleculares y compararlos con las fórmulas"
+    ],
+    "correcta": "D",
+    "explicacion": "Construir modelos moleculares físicos o virtuales y relacionarlos con las fórmulas ayuda a pasar del nivel simbólico al submicroscópico y a comprender la geometría de las moléculas. Memorizar fórmulas, copiar imágenes o leer definiciones no permite manipular ni visualizar esa estructura.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad conecta mejor la química con el contexto de los estudiantes de una región con problemas de contaminación del agua?",
+    "opciones": [
+      "Estudiar solo los ejemplos de contaminación de otros países que trae el libro de texto",
+      "Memorizar la composición química del agua pura y sus propiedades",
+      "Hacer una cartelera sobre el agua sin relacionarla con el entorno",
+      "Analizar muestras del río cercano y discutir causas y soluciones"
+    ],
+    "correcta": "D",
+    "explicacion": "Estudiar un problema real del entorno, como la contaminación de un río cercano, da sentido a los conceptos químicos y vincula la ciencia con la toma de decisiones (enfoque ciencia, tecnología y sociedad). Los ejemplos lejanos, la memorización o la cartelera descontextualizada no hacen esa conexión.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para enseñar el balanceo de ecuaciones químicas?",
+    "opciones": [
+      "Representar los átomos con fichas y comprobar que se conservan",
+      "Enseñar un truco para poner números delante de las fórmulas sin explicar por qué",
+      "Memorizar las ecuaciones ya balanceadas que aparecen en el libro de texto",
+      "Cambiar los subíndices de las fórmulas hasta que los átomos coincidan"
+    ],
+    "correcta": "A",
+    "explicacion": "Representar los átomos con fichas o modelos permite comprender que el balanceo refleja la conservación de la materia: los átomos se reorganizan, pero no se crean ni se destruyen. Los trucos sin explicación o la memorización no desarrollan esa comprensión, y cambiar los subíndices altera las sustancias.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente propone a sus estudiantes debatir sobre el uso de plaguicidas en los cultivos de la región, con base en información química y social. ¿Qué enfoque está aplicando?",
+    "opciones": [
+      "La enseñanza tradicional basada en la transmisión de contenidos",
+      "El método de memorización de fórmulas químicas",
+      "El trabajo con cuestiones sociocientíficas desde el enfoque ciencia, tecnología y sociedad",
+      "La evaluación sumativa con pruebas estandarizadas"
+    ],
+    "correcta": "C",
+    "explicacion": "Las cuestiones sociocientíficas son problemas con dimensiones científicas, sociales y éticas, como el uso de plaguicidas; debatirlas con información química desarrolla el pensamiento crítico y la toma de decisiones, en el marco del enfoque ciencia, tecnología y sociedad. Las demás opciones no describen esta práctica.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al evaluar el tema de las reacciones químicas, ¿qué tarea evidencia mejor la comprensión?",
+    "opciones": [
+      "Escribir de memoria la definición de reacción química",
+      "Explicar, con un modelo de partículas, qué ocurre en una reacción observada en clase",
+      "Clasificar una lista de reacciones según el nombre que aparece en el libro",
+      "Copiar la ecuación química que el docente escribió en el tablero"
+    ],
+    "correcta": "B",
+    "explicacion": "Explicar un fenómeno observado con un modelo de partículas exige relacionar los niveles macroscópico, submicroscópico y simbólico, lo que evidencia comprensión. Repetir definiciones, clasificar por nombres o copiar ecuaciones evalúa memoria.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué uso de la tabla periódica es el más adecuado en la clase de química?",
+    "opciones": [
+      "Memorizarla completa, con todos los símbolos y números atómicos",
+      "Usarla como herramienta para predecir propiedades y comportamientos de los elementos",
+      "Copiarla en el cuaderno para tenerla a mano en las evaluaciones",
+      "Usarla solo como decoración en la pared del laboratorio"
+    ],
+    "correcta": "B",
+    "explicacion": "La tabla periódica es una herramienta para interpretar y predecir propiedades (tamaño, electronegatividad, reactividad) a partir de la posición de los elementos. Memorizarla, copiarla o usarla solo como decoración desaprovecha su valor.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante dibuja un gas como partículas pegadas unas a otras dentro de un recipiente. ¿Qué indica este dibujo?",
+    "opciones": [
+      "Que comprende correctamente el modelo cinético de los gases",
+      "Que confunde los gases con las mezclas heterogéneas",
+      "Que domina la diferencia entre átomos y moléculas",
+      "Que aún no ha incorporado que en los gases las partículas están separadas y en movimiento"
+    ],
+    "correcta": "D",
+    "explicacion": "En el modelo cinético-corpuscular, las partículas de un gas están muy separadas y en movimiento constante, ocupando todo el recipiente. Dibujarlas juntas indica una idea alternativa sobre la estructura de la materia en estado gaseoso, que conviene trabajar con modelos y simulaciones.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad favorece mejor la comprensión de los cambios químicos a partir de la vida cotidiana?",
+    "opciones": [
+      "Memorizar la diferencia entre cambio físico y cambio químico",
+      "Leer un texto sobre reacciones químicas industriales",
+      "Analizar qué ocurre al cocinar un huevo, al oxidarse un clavo o al fermentarse una fruta",
+      "Copiar una lista de ejemplos de cambios químicos"
+    ],
+    "correcta": "C",
+    "explicacion": "Los fenómenos cotidianos, como la cocción, la oxidación o la fermentación, permiten observar cambios químicos y discutir sus evidencias (cambio de color, formación de gases, nuevas sustancias). Memorizar diferencias, leer sobre procesos industriales lejanos o copiar listas no permite esa exploración.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente quiere que los estudiantes de décimo comprendan el concepto de mol. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Relacionarlo con unidades de conteo como la docena y luego con masas medibles",
+      "Definirlo como 6,022 × 10²³ partículas y pasar de inmediato a los ejercicios",
+      "Pedir que memoricen el número de Avogadro con todas sus cifras",
+      "Evitar el tema porque es demasiado abstracto para los estudiantes"
+    ],
+    "correcta": "A",
+    "explicacion": "Relacionar el mol con unidades de conteo conocidas y luego con masas concretas ayuda a comprender que es una cantidad para contar partículas muy pequeñas. Definirlo sin construir el sentido, memorizar cifras o evitar el tema no favorece su comprensión.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué elemento de protección es indispensable al manipular sustancias corrosivas en el laboratorio?",
+    "opciones": [
+      "Solo la bata, que protege la ropa",
+      "Tapabocas de tela y guantes de lana",
+      "Gafas de seguridad, guantes y bata",
+      "Gafas de sol y guantes de cocina"
+    ],
+    "correcta": "C",
+    "explicacion": "Al manipular sustancias corrosivas se deben usar gafas de seguridad, guantes adecuados y bata para proteger los ojos, la piel y la ropa. La bata sola no protege los ojos ni las manos, y los tapabocas de tela, los guantes de lana o de cocina y las gafas de sol no son elementos de protección química adecuados.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Los estudiantes realizan una práctica de titulación y obtienen valores distintos entre grupos. ¿Qué es lo más formativo?",
+    "opciones": [
+      "Elegir el resultado del mejor grupo y pedir a los demás que lo copien",
+      "Promediar los resultados sin analizar por qué son diferentes",
+      "Repetir la práctica hasta que todos los grupos obtengan el mismo valor",
+      "Comparar resultados, analizar errores y discutir precisión y exactitud"
+    ],
+    "correcta": "D",
+    "explicacion": "Las diferencias entre grupos son una oportunidad para analizar errores experimentales y comprender los conceptos de precisión y exactitud. Copiar resultados, promediar sin analizar o repetir hasta forzar la coincidencia desaprovechan el aprendizaje sobre el trabajo científico.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tienen los simuladores virtuales de química en una institución con pocos reactivos?",
+    "opciones": [
+      "Eliminan por completo la necesidad de la experimentación real",
+      "Permiten explorar reacciones y variables que serían costosas o peligrosas en el laboratorio",
+      "Garantizan que los estudiantes aprendan sin la guía del docente",
+      "Reemplazan la necesidad de enseñar las normas de seguridad"
+    ],
+    "correcta": "B",
+    "explicacion": "Los simuladores permiten explorar reacciones, cambiar variables y visualizar el nivel submicroscópico sin el costo ni el riesgo de algunos reactivos. Complementan la experimentación real, requieren la orientación del docente y no sustituyen la formación en seguridad.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes se apropien del lenguaje simbólico de la química, ¿qué práctica es la más adecuada?",
+    "opciones": [
+      "Usar fórmulas siempre ligadas a fenómenos y sustancias observadas",
+      "Memorizar los símbolos de todos los elementos de la tabla periódica",
+      "Escribir fórmulas químicas sin explicar qué representan",
+      "Evitar el uso de fórmulas hasta el último grado de la educación media"
+    ],
+    "correcta": "A",
+    "explicacion": "El lenguaje simbólico cobra sentido cuando las fórmulas y ecuaciones se vinculan con las sustancias y los fenómenos observados. Memorizar símbolos sueltos, escribir fórmulas sin significado o posponer su uso dificulta que los estudiantes las comprendan.",
+    "fuentes": "Didáctica de las ciencias naturales: química",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

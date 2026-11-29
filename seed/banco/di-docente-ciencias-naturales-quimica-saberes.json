@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Si la masa atómica del hidrógeno es 1 y la del oxígeno es 16, ¿cuál es la masa molar del agua (H₂O)?",
+    "opciones": [
+      "17 g/mol",
+      "34 g/mol",
+      "18 g/mol",
+      "16 g/mol"
+    ],
+    "correcta": "C",
+    "explicacion": "La masa molar del H₂O es la suma de las masas de sus átomos: 2 × 1 + 16 = 18 g/mol. Contar un solo hidrógeno da 17, y duplicar el oxígeno da 34.",
+    "fuentes": "Estequiometría: masa molar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuántos moles hay en 36 g de agua (masa molar 18 g/mol)?",
+    "opciones": [
+      "0,5 mol",
+      "2 mol",
+      "648 mol",
+      "18 mol"
+    ],
+    "correcta": "B",
+    "explicacion": "El número de moles es la masa dividida entre la masa molar: 36 g ÷ 18 g/mol = 2 mol. Invertir la división da 0,5 y multiplicar da 648.",
+    "fuentes": "Estequiometría: moles",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuáles son los coeficientes que balancean la ecuación __ H₂ + __ O₂ → __ H₂O?",
+    "opciones": [
+      "2, 1, 2",
+      "1, 1, 1",
+      "1, 2, 2",
+      "2, 2, 1"
+    ],
+    "correcta": "A",
+    "explicacion": "Con 2 H₂ + O₂ → 2 H₂O hay 4 átomos de hidrógeno y 2 de oxígeno a cada lado, por lo que la ecuación queda balanceada. Con 1, 1, 1 sobra un oxígeno en los reactivos, y las otras combinaciones no igualan los átomos.",
+    "fuentes": "Reacciones químicas: balanceo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cómo se llaman los elementos del grupo 1 de la tabla periódica, como el sodio y el potasio?",
+    "opciones": [
+      "Gases nobles",
+      "Halógenos",
+      "Metales alcalinotérreos",
+      "Metales alcalinos"
+    ],
+    "correcta": "D",
+    "explicacion": "Los elementos del grupo 1 (excepto el hidrógeno) son los metales alcalinos, muy reactivos y con un electrón de valencia. Los alcalinotérreos son del grupo 2, los halógenos del 17 y los gases nobles del 18.",
+    "fuentes": "Tabla periódica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un átomo de sodio tiene número atómico 11 y número másico 23. ¿Cuántos neutrones tiene su núcleo?",
+    "opciones": [
+      "11",
+      "23",
+      "34",
+      "12"
+    ],
+    "correcta": "D",
+    "explicacion": "El número de neutrones es el número másico menos el número atómico (protones): 23 − 11 = 12. El número 11 corresponde a los protones (y a los electrones del átomo neutro), y 34 resulta de sumar ambos valores.",
+    "fuentes": "Estructura atómica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de enlace se forma en el cloruro de sodio (NaCl)?",
+    "opciones": [
+      "Iónico",
+      "Covalente apolar",
+      "Metálico",
+      "Covalente polar"
+    ],
+    "correcta": "A",
+    "explicacion": "En el NaCl, el sodio cede un electrón al cloro y se forman iones de carga opuesta que se atraen: es un enlace iónico, típico entre un metal y un no metal con gran diferencia de electronegatividad. El covalente se da entre no metales, el metálico entre metales, y el covalente polar entre no metales con una diferencia moderada de electronegatividad, como en el agua.",
+    "fuentes": "Enlace químico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Una solución tiene un pH de 3. ¿Cómo se clasifica?",
+    "opciones": [
+      "Básica",
+      "Ácida",
+      "Neutra",
+      "Ligeramente básica"
+    ],
+    "correcta": "B",
+    "explicacion": "En la escala de pH, los valores menores que 7 indican soluciones ácidas, el 7 corresponde a soluciones neutras y los valores mayores que 7 a soluciones básicas o alcalinas. Un pH de 3 es ácido.",
+    "fuentes": "Ácidos y bases: pH",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Se disuelven 0,5 moles de soluto en agua hasta completar 250 mL de solución. ¿Cuál es la molaridad?",
+    "opciones": [
+      "0,125 M",
+      "125 M",
+      "2 M",
+      "0,002 M"
+    ],
+    "correcta": "C",
+    "explicacion": "La molaridad es moles de soluto por litro de solución: 250 mL = 0,25 L, y 0,5 mol ÷ 0,25 L = 2 M. Multiplicar en lugar de dividir da 0,125, y no convertir los mililitros a litros produce los demás valores.",
+    "fuentes": "Soluciones: molaridad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un gas ocupa 3 L a una presión de 2 atm. Si la temperatura se mantiene constante y la presión baja a 1 atm, ¿qué volumen ocupará?",
+    "opciones": [
+      "1,5 L",
+      "3 L",
+      "6 L",
+      "2 L"
+    ],
+    "correcta": "C",
+    "explicacion": "Según la ley de Boyle, a temperatura constante P₁ × V₁ = P₂ × V₂: 2 atm × 3 L = 1 atm × V₂, de donde V₂ = 6 L. Al disminuir la presión, el volumen aumenta; 1,5 L supondría una relación directa.",
+    "fuentes": "Gases: ley de Boyle",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "El agua de mar filtrada, que contiene sales disueltas, es un ejemplo de:",
+    "opciones": [
+      "Un compuesto puro",
+      "Una mezcla homogénea",
+      "Un elemento químico",
+      "Una mezcla heterogénea"
+    ],
+    "correcta": "B",
+    "explicacion": "El agua de mar es una solución de sales disueltas en agua: sus componentes no se distinguen a simple vista, por lo que es una mezcla homogénea. No es un compuesto puro, porque su composición varía, ni un elemento, y no es heterogénea porque presenta una sola fase.",
+    "fuentes": "Clasificación de la materia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "El carbono-12 y el carbono-14 son isótopos. ¿En qué se diferencian?",
+    "opciones": [
+      "En el número de protones",
+      "En el número de electrones del átomo neutro",
+      "En el símbolo químico del elemento",
+      "En el número de neutrones"
+    ],
+    "correcta": "D",
+    "explicacion": "Los isótopos de un elemento tienen el mismo número de protones (por eso son el mismo elemento y tienen el mismo símbolo) y distinto número de neutrones, lo que cambia su número másico. El carbono-12 tiene 6 neutrones y el carbono-14 tiene 8.",
+    "fuentes": "Estructura atómica: isótopos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La combustión del gas natural en una estufa libera calor al entorno. ¿Cómo se clasifica esta reacción?",
+    "opciones": [
+      "Exotérmica",
+      "Endotérmica",
+      "De síntesis endotérmica",
+      "De descomposición térmica"
+    ],
+    "correcta": "A",
+    "explicacion": "Una reacción exotérmica libera energía al entorno, como ocurre en las combustiones. Las endotérmicas absorben energía, y la combustión no es una descomposición térmica.",
+    "fuentes": "Termoquímica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la configuración electrónica del oxígeno, cuyo número atómico es 8?",
+    "opciones": [
+      "1s² 2s² 2p⁶",
+      "1s² 2s⁶",
+      "1s² 2s² 2p⁴",
+      "1s² 2p⁶"
+    ],
+    "correcta": "C",
+    "explicacion": "El oxígeno tiene 8 electrones, que se distribuyen como 1s² 2s² 2p⁴ (2 + 2 + 4 = 8). La configuración 1s² 2s² 2p⁶ tiene 10 electrones (neón), y las otras opciones no respetan la capacidad de los subniveles ni el orden de llenado.",
+    "fuentes": "Configuración electrónica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el elemento más electronegativo de la tabla periódica?",
+    "opciones": [
+      "El cesio",
+      "El oxígeno",
+      "El hidrógeno",
+      "El flúor"
+    ],
+    "correcta": "D",
+    "explicacion": "La electronegatividad aumenta hacia arriba y hacia la derecha en la tabla periódica (sin contar los gases nobles); el flúor es el elemento más electronegativo. El oxígeno es el segundo, y el cesio está entre los menos electronegativos.",
+    "fuentes": "Propiedades periódicas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el nombre del compuesto NaOH?",
+    "opciones": [
+      "Hidróxido de sodio",
+      "Óxido de sodio",
+      "Hidruro de sodio",
+      "Cloruro de sodio"
+    ],
+    "correcta": "A",
+    "explicacion": "El NaOH contiene el ion hidróxido (OH⁻) unido al sodio: es el hidróxido de sodio, una base fuerte. El óxido de sodio es Na₂O, el hidruro de sodio es NaH y el cloruro de sodio es NaCl.",
+    "fuentes": "Nomenclatura inorgánica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuál es el estado de oxidación del azufre en el ácido sulfúrico (H₂SO₄)?",
+    "opciones": [
+      "+4",
+      "+6",
+      "−2",
+      "+2"
+    ],
+    "correcta": "B",
+    "explicacion": "La suma de los estados de oxidación en un compuesto neutro es cero. El hidrógeno aporta +1 cada uno (+2 en total) y el oxígeno −2 cada uno (−8 en total): 2 + x − 8 = 0, de donde x = +6. El +4 corresponde al azufre del ácido sulfuroso (H₂SO₃) y el −2 al de los sulfuros.",
+    "fuentes": "Estados de oxidación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Al quemar papel en un recipiente cerrado, la masa total del sistema antes y después de la reacción es la misma. ¿Qué ley se verifica?",
+    "opciones": [
+      "La ley de las proporciones definidas",
+      "La ley de las proporciones múltiples",
+      "La ley de los volúmenes de combinación",
+      "La ley de conservación de la masa"
+    ],
+    "correcta": "D",
+    "explicacion": "La ley de conservación de la masa, formulada por Lavoisier, establece que en un sistema cerrado la masa total de los reactivos es igual a la de los productos. La ley de las proporciones definidas (Proust) dice que un compuesto tiene siempre la misma composición, la de las proporciones múltiples se refiere a elementos que forman compuestos distintos y la de los volúmenes de combinación (Gay-Lussac) a los gases que reaccionan.",
+    "fuentes": "Leyes ponderales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Para la reacción 2 H₂ + O₂ → 2 H₂O, se mezclan 4 moles de H₂ con 1 mol de O₂. ¿Cuál es el reactivo limitante?",
+    "opciones": [
+      "El H₂, porque hay más moles de hidrógeno que de oxígeno",
+      "El O₂, porque se necesitarían 2 moles para reaccionar con 4 moles de H₂",
+      "El H₂, porque se consume en mayor cantidad",
+      "No hay reactivo limitante, porque las cantidades son proporcionales"
+    ],
+    "correcta": "B",
+    "explicacion": "Según la ecuación, 2 moles de H₂ reaccionan con 1 de O₂. Para 4 moles de H₂ se necesitarían 2 moles de O₂, y solo hay 1: el oxígeno se agota primero y es el reactivo limitante (sobran 2 moles de H₂). Tener más moles o consumirse en mayor cantidad no hace limitante a un reactivo: el limitante es el que se agota primero según la proporción de la ecuación.",
+    "fuentes": "Estequiometría: reactivo limitante",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué grupo funcional caracteriza a los alcoholes, como el etanol?",
+    "opciones": [
+      "El grupo hidroxilo (−OH)",
+      "El grupo carboxilo (−COOH)",
+      "El grupo carbonilo de las cetonas (C=O)",
+      "El grupo amino (−NH₂)"
+    ],
+    "correcta": "A",
+    "explicacion": "Los alcoholes se caracterizan por el grupo hidroxilo (−OH) unido a un carbono saturado. El grupo carboxilo es propio de los ácidos carboxílicos, el carbonilo de aldehídos y cetonas, y el amino de las aminas.",
+    "fuentes": "Química orgánica: grupos funcionales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-quimica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Se disuelven 20 g de sal en 80 g de agua. ¿Cuál es el porcentaje en masa de sal en la solución?",
+    "opciones": [
+      "25 %",
+      "80 %",
+      "20 %",
+      "16 %"
+    ],
+    "correcta": "C",
+    "explicacion": "El porcentaje en masa es la masa del soluto dividida entre la masa de la solución (soluto + solvente), por 100: 20 g ÷ (20 g + 80 g) × 100 = 20 %. Dividir entre la masa del agua solamente da 25 %, un error frecuente.",
+    "fuentes": "Soluciones: porcentaje en masa",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

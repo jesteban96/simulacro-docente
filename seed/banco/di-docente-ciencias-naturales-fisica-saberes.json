@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un bus recorre 120 km en 2 horas con velocidad constante. ¿Cuál es su rapidez?",
+    "opciones": [
+      "240 km/h",
+      "1 km/h",
+      "30 km/h",
+      "60 km/h"
+    ],
+    "correcta": "D",
+    "explicacion": "En el movimiento uniforme, la rapidez es la distancia dividida entre el tiempo: 120 km ÷ 2 h = 60 km/h. Multiplicar da 240, dividir entre 120 minutos sin convertir da 1 (que serían km/min, no km/h) y dividir dos veces entre 2 da 30.",
+    "fuentes": "Cinemática: movimiento rectilíneo uniforme",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un carro parte del reposo y alcanza una velocidad de 20 m/s en 4 segundos, con aceleración constante. ¿Cuál es su aceleración?",
+    "opciones": [
+      "80 m/s²",
+      "5 m/s²",
+      "16 m/s²",
+      "0,2 m/s²"
+    ],
+    "correcta": "B",
+    "explicacion": "La aceleración es el cambio de velocidad dividido entre el tiempo: (20 − 0) m/s ÷ 4 s = 5 m/s². El valor 80 resulta de multiplicar y 0,2 de invertir la división.",
+    "fuentes": "Cinemática: movimiento uniformemente acelerado",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Se deja caer una piedra desde el reposo. Si se desprecia la resistencia del aire y se toma g = 10 m/s², ¿qué velocidad tiene la piedra a los 3 segundos?",
+    "opciones": [
+      "30 m/s",
+      "45 m/s",
+      "10 m/s",
+      "3,3 m/s"
+    ],
+    "correcta": "A",
+    "explicacion": "En caída libre desde el reposo, v = g × t = 10 m/s² × 3 s = 30 m/s. El valor 45 corresponde a la distancia recorrida en ese tiempo (½gt² = 45 m), no a la velocidad.",
+    "fuentes": "Cinemática: caída libre",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué fuerza neta se necesita para que un cuerpo de 5 kg adquiera una aceleración de 2 m/s²?",
+    "opciones": [
+      "2,5 N",
+      "50 N",
+      "10 N",
+      "0,4 N"
+    ],
+    "correcta": "C",
+    "explicacion": "Según la segunda ley de Newton, F = m × a = 5 kg × 2 m/s² = 10 N. El valor 50 N es el peso del cuerpo (m × g con g = 10 m/s²), no la fuerza neta pedida, y dividir masa y aceleración (2,5 o 0,4) no corresponde a la ley.",
+    "fuentes": "Dinámica: segunda ley de Newton",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un cohete expulsa gases hacia abajo a gran velocidad y, como resultado, se impulsa hacia arriba. ¿Qué ley explica principalmente este fenómeno?",
+    "opciones": [
+      "La tercera ley de Newton (acción y reacción)",
+      "La primera ley de Newton (inercia)",
+      "La ley de la gravitación universal",
+      "La conservación de la masa"
+    ],
+    "correcta": "A",
+    "explicacion": "Según la tercera ley de Newton, si el cohete ejerce una fuerza sobre los gases hacia abajo, los gases ejercen sobre el cohete una fuerza igual y opuesta, hacia arriba. La inercia describe la tendencia a mantener el estado de movimiento, la gravitación la atracción entre masas y la conservación de la masa se refiere a las reacciones y procesos en los que la masa total no cambia.",
+    "fuentes": "Dinámica: tercera ley de Newton",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Cuando un bus frena de manera brusca, los pasajeros se inclinan hacia adelante. ¿Qué principio explica este fenómeno?",
+    "opciones": [
+      "La acción y reacción",
+      "El principio de Arquímedes",
+      "La conservación de la carga",
+      "La inercia"
+    ],
+    "correcta": "D",
+    "explicacion": "Por la inercia (primera ley de Newton), el cuerpo de los pasajeros tiende a seguir moviéndose hacia adelante cuando el bus se detiene. La acción y reacción, el principio de Arquímedes y la conservación de la carga no explican esta situación.",
+    "fuentes": "Dinámica: primera ley de Newton",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un astronauta tiene una masa de 60 kg en la Tierra. Si viaja a la Luna, donde la gravedad es menor, ¿qué ocurre con su masa?",
+    "opciones": [
+      "Disminuye en la misma proporción que la gravedad",
+      "Aumenta, porque la gravedad de la Luna es menor",
+      "Se mantiene en 60 kg, aunque su peso disminuye",
+      "Se vuelve cero, porque en la Luna no hay gravedad"
+    ],
+    "correcta": "C",
+    "explicacion": "La masa es la cantidad de materia y no depende del lugar: sigue siendo 60 kg. Lo que cambia es el peso, que es la fuerza con que la gravedad atrae al cuerpo (P = m × g), y que en la Luna es menor. La Luna sí tiene gravedad, aunque más débil que la terrestre.",
+    "fuentes": "Masa y peso",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la energía cinética de un cuerpo de 2 kg que se mueve a 3 m/s?",
+    "opciones": [
+      "6 J",
+      "9 J",
+      "18 J",
+      "3 J"
+    ],
+    "correcta": "B",
+    "explicacion": "La energía cinética es Ec = ½ × m × v² = ½ × 2 × 3² = 9 J. Olvidar elevar la velocidad al cuadrado da 3 J, multiplicar sin el ½ da 18 J y multiplicar masa por velocidad da 6 (que es la cantidad de movimiento, en kg·m/s).",
+    "fuentes": "Energía cinética",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Tomando g = 10 m/s², ¿cuál es la energía potencial gravitatoria de un objeto de 2 kg situado a 5 m de altura?",
+    "opciones": [
+      "10 J",
+      "50 J",
+      "17 J",
+      "100 J"
+    ],
+    "correcta": "D",
+    "explicacion": "La energía potencial gravitatoria es Ep = m × g × h = 2 × 10 × 5 = 100 J. Las demás opciones omiten alguno de los factores o los suman.",
+    "fuentes": "Energía potencial gravitatoria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Una persona empuja una caja con una fuerza de 50 N en la dirección del movimiento y la desplaza 4 m. ¿Qué trabajo realiza?",
+    "opciones": [
+      "12,5 J",
+      "100 J",
+      "200 J",
+      "800 J"
+    ],
+    "correcta": "C",
+    "explicacion": "Cuando la fuerza es paralela al desplazamiento, el trabajo es W = F × d = 50 N × 4 m = 200 J. Agregar un ½ como en la energía cinética da 100 J, elevar la distancia al cuadrado da 800 J y dividir da 12,5.",
+    "fuentes": "Trabajo mecánico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un motor realiza un trabajo de 600 J en 20 segundos. ¿Cuál es su potencia?",
+    "opciones": [
+      "12.000 W",
+      "30 W",
+      "0,033 W",
+      "300 W"
+    ],
+    "correcta": "B",
+    "explicacion": "La potencia es el trabajo dividido entre el tiempo: P = 600 J ÷ 20 s = 30 W. Multiplicar da 12.000, invertir la división da 0,033 y 300 resulta de dividir entre 2 en lugar de entre 20.",
+    "fuentes": "Potencia mecánica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un objeto se deja caer desde 20 m de altura. Si se desprecia la resistencia del aire y g = 10 m/s², ¿con qué velocidad llega al suelo?",
+    "opciones": [
+      "20 m/s",
+      "200 m/s",
+      "400 m/s",
+      "2 m/s"
+    ],
+    "correcta": "A",
+    "explicacion": "Por la conservación de la energía, m × g × h = ½ × m × v², de donde v = √(2 × g × h) = √(2 × 10 × 20) = √400 = 20 m/s. El valor 400 es v² antes de sacar la raíz, y 200 resulta de calcular g × h.",
+    "fuentes": "Conservación de la energía mecánica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una onda tiene una longitud de onda de 2 m y una frecuencia de 5 Hz. ¿Cuál es su velocidad de propagación?",
+    "opciones": [
+      "2,5 m/s",
+      "0,4 m/s",
+      "10 m/s",
+      "7 m/s"
+    ],
+    "correcta": "C",
+    "explicacion": "La velocidad de una onda es v = λ × f = 2 m × 5 Hz = 10 m/s. Dividir la frecuencia entre la longitud de onda (2,5) o al revés (0,4), o sumarlas (7), no corresponde a la relación.",
+    "fuentes": "Ondas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Por qué en el espacio exterior, donde hay vacío, no se puede escuchar el sonido de una explosión?",
+    "opciones": [
+      "Porque el sonido es una onda mecánica que necesita un medio material para propagarse",
+      "Porque en el vacío el sonido viaja tan rápido que el oído no alcanza a percibirlo",
+      "Porque el sonido solo se propaga en los líquidos y no en los gases",
+      "Porque la luz de la explosión cancela por completo las ondas sonoras"
+    ],
+    "correcta": "A",
+    "explicacion": "El sonido es una onda mecánica: se propaga por la vibración de las partículas de un medio (sólido, líquido o gas). En el vacío no hay partículas que vibren, por lo que no se transmite. El sonido sí se propaga en gases como el aire, y la luz no lo cancela.",
+    "fuentes": "Ondas: sonido",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un electrodoméstico funciona con una tensión de 120 V y consume una corriente de 2 A. ¿Cuál es su potencia eléctrica?",
+    "opciones": [
+      "60 W",
+      "240 W",
+      "0,017 W",
+      "480 W"
+    ],
+    "correcta": "B",
+    "explicacion": "La potencia eléctrica es P = V × I = 120 V × 2 A = 240 W. Dividir la tensión entre la corriente (60) da la resistencia en ohmios, invertir la división da 0,017 y duplicar el producto (480) no corresponde a la fórmula.",
+    "fuentes": "Electricidad: potencia eléctrica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una fuerza de 100 N actúa perpendicularmente sobre una superficie de 0,5 m². ¿Cuál es la presión ejercida?",
+    "opciones": [
+      "50 Pa",
+      "2.000 Pa",
+      "0,005 Pa",
+      "200 Pa"
+    ],
+    "correcta": "D",
+    "explicacion": "La presión es la fuerza dividida entre el área: P = 100 N ÷ 0,5 m² = 200 Pa. Multiplicar la fuerza por el área (50) es un error frecuente: a menor área, mayor presión; 2.000 resulta de un error con la coma decimal.",
+    "fuentes": "Presión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un objeto tiene una masa de 200 g y un volumen de 50 cm³. ¿Cuál es su densidad?",
+    "opciones": [
+      "0,25 g/cm³",
+      "10.000 g/cm³",
+      "250 g/cm³",
+      "4 g/cm³"
+    ],
+    "correcta": "D",
+    "explicacion": "La densidad es la masa dividida entre el volumen: 200 g ÷ 50 cm³ = 4 g/cm³. Invertir la división da 0,25 y multiplicar da 10.000.",
+    "fuentes": "Propiedades de la materia: densidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el principio de Arquímedes, un cuerpo sumergido en un fluido experimenta una fuerza hacia arriba igual a:",
+    "opciones": [
+      "el peso total del cuerpo sumergido",
+      "el peso del fluido que desaloja",
+      "la masa del fluido que lo rodea",
+      "la presión atmosférica sobre el fluido"
+    ],
+    "correcta": "B",
+    "explicacion": "El principio de Arquímedes establece que un cuerpo sumergido total o parcialmente en un fluido recibe un empuje vertical hacia arriba igual al peso del volumen de fluido que desaloja. Solo cuando el cuerpo flota en equilibrio el empuje iguala su peso; en general no es igual al peso del cuerpo.",
+    "fuentes": "Hidrostática: principio de Arquímedes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿A cuántos kelvin equivale, aproximadamente, una temperatura de 25 °C?",
+    "opciones": [
+      "248 K",
+      "77 K",
+      "298 K",
+      "25 K"
+    ],
+    "correcta": "C",
+    "explicacion": "Para pasar de grados Celsius a kelvin se suma 273 (con más precisión, 273,15): 25 + 273 = 298 K. Restar 273 da un valor negativo, y 77 corresponde a la conversión a grados Fahrenheit (77 °F).",
+    "fuentes": "Termodinámica: escalas de temperatura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-naturales-fisica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuánto calor se necesita para elevar 10 °C la temperatura de 2 kg de agua? (Usa como calor específico del agua 4.200 J/(kg·°C)).",
+    "opciones": [
+      "84.000 J",
+      "8.400 J",
+      "42.000 J",
+      "2.100 J"
+    ],
+    "correcta": "A",
+    "explicacion": "El calor necesario es Q = m × c × ΔT = 2 kg × 4.200 J/(kg·°C) × 10 °C = 84.000 J. Olvidar la masa da 42.000 J, y las demás opciones resultan de omitir otros factores o de errores de cálculo.",
+    "fuentes": "Termodinámica: calor",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
