@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuáles son las partes de la estructura básica de un cuento?",
+    "opciones": [
+      "Introducción, tesis y conclusión",
+      "Inicio, nudo y desenlace",
+      "Título, hipótesis y resultados",
+      "Saludo, cuerpo y despedida"
+    ],
+    "correcta": "B",
+    "explicacion": "La estructura básica de un texto narrativo, como el cuento, tiene un inicio (presentación de personajes y situación), un nudo (el conflicto) y un desenlace (la resolución). Introducción, tesis y conclusión corresponden al texto argumentativo, y saludo, cuerpo y despedida a la carta.",
+    "fuentes": "Lenguaje en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En la oración «El perro negro ladra fuerte en el patio», ¿cuál es el adjetivo calificativo?",
+    "opciones": [
+      "perro",
+      "ladra",
+      "negro",
+      "patio"
+    ],
+    "correcta": "C",
+    "explicacion": "El adjetivo calificativo acompaña al sustantivo y expresa una cualidad: «negro» describe al perro. «Perro» y «patio» son sustantivos y «ladra» es el verbo.",
+    "fuentes": "Lenguaje en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes palabras agudas debe llevar tilde?",
+    "opciones": [
+      "camion",
+      "reloj",
+      "pared",
+      "feliz"
+    ],
+    "correcta": "A",
+    "explicacion": "Las palabras agudas llevan tilde cuando terminan en vocal, en n o en s. «Camión» termina en n, por lo que debe tildarse. «Reloj», «pared» y «feliz» son agudas, pero terminan en j, d y z, por lo que no llevan tilde.",
+    "fuentes": "Reglas de acentuación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En el ciclo del agua, ¿qué proceso convierte el vapor de agua en las pequeñas gotas que forman las nubes?",
+    "opciones": [
+      "La evaporación",
+      "La infiltración",
+      "La precipitación",
+      "La condensación"
+    ],
+    "correcta": "D",
+    "explicacion": "En la condensación, el vapor de agua se enfría y se transforma en gotas diminutas que forman las nubes. La evaporación es el paso del agua líquida a vapor, la precipitación es la caída del agua como lluvia, granizo o nieve, y la infiltración es su paso hacia el suelo.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Cuando un cubo de hielo se derrite al sol, ocurre un cambio de estado llamado:",
+    "opciones": [
+      "fusión",
+      "solidificación",
+      "evaporación",
+      "condensación"
+    ],
+    "correcta": "A",
+    "explicacion": "La fusión es el paso del estado sólido al líquido por efecto del calor. La solidificación es el proceso inverso, la evaporación el paso de líquido a gas y la condensación el paso de gas a líquido.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una cadena alimentaria, ¿qué papel cumplen las plantas?",
+    "opciones": [
+      "Son consumidores primarios, porque se alimentan de otros seres vivos",
+      "Son descomponedores, porque transforman los restos de otros organismos",
+      "Son productores, porque elaboran su propio alimento a partir de la luz del sol",
+      "Son consumidores secundarios, porque se alimentan de los herbívoros"
+    ],
+    "correcta": "C",
+    "explicacion": "Las plantas son productores: mediante la fotosíntesis elaboran su propio alimento usando la luz solar, el agua y el dióxido de carbono, y son la base de las cadenas alimentarias. Los consumidores se alimentan de otros seres vivos y los descomponedores, como hongos y bacterias, transforman la materia orgánica muerta.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el planeta del sistema solar más cercano al Sol?",
+    "opciones": [
+      "Venus",
+      "Marte",
+      "La Tierra",
+      "Mercurio"
+    ],
+    "correcta": "D",
+    "explicacion": "Mercurio es el planeta más cercano al Sol. Le siguen, en orden, Venus, la Tierra y Marte, y después los planetas exteriores: Júpiter, Saturno, Urano y Neptuno.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué sistema del cuerpo humano se encarga de tomar el oxígeno del aire y llevarlo a la sangre?",
+    "opciones": [
+      "El sistema digestivo",
+      "El sistema respiratorio",
+      "El sistema excretor",
+      "El sistema óseo"
+    ],
+    "correcta": "B",
+    "explicacion": "El sistema respiratorio, por medio de los pulmones, toma el oxígeno del aire, que pasa a la sangre, y expulsa el dióxido de carbono. El digestivo procesa los alimentos, el excretor elimina desechos y el óseo da soporte al cuerpo.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes NO es una de las regiones naturales de Colombia?",
+    "opciones": [
+      "La región del Magdalena Medio",
+      "La región de la Orinoquía",
+      "La región Insular",
+      "La región Pacífica"
+    ],
+    "correcta": "A",
+    "explicacion": "Colombia tiene seis regiones naturales: Caribe, Pacífica, Andina, Orinoquía, Amazonía e Insular. El Magdalena Medio es una subregión, ubicada en la región Andina, no una de las seis regiones naturales.",
+    "fuentes": "Ciencias sociales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuántos departamentos tiene Colombia?",
+    "opciones": [
+      "26",
+      "32",
+      "36",
+      "24"
+    ],
+    "correcta": "B",
+    "explicacion": "Colombia está organizada en 32 departamentos, además de Bogotá, que es el Distrito Capital. Las demás cifras no corresponden a la organización territorial vigente.",
+    "fuentes": "Ciencias sociales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En Colombia, ¿qué rama del poder público tiene la función principal de hacer las leyes?",
+    "opciones": [
+      "La rama ejecutiva, a través del presidente de la República",
+      "La rama judicial, a través de la Corte Constitucional",
+      "Los organismos de control, a través de la Procuraduría",
+      "La rama legislativa, a través del Congreso de la República"
+    ],
+    "correcta": "D",
+    "explicacion": "La rama legislativa, ejercida por el Congreso de la República (Senado y Cámara de Representantes), tiene como función principal hacer las leyes. La rama ejecutiva las ejecuta y la judicial administra justicia; los organismos de control vigilan la gestión pública.",
+    "fuentes": "Constitución Política de Colombia: ramas del poder público",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿En qué orden aparecen, de arriba hacia abajo, los colores de la bandera de Colombia?",
+    "opciones": [
+      "Rojo, azul y amarillo",
+      "Azul, amarillo y rojo",
+      "Amarillo, azul y rojo",
+      "Amarillo, rojo y azul"
+    ],
+    "correcta": "C",
+    "explicacion": "La bandera de Colombia tiene tres franjas horizontales: amarillo en la parte superior (que ocupa la mitad), y azul y rojo en la mitad inferior, en ese orden.",
+    "fuentes": "Ciencias sociales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una persona se ubica de frente hacia el punto por donde sale el sol al amanecer. ¿Qué punto cardinal queda a su izquierda?",
+    "opciones": [
+      "El sur",
+      "El norte",
+      "El occidente",
+      "El oriente"
+    ],
+    "correcta": "B",
+    "explicacion": "El sol sale por el oriente (este). Si la persona mira al oriente, a su espalda queda el occidente, a su izquierda el norte y a su derecha el sur.",
+    "fuentes": "Ciencias sociales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los Estándares Básicos de Competencias del Lenguaje se organizan en cinco factores. ¿Cuál de los siguientes NO es uno de ellos?",
+    "opciones": [
+      "Producción textual",
+      "Comprensión e interpretación textual",
+      "Caligrafía y ortografía",
+      "Ética de la comunicación"
+    ],
+    "correcta": "C",
+    "explicacion": "Los cinco factores de los Estándares de Lenguaje son producción textual; comprensión e interpretación textual; literatura; medios de comunicación y otros sistemas simbólicos; y ética de la comunicación. La caligrafía y la ortografía se trabajan dentro de la producción textual, pero no son un factor.",
+    "fuentes": "MEN, Estándares Básicos de Competencias del Lenguaje (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Los Estándares Básicos de Competencias en Ciencias Naturales organizan cada grupo de grados en tres columnas de acciones. ¿Cuáles son?",
+    "opciones": [
+      "Observo fenómenos naturales; formulo leyes y teorías científicas propias; aplico fórmulas para resolver problemas del entorno",
+      "Leo textos científicos; escribo informes de laboratorio; expongo resultados en ferias de la ciencia de mi institución",
+      "Identifico seres vivos; clasifico materiales del entorno; explico los cambios del clima que observo en mi región",
+      "Me aproximo al conocimiento como científico natural; manejo conocimientos propios de las ciencias naturales; desarrollo compromisos personales y sociales"
+    ],
+    "correcta": "D",
+    "explicacion": "Los Estándares de Ciencias Naturales se estructuran en tres columnas: «me aproximo al conocimiento como científico(a) natural», «manejo conocimientos propios de las ciencias naturales» y «desarrollo compromisos personales y sociales». Las demás opciones describen actividades posibles, pero no corresponden a esa organización.",
+    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Naturales (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuántos minutos hay en dos horas y media?",
+    "opciones": [
+      "150 minutos",
+      "130 minutos",
+      "250 minutos",
+      "120 minutos"
+    ],
+    "correcta": "A",
+    "explicacion": "Una hora tiene 60 minutos: dos horas son 120 minutos y media hora son 30 minutos, para un total de 150 minutos. El valor 130 resulta de tomar media hora como 10 minutos y 250 de tomar «dos horas y media» como 2,5 × 100.",
+    "fuentes": "Pensamiento métrico en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un párrafo, ¿qué es la idea principal?",
+    "opciones": [
+      "La primera palabra del párrafo, que siempre empieza con mayúscula",
+      "Un ejemplo que se usa para explicar mejor alguna de las ideas",
+      "La última oración del párrafo, que siempre termina con un punto",
+      "La idea más importante, que resume aquello de lo que trata el párrafo"
+    ],
+    "correcta": "D",
+    "explicacion": "La idea principal es la que expresa lo esencial del párrafo y a la que se subordinan las demás ideas (secundarias), como los ejemplos o las explicaciones. Puede estar al comienzo, en el medio o al final, o incluso estar implícita.",
+    "fuentes": "Lenguaje en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué distingue a un ser vivo de un objeto inerte?",
+    "opciones": [
+      "Que puede moverse de un lugar a otro sin ayuda",
+      "Que cumple funciones vitales como nutrirse, relacionarse y reproducirse",
+      "Que tiene colores y una forma definida",
+      "Que está hecho de materiales que se encuentran en la naturaleza"
+    ],
+    "correcta": "B",
+    "explicacion": "Los seres vivos cumplen funciones vitales: se nutren, se relacionan con el medio y se reproducen; además, nacen, crecen y mueren. Moverse no es exclusivo de ellos (las plantas no se desplazan), y los colores, la forma o el origen natural de los materiales no los distinguen de los objetos inertes.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una práctica de laboratorio, los estudiantes mezclan agua con arena. ¿Qué método es el más adecuado para separar los dos componentes?",
+    "opciones": [
+      "La filtración",
+      "La destilación",
+      "La imantación",
+      "La cristalización"
+    ],
+    "correcta": "A",
+    "explicacion": "La filtración separa un sólido insoluble, como la arena, de un líquido: el papel de filtro retiene la arena y deja pasar el agua. La destilación separa líquidos con distinta temperatura de ebullición, la imantación separa materiales magnéticos y la cristalización obtiene un sólido disuelto en un líquido.",
+    "fuentes": "Ciencias naturales en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué signo de puntuación se usa para separar los elementos de una enumeración, como en «compré pan, leche, huevos y queso»?",
+    "opciones": [
+      "El punto y aparte",
+      "Los dos puntos",
+      "La coma",
+      "El signo de interrogación"
+    ],
+    "correcta": "C",
+    "explicacion": "La coma separa los elementos de una enumeración; el último elemento suele ir precedido de «y» sin coma. El punto y aparte termina un párrafo, los dos puntos anuncian una enumeración o una cita, y el signo de interrogación encierra preguntas.",
+    "fuentes": "Lenguaje en la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

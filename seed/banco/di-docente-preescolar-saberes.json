@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 2247 de 1997, el nivel de educación preescolar en las instituciones que lo ofrecen completo comprende los grados:",
+    "opciones": [
+      "párvulos, prejardín y jardín",
+      "transición, primero y segundo",
+      "maternal, párvulos y transición",
+      "prejardín, jardín y transición"
+    ],
+    "correcta": "D",
+    "explicacion": "El Decreto 2247 de 1997 establece que el nivel de preescolar comprende tres grados: prejardín (para niños de tres años), jardín (cuatro años) y transición (cinco años), este último obligatorio. Párvulos y maternal son denominaciones de la atención a la primera infancia que no corresponden a los grados del nivel, y primero y segundo pertenecen a la básica primaria.",
+    "fuentes": "Decreto 2247 de 1997 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 2247 de 1997, ¿cuáles son los principios de la educación preescolar?",
+    "opciones": [
+      "Obligatoriedad, gratuidad y calidad",
+      "Integralidad, participación y lúdica",
+      "Autonomía, diversidad y corresponsabilidad",
+      "Prevalencia, interés superior y protección"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 2247 de 1997 señala como principios de la educación preescolar la integralidad (el niño como ser único y social), la participación (el trabajo en grupo y la vinculación de la familia) y la lúdica (el juego como dinamizador de la vida del niño). Las demás opciones corresponden a principios de otras normas, como la Ley 1620 de 2013 o la Ley 1098 de 2006.",
+    "fuentes": "Decreto 2247 de 1997 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al terminar el año, una niña de transición todavía no reconoce todas las letras de su nombre. Según el Decreto 2247 de 1997, ¿qué procede?",
+    "opciones": [
+      "Que avance al grado siguiente, porque en preescolar no se reprueban grados ni actividades",
+      "Que repita el grado de transición para afianzar el reconocimiento de las letras",
+      "Que presente una evaluación de recuperación antes de pasar a primero",
+      "Que la promoción la decida la familia con base en el informe del docente"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto dispone que en el nivel de preescolar no se reprueban grados ni actividades: los niños avanzan según sus capacidades y aptitudes personales. Las dificultades se acompañan con estrategias pedagógicas, no con la repetición del grado ni con exámenes de recuperación.",
+    "fuentes": "Decreto 2247 de 1997 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 2247 de 1997, ¿cómo debe ser la evaluación en el nivel de preescolar?",
+    "opciones": [
+      "Una prueba escrita al final de cada periodo con una nota numérica",
+      "Una comparación entre los niños para identificar a los más avanzados",
+      "Un proceso integral, sistemático, permanente, participativo y cualitativo",
+      "Un examen de ingreso que defina el grado en que se ubica a cada niño"
+    ],
+    "correcta": "C",
+    "explicacion": "El decreto establece que la evaluación en preescolar es un proceso integral, sistemático, permanente, participativo y cualitativo, que busca conocer el estado del desarrollo del niño, estimular sus avances y generar oportunidades de aprendizaje. No se basa en notas numéricas, comparaciones entre niños ni exámenes de ingreso.",
+    "fuentes": "Decreto 2247 de 1997 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes NO es una de las dimensiones del desarrollo que proponen los Lineamientos Curriculares de Preescolar?",
+    "opciones": [
+      "La dimensión socioafectiva",
+      "La dimensión productiva",
+      "La dimensión corporal",
+      "La dimensión estética"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Lineamientos Curriculares de Preescolar organizan el trabajo pedagógico en las dimensiones socioafectiva, corporal, cognitiva, comunicativa, estética, espiritual y ética. La «dimensión productiva» no hace parte de esa propuesta.",
+    "fuentes": "MEN, Lineamientos Curriculares de Preescolar (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según las orientaciones pedagógicas del Ministerio de Educación para la educación inicial, ¿cuáles son las actividades rectoras de la primera infancia?",
+    "opciones": [
+      "El juego, el arte, la literatura y la exploración del medio",
+      "El juego, el arte, la literatura y la escritura",
+      "El juego, la música, la lectura y el cálculo",
+      "El arte, el deporte, la literatura y la religión"
+    ],
+    "correcta": "A",
+    "explicacion": "Las orientaciones del Ministerio para la educación inicial reconocen el juego, el arte, la literatura y la exploración del medio como actividades rectoras de la primera infancia, porque son las formas propias en que los niños se relacionan con el mundo y aprenden. Las demás opciones cambian alguno de esos elementos por otros que, aunque pueden estar presentes en el nivel, no son actividades rectoras.",
+    "fuentes": "MEN, Serie de orientaciones pedagógicas para la educación inicial (2014)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los Derechos Básicos de Aprendizaje de Transición se organizan alrededor de tres propósitos. ¿Cuál de los siguientes es uno de ellos?",
+    "opciones": [
+      "Las niñas y los niños reconocen las letras del alfabeto y escriben su nombre completo sin ayuda",
+      "Las niñas y los niños cuentan hasta cien y resuelven sumas sencillas con material concreto",
+      "Las niñas y los niños disfrutan aprender; exploran y se relacionan con el mundo para comprenderlo y construirlo",
+      "Las niñas y los niños siguen instrucciones y permanecen sentados durante las actividades"
+    ],
+    "correcta": "C",
+    "explicacion": "Los DBA de Transición plantean tres propósitos: que los niños construyan su identidad en relación con los otros; que sean comunicadores activos de sus ideas, sentimientos y emociones; y que disfruten aprender, explorando y relacionándose con el mundo para comprenderlo y construirlo. Las demás opciones describen logros puntuales o conductas que no son los propósitos de los DBA de Transición.",
+    "fuentes": "MEN, Derechos Básicos de Aprendizaje de Transición (2016)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué estableció la Ley 1804 de 2016?",
+    "opciones": [
+      "La obligatoriedad de los tres grados del preescolar en todas las instituciones privadas",
+      "La escala de valoración numérica para los niños del grado de transición",
+      "La eliminación del grado de transición del sistema educativo oficial",
+      "La política de Estado para el desarrollo integral de la primera infancia «De Cero a Siempre»"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1804 de 2016 estableció la política de Estado para el desarrollo integral de la primera infancia «De Cero a Siempre», que articula la atención integral a los niños desde la gestación hasta los seis años. No regula la obligatoriedad de los tres grados en instituciones privadas ni una escala numérica, y no eliminó el grado de transición.",
+    "fuentes": "Ley 1804 de 2016",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Rasgar papel, ensartar cuentas y recortar con tijeras son actividades que favorecen principalmente:",
+    "opciones": [
+      "la motricidad gruesa",
+      "el equilibrio dinámico",
+      "la lateralidad cruzada",
+      "la motricidad fina"
+    ],
+    "correcta": "D",
+    "explicacion": "La motricidad fina implica movimientos precisos de las manos y los dedos, coordinados con la vista, que preparan, entre otras cosas, para la escritura. La motricidad gruesa se relaciona con movimientos amplios del cuerpo (correr, saltar, trepar), y el equilibrio y la lateralidad son otros aspectos del desarrollo motor.",
+    "fuentes": "Desarrollo infantil: motricidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un niño de cuatro años cuenta los carritos de una fila: «uno, dos, tres, cuatro, cinco». Cuando la docente le pregunta cuántos hay, vuelve a contar desde el principio. ¿Qué principio del conteo aún no ha consolidado?",
+    "opciones": [
+      "La correspondencia uno a uno entre cada objeto y cada palabra numérica",
+      "La cardinalidad: el último número que se dice indica cuántos objetos hay",
+      "El orden estable de la secuencia de números que se recitan",
+      "La irrelevancia del orden en que se cuentan los objetos"
+    ],
+    "correcta": "B",
+    "explicacion": "El niño asigna una palabra a cada carrito y recita la secuencia en orden, pero no comprende que el último número dicho representa la cantidad total: aún no consolida el principio de cardinalidad. La correspondencia uno a uno y el orden estable sí aparecen en su conteo.",
+    "fuentes": "Desarrollo del pensamiento matemático: principios del conteo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente de transición pide a los niños que digan palabras que empiecen con el mismo sonido de «sol» y que den palmadas por cada sílaba de su nombre. ¿Qué habilidad está trabajando?",
+    "opciones": [
+      "La caligrafía",
+      "La comprensión inferencial",
+      "La conciencia fonológica",
+      "La ortografía"
+    ],
+    "correcta": "C",
+    "explicacion": "La conciencia fonológica es la capacidad de reconocer y manipular los sonidos del lenguaje oral: sílabas, rimas y fonemas. Es una base importante para el aprendizaje de la lectura y la escritura. La caligrafía y la ortografía se refieren a la escritura, y la comprensión inferencial a la lectura de textos.",
+    "fuentes": "Desarrollo del lenguaje y alfabetización inicial",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una niña de cinco años afirma que hay más agua en un vaso alto y delgado que en uno bajo y ancho, aunque vio cómo se pasaba la misma cantidad de un vaso al otro. Según Piaget, esto muestra que todavía no ha adquirido:",
+    "opciones": [
+      "la conservación de la cantidad",
+      "la permanencia del objeto",
+      "el lenguaje simbólico",
+      "la motricidad fina"
+    ],
+    "correcta": "A",
+    "explicacion": "La conservación es la comprensión de que una cantidad no cambia aunque cambie su forma o su disposición. En la etapa preoperacional, los niños se centran en un solo aspecto visible (la altura del agua). La permanencia del objeto se adquiere mucho antes, en la etapa sensoriomotora, y la niña ya usa el lenguaje simbólico.",
+    "fuentes": "Desarrollo cognitivo infantil (Piaget)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según los Lineamientos Curriculares de Preescolar, la dimensión comunicativa se refiere a:",
+    "opciones": [
+      "la expresión de ideas y emociones mediante el lenguaje y otras formas de expresión",
+      "el desarrollo de los movimientos del cuerpo y la coordinación motriz gruesa y fina",
+      "la construcción de los valores y de la relación con lo trascendente",
+      "la capacidad de apreciar y crear expresiones artísticas"
+    ],
+    "correcta": "A",
+    "explicacion": "La dimensión comunicativa se orienta a expresar conocimientos e ideas, construir mundos posibles y establecer relaciones con los demás, mediante el lenguaje oral y otras formas de expresión. El movimiento corresponde a la dimensión corporal, los valores y lo trascendente a las dimensiones ética y espiritual, y la apreciación artística a la estética.",
+    "fuentes": "MEN, Lineamientos Curriculares de Preescolar (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Durante las primeras semanas de clase, un niño de prejardín llora cada mañana cuando su madre se despide. ¿Qué actuación es la más adecuada?",
+    "opciones": [
+      "Pedir a la madre que se vaya sin despedirse para que el niño no se dé cuenta",
+      "Explicarle que llorar es de niños pequeños y que debe comportarse como los demás",
+      "Sugerir a la familia que lo retire del jardín hasta que deje de llorar",
+      "Acogerlo con calma, despedirse brevemente y anticiparle las actividades del día"
+    ],
+    "correcta": "D",
+    "explicacion": "La adaptación al jardín es un proceso esperable: una acogida cálida, una despedida breve y predecible y la anticipación de lo que va a pasar le dan seguridad al niño. Irse sin despedirse rompe la confianza, avergonzarlo invalida su emoción y retirarlo interrumpe su proceso de adaptación.",
+    "fuentes": "Desarrollo socioafectivo en la primera infancia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el rincón de juego, unos niños usan cajas como si fueran carros y hojas como si fueran billetes para «comprar» en una tienda. Este tipo de juego es importante porque:",
+    "opciones": [
+      "solo sirve para que los niños descansen entre las actividades académicas",
+      "muestra que los niños no han entendido para qué sirven los objetos",
+      "desarrolla la función simbólica, el lenguaje y la comprensión de roles sociales",
+      "reemplaza la necesidad de proponer experiencias de lectura y escritura"
+    ],
+    "correcta": "C",
+    "explicacion": "En el juego simbólico, los niños usan un objeto para representar otro y asumen roles, lo que desarrolla la representación mental, el lenguaje, la negociación y la comprensión del mundo social. No es un tiempo de descanso sin valor, no indica confusión y complementa, sin reemplazar, otras experiencias.",
+    "fuentes": "Desarrollo infantil: juego simbólico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según las orientaciones del Ministerio para la educación inicial, la literatura en la primera infancia incluye:",
+    "opciones": [
+      "los libros de texto con ejercicios de lectura y escritura del grado",
+      "los libros, los arrullos, las rondas y la tradición oral",
+      "los cuentos clásicos escritos por autores reconocidos",
+      "los textos que los niños ya pueden leer por sí mismos"
+    ],
+    "correcta": "B",
+    "explicacion": "Las orientaciones entienden la literatura en la primera infancia en un sentido amplio: incluye los libros, pero también la tradición oral, los arrullos, las canciones, las rondas y los juegos de palabras, que los niños disfrutan aunque todavía no lean de forma convencional.",
+    "fuentes": "MEN, Serie de orientaciones pedagógicas para la educación inicial (2014)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una niña de transición escribe «MIPA» para la palabra «mariposa» y, al leerla, señala una letra por cada sílaba. ¿Qué indica esta producción?",
+    "opciones": [
+      "Que no tiene ninguna noción de la relación entre la escritura y el lenguaje oral",
+      "Que tiene una dificultad de aprendizaje que debe ser valorada de inmediato",
+      "Que ya domina la escritura alfabética y solo necesita corregir la ortografía",
+      "Que ya relaciona la escritura con los sonidos del habla, aunque todavía no de forma completa"
+    ],
+    "correcta": "D",
+    "explicacion": "Al escribir una letra por cada sílaba, y además una letra que corresponde a un sonido de esa sílaba (M de «ma», I de «ri», P de «po», A de «sa»), la niña muestra que ya relaciona la escritura con los sonidos del habla: es una escritura silábica con valor sonoro. Es un avance esperado en su proceso, no una dificultad ni una escritura alfabética.",
+    "fuentes": "Desarrollo del lenguaje escrito (Ferreiro y Teberosky)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica favorece mejor el desarrollo de la autonomía de los niños de jardín?",
+    "opciones": [
+      "Hacer por ellos las tareas que les cuestan, para evitar que se frustren",
+      "Dejarlos elegir entre actividades y encargarse de tareas sencillas, como guardar sus materiales",
+      "Indicarles en cada momento exactamente qué deben hacer y cómo hacerlo",
+      "Dejar que hagan siempre lo que quieran, sin normas ni acompañamiento"
+    ],
+    "correcta": "B",
+    "explicacion": "La autonomía se desarrolla cuando los niños pueden tomar decisiones a su alcance y asumir responsabilidades acordes con su edad, con el acompañamiento del adulto. Hacer las cosas por ellos o dirigir cada paso limita su iniciativa, y la ausencia de normas no les da la seguridad que necesitan.",
+    "fuentes": "Desarrollo infantil: autonomía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según los Lineamientos Curriculares de Preescolar, ¿cuál es la forma más adecuada de organizar el trabajo pedagógico en el nivel?",
+    "opciones": [
+      "A partir de experiencias y proyectos que integren las dimensiones del desarrollo",
+      "En asignaturas separadas, con un horario fijo para cada una, como en primaria",
+      "Con un texto guía de ejercicios que los niños completan cada día",
+      "Con actividades de refuerzo de lectura y escritura durante toda la jornada"
+    ],
+    "correcta": "A",
+    "explicacion": "Los lineamientos proponen un trabajo integrado, por proyectos lúdico-pedagógicos y experiencias significativas, que aborde las dimensiones del desarrollo de manera conjunta. La división en asignaturas, el texto guía como eje o la concentración en lectura y escritura desconocen el carácter integral del nivel.",
+    "fuentes": "MEN, Lineamientos Curriculares de Preescolar (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad favorece principalmente la conciencia del esquema corporal en los niños de prejardín?",
+    "opciones": [
+      "Colorear un dibujo sin salirse de los bordes de la figura",
+      "Escuchar un cuento sentados en silencio durante toda la lectura",
+      "Cantar una canción mientras tocan y nombran las partes de su cuerpo",
+      "Contar en voz alta los objetos que hay en una caja"
+    ],
+    "correcta": "C",
+    "explicacion": "Nombrar y tocar las partes del cuerpo en una canción ayuda a los niños a reconocer su cuerpo, sus partes y su ubicación, base del esquema corporal. Colorear trabaja la motricidad fina, escuchar un cuento desarrolla el lenguaje y contar objetos se relaciona con el pensamiento numérico.",
+    "fuentes": "Desarrollo infantil: corporalidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

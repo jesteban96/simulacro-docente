@@ -30,7 +30,9 @@ Herramienta **independiente** de práctica para el concurso docente en Colombia 
 Terminado el 28-nov-2026: los 35 ejes de los módulos comunes (lc-*, rc-*, cb-*, pe-*, no-*), de matemáticas (di-mat-*) y de tecnología e informática (di-tec-*) tienen 20 preguntas aprobadas cada uno en Supabase (720 en total, contando las 82 semilla). Ninguna quedó en borrador: todas coincidieron en la revisión ciega (las que se corrigieron de fondo pasaron por una segunda revisión).
 - Fuente durable: `seed/banco/<eje>.json` (incluye `estado` y `notas_revision`). `pe-modelos-b.json` y `di-tec-problemas-10.json` son complementos de sus ejes.
 - Las herramientas de armado (borradores .mjs, revisiones ciegas) vivían en el scratchpad de la sesión y no se conservan.
-- Siguiente, si se retoma: ejes de directivos (di-dir-*), orientadores (di-ori-*) y los ejes genéricos «Saberes del área» y «Didáctica del área» de las demás áreas, con el mismo flujo.
+- Fase 2 (desde el 29-nov-2026), en este orden: preescolar y primaria → lengua castellana → inglés → ciencias naturales (biología, física, química) → ciencias sociales → orientador (di-ori-*) → directivos (di-dir-*) → demás áreas (economía y política, filosofía, educación física, artes plásticas, música, danzas, teatro, ética, religión).
+- Hecho en fase 2: preescolar (saberes y didáctica) y primaria (saberes y didáctica), 20 c/u.
+- En curso: lengua castellana (saberes en revisión).
 
 ## Comandos
 - `npm run dev`, `npm run build`, `npm run lint`, `npx tsc --noEmit`.

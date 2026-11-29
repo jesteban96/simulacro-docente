@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza al enfoque comunicativo o constructivista de la enseñanza inicial de la lectura y la escritura?",
+    "opciones": [
+      "Enseña primero las vocales, luego las consonantes y por último las sílabas, sin usar textos completos",
+      "Exige que los niños dominen la caligrafía antes de permitirles escribir sus propias ideas",
+      "Se basa en la repetición en coro de las letras del alfabeto hasta que los niños las memorizan",
+      "Parte de textos y situaciones reales de comunicación y reconoce las hipótesis que los niños tienen sobre la escritura"
+    ],
+    "correcta": "D",
+    "explicacion": "El enfoque comunicativo o constructivista propone aprender a leer y escribir en situaciones con sentido, con textos reales, y reconoce que los niños construyen hipótesis sobre cómo funciona la escritura. La secuencia vocales-consonantes-sílabas corresponde a los métodos sintéticos, y la caligrafía o la repetición en coro no son su punto de partida.",
+    "fuentes": "Didáctica de la lectura y la escritura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un niño de primero escribe «gato» como «GATO» y «casa» como «CASA», relacionando cada letra con un sonido. Según la psicogénesis de la escritura de Ferreiro y Teberosky, ¿en qué nivel se encuentra?",
+    "opciones": [
+      "Presilábico",
+      "Silábico",
+      "Alfabético",
+      "Silábico-alfabético"
+    ],
+    "correcta": "C",
+    "explicacion": "En el nivel alfabético, el niño establece correspondencia entre cada fonema y una grafía, como en «GATO» y «CASA». En el presilábico aún no relaciona escritura y sonido, en el silábico usa una grafía por sílaba y en el silábico-alfabético combina ambas estrategias.",
+    "fuentes": "Ferreiro y Teberosky, Los sistemas de escritura en el desarrollo del niño",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Antes de leer un texto informativo con estudiantes de tercero, ¿qué estrategia favorece más su comprensión?",
+    "opciones": [
+      "Explorar el título y las imágenes, activar lo que saben y definir con ellos el propósito de la lectura",
+      "Pedirles que lean rápido y en silencio para terminar el texto en poco tiempo",
+      "Entregarles las preguntas de evaluación y pedirles que busquen solo las respuestas",
+      "Leer el texto completo en voz alta sin detenerse para comentar nada con ellos"
+    ],
+    "correcta": "A",
+    "explicacion": "Las estrategias previas a la lectura (anticipar con el título y las imágenes, recuperar conocimientos previos y definir para qué se lee) preparan la comprensión. Leer con prisa, leer solo para buscar respuestas o leer sin conversar dejan de lado la construcción de sentido.",
+    "fuentes": "Didáctica de la lectura y la escritura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes de segundo leen con muchas pausas y sin entonación, lo que afecta su comprensión. ¿Qué estrategia es la más adecuada para mejorar su fluidez lectora?",
+    "opciones": [
+      "La copia de un texto largo en el cuaderno, cuidando la letra y la ortografía",
+      "La lectura repetida de textos breves, con un modelo de lectura en voz alta y retroalimentación",
+      "La lectura en voz alta frente a todo el curso para que pierdan el miedo",
+      "La memorización de listas de palabras sueltas sin relación con un texto"
+    ],
+    "correcta": "B",
+    "explicacion": "La lectura repetida de textos cortos, con un modelo de lectura expresiva y retroalimentación, mejora la precisión, la velocidad y la entonación, lo que favorece la comprensión. Copiar textos trabaja la escritura, la exposición pública puede generar ansiedad y las listas de palabras sueltas no desarrollan la prosodia.",
+    "fuentes": "Didáctica de la lectura y la escritura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué situación de escritura tiene más sentido para los estudiantes de cuarto grado?",
+    "opciones": [
+      "Escribir una carta al rector para proponer una mejora real en el colegio, que se entregará",
+      "Escribir diez veces una lista de palabras con «b» y diez con «v» en el cuaderno",
+      "Copiar del tablero un texto del libro para practicar la letra cursiva",
+      "Completar una ficha con espacios en blanco para llenar con las palabras indicadas"
+    ],
+    "correcta": "A",
+    "explicacion": "Escribir con un propósito y un destinatario reales, como una carta que efectivamente se entregará, da sentido a la escritura y obliga a pensar en el contenido, la organización y el lenguaje. Las planas, la copia y las fichas de completar ejercitan aspectos puntuales, pero no la producción de textos.",
+    "fuentes": "Didáctica de la lectura y la escritura",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Usted trabaja en una escuela multigrado con estudiantes de primero a quinto en una misma aula. ¿Qué estrategia es la más adecuada para organizar el trabajo?",
+    "opciones": [
+      "Dictar la misma clase a todos al mismo tiempo, con el mismo nivel de exigencia",
+      "Combinar trabajo por grupos con guías de aprendizaje y momentos comunes alrededor de un mismo proyecto",
+      "Atender cada día a un solo grado mientras los demás esperan sin actividades",
+      "Pedir a los estudiantes de quinto que enseñen todos los temas a los más pequeños"
+    ],
+    "correcta": "B",
+    "explicacion": "En el aula multigrado, el trabajo en grupos con guías de aprendizaje, la promoción flexible y los proyectos comunes, como propone el modelo Escuela Nueva, permiten atender distintos niveles al mismo tiempo. Una única clase para todos desconoce las diferencias, dejar grupos sin actividad desperdicia tiempo y delegar toda la enseñanza en los mayores es inadecuado.",
+    "fuentes": "MEN, Modelo Escuela Nueva",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece mejor la integración de áreas en la básica primaria?",
+    "opciones": [
+      "Un horario con una hora separada para cada asignatura, sin relación entre ellas",
+      "Un examen final que incluya preguntas de todas las áreas mezcladas al azar",
+      "Un cuaderno único en el que los estudiantes copian los temas de todas las áreas",
+      "Un proyecto sobre la huerta escolar que articule ciencias, matemáticas, lenguaje y sociales"
+    ],
+    "correcta": "D",
+    "explicacion": "Los proyectos integradores permiten que los estudiantes usen conocimientos de varias áreas para comprender y resolver una situación real, lo que favorece aprendizajes con sentido. Separar las áreas sin relación, mezclar preguntas en un examen o usar un solo cuaderno no integran los aprendizajes.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el propósito principal del Programa Todos a Aprender (PTA) del Ministerio de Educación?",
+    "opciones": [
+      "Entregar computadores portátiles a todos los estudiantes de las instituciones oficiales",
+      "Construir nuevas sedes educativas en las zonas rurales del país",
+      "Mejorar los aprendizajes en lenguaje y matemáticas con acompañamiento a docentes",
+      "Evaluar a los docentes de primaria para definir su ascenso en el escalafón"
+    ],
+    "correcta": "C",
+    "explicacion": "El Programa Todos a Aprender busca mejorar los aprendizajes de los estudiantes de básica primaria, especialmente en lenguaje y matemáticas, con estrategias como la formación situada y el acompañamiento de tutores a los docentes en el aula. No es un programa de dotación tecnológica, infraestructura ni evaluación para el ascenso.",
+    "fuentes": "MEN, Programa Todos a Aprender (PTA)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué busca el Plan Nacional de Lectura y Escritura «Leer es mi cuento» del Ministerio de Educación?",
+    "opciones": [
+      "Fomentar la lectura y la escritura, con dotación de libros y fortalecimiento de las bibliotecas escolares",
+      "Reemplazar el área de lenguaje por un programa de lectura recreativa en todos los grados",
+      "Evaluar la velocidad lectora de los estudiantes con una prueba nacional anual",
+      "Prohibir el uso de libros digitales en las aulas de la básica primaria"
+    ],
+    "correcta": "A",
+    "explicacion": "El Plan Nacional de Lectura y Escritura busca que los niños y jóvenes lean y escriban más y mejor, mediante estrategias como la dotación de colecciones, el fortalecimiento de las bibliotecas escolares y la formación de mediadores de lectura. No reemplaza el área de lenguaje, no es una prueba de velocidad ni prohíbe los libros digitales.",
+    "fuentes": "MEN, Plan Nacional de Lectura y Escritura «Leer es mi cuento»",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para enseñar a los estudiantes de tercero que las plantas necesitan luz para crecer, ¿qué estrategia es la más adecuada?",
+    "opciones": [
+      "Dictarles la definición de fotosíntesis para que la copien y la memoricen",
+      "Sembrar plantas en condiciones distintas de luz, observar y registrar lo que pasa y sacar conclusiones",
+      "Mostrarles una lámina con las partes de la planta y pedirles que la dibujen",
+      "Pedirles que busquen en internet un texto sobre las plantas y lo copien"
+    ],
+    "correcta": "B",
+    "explicacion": "Una pequeña experiencia en la que los estudiantes comparan plantas con y sin luz, registran observaciones y discuten resultados les permite construir la idea a partir de evidencias, como propone la indagación. Dictar definiciones, dibujar láminas o copiar textos no les da la oportunidad de explorar y comprobar.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al revisar un cuento escrito por un estudiante de quinto, ¿qué retroalimentación es la más útil?",
+    "opciones": [
+      "Marcar en rojo todos los errores de ortografía y ponerle una nota sin comentarios",
+      "Escribir «muy bien» al final del texto para motivar al estudiante",
+      "Reescribir el cuento completo para mostrarle cómo debió escribirlo",
+      "Señalar lo que funciona y sugerir mejoras concretas, como en el desenlace"
+    ],
+    "correcta": "D",
+    "explicacion": "La retroalimentación útil reconoce los logros y orienta con precisión qué mejorar, para que el estudiante pueda revisar su propio texto. Marcar solo la ortografía con una nota deja de lado el contenido, un «muy bien» no orienta y reescribir el texto le quita al estudiante la oportunidad de mejorarlo.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de segundo confunde con frecuencia la «b» y la «d» al escribir. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Castigarlo con planas de cada letra hasta que deje de confundirlas",
+      "Asumir que tiene un trastorno de aprendizaje y remitirlo sin más análisis",
+      "Usar actividades multisensoriales y apoyos visuales, y observar si persiste",
+      "Ignorar la dificultad, porque se corregirá sola con el tiempo"
+    ],
+    "correcta": "C",
+    "explicacion": "La confusión entre letras con formas similares es frecuente en los primeros grados. Las actividades multisensoriales (trazar, moldear, asociar con imágenes) y las referencias visuales ayudan a diferenciarlas; si la dificultad persiste, se analiza con orientación. Las planas como castigo, el diagnóstico apresurado o la indiferencia no ayudan.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica favorece el desarrollo del cálculo mental en los estudiantes de primaria?",
+    "opciones": [
+      "Prohibir que los estudiantes usen los dedos o material concreto al calcular",
+      "Plantear problemas cortos y pedir que expliquen las estrategias que usaron para resolverlos",
+      "Resolver siempre las operaciones con el algoritmo escrito en el cuaderno",
+      "Premiar únicamente al estudiante que responde primero en cada ronda"
+    ],
+    "correcta": "B",
+    "explicacion": "El cálculo mental se fortalece cuando los estudiantes resuelven problemas breves y comparten sus estrategias (descomponer, redondear, compensar), lo que amplía su repertorio. Prohibir apoyos, usar siempre el algoritmo escrito o premiar solo la rapidez limitan el razonamiento numérico.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es la función más adecuada de las tareas para la casa en la básica primaria?",
+    "opciones": [
+      "Practicar lo visto en clase con actividades que el estudiante pueda hacer solo",
+      "Enseñar los temas nuevos que no alcanzaron a verse en las horas de clase",
+      "Mantener ocupados a los estudiantes durante toda la tarde en su casa",
+      "Sancionar a los estudiantes que se portaron mal durante la jornada"
+    ],
+    "correcta": "A",
+    "explicacion": "Las tareas son útiles cuando refuerzan o amplían lo aprendido y pueden resolverse con lo que el estudiante ya sabe y con los recursos a su alcance. No deben usarse para enseñar temas nuevos sin acompañamiento, para llenar el tiempo ni como castigo.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes de cuarto comprendan mejor un cuento, la docente les pide que, antes de leer, anticipen de qué tratará a partir del título; durante la lectura, que hagan predicciones y las comprueben, y al final, que resuman la historia y opinen sobre las decisiones del personaje. ¿Qué está promoviendo?",
+    "opciones": [
+      "La memorización de los detalles del cuento para un examen",
+      "La lectura rápida para mejorar la velocidad lectora",
+      "El uso de estrategias de comprensión antes, durante y después de la lectura",
+      "La copia del cuento para practicar la ortografía"
+    ],
+    "correcta": "C",
+    "explicacion": "Predecir y comprobar durante la lectura, y resumir y opinar después, son estrategias que ayudan a construir el sentido del texto y a desarrollar la comprensión inferencial y crítica. No se busca memorizar detalles, leer más rápido ni copiar el texto.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un curso de tercero hay estudiantes con niveles muy distintos en lectura. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Agrupar de forma permanente a los estudiantes según su nivel de lectura",
+      "Dar a todos el mismo texto y esperar el mismo resultado de cada uno",
+      "Dejar que los más avanzados lean mientras los demás escuchan",
+      "Trabajar el mismo propósito con textos de distinta complejidad y apoyos diferenciados"
+    ],
+    "correcta": "D",
+    "explicacion": "La enseñanza diferenciada mantiene un propósito común y ajusta los textos y los apoyos a las necesidades de cada estudiante. Los grupos fijos por nivel suelen bajar las expectativas, dar a todos lo mismo ignora las diferencias y relegar a algunos a escuchar les quita oportunidades de practicar.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso es el más adecuado para que estudiantes de primero comprendan la decena?",
+    "opciones": [
+      "Escribir en el tablero la definición de decena para que la copien",
+      "Recitar la serie numérica del uno al cien varias veces al día",
+      "Agrupar palitos o tapas en grupos de diez y amarrarlos para formar decenas",
+      "Resolver sumas con llevadas en una ficha sin ningún material"
+    ],
+    "correcta": "C",
+    "explicacion": "Agrupar objetos de diez en diez y formar «paquetes» hace visible la idea de decena y es la base del valor posicional. Copiar definiciones o recitar la serie numérica no construyen el concepto, y las sumas con llevadas requieren haberlo comprendido antes.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al terminar una unidad de ciencias sociales sobre el municipio, ¿qué forma de evaluación es más coherente con un enfoque formativo?",
+    "opciones": [
+      "Un examen de selección múltiple con fechas de fundación de municipios del país",
+      "Que elaboren y presenten un mapa del municipio y reciban retroalimentación",
+      "Una evaluación oral en la que cada estudiante recita la lista de alcaldes del municipio",
+      "Un dictado de las palabras más difíciles vistas durante la unidad"
+    ],
+    "correcta": "B",
+    "explicacion": "Elaborar y presentar un producto relacionado con su entorno, como un mapa del municipio, permite evidenciar lo aprendido y recibir retroalimentación para mejorar. Las preguntas sobre fechas, la recitación de listas o el dictado evalúan memoria o aspectos ajenos al propósito de la unidad.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica favorece mejor la vinculación de las familias al aprendizaje de los estudiantes de primaria?",
+    "opciones": [
+      "Proponer actividades sencillas en las que la familia comparta saberes, como recetas o historias del barrio",
+      "Enviar tareas complejas que solo pueden resolver los padres con conocimientos especializados",
+      "Citar a los padres únicamente para informarles sobre las malas notas de sus hijos",
+      "Pedirles que no ayuden en nada para que el estudiante aprenda solo"
+    ],
+    "correcta": "A",
+    "explicacion": "Involucrar a las familias con actividades a su alcance, que valoren sus saberes, fortalece el vínculo con la escuela y da sentido a los aprendizajes. Las tareas que solo pueden hacer los padres, la comunicación limitada a lo negativo o la exclusión de la familia debilitan esa relación.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-primaria-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente de quinto nota que muchos estudiantes resuelven los problemas de matemáticas sumando todos los números del enunciado, sin leerlo. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Dar más problemas iguales a los anteriores para que practiquen la misma operación",
+      "Indicarles al inicio qué operación deben usar en cada problema que se les plantee",
+      "Dejar de plantear problemas con enunciado y trabajar solo con operaciones",
+      "Que expliquen con sus palabras qué pide el problema antes de operar"
+    ],
+    "correcta": "D",
+    "explicacion": "Operar sin comprender el enunciado es una dificultad frecuente; trabajar explícitamente la comprensión (qué se sabe, qué se pregunta, cómo se relacionan los datos) ayuda a resolverla. Repetir problemas iguales o indicarles la operación refuerza el automatismo, y eliminar los problemas evita el aprendizaje que se busca.",
+    "fuentes": "Didáctica de la básica primaria",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En la educación inicial, ¿cuál es el papel más adecuado del juego en el trabajo pedagógico?",
+    "opciones": [
+      "Es una actividad rectora a través de la cual los niños exploran, se relacionan y aprenden",
+      "Es un premio que se da a los niños cuando terminan las actividades académicas",
+      "Es una actividad para llenar los tiempos libres entre las clases de la jornada",
+      "Es una distracción que conviene reducir a medida que los niños crecen"
+    ],
+    "correcta": "A",
+    "explicacion": "Las orientaciones del Ministerio reconocen el juego como una actividad rectora de la primera infancia: es una forma natural de explorar, comunicarse, convivir y aprender. Usarlo como premio, relleno o distracción desconoce su valor pedagógico.",
+    "fuentes": "MEN, Serie de orientaciones pedagógicas para la educación inicial (2014)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente de jardín quiere que los niños aprendan sobre los animales de su vereda. ¿Qué propuesta es la más coherente con la didáctica del preescolar?",
+    "opciones": [
+      "Una ficha diaria en la que los niños colorean el animal que la docente indique y escriben su nombre",
+      "Un proyecto en el que los niños observan animales, hacen preguntas, dibujan, conversan y comparten lo que descubren",
+      "Una exposición de la docente sobre la clasificación científica de los animales vertebrados",
+      "Una lista de nombres de animales que los niños repiten en coro hasta memorizarlos"
+    ],
+    "correcta": "B",
+    "explicacion": "En preescolar, los proyectos que parten de la curiosidad de los niños integran la exploración, el lenguaje, el arte y la convivencia, y permiten un aprendizaje significativo. Las fichas para colorear, las exposiciones técnicas o la repetición en coro reducen la participación activa de los niños.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué instrumento es el más adecuado para evaluar el desarrollo de los niños de preescolar?",
+    "opciones": [
+      "Una prueba escrita de selección múltiple al final de cada periodo académico",
+      "Un examen oral en el que cada niño responde preguntas frente a todo el curso",
+      "La observación sistemática registrada en un diario de campo o en un portafolio",
+      "Una tabla en la que se ordenan los niños desde el mejor hasta el más atrasado"
+    ],
+    "correcta": "C",
+    "explicacion": "En preescolar, la evaluación es cualitativa y permanente: la observación sistemática, registrada en diarios de campo, portafolios o listas de observación, permite valorar el desarrollo en situaciones reales. Las pruebas escritas, los exámenes frente al grupo y los ordenamientos no corresponden a ese enfoque.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los niños de transición pasarán el próximo año a primero. ¿Qué estrategia favorece mejor una transición armónica?",
+    "opciones": [
+      "Dedicar los últimos meses del año a llenar planas de letras y números para prepararlos",
+      "Suprimir el juego en el último periodo para que se acostumbren a la rutina de primaria",
+      "Evitar hablarles del cambio de grado para que no se pongan ansiosos",
+      "Visitar con ellos las aulas de primero y coordinar con esos docentes la continuidad de las prácticas"
+    ],
+    "correcta": "D",
+    "explicacion": "Las transiciones armónicas buscan que el paso entre niveles sea continuo y sin rupturas bruscas: conocer el nuevo espacio, anticipar el cambio y articular las prácticas entre docentes. Llenar planas o suprimir el juego impone una ruptura, y callar el cambio aumenta la incertidumbre.",
+    "fuentes": "MEN, transiciones armónicas en la educación inicial",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una actividad de arte, ¿qué decisión favorece más la expresión creativa de los niños de preescolar?",
+    "opciones": [
+      "Entregar a todos el mismo dibujo para que lo coloreen con los colores que indique la docente",
+      "Mostrar un modelo terminado y pedir que lo copien de la manera más exacta posible",
+      "Ofrecer materiales variados y dejar que creen libremente a partir de una experiencia o un tema",
+      "Corregir los dibujos que no se parecen a la realidad para que aprendan a dibujar bien"
+    ],
+    "correcta": "C",
+    "explicacion": "La expresión artística en la primera infancia se favorece cuando los niños exploran materiales y crean con libertad a partir de sus vivencias. Los dibujos para colorear, los modelos para copiar y la corrección según el parecido con la realidad limitan la creatividad y la confianza en su propia expresión.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al leer un cuento en voz alta a los niños de jardín, ¿qué práctica enriquece más la experiencia?",
+    "opciones": [
+      "Mostrar las ilustraciones, hacer pausas para preguntar qué creen que pasará y conversar sobre el cuento",
+      "Leer de corrido sin mostrar las imágenes, para que los niños se concentren en las palabras",
+      "Pedir silencio absoluto y no permitir comentarios hasta que el cuento haya terminado",
+      "Hacer al final un cuestionario escrito con preguntas sobre los detalles del cuento"
+    ],
+    "correcta": "A",
+    "explicacion": "La lectura en voz alta compartida, con ilustraciones, preguntas para anticipar y conversación, favorece la comprensión, el vocabulario y el gusto por la lectura. Leer sin imágenes, prohibir comentarios o reducir la experiencia a un cuestionario escrito no aprovecha su potencial con niños pequeños.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente de transición organiza el salón con un rincón de lectura, uno de construcción, uno de arte y uno de juego de roles. ¿Qué busca principalmente con esta organización?",
+    "opciones": [
+      "Mantener a los niños separados para que no hablen entre ellos durante la jornada",
+      "Ofrecer ambientes de aprendizaje en los que los niños eligen, exploran e interactúan",
+      "Que cada niño permanezca todo el año en el mismo rincón que se le asigne",
+      "Reducir el tiempo que la docente dedica a planear las actividades del día"
+    ],
+    "correcta": "B",
+    "explicacion": "Los rincones o ambientes de aprendizaje permiten que los niños elijan, exploren con materiales diversos, interactúen con otros y desarrollen distintas dimensiones. No buscan aislar a los niños, fijarlos en un único espacio ni reemplazar la planeación del docente.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un niño de transición escribe una lista de compras con garabatos y algunas letras, y luego la «lee» en voz alta. ¿Cuál es la respuesta más adecuada de la docente?",
+    "opciones": [
+      "Decirle que eso no es escribir y pedirle que copie las palabras correctas del tablero",
+      "Borrar la lista y pedirle que espere a aprender todas las letras antes de escribir",
+      "Ignorar la lista, porque en transición todavía no se debe trabajar la escritura",
+      "Valorar su escritura, pedirle que le cuente qué escribió y ofrecerle modelos de escritura convencional"
+    ],
+    "correcta": "D",
+    "explicacion": "La escritura espontánea es una etapa del proceso de alfabetización: valorarla, pedir al niño que interprete lo que escribió y ofrecerle modelos convencionales en situaciones con sentido favorece su avance. Descalificarla, borrarla o ignorarla desmotiva al niño y desconoce su proceso.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué actividad corresponde mejor a la exploración del medio como actividad rectora?",
+    "opciones": [
+      "Copiar en el cuaderno el nombre de las partes de una planta dictadas por la docente",
+      "Sembrar semillas, observar cómo crecen y conversar sobre lo que cambia cada día",
+      "Memorizar una lista de plantas medicinales y recitarla en una izada de bandera",
+      "Responder una ficha de completar sobre la fotosíntesis de las plantas"
+    ],
+    "correcta": "B",
+    "explicacion": "La exploración del medio implica que los niños interactúen directamente con su entorno: observen, manipulen, se pregunten y conversen sobre lo que descubren. Copiar nombres, memorizar listas o completar fichas sobre procesos abstractos no corresponde a esta actividad rectora.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Durante una actividad, una niña de jardín hace una pataleta porque no le prestan un juguete. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Acompañarla con calma, nombrar su emoción y luego buscar con ella una solución",
+      "Ignorarla por completo hasta que se calme sola, sin acercarse a ella",
+      "Darle el juguete de inmediato para que deje de llorar y no moleste a los demás",
+      "Sacarla del salón y dejarla sola en el pasillo hasta que deje de llorar"
+    ],
+    "correcta": "A",
+    "explicacion": "Los niños pequeños aún están aprendiendo a regular sus emociones: el adulto los acompaña, nombra lo que sienten y, cuando se calman, los ayuda a resolver la situación. Ignorarla del todo la deja sin apoyo, ceder de inmediato refuerza la pataleta y aislarla la expone y la asusta.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar el pensamiento numérico con niños de jardín, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Llenar planas con los números del uno al cien en el cuaderno cuadriculado",
+      "Memorizar la secuencia de los números hasta el cincuenta para recitarla en orden",
+      "Resolver sumas escritas con números de dos cifras en una ficha",
+      "Repartir frutas entre los compañeros, contarlas y comparar quién tiene más o menos"
+    ],
+    "correcta": "D",
+    "explicacion": "En preescolar, el pensamiento numérico se construye en situaciones cotidianas con objetos concretos: contar, repartir, comparar cantidades. Llenar planas, recitar secuencias largas o resolver sumas escritas con números de dos cifras no responde a su forma de aprender ni a lo que se espera en ese nivel.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica fortalece mejor la participación de las familias en el preescolar?",
+    "opciones": [
+      "Citarlas solo cuando el niño tiene un comportamiento inadecuado en el aula",
+      "Enviarles diariamente tareas escritas para que las resuelvan con los niños en casa",
+      "Invitarlas a compartir saberes, juegos o relatos de su cultura en actividades con los niños",
+      "Pedirles que no intervengan en el jardín para no interrumpir las rutinas"
+    ],
+    "correcta": "C",
+    "explicacion": "La participación es un principio de la educación preescolar: vincular a las familias con sus saberes, juegos y tradiciones enriquece el trabajo pedagógico y fortalece el vínculo con la institución. Contactarlas solo ante problemas, recargarlas de tareas escritas o excluirlas debilita esa relación.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué función cumple la asamblea o el saludo de la mañana en un aula de transición?",
+    "opciones": [
+      "Dar a los niños un espacio para expresarse, escuchar a otros y organizar con ellos la jornada",
+      "Tomar lista de asistencia de manera rápida para empezar cuanto antes las actividades",
+      "Revisar las tareas que los niños llevaron a la casa el día anterior",
+      "Recordar a los niños las sanciones que tendrán si se portan mal durante el día"
+    ],
+    "correcta": "A",
+    "explicacion": "La asamblea es un momento de encuentro en el que los niños conversan, expresan cómo se sienten, escuchan a sus compañeros y participan en la organización del día, lo que desarrolla la comunicación y la convivencia. No se reduce a tomar lista, revisar tareas ni anunciar sanciones.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para evaluar cómo avanza un niño de jardín en su desarrollo del lenguaje oral, ¿qué es lo más adecuado?",
+    "opciones": [
+      "Aplicarle una prueba en la que debe leer en voz alta un texto frente a sus compañeros",
+      "Observarlo en situaciones cotidianas, como el juego y las conversaciones, y registrar sus avances",
+      "Comparar su vocabulario con el de los demás niños y asignarle una nota del 1 al 5",
+      "Pedirle que repita de memoria un poema largo y contar los errores que comete"
+    ],
+    "correcta": "B",
+    "explicacion": "El lenguaje oral se evalúa mejor en situaciones naturales: cómo narra, pregunta, explica y conversa durante el juego y las actividades, registrando sus avances. Leer en público, compararlo con otros con una nota o contar errores en un poema memorizado no reflejan su desarrollo y pueden inhibirlo.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recomendación es la más adecuada sobre el uso de pantallas en el aula de preescolar?",
+    "opciones": [
+      "Usarlas durante buena parte de la jornada, porque mantienen a los niños tranquilos y atentos",
+      "Usarlas como premio para los niños que terminan primero las actividades del día",
+      "Usarlas en lugar del juego al aire libre cuando hace mucho calor o está lloviendo",
+      "Usarlas poco tiempo, con un propósito y con acompañamiento del adulto"
+    ],
+    "correcta": "D",
+    "explicacion": "En la primera infancia, las pantallas pueden ser un recurso si se usan poco tiempo, con un propósito claro, con acompañamiento del adulto y sin reemplazar las experiencias directas de juego, movimiento e interacción. Usarlas para calmar, premiar o sustituir el juego no responde a las necesidades del desarrollo infantil.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un aula de preescolar hay un niño con discapacidad auditiva. ¿Qué estrategia favorece mejor su participación en la ronda del día?",
+    "opciones": [
+      "Dejarlo sentado observando mientras los demás niños participan en la ronda",
+      "Pedirle a la familia que lo recoja antes de las actividades de música y rondas",
+      "Apoyar la ronda con gestos, imágenes y señas, y ubicarlo donde pueda ver a la docente y a sus compañeros",
+      "Cantar la ronda más fuerte que de costumbre para que alcance a escucharla"
+    ],
+    "correcta": "C",
+    "explicacion": "Los apoyos visuales, los gestos, las señas y una ubicación adecuada permiten que el niño participe en la actividad junto con su grupo. Dejarlo como espectador o retirarlo lo excluye, y subir el volumen no resuelve la barrera de comunicación.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una docente de transición nota que varios niños pierden el interés durante las actividades que duran más de 40 minutos sentados. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Prolongar las actividades sentados para que los niños aprendan a tener más paciencia",
+      "Asignar una calificación baja a los niños que se distraen durante las actividades largas",
+      "Alternar momentos cortos de concentración con actividades de movimiento, juego y exploración",
+      "Reducir el tiempo de descanso para recuperar el tiempo perdido en las actividades"
+    ],
+    "correcta": "C",
+    "explicacion": "Los niños pequeños sostienen la atención por periodos cortos y aprenden a través del movimiento y la exploración; alternar tiempos breves de concentración con juego y movimiento respeta su desarrollo. Prolongar las actividades sentados, calificar la distracción o quitar el descanso agrava el problema.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de preguntas favorece más el pensamiento de los niños durante una actividad de exploración?",
+    "opciones": [
+      "Preguntas cerradas que se responden con sí o con no",
+      "Preguntas sobre datos memorizados en clases anteriores",
+      "Preguntas que el docente responde de inmediato para ahorrar tiempo",
+      "Preguntas abiertas, como «¿qué crees que pasará si…?» o «¿por qué piensas eso?»"
+    ],
+    "correcta": "D",
+    "explicacion": "Las preguntas abiertas invitan a los niños a anticipar, explicar y argumentar con sus propias palabras, lo que desarrolla su pensamiento y su lenguaje. Las preguntas cerradas o de memoria limitan sus respuestas, y responderlas por ellos les quita la oportunidad de pensar.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué características deben tener las rutinas diarias en el aula de preescolar?",
+    "opciones": [
+      "Ser predecibles y flexibles, para dar seguridad y adaptarse al grupo",
+      "Ser rígidas e invariables, para que los niños aprendan a obedecer sin hacer preguntas",
+      "Cambiar cada día por completo, para que los niños no se aburran nunca de la jornada",
+      "Depender solo de lo que los niños quieran hacer en cada momento del día"
+    ],
+    "correcta": "A",
+    "explicacion": "Las rutinas dan a los niños seguridad y les permiten anticipar lo que viene, pero deben ser flexibles para responder a las necesidades e intereses del grupo. La rigidez extrema, el cambio constante o la ausencia de estructura no favorecen su desarrollo.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-preescolar-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Al planear las experiencias de un proyecto para niños de prejardín, ¿qué debe tener en cuenta principalmente la docente?",
+    "opciones": [
+      "El orden de los temas que trae el libro de texto del grado",
+      "Los intereses, el momento de desarrollo y el contexto de los niños",
+      "Las actividades que dieron resultado el año anterior con otro grupo",
+      "La cantidad de fichas de trabajo que debe completar cada niño"
+    ],
+    "correcta": "B",
+    "explicacion": "La planeación en educación inicial parte de conocer a los niños: sus intereses, su momento de desarrollo, su cultura y su entorno. El libro de texto, lo que funcionó con otro grupo o el número de fichas pueden servir como referencia, pero no deben ser el punto de partida.",
+    "fuentes": "Didáctica de la educación inicial y preescolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
