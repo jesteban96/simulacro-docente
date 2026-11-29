@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el máximo común divisor de 24 y 36?",
+    "opciones": [
+      "6",
+      "72",
+      "12",
+      "4"
+    ],
+    "correcta": "C",
+    "explicacion": "Los divisores de 24 son 1, 2, 3, 4, 6, 8, 12 y 24; los de 36 son 1, 2, 3, 4, 6, 9, 12, 18 y 36. El mayor divisor común es 12. Con la factorización: 24 = 2³ × 3 y 36 = 2² × 3², y el MCD es 2² × 3 = 12. El 72 es el mínimo común múltiplo, no el MCD.",
+    "fuentes": "Teoría de números: máximo común divisor",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de los siguientes números es el mayor?",
+    "opciones": [
+      "0,705",
+      "0,7",
+      "0,69",
+      "0,65"
+    ],
+    "correcta": "A",
+    "explicacion": "Al comparar cifra por cifra: 0,705 = 0,705; 0,7 = 0,700; 0,69 = 0,690; 0,65 = 0,650. El mayor es 0,705. Que un número tenga más cifras decimales no lo hace mayor por sí mismo; hay que comparar por valor posicional.",
+    "fuentes": "Números decimales: orden",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué número completa la igualdad 3/4 = ?/20?",
+    "opciones": [
+      "12",
+      "15",
+      "17",
+      "16"
+    ],
+    "correcta": "B",
+    "explicacion": "Para pasar de 4 a 20 en el denominador se multiplica por 5, y el numerador debe multiplicarse por el mismo número: 3 × 5 = 15. Sumar 16 a ambos términos (lo que daría 19/20) o elegir otro número no conserva la equivalencia.",
+    "fuentes": "Fracciones equivalentes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el resultado de 2/3 + 3/4?",
+    "opciones": [
+      "5/7",
+      "5/12",
+      "6/12",
+      "17/12"
+    ],
+    "correcta": "D",
+    "explicacion": "Con denominador común 12: 2/3 = 8/12 y 3/4 = 9/12, así que la suma es 17/12. Sumar numeradores y denominadores por separado (5/7) es un error frecuente, y 6/12 es el producto de las fracciones, no su suma.",
+    "fuentes": "Operaciones con fracciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el resultado de (3/5) ÷ (9/10)?",
+    "opciones": [
+      "27/50",
+      "2/3",
+      "3/2",
+      "1/3"
+    ],
+    "correcta": "B",
+    "explicacion": "Dividir entre una fracción equivale a multiplicar por su inversa: 3/5 × 10/9 = 30/45 = 2/3. El 27/50 es el producto de las dos fracciones y 3/2 es el resultado de invertir la división.",
+    "fuentes": "Operaciones con fracciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el resultado de 8 + 4 × 3 − 6 ÷ 2?",
+    "opciones": [
+      "17",
+      "15",
+      "33",
+      "18"
+    ],
+    "correcta": "A",
+    "explicacion": "Primero se resuelven las multiplicaciones y divisiones: 4 × 3 = 12 y 6 ÷ 2 = 3. Luego las sumas y restas de izquierda a derecha: 8 + 12 − 3 = 17. Operar en el orden en que aparecen, de izquierda a derecha y sin jerarquía, da 15.",
+    "fuentes": "Jerarquía de las operaciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿A qué expresión es igual 2³ × 2⁴?",
+    "opciones": [
+      "2¹²",
+      "4⁷",
+      "2⁷",
+      "4¹²"
+    ],
+    "correcta": "C",
+    "explicacion": "En el producto de potencias de igual base se conserva la base y se suman los exponentes: 2³ × 2⁴ = 2⁷ = 128. Multiplicar los exponentes (2¹²) o multiplicar también las bases (4⁷) son errores frecuentes.",
+    "fuentes": "Potenciación: propiedades",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo se escribe 0,00045 en notación científica?",
+    "opciones": [
+      "4,5 × 10⁴",
+      "45 × 10⁻⁵",
+      "0,45 × 10⁻³",
+      "4,5 × 10⁻⁴"
+    ],
+    "correcta": "D",
+    "explicacion": "La coma se desplaza cuatro lugares a la derecha para obtener 4,5, que está entre 1 y 10, por lo que el exponente es −4. Las expresiones 45 × 10⁻⁵ y 0,45 × 10⁻³ tienen el mismo valor, pero no están en notación científica porque el coeficiente no está entre 1 y 10.",
+    "fuentes": "Notación científica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes números es irracional?",
+    "opciones": [
+      "√9",
+      "0,333…",
+      "√2",
+      "7/3"
+    ],
+    "correcta": "C",
+    "explicacion": "√2 no puede escribirse como cociente de dos enteros y su expresión decimal es infinita y no periódica: es irracional. √9 = 3 es entero, 0,333… = 1/3 es un decimal periódico y 7/3 es una fracción: los tres son racionales.",
+    "fuentes": "Números reales: racionales e irracionales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes números es divisible a la vez por 3 y por 4?",
+    "opciones": [
+      "132",
+      "126",
+      "124",
+      "130"
+    ],
+    "correcta": "A",
+    "explicacion": "Un número es divisible por 3 si la suma de sus cifras lo es, y por 4 si lo son sus dos últimas cifras. En 132, 1 + 3 + 2 = 6 (divisible por 3) y 32 es divisible por 4. El 126 es divisible por 3 pero no por 4 (26), el 124 es divisible por 4 pero no por 3 (suma 7) y el 130 no cumple ninguno de los dos.",
+    "fuentes": "Criterios de divisibilidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes números es primo?",
+    "opciones": [
+      "91",
+      "97",
+      "87",
+      "51"
+    ],
+    "correcta": "B",
+    "explicacion": "El 97 no es divisible por 2, 3, 5 ni 7 (los primos menores que su raíz cuadrada, que está cerca de 9,8), así que es primo. En cambio, 91 = 7 × 13, 87 = 3 × 29 y 51 = 3 × 17.",
+    "fuentes": "Teoría de números: números primos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el resultado de −3 − (−7)?",
+    "opciones": [
+      "−10",
+      "−4",
+      "10",
+      "4"
+    ],
+    "correcta": "D",
+    "explicacion": "Restar un número negativo equivale a sumar su opuesto: −3 − (−7) = −3 + 7 = 4. El resultado −10 se obtiene al restar 7 en lugar de sumarlo.",
+    "fuentes": "Números enteros: operaciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En el número 47.382, ¿qué valor representa el dígito 7?",
+    "opciones": [
+      "700",
+      "70.000",
+      "7.000",
+      "7"
+    ],
+    "correcta": "C",
+    "explicacion": "En 47.382, el 7 ocupa el lugar de las unidades de mil, así que representa 7.000 (su valor relativo o posicional). El 4 ocupa las decenas de mil (40.000), el 3 las centenas, el 8 las decenas y el 2 las unidades.",
+    "fuentes": "Sistema de numeración decimal: valor posicional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuál es la fracción generatriz del decimal periódico 0,363636…?",
+    "opciones": [
+      "4/11",
+      "36/100",
+      "9/25",
+      "3/11"
+    ],
+    "correcta": "A",
+    "explicacion": "Si x = 0,3636…, entonces 100x = 36,3636…, y al restar: 99x = 36, de donde x = 36/99 = 4/11. Las fracciones 36/100 y 9/25 corresponden al decimal finito 0,36, y 3/11 = 0,2727…",
+    "fuentes": "Números racionales: fracción generatriz",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Dos timbres de una institución suenan, uno cada 12 minutos y otro cada 15 minutos. Si sonaron juntos a las 8:00 a. m., ¿a qué hora volverán a sonar juntos por primera vez?",
+    "opciones": [
+      "8:27 a. m.",
+      "11:00 a. m.",
+      "8:30 a. m.",
+      "9:00 a. m."
+    ],
+    "correcta": "D",
+    "explicacion": "Volverán a coincidir después de un tiempo que sea múltiplo de 12 y de 15: el mínimo común múltiplo, que es 60 minutos. Por tanto, a las 9:00 a. m. Sumar 12 + 15 = 27 minutos no da un múltiplo común, y 180 minutos (12 × 15) es un múltiplo común, pero no el primero.",
+    "fuentes": "Teoría de números: mínimo común múltiplo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿A qué fracción es igual 0,8 %?",
+    "opciones": [
+      "4/5",
+      "1/125",
+      "2/25",
+      "8/100"
+    ],
+    "correcta": "B",
+    "explicacion": "0,8 % = 0,8/100 = 8/1.000 = 1/125. La fracción 4/5 es 0,8 (es decir, 80 %), y 2/25 = 8/100 = 8 %: ambas confunden 0,8 % con otras cantidades.",
+    "fuentes": "Porcentajes, fracciones y decimales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el valor de √0,49?",
+    "opciones": [
+      "0,07",
+      "0,7",
+      "7",
+      "0,245"
+    ],
+    "correcta": "B",
+    "explicacion": "0,7 × 0,7 = 0,49, así que √0,49 = 0,7. El valor 0,07 al cuadrado es 0,0049, el 7 corresponde a √49 y 0,245 es la mitad de 0,49, no su raíz.",
+    "fuentes": "Radicación con decimales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-numerico",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el resultado de redondear 3,476 a la centésima?",
+    "opciones": [
+      "3,48",
+      "3,47",
+      "3,5",
+      "3,4"
+    ],
+    "correcta": "A",
+    "explicacion": "La cifra de las centésimas es 7 y la siguiente cifra (milésimas) es 6, mayor o igual que 5, por lo que se aumenta en uno la cifra de las centésimas: 3,48. Truncar daría 3,47, redondear a la décima daría 3,5 y truncar a la décima daría 3,4.",
+    "fuentes": "Números decimales: aproximación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

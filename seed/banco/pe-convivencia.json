@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Al comenzar el año con un curso nuevo, ¿qué práctica contribuye más a un buen manejo del aula?",
+    "opciones": [
+      "Esperar a que surjan problemas para definir las normas que hagan falta",
+      "Establecer y practicar rutinas claras para entrar, trabajar y salir del salón",
+      "Leer el manual de convivencia completo en la primera clase del año",
+      "Advertir desde el primer día las sanciones que se aplicarán por cada falta"
+    ],
+    "correcta": "B",
+    "explicacion": "Las rutinas enseñadas y practicadas desde el inicio dan previsibilidad y reducen los problemas de comportamiento. Esperar a que surjan conflictos es reactivo, leer el manual completo no enseña cómo funcionará la clase y empezar por las sanciones crea un clima de amenaza.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes formas de reconocimiento fortalece más las conductas positivas en el aula?",
+    "opciones": [
+      "Entregar un dulce a todo el curso al final de cada día de clase",
+      "Destacar delante de todos solo a los estudiantes con mejor comportamiento",
+      "Felicitar de manera general a todo el curso al terminar cada clase",
+      "Reconocer de forma específica y cercana la conducta que se quiere fortalecer"
+    ],
+    "correcta": "D",
+    "explicacion": "El reconocimiento específico («gracias por esperar tu turno para hablar») le dice al estudiante exactamente qué hizo bien y aumenta la probabilidad de que lo repita. Los premios materiales generalizados y las felicitaciones vagas no señalan la conducta, y destacar siempre a los mismos puede desmotivar a los demás.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Un estudiante rayó con marcador su pupitre durante la clase. ¿Qué consecuencia es la más formativa?",
+    "opciones": [
+      "Registrar la falta en el observador y bajarle la nota de la asignatura",
+      "Ponerle a copiar cien veces una frase sobre el respeto por los bienes del colegio",
+      "Pedirle que lo limpie y conversar con él sobre el cuidado de los bienes comunes",
+      "Dejarlo sin descanso durante toda la semana como castigo por la falta"
+    ],
+    "correcta": "C",
+    "explicacion": "Una consecuencia formativa está relacionada con la falta y permite reparar el daño: limpiar el pupitre y reflexionar sobre el cuidado de lo común. Bajar la nota mezcla convivencia con evaluación académica, copiar frases no enseña nada sobre la falta y quitar el descanso es un castigo desconectado de lo ocurrido.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Según los Estándares Básicos de Competencias Ciudadanas del Ministerio de Educación, ¿en qué tipos se clasifican las competencias ciudadanas?",
+    "opciones": [
+      "Cognitivas, emocionales, comunicativas e integradoras",
+      "Interpretativas, argumentativas y propositivas",
+      "Básicas, ciudadanas y laborales generales",
+      "Personales, sociales, académicas y laborales"
+    ],
+    "correcta": "A",
+    "explicacion": "Los Estándares de Competencias Ciudadanas proponen competencias cognitivas, emocionales, comunicativas e integradoras, que se desarrollan en los ámbitos de convivencia y paz, participación y responsabilidad democrática, y pluralidad, identidad y valoración de las diferencias. Las demás clasificaciones corresponden a otros marcos o no existen como tal.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas (Guía 6)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Al recibir una nota baja, una estudiante empieza a llorar en su puesto. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Acercarse en privado, reconocer su emoción y ofrecerle hablar cuando esté lista",
+      "Pedirle delante del curso que se calme, porque solo se trata de una nota",
+      "Cambiarle la nota en ese momento para que se tranquilice y siga en la clase",
+      "Continuar la clase sin prestarle atención, para no hacerla sentir observada"
+    ],
+    "correcta": "A",
+    "explicacion": "Reconocer la emoción con discreción y ofrecer un espacio para hablar ayuda a la estudiante a regularse sin exponerla. Restarle importancia frente al curso la invalida, cambiar la nota por la emoción desvirtúa la evaluación e ignorarla la deja sola en un momento difícil.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Durante las explicaciones, el curso conversa constantemente y la docente pierde mucho tiempo pidiendo silencio. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Hablar más fuerte para que la explicación se escuche por encima del ruido del salón",
+      "Dejar sin descanso a todo el curso cada vez que se interrumpa una explicación",
+      "Revisar con el curso los acuerdos, acortar las explicaciones e incluir momentos de participación",
+      "Dictar la clase completa para que los estudiantes permanezcan ocupados escribiendo"
+    ],
+    "correcta": "C",
+    "explicacion": "Las interrupciones suelen disminuir cuando se retoman los acuerdos con el curso y se ajusta la clase: explicaciones más breves y momentos en los que los estudiantes participan activamente. Hablar más fuerte aumenta el ruido, el castigo colectivo afecta a quienes sí atienden y dictar mantiene ocupados a los estudiantes sin que aprendan.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito principal de realizar asambleas de aula periódicas?",
+    "opciones": [
+      "Que el docente informe al curso las sanciones aplicadas durante la semana",
+      "Que los estudiantes elijan cada semana a un representante distinto del curso",
+      "Que el curso revise la lista de notas del periodo y las compare entre todos",
+      "Que el curso dialogue sobre su convivencia y tome decisiones de manera colectiva"
+    ],
+    "correcta": "D",
+    "explicacion": "La asamblea de aula es un espacio de participación en el que el grupo analiza su convivencia, propone soluciones y llega a acuerdos, lo que desarrolla competencias ciudadanas. No es un espacio para anunciar sanciones, para cambiar de representante cada semana ni para comparar notas.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante se mantiene aislado: no habla con sus compañeros y evita participar en clase. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Pedirle que exponga frente a todo el curso para que pierda el miedo a participar",
+      "Acercarse a conocer sus intereses y propiciar que participe en actividades en grupos pequeños",
+      "Dejarlo tranquilo, porque esa es su personalidad y no hay nada que hacer al respecto",
+      "Pedir a la familia que lo lleve al psicólogo sin haber hablado antes con el estudiante"
+    ],
+    "correcta": "B",
+    "explicacion": "Construir un vínculo y ofrecer formas graduales de participación, como los grupos pequeños, ayuda a que el estudiante se integre a su ritmo. Exponerlo frente a todos puede aumentar su ansiedad, asumir que no hay nada que hacer lo deja aislado y remitirlo sin conocer la situación es precipitado; si hay señales de riesgo, se acude a orientación escolar.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Mientras los estudiantes resuelven una actividad en clase, ¿qué práctica del docente ayuda más a prevenir problemas de convivencia y de aprendizaje?",
+    "opciones": [
+      "Quedarse en el escritorio para atender a quienes se acerquen con dudas",
+      "Ubicarse al frente del salón para vigilar desde allí a todo el curso",
+      "Recorrer el salón, acompañar el trabajo y anticipar las dificultades",
+      "Aprovechar ese tiempo para calificar los trabajos que tiene pendientes"
+    ],
+    "correcta": "C",
+    "explicacion": "Circular por el salón permite acompañar el trabajo, detectar dificultades a tiempo y prevenir conflictos con la cercanía. Esperar en el escritorio atiende solo a quienes se acercan, vigilar desde el frente no permite acompañar y calificar en ese momento desatiende al curso.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué principio orienta el enfoque de disciplina positiva en el aula?",
+    "opciones": [
+      "Ser flexible con las normas para ganarse la confianza y el aprecio de los estudiantes",
+      "Ser estricto con los castigos para que los estudiantes aprendan a respetar las normas",
+      "Dejar que cada estudiante decida qué normas está dispuesto a cumplir en la clase",
+      "Ser firme y amable a la vez: mantener los límites con respeto y enseñar alternativas"
+    ],
+    "correcta": "D",
+    "explicacion": "La disciplina positiva combina firmeza (límites claros y consistentes) con amabilidad (respeto y vínculo), y busca enseñar habilidades en lugar de castigar. La permisividad, el castigo como estrategia principal y la ausencia de normas comunes contradicen ese enfoque.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En un curso se pierde mucho tiempo cada vez que se cambia de actividad, por ejemplo, al pasar del trabajo individual al trabajo en grupos. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Evitar los cambios de actividad y trabajar toda la clase de forma individual",
+      "Anunciar la transición, dar instrucciones claras y definir un tiempo para hacerla",
+      "Esperar en silencio a que el curso se organice por su cuenta, sin intervenir",
+      "Hacer los cambios de actividad solo cuando el curso esté completamente callado"
+    ],
+    "correcta": "B",
+    "explicacion": "Las transiciones fluyen mejor cuando se anticipan y se enseñan: aviso previo, instrucciones precisas y un tiempo definido. Eliminar los cambios empobrece la clase, esperar sin intervenir prolonga el desorden y exigir silencio absoluto antes de cada cambio no enseña cómo hacerlo.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante nuevo es excluido por sus compañeros en los trabajos en grupo y en los descansos. ¿Qué estrategia de aula es la más adecuada?",
+    "opciones": [
+      "Organizar actividades cooperativas con roles que lo integren con distintos compañeros",
+      "Pedirle al curso, en un llamado general, que sea más amable con el estudiante nuevo",
+      "Asignarle siempre trabajos individuales para que no tenga que depender del grupo",
+      "Esperar a que, con el paso del tiempo, el estudiante se adapte por sí mismo al curso"
+    ],
+    "correcta": "A",
+    "explicacion": "Las actividades cooperativas con roles definidos crean oportunidades reales de interacción y obligan a contar con el aporte de cada uno, lo que favorece la integración. Un llamado general tiene poco efecto, aislarlo en trabajos individuales refuerza la exclusión y esperar deja la situación sin atender.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica construye un clima de aula en el que los estudiantes se atreven a participar?",
+    "opciones": [
+      "Valorar los errores como oportunidad de aprendizaje y no permitir burlas",
+      "Corregir de inmediato y frente al curso cada error que comete un estudiante",
+      "Preguntar únicamente a los estudiantes que levantan la mano para participar",
+      "Reconocer en clase solamente las respuestas que son completamente correctas"
+    ],
+    "correcta": "A",
+    "explicacion": "Los estudiantes participan cuando sienten que equivocarse es seguro: el error se trata como parte del aprendizaje y las burlas no se toleran. Corregir en público cada error, preguntar solo a quienes se ofrecen o premiar únicamente las respuestas correctas hace que muchos prefieran no arriesgarse.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cómo conviene formular los acuerdos de convivencia de un curso?",
+    "opciones": [
+      "Numerosos, para que cubran cada situación que se pueda presentar",
+      "Escritos como prohibiciones, para que queden claros los límites",
+      "Definidos por el docente, sin necesidad de explicarlos al curso",
+      "Pocos, claros, en positivo y construidos con los estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "Los acuerdos funcionan mejor cuando son pocos y comprensibles, dicen qué hacer (en positivo) y se construyen con el grupo, lo que aumenta el compromiso. Una lista larga es difícil de recordar, las prohibiciones no enseñan la conducta esperada y las normas impuestas sin explicación generan menos adhesión.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes actividades desarrolla mejor la empatía en los estudiantes?",
+    "opciones": [
+      "Memorizar la definición de empatía y presentarla en una evaluación escrita",
+      "Copiar en el cuaderno los artículos del manual de convivencia sobre el respeto",
+      "Analizar un caso desde la mirada y los sentimientos de cada persona involucrada",
+      "Hacer una cartelera con imágenes y frases sobre los valores de la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "La empatía es una competencia emocional que se desarrolla poniéndose en el lugar del otro: analizar cómo vive cada persona una situación es practicarla. Memorizar definiciones, copiar normas o hacer carteleras transmite información, pero no ejercita la capacidad de comprender lo que otros sienten.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante desafía con frecuencia las indicaciones del docente frente al curso. ¿Cuál es la estrategia más adecuada a mediano plazo?",
+    "opciones": [
+      "Responderle cada vez con la misma firmeza frente al curso para no perder la autoridad",
+      "Hablar en privado para entender qué le ocurre, acordar metas y hacer seguimiento con la familia",
+      "Ignorar por completo sus desafíos para que deje de recibir atención en la clase",
+      "Solicitar su traslado a otro curso para que no siga afectando el clima del grupo"
+    ],
+    "correcta": "B",
+    "explicacion": "Las conductas desafiantes repetidas suelen tener causas que conviene entender; una conversación privada, metas concretas y seguimiento con la familia permiten trabajarlas. El enfrentamiento público escala la situación, ignorarla del todo deja sin límites la conducta y el traslado solo cambia el problema de lugar.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Muchos estudiantes llegan tarde a la primera hora de clase. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Esperar a que lleguen todos los estudiantes para empezar la clase sin que nadie se atrase",
+      "Cerrar la puerta del salón e impedir la entrada a quienes lleguen después de la hora",
+      "Repetir para los que llegan tarde todo lo que se explicó al comienzo de la clase",
+      "Iniciar puntualmente con una actividad corta y valiosa, y analizar con el curso las causas"
+    ],
+    "correcta": "D",
+    "explicacion": "Empezar a tiempo con algo que valga la pena muestra que el inicio importa, y analizar las causas permite encontrar soluciones (transporte, horarios). Esperar a todos premia la tardanza, impedir la entrada vulnera el derecho a la educación y repetirlo todo desaprovecha el tiempo de quienes llegaron puntuales.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Alguien rompió un vidrio del salón y nadie dice quién fue. El docente decide dejar sin descanso a todo el curso hasta que aparezca el responsable. ¿Cómo se valora esta decisión?",
+    "opciones": [
+      "Inadecuada, porque sanciona a estudiantes que no cometieron la falta",
+      "Adecuada, porque la presión del grupo llevará al responsable a confesar",
+      "Inadecuada solo si no se informa antes a las familias del curso",
+      "Adecuada si se acompaña de una charla sobre el cuidado del salón"
+    ],
+    "correcta": "A",
+    "explicacion": "Los castigos colectivos sancionan a quienes no cometieron la falta, vulneran el debido proceso y deterioran la relación con el grupo. Que la presión funcione, que se informe a las familias o que se acompañe de una charla no cambia que la medida es injusta; lo adecuado es indagar y abordar la situación según el manual de convivencia.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para mejorar la convivencia de un curso, ¿qué estrategia de trabajo con las familias es la más adecuada?",
+    "opciones": [
+      "Llamarlas solamente cuando su hijo comete una falta para que conozcan lo que pasó",
+      "Pedirles que castiguen en la casa las faltas que sus hijos cometen en el colegio",
+      "Vincularlas a talleres y acuerdos sobre pautas de convivencia coherentes entre la casa y el colegio",
+      "Enviarles el manual de convivencia al inicio del año y no volver a tratar el tema"
+    ],
+    "correcta": "C",
+    "explicacion": "La convivencia mejora cuando familia y escuela actúan de forma coherente; los talleres y acuerdos construyen esa corresponsabilidad. Contactarlas solo ante faltas limita la relación a lo negativo, delegarles el castigo no es formativo y enviar el manual sin más no genera participación.",
+    "fuentes": "Gestión de aula y clima escolar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, la evaluación de los aprendizajes de los estudiantes se realiza en los ámbitos:",
+    "opciones": [
+      "municipal, departamental y nacional",
+      "diagnóstico, formativo y sumativo",
+      "internacional, nacional e institucional",
+      "académico, convivencial y personal"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 1 establece tres ámbitos: internacional (pruebas que permiten compararse con otros países), nacional (pruebas censales del MEN y el ICFES) e institucional (la evaluación que hacen los establecimientos en el aula). Las demás opciones confunden los ámbitos con niveles territoriales, tipos de evaluación o dimensiones del estudiante.",
+    "fuentes": "Decreto 1290 de 2009, art. 1 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "En el ámbito nacional que describe el Decreto 1290 de 2009, ¿quiénes realizan las pruebas censales para monitorear la calidad de la educación?",
+    "opciones": [
+      "Las secretarías de educación de cada entidad territorial",
+      "Cada establecimiento educativo, mediante su SIEE",
+      "El consejo académico de cada institución oficial",
+      "El Ministerio de Educación Nacional y el ICFES"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 1 dispone que el Ministerio de Educación Nacional y el ICFES realizarán pruebas censales con el fin de monitorear la calidad de la educación de los establecimientos, con fundamento en los estándares básicos. La evaluación que hacen las instituciones corresponde al ámbito institucional.",
+    "fuentes": "Decreto 1290 de 2009, art. 1 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes es un propósito de la evaluación institucional de los estudiantes, según el Decreto 1290 de 2009?",
+    "opciones": [
+      "Ubicar a los estudiantes en cursos separados según su rendimiento académico del año anterior",
+      "Identificar las características personales, intereses, ritmos de desarrollo y estilos de aprendizaje",
+      "Establecer la asignación salarial de los docentes según los resultados de sus estudiantes",
+      "Seleccionar a los estudiantes que tendrán derecho a presentar las pruebas de Estado"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 3 incluye entre los propósitos de la evaluación institucional identificar las características personales, intereses, ritmos de desarrollo y estilos de aprendizaje del estudiante para valorar sus avances. El decreto no contempla separar cursos por rendimiento, fijar salarios ni seleccionar quién presenta las pruebas de Estado.",
+    "fuentes": "Decreto 1290 de 2009, art. 3 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "¿Cuál de los siguientes NO es un propósito de la evaluación institucional según el artículo 3 del Decreto 1290 de 2009?",
+    "opciones": [
+      "Excluir de la institución a los estudiantes que presentan desempeño bajo reiterado",
+      "Determinar la promoción de los estudiantes al grado siguiente",
+      "Aportar información para ajustar e implementar el plan de mejoramiento institucional",
+      "Proporcionar información básica para consolidar o reorientar los procesos educativos"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 3 señala como propósitos, entre otros, determinar la promoción, aportar información para el plan de mejoramiento institucional, proporcionar información para consolidar o reorientar los procesos educativos y apoyar a los estudiantes con debilidades. La evaluación no tiene como propósito excluir estudiantes.",
+    "fuentes": "Decreto 1290 de 2009, art. 3 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 4 del Decreto 1290 de 2009, ¿cuál de los siguientes elementos debe incluir el sistema institucional de evaluación de los estudiantes (SIEE)?",
+    "opciones": [
+      "Las instancias, procedimientos y mecanismos para atender y resolver las reclamaciones",
+      "El manual de funciones y competencias de los docentes y directivos docentes",
+      "El presupuesto anual del fondo de servicios educativos de la institución",
+      "Los requisitos para la vinculación de nuevos docentes a la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 4 enumera los componentes del SIEE: criterios de evaluación y promoción, escala de valoración y su equivalencia, estrategias de valoración integral, acciones de seguimiento, autoevaluación, estrategias de apoyo, periodicidad y estructura de los informes, instancias y mecanismos para atender reclamaciones, y mecanismos de participación, entre otros. Las demás opciones son asuntos administrativos que no hacen parte del SIEE.",
+    "fuentes": "Decreto 1290 de 2009, art. 4 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Una institución califica a sus estudiantes con una escala numérica de 1,0 a 5,0. ¿Qué exige el Decreto 1290 de 2009 al respecto?",
+    "opciones": [
+      "Que reemplace la escala numérica por la escala de valoración nacional",
+      "Que solicite al Ministerio de Educación una autorización para usarla",
+      "Que use la escala numérica únicamente en los grados de la primaria",
+      "Que su escala exprese la equivalencia con la escala de valoración nacional"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 5 permite que cada establecimiento defina y adopte su escala de valoración, pero exige que exprese su equivalencia con la escala nacional (desempeño superior, alto, básico y bajo) para facilitar la movilidad de los estudiantes. No obliga a reemplazarla, no requiere autorización del Ministerio y no la limita a algunos grados.",
+    "fuentes": "Decreto 1290 de 2009, art. 5 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, el desempeño básico se entiende como:",
+    "opciones": [
+      "la no superación de los desempeños necesarios en las áreas obligatorias y fundamentales",
+      "la superación de los desempeños necesarios en las áreas obligatorias, según los referentes nacionales y el PEI",
+      "el logro de todos los desempeños propuestos con un nivel excepcional de profundidad",
+      "el cumplimiento del porcentaje mínimo de asistencia que exige la institución educativa"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 5 define el desempeño básico como la superación de los desempeños necesarios en relación con las áreas obligatorias y fundamentales, teniendo como referente los estándares básicos, las orientaciones del Ministerio y lo establecido en el PEI. El desempeño bajo es la no superación de esos desempeños, y la asistencia es un criterio distinto.",
+    "fuentes": "Decreto 1290 de 2009, art. 5 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, cuando un establecimiento determina que un estudiante no puede ser promovido al grado siguiente, debe:",
+    "opciones": [
+      "retirarlo de la institución si es la segunda vez que no es promovido",
+      "remitirlo a otra institución que tenga cupos disponibles para el grado",
+      "garantizarle, en todos los casos, el cupo para que continúe su proceso formativo",
+      "promoverlo de todos modos, firmando un compromiso académico con la familia"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 6 dispone que, cuando un establecimiento determine que un estudiante no puede ser promovido, debe garantizarle en todos los casos el cupo para que continúe con su proceso formativo. No contempla retirarlo, remitirlo a otra institución ni promoverlo con un compromiso.",
+    "fuentes": "Decreto 1290 de 2009, art. 6 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿quién define el porcentaje de asistencia que incide en la promoción del estudiante?",
+    "opciones": [
+      "El Ministerio de Educación Nacional",
+      "La secretaría de educación certificada",
+      "El Instituto Colombiano para la Evaluación de la Educación",
+      "Cada establecimiento educativo"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 6 establece que cada establecimiento educativo determinará los criterios de promoción en su SIEE y definirá el porcentaje de asistencia que incida en la promoción del estudiante. No lo fija el Ministerio, la secretaría de educación ni el ICFES.",
+    "fuentes": "Decreto 1290 de 2009, art. 6 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Además de la promoción anticipada por rendimiento superior, ¿qué deben hacer los establecimientos según el artículo 7 del Decreto 1290 de 2009?",
+    "opciones": [
+      "Promover automáticamente a los estudiantes que hayan repetido el mismo grado dos veces",
+      "Adoptar criterios y procesos para facilitar la promoción de quienes no la obtuvieron el año anterior",
+      "Reservar cupos en grados superiores para los estudiantes con desempeño superior",
+      "Aplicar al inicio del año un examen de validación a todos los estudiantes repitentes"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 7, además de regular la promoción anticipada por rendimiento superior, dispone que los establecimientos deben adoptar criterios y procesos para facilitar la promoción al grado siguiente de los estudiantes que no la obtuvieron en el año lectivo anterior. No ordena promociones automáticas, reservas de cupos ni exámenes de validación generales.",
+    "fuentes": "Decreto 1290 de 2009, art. 7 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, una vez definido y aprobado el sistema institucional de evaluación de los estudiantes, el establecimiento debe:",
+    "opciones": [
+      "incorporarlo en el PEI y divulgarlo a la comunidad educativa",
+      "enviarlo al ICFES para que valide sus criterios de promoción",
+      "aplicarlo solo a los estudiantes que ingresen el año siguiente",
+      "renovarlo por completo al iniciar cada periodo académico"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 8 señala, entre los pasos para crear el SIEE, definirlo, socializarlo, aprobarlo en el consejo directivo, incorporarlo en el PEI y divulgarlo a la comunidad educativa. No requiere validación del ICFES, se aplica a todos los estudiantes y no se renueva por completo cada periodo.",
+    "fuentes": "Decreto 1290 de 2009, art. 8 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿cuál de los siguientes es un derecho del estudiante en relación con la evaluación?",
+    "opciones": [
+      "Proponer al docente la nota que considera justa para cada una de sus actividades",
+      "Ser promovido al grado siguiente si cumple con el porcentaje de asistencia exigido",
+      "Conocer desde el inicio del año los criterios, procedimientos e instrumentos de evaluación y promoción",
+      "Recibir una nota igual al promedio del curso cuando no presenta una evaluación"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 12 reconoce, entre los derechos del estudiante, conocer el SIEE (criterios, procedimientos e instrumentos de evaluación y promoción) desde el inicio del año escolar. La asistencia es solo uno de los criterios de promoción, y las demás opciones no son derechos previstos en el decreto.",
+    "fuentes": "Decreto 1290 de 2009, art. 12 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con desempeño bajo pide ayuda para superar sus dificultades en matemáticas. ¿Qué derecho le reconoce el Decreto 1290 de 2009?",
+    "opciones": [
+      "Presentar la misma evaluación tantas veces como lo considere necesario",
+      "Solicitar que otro docente del área asuma la valoración de su desempeño",
+      "Obtener una nota aprobatoria si entrega un trabajo escrito adicional",
+      "Recibir asesoría y acompañamiento de los docentes para superar sus debilidades"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 12 incluye el derecho a recibir la asesoría y el acompañamiento de los docentes para superar las debilidades en el aprendizaje. Las estrategias concretas de apoyo las define cada institución en su SIEE, pero el decreto no reconoce repetir evaluaciones sin límite, cambiar de evaluador ni aprobar automáticamente con un trabajo.",
+    "fuentes": "Decreto 1290 de 2009, art. 12 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿cuál de los siguientes es un deber del estudiante en el proceso formativo?",
+    "opciones": [
+      "Cumplir las recomendaciones y compromisos adquiridos para superar sus debilidades",
+      "Evaluar el desempeño de sus docentes al finalizar cada periodo académico",
+      "Elaborar junto con el docente los instrumentos de evaluación de cada área",
+      "Aprobar todas las áreas del plan de estudios para poder continuar en la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 13 establece como deberes del estudiante cumplir con los compromisos académicos y de convivencia definidos por la institución y cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades. Las demás opciones no son deberes que señale el decreto, y no aprobar no implica perder el cupo.",
+    "fuentes": "Decreto 1290 de 2009, art. 13 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿cuál de los siguientes es un derecho de los padres de familia?",
+    "opciones": [
+      "Modificar las notas de sus hijos cuando no estén de acuerdo",
+      "Recibir los informes periódicos de evaluación de sus hijos",
+      "Decidir la promoción de sus hijos al grado siguiente",
+      "Escoger los docentes que evaluarán a sus hijos en cada área"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 14 reconoce a los padres, entre otros derechos, conocer el SIEE, acompañar el proceso evaluativo, recibir los informes periódicos de evaluación y recibir respuestas oportunas a sus inquietudes. No les da facultad para modificar notas, decidir la promoción ni escoger a los docentes.",
+    "fuentes": "Decreto 1290 de 2009, art. 14 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿qué órgano del establecimiento sirve de instancia decisoria sobre las reclamaciones que presenten los estudiantes o sus padres en relación con la evaluación o la promoción?",
+    "opciones": [
+      "El consejo académico",
+      "El comité escolar de convivencia",
+      "El consejo directivo",
+      "El consejo de padres de familia"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 11 establece, entre las responsabilidades del establecimiento, servir a través del consejo directivo de instancia decisoria sobre las reclamaciones relacionadas con la evaluación o la promoción. El consejo académico cumple funciones de orientación pedagógica, y el comité de convivencia y el consejo de padres no tienen esa función.",
+    "fuentes": "Decreto 1290 de 2009, art. 11 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Antes de la expedición del Decreto 1290 de 2009, la evaluación y promoción de los estudiantes estaban reguladas principalmente por el Decreto 230 de 2002. ¿Cuál es hoy la situación de ese decreto?",
+    "opciones": [
+      "Fue derogado por el Decreto 1290 de 2009",
+      "Sigue vigente para la educación primaria",
+      "Sigue vigente junto con el Decreto 1290",
+      "Fue elevado a ley por el Congreso"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto 1290 de 2009 derogó los Decretos 230 y 3055 de 2002, que regulaban la evaluación y la promoción. Por eso, hoy la evaluación de los aprendizajes y la promoción en básica y media se rigen por el Decreto 1290, compilado en el Decreto 1075 de 2015.",
+    "fuentes": "Decreto 1290 de 2009, art. 19 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  }
+]

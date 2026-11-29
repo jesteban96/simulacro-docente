@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "A usted le encargan liderar el comité que organizará la feria de la ciencia, que será en un mes. ¿Cuál es la mejor forma de empezar?",
+    "opciones": [
+      "Hacer usted mismo las tareas más importantes para asegurar que todo salga bien en la feria",
+      "Definir con el comité las tareas, los responsables y las fechas, y revisar los avances cada semana",
+      "Dejar que cada integrante haga lo que considere necesario, sin coordinarse con los demás",
+      "Esperar a la semana de la feria para repartir entre los integrantes las tareas pendientes"
+    ],
+    "correcta": "B",
+    "explicacion": "Liderar un equipo con un plazo corto exige planear con el grupo, asignar responsables y hacer seguimiento periódico. Concentrar el trabajo en el líder sobrecarga y resta compromiso, la falta de coordinación produce vacíos y duplicaciones, y aplazar la organización pone en riesgo el evento.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted propone a su área incorporar la evaluación formativa, pero varios colegas se muestran reacios porque creen que les quitará tiempo. ¿Qué hace?",
+    "opciones": [
+      "Escuchar sus preocupaciones, mostrar ejemplos concretos y proponer una prueba voluntaria",
+      "Exigir que todos los docentes apliquen el cambio a partir de la próxima semana",
+      "Abandonar la propuesta, porque no hubo un acuerdo inicial entre los docentes",
+      "Pedirle al rector que sancione a los docentes que no apliquen la propuesta"
+    ],
+    "correcta": "A",
+    "explicacion": "La resistencia al cambio se trabaja escuchando las preocupaciones, mostrando cómo funciona la propuesta en la práctica y dando espacio para probarla. Imponerla o pedir sanciones genera rechazo, y abandonarla ante la primera objeción renuncia a una mejora que podría lograrse con diálogo.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Como coordinador de un proyecto, usted necesita delegar la organización de los talleres para las familias. ¿Cuál es la forma más adecuada de hacerlo?",
+    "opciones": [
+      "Asignar la tarea a cualquier integrante y no volver a preguntar por ella hasta el final",
+      "Asignar solamente las tareas que nadie del equipo quiere asumir por su cuenta",
+      "Asignarla según las capacidades de la persona, aclarar el resultado esperado y dar seguimiento",
+      "Asignar la tarea y, al final, rehacerla usted para garantizar que quede bien hecha"
+    ],
+    "correcta": "C",
+    "explicacion": "Delegar bien implica elegir a la persona adecuada, acordar qué se espera y acompañar el proceso. Delegar sin seguimiento expone el resultado, delegar solo lo que nadie quiere desmotiva y rehacer el trabajo de otros quita sentido a la delegación y desautoriza a quien lo hizo.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Usted lidera el equipo del proyecto ambiental y quiere que sus integrantes sean puntuales en las reuniones. ¿Qué acción tiene mayor efecto?",
+    "opciones": [
+      "Enviar un mensaje recordando la importancia de la puntualidad cada semana",
+      "Anotar en un registro los nombres de quienes llegan tarde a cada reunión",
+      "Repetir lo tratado para los que lleguen tarde, cuantas veces sea necesario",
+      "Llegar usted siempre a tiempo y empezar las reuniones a la hora acordada"
+    ],
+    "correcta": "D",
+    "explicacion": "El ejemplo del líder es una de sus herramientas más poderosas: si cumple los acuerdos y respeta los horarios, el equipo tiende a hacer lo mismo. Los recordatorios ayudan poco si el líder no cumple, el registro de tardanzas genera un clima de control y repetir lo tratado premia la impuntualidad.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Usted acompaña al consejo estudiantil, que se reúne poco y no propone iniciativas. ¿Qué hace para fortalecer el liderazgo de los estudiantes?",
+    "opciones": [
+      "Entregarles una lista de tareas definidas por los docentes para que las ejecuten durante el año",
+      "Acompañarlos para que identifiquen un problema real de la institución y diseñen un proyecto propio",
+      "Proponer a las directivas que se reemplace a los representantes por estudiantes más activos",
+      "Dejar que el consejo funcione solo, sin intervenir, para no influir en sus decisiones"
+    ],
+    "correcta": "B",
+    "explicacion": "El liderazgo estudiantil se desarrolla cuando los estudiantes asumen problemas reales con acompañamiento adulto. Darles tareas ya definidas los convierte en ejecutores, reemplazarlos desconoce su elección democrática y dejarlos solos, sin orientación, mantiene la falta de iniciativa.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted asume como jefe de un área que en los últimos años ha trabajado sin metas comunes. ¿Cuál es la mejor manera de iniciar su gestión?",
+    "opciones": [
+      "Construir con el equipo un diagnóstico del área y unas metas compartidas para el año",
+      "Presentar al equipo un plan de trabajo que usted ya elaboró completamente solo",
+      "Mantener lo que el área venía haciendo para evitar tensiones con los compañeros",
+      "Pedir que cada docente formule su propio plan de trabajo sin coordinarse con nadie"
+    ],
+    "correcta": "A",
+    "explicacion": "Un líder construye dirección con su equipo: un diagnóstico compartido y metas acordadas generan compromiso. Un plan elaborado en solitario se percibe como impuesto, mantener la inercia perpetúa el problema y los planes individuales sin coordinación no crean un rumbo común.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En el proyecto que usted lidera, un colega lleva varias semanas sin entregar lo que le corresponde. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Retirarlo del proyecto sin hablar con él y asignar su parte a otro de los integrantes",
+      "Anunciar en la próxima reunión del equipo quién no ha cumplido con sus compromisos",
+      "Hacer usted mismo la parte del colega para que el proyecto no se atrase más",
+      "Conversar en privado, reconocer sus aportes, señalar lo pendiente y acordar apoyos y fechas"
+    ],
+    "correcta": "D",
+    "explicacion": "Un buen líder aborda los incumplimientos de forma directa, respetuosa y privada, buscando entender las causas y acordando cómo avanzar. Retirarlo sin hablar o exponerlo en público deteriora la relación, y asumir su trabajo oculta el problema y sobrecarga al líder.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Después de unos resultados bajos en la prueba institucional, el equipo de docentes que usted lidera está desanimado. ¿Qué hace?",
+    "opciones": [
+      "Recordarles que los resultados dependen solo de su esfuerzo y exigirles mucho más trabajo",
+      "Restarles importancia a los resultados, diciendo que esas pruebas no miden nada útil",
+      "Analizar con el equipo las causas, reconocer los avances logrados y fijar metas alcanzables",
+      "Cambiar todas las estrategias de enseñanza de inmediato, sin analizar qué ocurrió"
+    ],
+    "correcta": "C",
+    "explicacion": "Ante el desánimo, el líder ayuda a entender lo ocurrido, valora lo que sí funcionó y propone metas realistas que devuelvan la confianza. Culpar y exigir más desmotiva, minimizar los resultados impide aprender de ellos y cambiarlo todo sin análisis puede descartar lo que sí funcionaba.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "En su equipo hay una docente recién vinculada, sin experiencia en proyectos, y un docente con años de experiencia en ellos. ¿Cómo debería ajustar su forma de liderar con cada uno?",
+    "opciones": [
+      "Dar a los dos exactamente el mismo nivel de supervisión, para que el trato sea igual",
+      "Dar total autonomía a la docente nueva para que aprenda a resolver por su cuenta",
+      "Dar a la docente nueva orientación y acompañamiento cercanos, y al experimentado más autonomía",
+      "Supervisar de cerca al docente experimentado, porque tiene más tareas a su cargo"
+    ],
+    "correcta": "C",
+    "explicacion": "El liderazgo eficaz se adapta al nivel de experiencia de cada persona: quien empieza necesita más orientación y acompañamiento, y quien domina la tarea rinde mejor con autonomía. Un trato idéntico desatiende esas diferencias, la autonomía total a quien no tiene experiencia la deja sola y la supervisión estrecha al experto lo desmotiva.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En un proyecto de aula, los grupos de trabajo de su curso se dispersan y pocos estudiantes asumen responsabilidades. ¿Qué estrategia de liderazgo en el aula es la más adecuada?",
+    "opciones": [
+      "Calificar solo el producto final y dejar que cada grupo se organice como quiera",
+      "Asignar roles rotativos en cada grupo y acordar con el curso metas y tiempos de entrega",
+      "Nombrar en cada grupo a un estudiante que haga el trabajo de los demás integrantes",
+      "Eliminar el trabajo en grupos y pedir que cada estudiante haga el proyecto solo"
+    ],
+    "correcta": "B",
+    "explicacion": "Los roles rotativos distribuyen responsabilidades y dan a todos la oportunidad de liderar, y las metas acordadas dan dirección al grupo. Calificar solo el producto final no orienta el proceso, cargar el trabajo en un estudiante es injusto y eliminar los grupos renuncia al aprendizaje colaborativo.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted está a cargo de una sede rural un día en que el director no se encuentra, y se suspende el servicio de agua a media mañana. ¿Qué hace?",
+    "opciones": [
+      "Proteger a los estudiantes, informar a las familias y a la dirección y seguir el plan de contingencia",
+      "Suspender las clases y esperar en la sede a que cada familia recoja a su hijo",
+      "Continuar la jornada normalmente y avisarle a la dirección al final del día",
+      "Llamar al director y no tomar ninguna decisión hasta que él le responda"
+    ],
+    "correcta": "A",
+    "explicacion": "Ante una emergencia, quien está a cargo debe actuar: priorizar la seguridad de los estudiantes, comunicar a las familias y a la dirección y aplicar el plan previsto. Suspender sin un plan ni aviso organizado deja a las familias sin información, seguir como si nada y avisar al final ignora un riesgo de salubridad, y quedarse esperando la respuesta del director es una omisión de quien está a cargo.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Una colega le propone una idea muy buena para mejorar el proyecto de lectura, y a usted le corresponde presentar el proyecto ante el consejo académico. ¿Qué hace?",
+    "opciones": [
+      "Presentar la idea como propia, porque usted es el líder del proyecto",
+      "Presentar la idea sin decir de quién fue, para no generar celos",
+      "No presentar la idea, porque no surgió de usted como líder del proyecto",
+      "Presentar la idea reconociendo ante el consejo que la propuso su colega"
+    ],
+    "correcta": "D",
+    "explicacion": "Reconocer públicamente el aporte de los demás es una muestra de integridad y motiva al equipo a seguir proponiendo. Apropiarse de la idea es deshonesto, omitir la autoría desconoce a la colega y descartarla por no ser propia hace perder una mejora valiosa.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Su equipo propone por mayoría una estrategia que usted, como líder, considera pedagógicamente inadecuada. ¿Qué hace?",
+    "opciones": [
+      "Aceptar la propuesta para no perder el apoyo del equipo, aunque no la comparta",
+      "Exponer sus argumentos con evidencias y abrir una discusión antes de tomar la decisión",
+      "Rechazar la propuesta sin dar explicaciones, porque la decisión le corresponde al líder",
+      "Aceptarla en la reunión y después aplicar sin avisar la estrategia que usted prefiere"
+    ],
+    "correcta": "B",
+    "explicacion": "Liderar no es imponer ni ceder: es argumentar con evidencias y propiciar una deliberación que permita decidir mejor. Aceptar por complacencia sacrifica la calidad pedagógica, rechazar sin explicaciones es autoritario y aceptar en público para luego hacer otra cosa destruye la confianza del equipo.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes prácticas refleja mejor un liderazgo distribuido en una institución educativa?",
+    "opciones": [
+      "Que el rector tome personalmente todas las decisiones pedagógicas de la institución",
+      "Que los docentes con más antigüedad lideren siempre los proyectos institucionales",
+      "Que cada docente trabaje por su cuenta, sin coordinarse con los demás",
+      "Que distintos docentes conduzcan proyectos según su experiencia y sus fortalezas"
+    ],
+    "correcta": "D",
+    "explicacion": "El liderazgo distribuido reconoce que el liderazgo no está solo en el cargo directivo: distintas personas asumen la conducción de procesos según lo que saben hacer. Centralizar todas las decisiones o asignarlas por antigüedad lo contradice, y trabajar sin coordinación no es liderazgo compartido sino ausencia de él.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted lidera el plan de mejoramiento del área de matemáticas y debe decidir en qué enfocar los esfuerzos del año. ¿Cuál es el mejor punto de partida?",
+    "opciones": [
+      "Adoptar una estrategia novedosa que vio en internet y que parece tener muy buenos resultados",
+      "Repetir lo que funcionó en otro colegio, sin revisar si el contexto es parecido al de la institución",
+      "Analizar los resultados de las evaluaciones y priorizar con el equipo las dificultades más frecuentes",
+      "Decidir con base en la opinión del docente con más años de experiencia en la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "Las decisiones de mejora deben basarse en evidencias del propio contexto: los resultados de los estudiantes muestran dónde están las dificultades, y priorizarlas con el equipo genera compromiso. Las estrategias de moda o importadas sin análisis pueden no responder a los problemas reales, y la sola opinión de una persona no reemplaza los datos.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Como líder de varios proyectos, usted tiene esta semana más tareas de las que puede atender. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Priorizar según la importancia y la urgencia, y delegar lo que otros pueden hacer",
+      "Atender las tareas en el orden en que fueron llegando, sin importar su urgencia",
+      "Hacer un poco de cada tarea para avanzar en todas al mismo tiempo",
+      "Aplazar todas las tareas para la semana siguiente, cuando tenga más tiempo"
+    ],
+    "correcta": "A",
+    "explicacion": "Gestionar el tiempo implica distinguir lo importante de lo urgente y apoyarse en el equipo mediante la delegación. El orden de llegada ignora las prioridades, repartir el esfuerzo en todo sin criterio retrasa lo esencial y aplazarlo todo solo acumula el problema.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "El proyecto que usted lidera no alcanzó las metas previstas, y alguien del equipo propone ajustar algunas cifras del informe para no perder el apoyo de la secretaría de educación. ¿Qué hace?",
+    "opciones": [
+      "Ajustar un poco las cifras, para que el proyecto no pierda el apoyo financiero",
+      "Reportar los resultados reales y explicar las dificultades y los ajustes previstos",
+      "No entregar el informe hasta que el proyecto tenga mejores resultados",
+      "Entregar solo los datos favorables y omitir los que no muestran avances"
+    ],
+    "correcta": "B",
+    "explicacion": "La integridad del líder exige informar con veracidad; explicar las dificultades y el plan de ajuste es además una forma legítima de sostener el apoyo. Alterar cifras u omitir los datos desfavorables es deshonesto, y no entregar el informe incumple un compromiso con la entidad.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Usted va a liderar un nuevo proyecto de lectura para toda la institución. ¿Qué es lo más importante al presentarlo a la comunidad educativa?",
+    "opciones": [
+      "Explicar su propósito, sus metas y la forma en que cada uno puede participar",
+      "Presentar un cronograma detallado sin explicar para qué se hace el proyecto",
+      "Anunciar que el proyecto es obligatorio y que se hará seguimiento a quienes no participen",
+      "Presentarlo solo a los docentes de lenguaje, que son los responsables del tema"
+    ],
+    "correcta": "A",
+    "explicacion": "Comunicar la visión (para qué, hacia dónde y cómo puede aportar cada uno) es lo que genera adhesión a un proyecto. Un cronograma sin propósito no motiva, presentarlo como obligación vigilada genera resistencia y limitarlo a lenguaje desconoce que la lectura es responsabilidad de toda la institución.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En su curso, un estudiante tiene mucha influencia sobre sus compañeros y suele usarla para desordenar las clases. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Aislarlo del grupo para que su influencia sobre los demás disminuya",
+      "Ridiculizarlo frente al curso para quitarle prestigio ante sus compañeros",
+      "Asignarle una responsabilidad significativa en el curso y acompañarlo en ese rol",
+      "Ignorar su influencia y concentrarse solo en los demás estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "Un estudiante con liderazgo puede orientarse hacia fines positivos si se le da una responsabilidad real y se le acompaña. Aislarlo o ridiculizarlo genera resentimiento y vulnera su dignidad, e ignorarlo desaprovecha una capacidad que puede beneficiar al curso.",
+    "fuentes": "Competencias comportamentales: liderazgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

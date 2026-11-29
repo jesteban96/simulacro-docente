@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Las notas de siete estudiantes en una evaluación fueron: 3,5; 4,0; 3,5; 2,8; 4,5; 3,5 y 4,0. ¿Cuál es la moda?",
+    "opciones": [
+      "4,0",
+      "3,7",
+      "2,8",
+      "3,5"
+    ],
+    "correcta": "D",
+    "explicacion": "La moda es el valor que más se repite: 3,5 aparece tres veces, 4,0 dos veces y los demás una vez. 3,7 es aproximadamente la media, no la moda.",
+    "fuentes": "Medidas de tendencia central",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Las edades de seis estudiantes de un grupo de refuerzo son 11, 14, 12, 13, 15 y 12 años. ¿Cuál es el rango de las edades?",
+    "opciones": [
+      "4 años",
+      "3 años",
+      "13 años",
+      "12 años"
+    ],
+    "correcta": "A",
+    "explicacion": "El rango es la diferencia entre el dato mayor y el menor: 15 − 11 = 4 años. 12 es la moda y 13 se acerca a la media; ninguno mide la dispersión.",
+    "fuentes": "Medidas de dispersión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Siete estudiantes reportaron cuántos libros leyeron en el semestre: 2, 5, 1, 3, 8, 4 y 6. ¿Cuál es la mediana?",
+    "opciones": [
+      "3",
+      "4",
+      "4,14",
+      "5"
+    ],
+    "correcta": "B",
+    "explicacion": "Al ordenar los datos (1, 2, 3, 4, 5, 6, 8), el valor central, el cuarto de siete, es 4. Tomar el valor central sin ordenar da 3, y 4,14 es la media (29 ÷ 7), no la mediana.",
+    "fuentes": "Medidas de tendencia central",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En una institución, los tres periodos pesan 20 %, 30 % y 50 % de la nota final. Si un estudiante obtuvo 3,0; 4,0 y 4,5, respectivamente, ¿cuál es su nota final?",
+    "opciones": [
+      "3,83",
+      "4,00",
+      "4,05",
+      "4,15"
+    ],
+    "correcta": "C",
+    "explicacion": "Se multiplica cada nota por su peso: 3,0 × 0,2 + 4,0 × 0,3 + 4,5 × 0,5 = 0,6 + 1,2 + 2,25 = 4,05. El promedio simple (3,83) ignora que los periodos pesan distinto.",
+    "fuentes": "Media ponderada",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Cinco estudiantes donaron libros para la biblioteca: 2, 3, 4, 5 y 36. ¿Qué medida describe mejor cuántos libros donó un estudiante típico?",
+    "opciones": [
+      "La media, porque tiene en cuenta todos los datos del grupo",
+      "El rango, porque muestra la diferencia entre los datos",
+      "La mediana, porque un valor extremo eleva mucho la media",
+      "La moda, porque corresponde al valor más frecuente"
+    ],
+    "correcta": "C",
+    "explicacion": "La media es 50 ÷ 5 = 10, un valor que no se parece a lo que donó casi nadie, porque el dato 36 la arrastra hacia arriba. La mediana (4) no se afecta por ese valor extremo. El rango mide dispersión, no un valor típico, y aquí no hay moda porque ningún dato se repite.",
+    "fuentes": "Medidas de tendencia central",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El promedio de las primeras cuatro notas de una estudiante es 3,5. ¿Qué nota necesita en la quinta evaluación para que su promedio de las cinco notas sea 3,8?",
+    "opciones": [
+      "4,1",
+      "5,0",
+      "3,8",
+      "4,5"
+    ],
+    "correcta": "B",
+    "explicacion": "Para promediar 3,8 en cinco notas, la suma debe ser 3,8 × 5 = 19,0. Las cuatro primeras suman 3,5 × 4 = 14,0, así que la quinta debe ser 19,0 − 14,0 = 5,0.",
+    "fuentes": "Media aritmética",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Para sortear el orden de las exposiciones se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número par?",
+    "opciones": [
+      "1/3",
+      "1/6",
+      "2/3",
+      "1/2"
+    ],
+    "correcta": "D",
+    "explicacion": "Los resultados pares son 2, 4 y 6: tres casos favorables de seis posibles, es decir 3/6 = 1/2.",
+    "fuentes": "Probabilidad clásica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "En una bolsa están los nombres de 12 niñas y 18 niños. Se sacan al azar dos nombres, uno después del otro, sin devolver el primero. ¿Cuál es la probabilidad de que ambos sean de niñas?",
+    "opciones": [
+      "22/145",
+      "4/25",
+      "2/5",
+      "11/29"
+    ],
+    "correcta": "A",
+    "explicacion": "La probabilidad de que el primero sea de niña es 12/30; si lo fue, quedan 11 niñas entre 29 nombres. Entonces 12/30 × 11/29 = 132/870 = 22/145. 4/25 sería el resultado devolviendo el nombre, 2/5 es solo la primera extracción y 11/29 solo la segunda.",
+    "fuentes": "Probabilidad sin reposición",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "El pronóstico indica que la probabilidad de lluvia el día de la salida pedagógica es 0,35. ¿Cuál es la probabilidad de que no llueva ese día?",
+    "opciones": [
+      "0,35",
+      "0,65",
+      "0,50",
+      "0,30"
+    ],
+    "correcta": "B",
+    "explicacion": "Llover y no llover son sucesos complementarios: sus probabilidades suman 1. Por eso, 1 − 0,35 = 0,65.",
+    "fuentes": "Probabilidad del complemento",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En un curso de 40 estudiantes, 15 practican fútbol, 10 practican baloncesto y 5 practican ambos deportes. ¿Cuántos estudiantes no practican ninguno de los dos?",
+    "opciones": [
+      "15",
+      "10",
+      "25",
+      "20"
+    ],
+    "correcta": "D",
+    "explicacion": "Los que practican al menos un deporte son 15 + 10 − 5 = 20 (se resta 5 porque esos estudiantes se contaron dos veces). Los que no practican ninguno son 40 − 20 = 20. Sin restar los 5 se obtendría 15.",
+    "fuentes": "Conteo con conjuntos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "En un curso de 40 estudiantes, 15 practican fútbol, 10 practican baloncesto y 5 practican ambos. Si se elige un estudiante al azar, ¿cuál es la probabilidad de que practique solo fútbol?",
+    "opciones": [
+      "1/4",
+      "3/8",
+      "1/8",
+      "1/2"
+    ],
+    "correcta": "A",
+    "explicacion": "De los 15 que juegan fútbol, 5 también juegan baloncesto; los que practican solo fútbol son 10. La probabilidad es 10/40 = 1/4. 3/8 (15/40) incluye a quienes practican ambos deportes.",
+    "fuentes": "Probabilidad clásica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Un comité debe elegir, entre 5 estudiantes, a un representante y a un suplente; la misma persona no puede ocupar los dos cargos. ¿De cuántas maneras se puede hacer la elección?",
+    "opciones": [
+      "10",
+      "25",
+      "20",
+      "9"
+    ],
+    "correcta": "C",
+    "explicacion": "Hay 5 opciones para representante y, elegido este, quedan 4 para suplente: 5 × 4 = 20. Importa el orden porque los cargos son distintos; 10 sería el número de parejas sin distinguir cargos, y 25 permitiría repetir a la misma persona.",
+    "fuentes": "Técnicas de conteo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra las notas de un curso en una evaluación:\n\n| Nota | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|\n| Estudiantes | 3 | 5 | 8 | 4 |\n\n¿Cuál es el promedio del curso?",
+    "opciones": [
+      "3,50",
+      "3,00",
+      "4,00",
+      "3,65"
+    ],
+    "correcta": "D",
+    "explicacion": "Se multiplica cada nota por su frecuencia: 2 × 3 + 3 × 5 + 4 × 8 + 5 × 4 = 6 + 15 + 32 + 20 = 73. Hay 20 estudiantes, así que el promedio es 73 ÷ 20 = 3,65. El 3,50 resulta de promediar las notas sin tener en cuenta cuántos estudiantes obtuvieron cada una.",
+    "fuentes": "Media a partir de una tabla de frecuencias",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Las notas de seis estudiantes, ordenadas de menor a mayor, son: 3,0; 3,2; 3,8; 4,0; 4,4 y 4,6. ¿Cuál es la mediana?",
+    "opciones": [
+      "3,8",
+      "3,9",
+      "4,0",
+      "3,83"
+    ],
+    "correcta": "B",
+    "explicacion": "Con un número par de datos, la mediana es el promedio de los dos centrales: (3,8 + 4,0) ÷ 2 = 3,9. 3,83 es la media (23,0 ÷ 6), no la mediana.",
+    "fuentes": "Medidas de tendencia central",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "El curso 9A tiene 30 estudiantes con un promedio de 3,6 y el curso 9B tiene 20 estudiantes con un promedio de 4,1. ¿Cuál es el promedio de los 50 estudiantes?",
+    "opciones": [
+      "3,80",
+      "3,85",
+      "3,70",
+      "3,90"
+    ],
+    "correcta": "A",
+    "explicacion": "La suma de notas es 30 × 3,6 + 20 × 4,1 = 108 + 82 = 190, y 190 ÷ 50 = 3,80. Promediar 3,6 y 4,1 directamente (3,85) supone que ambos cursos tienen el mismo número de estudiantes.",
+    "fuentes": "Media ponderada",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Los cursos 10A y 10B tienen el mismo promedio en matemáticas: 3,5. En 10A las notas van de 3,2 a 3,8 y en 10B van de 1,5 a 5,0. ¿Qué se puede concluir con seguridad?",
+    "opciones": [
+      "Los estudiantes de 10A tienen mejor desempeño que los de 10B",
+      "Los dos cursos tienen exactamente la misma mediana",
+      "Las notas de 10B están más dispersas que las de 10A",
+      "En 10B reprobaron más estudiantes que en 10A"
+    ],
+    "correcta": "C",
+    "explicacion": "El rango de 10B (3,5) es mucho mayor que el de 10A (0,6): sus notas están más dispersas. Con el mismo promedio no se puede afirmar que un curso rinda mejor, y sin los datos completos no se conoce la mediana ni cuántos estudiantes reprobaron en cada curso.",
+    "fuentes": "Medidas de dispersión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Si a todas las notas de un curso se les suma 0,5 por una actividad de bonificación, ¿qué ocurre con la media y con el rango de las notas?",
+    "opciones": [
+      "La media aumenta 0,5 y el rango no cambia",
+      "La media y el rango aumentan 0,5 cada uno",
+      "La media no cambia y el rango aumenta 0,5",
+      "La media y el rango se mantienen iguales"
+    ],
+    "correcta": "A",
+    "explicacion": "Si todos los datos aumentan 0,5, la media también aumenta 0,5. El rango es la diferencia entre el mayor y el menor: ambos suben 0,5, así que su diferencia no cambia.",
+    "fuentes": "Propiedades de la media y el rango",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

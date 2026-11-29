@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Quienes defienden el uniforme escolar suelen decir que reduce las diferencias económicas entre estudiantes, porque todos visten igual. El argumento parece sólido, pero olvida un detalle: el uniforme también cuesta, y una familia con tres hijos puede gastar en él una parte importante de su ingreso al empezar el año. Además, las diferencias no desaparecen; se trasladan a los zapatos, el morral o el celular. Esto no prueba que el uniforme deba eliminarse. Prueba que, si se mantiene, la institución debería evitar exigencias costosas, como modelos exclusivos de un solo proveedor, y ofrecer alternativas a las familias que no puedan pagarlo.»\n\n¿Cuál es la tesis que defiende el autor del texto?",
+    "opciones": [
+      "El uniforme escolar debe eliminarse porque no reduce las diferencias económicas",
+      "Si se mantiene el uniforme, la institución debe evitar que sea costoso para las familias",
+      "El uniforme escolar elimina por completo las diferencias económicas entre estudiantes",
+      "Las familias con varios hijos no deberían estar obligadas a comprar el uniforme"
+    ],
+    "correcta": "B",
+    "explicacion": "La conclusión del autor aparece al final: si el uniforme se mantiene, la institución debería evitar exigencias costosas y ofrecer alternativas. El autor aclara de forma expresa que su análisis «no prueba que el uniforme deba eliminarse», niega que las diferencias desaparezcan y usa el caso de la familia con tres hijos como ejemplo, no como tesis.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Quienes defienden el uniforme escolar suelen decir que reduce las diferencias económicas entre estudiantes, porque todos visten igual. El argumento parece sólido, pero olvida un detalle: el uniforme también cuesta, y una familia con tres hijos puede gastar en él una parte importante de su ingreso al empezar el año. Además, las diferencias no desaparecen; se trasladan a los zapatos, el morral o el celular. Esto no prueba que el uniforme deba eliminarse. Prueba que, si se mantiene, la institución debería evitar exigencias costosas, como modelos exclusivos de un solo proveedor, y ofrecer alternativas a las familias que no puedan pagarlo.»\n\n¿Qué estrategia argumentativa utiliza principalmente el autor?",
+    "opciones": [
+      "Reconoce el argumento contrario y luego señala lo que este no tiene en cuenta",
+      "Cita estudios estadísticos para demostrar su punto de vista sobre el uniforme",
+      "Narra una experiencia personal como prueba principal de lo que sostiene",
+      "Descalifica a las personas que defienden el uso del uniforme escolar"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto empieza presentando el argumento a favor del uniforme, admite que «parece sólido» y luego muestra lo que olvida: su costo y el traslado de las diferencias a otros objetos. No hay cifras ni estudios, no se narra una experiencia propia y no se ataca a quienes piensan distinto.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Algunos docentes suben la nota a los estudiantes que “se esforzaron mucho”, aunque no hayan alcanzado lo que se esperaba. La intención es noble: reconocer el empeño y evitar el desánimo. Pero la nota cumple otra función: informar al estudiante, a la familia y al siguiente docente qué ha aprendido. Si un 4,0 puede significar “domina el tema” o “lo intentó con ganas”, deja de informar con claridad. Además, el esfuerzo se ve desde afuera de forma muy desigual: el estudiante tímido que trabaja en silencio suele parecer menos esforzado que el que pregunta mucho. Reconocer el empeño es valioso, pero conviene hacerlo con comentarios, no mezclándolo en la calificación.»\n\n¿Cuál de las siguientes razones usa el autor para sostener su postura sobre la calificación?",
+    "opciones": [
+      "Los estudiantes que se esfuerzan suelen obtener las notas más altas",
+      "Reconocer el esfuerzo de los estudiantes termina por desanimarlos",
+      "Las familias prefieren notas que reflejen el empeño de sus hijos",
+      "Mezclar esfuerzo y logro hace que la nota deje de informar con claridad"
+    ],
+    "correcta": "D",
+    "explicacion": "El autor explica que la nota debe informar qué ha aprendido el estudiante y que, si un mismo número puede significar dominio o solo empeño, «deja de informar con claridad». No afirma que el esfuerzo produzca notas altas, valora reconocer el empeño (aunque con comentarios) y no habla de preferencias de las familias.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«Algunos docentes suben la nota a los estudiantes que “se esforzaron mucho”, aunque no hayan alcanzado lo que se esperaba. La intención es noble: reconocer el empeño y evitar el desánimo. Pero la nota cumple otra función: informar al estudiante, a la familia y al siguiente docente qué ha aprendido. Si un 4,0 puede significar “domina el tema” o “lo intentó con ganas”, deja de informar con claridad. Además, el esfuerzo se ve desde afuera de forma muy desigual: el estudiante tímido que trabaja en silencio suele parecer menos esforzado que el que pregunta mucho. Reconocer el empeño es valioso, pero conviene hacerlo con comentarios, no mezclándolo en la calificación.»\n\n¿Cuál de las siguientes situaciones ilustra mejor el argumento del autor sobre lo desigual que es percibir el esfuerzo?",
+    "opciones": [
+      "Un estudiante que domina el tema obtiene 4,0 sin haber estudiado para la evaluación",
+      "Una familia no logra entender qué significa una nota de 4,0 en el informe de su hijo",
+      "Un estudiante reservado y constante recibe menos reconocimiento que uno muy participativo",
+      "Un docente deja comentarios escritos sobre el esfuerzo de cada estudiante del curso"
+    ],
+    "correcta": "C",
+    "explicacion": "El autor dice que el esfuerzo «se ve desde afuera de forma muy desigual» y da el ejemplo del estudiante tímido que trabaja en silencio frente al que pregunta mucho: el reservado y constante parece menos esforzado. La confusión de la familia ilustra otro argumento (la nota que no informa), los comentarios escritos son la propuesta del autor y el estudiante que no estudió no tiene que ver con la percepción del esfuerzo.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Cada año, cuando se publican los resultados de las pruebas Saber, aparecen listas que ordenan los colegios del “mejor” al “peor”. Esas listas son fáciles de leer, pero pueden engañar. Un colegio que recibe estudiantes de familias con alto nivel educativo y que selecciona a sus aspirantes puede obtener buenos promedios sin que su enseñanza sea excepcional. Otro, que recibe a todos los estudiantes de un barrio vulnerable, puede hacer un trabajo notable y aun así quedar en la mitad de la tabla. Para juzgar a una institución sería más justo mirar cuánto avanzan sus estudiantes desde que llegan, y no solo el punto en el que terminan.»\n\n¿Qué supuesto cuestiona el autor del texto?",
+    "opciones": [
+      "Que el promedio en las pruebas refleja por sí solo la calidad de la enseñanza",
+      "Que las pruebas Saber deberían dejar de aplicarse en los colegios del país",
+      "Que los colegios de barrios vulnerables enseñan mejor que los demás",
+      "Que los resultados de las pruebas deberían ser de conocimiento público"
+    ],
+    "correcta": "A",
+    "explicacion": "El autor muestra que un colegio puede tener buenos promedios por el perfil de sus estudiantes y no por su enseñanza, y que otro puede hacer un trabajo notable sin destacar en la tabla: cuestiona que el promedio, por sí solo, mida la calidad. No pide eliminar las pruebas ni ocultar los resultados, y no afirma que unos colegios enseñen mejor que otros como regla.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«Cada año, cuando se publican los resultados de las pruebas Saber, aparecen listas que ordenan los colegios del “mejor” al “peor”. Esas listas son fáciles de leer, pero pueden engañar. Un colegio que recibe estudiantes de familias con alto nivel educativo y que selecciona a sus aspirantes puede obtener buenos promedios sin que su enseñanza sea excepcional. Otro, que recibe a todos los estudiantes de un barrio vulnerable, puede hacer un trabajo notable y aun así quedar en la mitad de la tabla. Para juzgar a una institución sería más justo mirar cuánto avanzan sus estudiantes desde que llegan, y no solo el punto en el que terminan.»\n\n¿Cuál de los siguientes datos FORTALECERÍA más el argumento del autor?",
+    "opciones": [
+      "Los colegios de los primeros puestos tienen, en promedio, más estudiantes por curso",
+      "La mayoría de las familias consulta las listas de colegios antes de matricular a sus hijos",
+      "Los resultados de las pruebas se publican todos los años en la misma época del año escolar",
+      "Colegios con promedios similares muestran avances muy distintos en sus estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "El autor propone juzgar a las instituciones por cuánto avanzan sus estudiantes y no solo por dónde terminan. Si colegios con el mismo promedio muestran avances muy diferentes, queda claro que el promedio oculta información importante, lo que respalda su tesis. El tamaño de los cursos, el uso que hacen las familias de las listas y la fecha de publicación no afectan su argumento.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Muchos planes lectores obligan a los estudiantes a leer un libro por mes y a presentar un control de lectura con preguntas sobre personajes y fechas. El resultado suele ser el contrario al buscado: los estudiantes aprenden a buscar resúmenes en internet y asocian la lectura con una tarea más. Se dirá que sin obligación muchos no leerían nada, y es probable que sea cierto. Pero entre obligar y abandonar hay alternativas: dejar elegir entre varios títulos, dedicar tiempo de clase a leer sin calificar y conversar sobre lo leído en lugar de interrogar. Formar lectores exige que la lectura deje de parecer un examen.»\n\n¿Cómo responde el autor a la objeción de que, sin obligación, muchos estudiantes no leerían?",
+    "opciones": [
+      "La rechaza con datos sobre los hábitos de lectura de los jóvenes",
+      "La ignora y se limita a repetir la tesis con la que empezó",
+      "La acepta como probable, pero propone alternativas intermedias",
+      "La usa para defender que se lea un libro obligatorio por mes"
+    ],
+    "correcta": "C",
+    "explicacion": "El autor admite que la objeción «es probable que sea cierta» y enseguida plantea que «entre obligar y abandonar hay alternativas»: elegir títulos, leer en clase sin calificar y conversar. No presenta datos, no ignora la objeción y no termina defendiendo el libro obligatorio mensual.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Muchos planes lectores obligan a los estudiantes a leer un libro por mes y a presentar un control de lectura con preguntas sobre personajes y fechas. El resultado suele ser el contrario al buscado: los estudiantes aprenden a buscar resúmenes en internet y asocian la lectura con una tarea más. Se dirá que sin obligación muchos no leerían nada, y es probable que sea cierto. Pero entre obligar y abandonar hay alternativas: dejar elegir entre varios títulos, dedicar tiempo de clase a leer sin calificar y conversar sobre lo leído en lugar de interrogar. Formar lectores exige que la lectura deje de parecer un examen.»\n\n¿Cuál es la intención principal del texto?",
+    "opciones": [
+      "Informar cuántos libros leen al año los estudiantes del país",
+      "Proponer otra manera de promover la lectura en la escuela",
+      "Denunciar a los estudiantes que copian resúmenes de internet",
+      "Defender los controles de lectura como forma de evaluación"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto critica la lectura obligatoria con controles y propone alternativas para «formar lectores». No da cifras, menciona la búsqueda de resúmenes como consecuencia del modelo y no para culpar a los estudiantes, y cuestiona los controles en lugar de defenderlos.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«En la reunión de padres, uno de los asistentes se opuso al nuevo programa de educación sexual con este argumento: “Yo nunca recibí esas clases en el colegio y salí adelante sin problemas; por lo tanto, los muchachos de hoy tampoco las necesitan”. Otro padre respondió que el programa había sido diseñado por la secretaría de educación, de modo que no había nada que discutir. La rectora pidió volver al punto: el consejo directivo debía decidir si el programa respondía a las necesidades de los estudiantes de la institución, y para eso era útil conocer sus contenidos, las edades a las que se dirigía y lo que mostraban los casos atendidos por el comité de convivencia.»\n\n¿Cuál es la principal debilidad del argumento del primer padre?",
+    "opciones": [
+      "Se apoya solo en la autoridad de la entidad que diseñó el programa de educación sexual",
+      "Ataca a la rectora en lugar de discutir los contenidos del programa de educación sexual",
+      "Usa casos del comité de convivencia que no representan a todos los estudiantes",
+      "Generaliza a partir de su experiencia personal, como si valiera para todos los estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "El padre concluye que nadie necesita el programa porque él no lo recibió y «salió adelante»: convierte un caso personal en regla general. Apoyarse en la autoridad de la secretaría es el error del segundo padre, nadie ataca a la rectora y los casos del comité los menciona la rectora como información útil.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«En la reunión de padres, uno de los asistentes se opuso al nuevo programa de educación sexual con este argumento: “Yo nunca recibí esas clases en el colegio y salí adelante sin problemas; por lo tanto, los muchachos de hoy tampoco las necesitan”. Otro padre respondió que el programa había sido diseñado por la secretaría de educación, de modo que no había nada que discutir. La rectora pidió volver al punto: el consejo directivo debía decidir si el programa respondía a las necesidades de los estudiantes de la institución, y para eso era útil conocer sus contenidos, las edades a las que se dirigía y lo que mostraban los casos atendidos por el comité de convivencia.»\n\nDesde la postura de la rectora, ¿qué tienen en común las intervenciones de los dos padres?",
+    "opciones": [
+      "Ninguna examina si el programa responde a las necesidades de los estudiantes",
+      "Ambas se basan en estadísticas sobre los estudiantes de la institución",
+      "Ambas apoyan que la institución adopte el nuevo programa de educación sexual",
+      "Ambas fueron aceptadas por el consejo directivo como razones suficientes"
+    ],
+    "correcta": "A",
+    "explicacion": "La rectora pide «volver al punto» porque ninguno de los dos argumentos (la experiencia propia ni quién diseñó el programa) analiza si responde a las necesidades de los estudiantes. Ninguno usa estadísticas, el primer padre se opone al programa y el texto no dice que el consejo directivo aceptara esas razones.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Durante años se asumió que más tareas significaban más aprendizaje. Hoy la discusión es otra. Varias revisiones de investigación coinciden en que, en primaria, el efecto de las tareas sobre el rendimiento es pequeño, mientras que en secundaria es mayor cuando las tareas son breves y están conectadas con lo visto en clase. El problema aparece cuando la tarea exige recursos que no todos tienen en casa: un computador, conexión o un adulto que pueda explicar. En esos casos, la tarea deja de medir lo que el estudiante aprendió y empieza a medir las condiciones de su hogar. Por eso, más que eliminarlas, conviene diseñarlas para que puedan resolverse con lo que el estudiante ya sabe y con materiales a su alcance.»\n\n¿Cuál es la tesis del texto sobre las tareas escolares?",
+    "opciones": [
+      "Las tareas escolares deben eliminarse en todos los grados de la educación",
+      "Las tareas deben diseñarse de modo que no dependan de los recursos del hogar",
+      "Asignar más tareas produce siempre más aprendizaje en la secundaria",
+      "Las tareas solo tienen algún efecto en los grados de la primaria"
+    ],
+    "correcta": "B",
+    "explicacion": "El autor concluye que, más que eliminarlas, conviene diseñarlas para que se resuelvan con lo que el estudiante sabe y con materiales a su alcance. Descarta eliminarlas, presenta como superada la idea de que más tareas significan más aprendizaje y dice que el efecto es mayor en secundaria, no solo en primaria.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«No toda retroalimentación ayuda a aprender. Un comentario como “buen trabajo” anima, pero no le dice al estudiante qué hizo bien ni cómo repetirlo. Un “debes mejorar” señala un problema sin indicar el camino. La retroalimentación útil tiene tres rasgos: se refiere a la tarea y no a la persona, describe con precisión lo logrado y lo que falta, y llega cuando el estudiante todavía puede usarla. Esto último es clave: corregir un ensayo un mes después de entregado, cuando el tema ya pasó, produce poco efecto. Por eso, algunos docentes prefieren comentar borradores en lugar de calificar solo la versión final, aunque eso les exige organizar mejor su tiempo.»\n\n¿Cuál de los siguientes hallazgos DEBILITARÍA la idea del autor sobre el momento en que debe llegar la retroalimentación?",
+    "opciones": [
+      "Los docentes que comentan borradores dedican más tiempo a organizar su trabajo semanal",
+      "Los estudiantes aprovechan más los comentarios precisos que los comentarios generales",
+      "Los comentarios entregados un mes después mejoraron los trabajos tanto como los inmediatos",
+      "Algunos comentarios generales, como “buen trabajo”, aumentan la motivación de los estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "El autor sostiene que corregir un mes después produce poco efecto. Si los comentarios tardíos funcionaran igual que los inmediatos, esa idea perdería sustento. Que comentar borradores exija organizar el tiempo lo dice el propio texto, que los comentarios precisos sirvan más lo respalda, y el texto reconoce que «buen trabajo» anima.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Una biblioteca escolar no se mide por la cantidad de libros que guarda, sino por cuántos de ellos circulan. En el colegio del ejemplo, la colección superaba los tres mil títulos, pero el registro mostró que en un año solo se habían prestado doscientos. La bibliotecaria identificó tres causas: el horario de atención coincidía con las clases, los estudiantes no podían llevar libros a casa y la mayoría de títulos eran textos escolares desactualizados. Con apoyo del consejo directivo se amplió el horario a los descansos, se autorizó el préstamo externo por una semana y se pidió a los estudiantes que propusieran títulos para las siguientes compras.»\n\n¿Qué función cumple el caso del colegio dentro del texto?",
+    "opciones": [
+      "Contradecir la idea de que los libros deben circular entre lectores",
+      "Demostrar que las bibliotecas escolares ya no son necesarias",
+      "Presentar una opinión distinta de la que sostiene el autor",
+      "Ilustrar con un ejemplo la idea planteada en la primera oración"
+    ],
+    "correcta": "D",
+    "explicacion": "La primera oración afirma que una biblioteca se mide por los libros que circulan; el caso de una colección grande con pocos préstamos, y las medidas para aumentarlos, ejemplifica esa idea. El caso no la contradice, no concluye que las bibliotecas sobren y no introduce una opinión opuesta.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Durante mucho tiempo, hacer repetir el año se consideró la respuesta natural al bajo rendimiento: si el estudiante no aprendió, que vuelva a empezar. Sin embargo, quien repite suele recibir las mismas clases, con los mismos métodos que no le funcionaron la primera vez, ahora con compañeros menores y con la etiqueta de “el que perdió”. No sorprende que muchos de ellos terminen abandonando la escuela. Lo anterior no significa promover a todos sin importar lo que sepan. Significa que la pregunta clave no es si el estudiante repite o no, sino qué se hará distinto con él, en el aula, para que aprenda lo que le falta.»\n\n¿Qué posible objeción anticipa el autor en su argumentación?",
+    "opciones": [
+      "Que los repitentes aprenden más porque son mayores que sus compañeros",
+      "Que el abandono escolar no tiene ninguna relación con lo que pasa en la escuela",
+      "Que criticar la repetición equivale a promover a todos sin importar lo que sepan",
+      "Que la etiqueta de “el que perdió” motiva a los estudiantes a esforzarse más"
+    ],
+    "correcta": "C",
+    "explicacion": "Con la frase «Lo anterior no significa promover a todos sin importar lo que sepan», el autor se adelanta a quien podría leer su crítica como una defensa de la promoción automática. Las demás objeciones no aparecen en el texto.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«Cuando el municipio anunció que la institución pasaría a jornada única, la noticia se recibió con entusiasmo: más horas en el colegio significarían más aprendizaje. Un año después, los resultados internos no habían cambiado. Al revisar el horario, el consejo académico encontró que las horas nuevas se habían llenado con más de lo mismo: clases magistrales adicionales de las mismas asignaturas, en salones sin ventilación y después de un almuerzo que a veces no llegaba. El rector resumió el hallazgo en una reunión: “No nos faltaba tiempo; nos faltaba decidir para qué usarlo”. Para el año siguiente, la tarde se reorganizó con proyectos, laboratorio y refuerzo por grupos.»\n\n¿Cuál de las siguientes conclusiones NO se puede sustentar con la información del texto?",
+    "opciones": [
+      "La jornada única empeoró los resultados de los estudiantes de la institución",
+      "Las horas adicionales se dedicaron sobre todo a más clases magistrales",
+      "Las condiciones de los salones y del almuerzo afectaban la jornada de la tarde",
+      "La institución decidió cambiar el uso que daba a las horas de la tarde"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto dice que, un año después, los resultados internos «no habían cambiado»: no empeoraron. Las clases magistrales adicionales, los salones sin ventilación, el almuerzo que a veces no llegaba y la reorganización de la tarde sí aparecen en el texto.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Cuando un estudiante escribe que 0,25 es mayor que 0,3 “porque 25 es mayor que 3”, no está respondiendo al azar. Está aplicando con lógica una regla que le sirvió durante años con los números naturales: el que tiene más cifras es mayor. Tachar la respuesta y escribir la correcta al lado rara vez corrige ese razonamiento, porque el estudiante no sabe qué parte de su idea falló. Resulta más eficaz pedirle que compare ambas cantidades con una representación, por ejemplo coloreando partes de una cuadrícula de cien casillas, para que él mismo descubra el límite de su regla.»\n\n¿Con cuál de las siguientes afirmaciones estaría en DESACUERDO el autor del texto?",
+    "opciones": [
+      "Los errores de los estudiantes suelen responder a una lógica propia",
+      "Para corregir un error basta con escribir la respuesta correcta al lado",
+      "Las representaciones gráficas ayudan a comprender los números decimales",
+      "El estudiante debe descubrir por qué su regla no siempre funciona"
+    ],
+    "correcta": "B",
+    "explicacion": "El autor afirma que tachar y escribir la respuesta correcta «rara vez corrige ese razonamiento». En cambio, sostiene que el error tiene una lógica, propone usar una cuadrícula como representación y busca que el estudiante descubra el límite de su regla.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«La huerta escolar del colegio empezó como un proyecto del área de ciencias naturales, pero pronto involucró a otras asignaturas. En matemáticas, los estudiantes de sexto midieron las eras y calcularon cuántas plántulas cabían en cada una. En lenguaje, escribieron instructivos para el cuidado de cada cultivo. Las familias donaron semillas y herramientas, y un agricultor del barrio enseñó a preparar abono con residuos de la cafetería. El principal obstáculo no fue el dinero sino el calendario: durante las vacaciones nadie regaba, y la primera cosecha se perdió. Al año siguiente se organizó un turno de familias voluntarias para cubrir esas semanas.»\n\n¿Qué propósito cumple en el texto la mención de la primera cosecha perdida?",
+    "opciones": [
+      "Mostrar un problema real del proyecto y la forma en que se resolvió",
+      "Demostrar que el proyecto de la huerta fracasó de manera definitiva",
+      "Criticar a las familias por no colaborar con el proyecto escolar",
+      "Probar que el dinero fue el principal obstáculo de la huerta"
+    ],
+    "correcta": "A",
+    "explicacion": "La cosecha perdida ilustra el obstáculo del calendario, y la oración final cuenta la solución: un turno de familias voluntarias. El proyecto continuó, las familias aparecen colaborando (donaron semillas y luego cubrieron las vacaciones) y el texto descarta expresamente que el dinero fuera el obstáculo.",
+    "fuentes": "Texto de la pregunta (elaboración propia)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

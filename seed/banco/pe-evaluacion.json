@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Al comenzar una unidad, una docente aplica una prueba corta para saber qué conocen los estudiantes sobre el tema y planear a partir de ahí. ¿Qué tipo de evaluación está realizando?",
+    "opciones": [
+      "Diagnóstica",
+      "Sumativa",
+      "Coevaluación",
+      "Heteroevaluación externa"
+    ],
+    "correcta": "A",
+    "explicacion": "La evaluación diagnóstica se hace al inicio de un proceso para identificar los saberes previos y ajustar la planeación. La sumativa valora lo logrado al terminar un proceso, la coevaluación es la valoración entre pares y la evaluación externa la aplican agentes ajenos al aula, como en las pruebas estandarizadas.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Para qué sirve principalmente una rúbrica de evaluación?",
+    "opciones": [
+      "Para asignar la nota de manera automática sin necesidad de revisar el trabajo completo",
+      "Para describir niveles de desempeño con criterios claros que orientan al estudiante y al docente",
+      "Para reemplazar los comentarios del docente sobre los trabajos de los estudiantes",
+      "Para sumar los puntos obtenidos en cada una de las preguntas de un examen escrito"
+    ],
+    "correcta": "B",
+    "explicacion": "Una rúbrica explicita los criterios y describe cómo se ve cada nivel de desempeño, lo que hace más transparente y consistente la valoración y orienta al estudiante sobre lo que se espera. No sustituye la revisión ni la retroalimentación, y no es una tabla de puntaje de un examen.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿En qué momento conviene compartir la rúbrica con los estudiantes?",
+    "opciones": [
+      "Al entregar las notas, para justificar la valoración que recibió cada trabajo",
+      "Solo cuando algún estudiante presenta un reclamo sobre la nota que obtuvo",
+      "Nunca, para evitar que los estudiantes se limiten a cumplir con los criterios",
+      "Antes de que hagan la tarea, para que conozcan los criterios con los que se valorará"
+    ],
+    "correcta": "D",
+    "explicacion": "Conocer los criterios desde el inicio ayuda a los estudiantes a orientar su trabajo y a autoevaluarse durante el proceso, lo cual es el sentido formativo de la rúbrica. Mostrarla solo al final o ante un reclamo la reduce a una justificación de la nota, y ocultarla impide que sirva para aprender.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes prácticas corresponde mejor a una autoevaluación con sentido formativo?",
+    "opciones": [
+      "Pedir que cada estudiante escriba la nota de 1 a 5 que considera que merece en el periodo",
+      "Asignar a todos los estudiantes la misma nota alta de autoevaluación en el periodo",
+      "Pedir que cada estudiante valore su trabajo con los criterios acordados y lo justifique con evidencias",
+      "Pedir que cada estudiante valore el trabajo de un compañero con los criterios acordados"
+    ],
+    "correcta": "C",
+    "explicacion": "La autoevaluación formativa lleva al estudiante a contrastar su trabajo con criterios conocidos y a sustentar su juicio, lo que desarrolla su capacidad de regular su aprendizaje. Ponerse una nota sin criterios o asignar una nota igual a todos la vacía de sentido, y valorar a un compañero es coevaluación.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "En la coevaluación:",
+    "opciones": [
+      "el docente y el coordinador revisan juntos las notas de un mismo curso",
+      "cada estudiante valora su propio trabajo con una rúbrica que él mismo diseña",
+      "la familia y el docente acuerdan juntos la nota final de cada estudiante",
+      "los estudiantes valoran el trabajo de sus compañeros con criterios acordados"
+    ],
+    "correcta": "D",
+    "explicacion": "La coevaluación es la valoración entre pares: los estudiantes revisan el trabajo de sus compañeros a partir de criterios compartidos. Valorar el propio trabajo es autoevaluación, y las demás opciones describen otros procesos que no corresponden a ese término.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Un docente diseña un examen para evaluar la comprensión lectora, pero la mitad del puntaje corresponde a errores de ortografía en las respuestas. ¿Qué problema tiene este examen?",
+    "opciones": [
+      "Es demasiado exigente para el nivel de lectura que tienen los estudiantes del curso",
+      "No incluye suficientes preguntas abiertas para valorar la comprensión del texto",
+      "No mide lo que pretende medir, porque la nota mezcla comprensión con ortografía",
+      "No puede convertirse a la escala de valoración nacional que establece el Decreto 1290"
+    ],
+    "correcta": "C",
+    "explicacion": "Un instrumento es válido si mide lo que se propone medir. Si la mitad de la nota depende de la ortografía, un estudiante que comprende bien pero escribe con errores obtendría una valoración baja en comprensión. Las demás opciones no se desprenden de la información del caso.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de los siguientes comentarios es un ejemplo de retroalimentación formativa?",
+    "opciones": [
+      "“Tu hipótesis es clara; falta explicar cómo los datos la apoyan. Revisa la tabla 2.”",
+      "“Buen trabajo, sigue así. Tu nota en este informe de laboratorio es 4,2.”",
+      "“Debes mejorar la redacción del informe para la próxima entrega del periodo.”",
+      "“Esperaba mucho más de ti en este informe; sé que puedes hacerlo mejor.”"
+    ],
+    "correcta": "A",
+    "explicacion": "La retroalimentación formativa describe lo logrado, señala con precisión lo que falta y orienta el siguiente paso. Una nota con un elogio general, una indicación vaga o un comentario sobre las expectativas personales no le dicen al estudiante qué hacer para mejorar.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Al revisar una evaluación, la docente encuentra que la mitad del curso falló la misma pregunta. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Anular la pregunta y volver a calcular las notas de todo el curso sin tenerla en cuenta",
+      "Analizar el error común y volver a trabajar ese aprendizaje con otra estrategia",
+      "Concluir que esos estudiantes no estudiaron lo suficiente para la evaluación",
+      "Continuar con el tema siguiente, porque ese aprendizaje ya fue evaluado"
+    ],
+    "correcta": "B",
+    "explicacion": "Un error compartido por muchos estudiantes es información valiosa para la enseñanza: indica que hay que revisar ese aprendizaje y abordarlo de otra forma. Anular la pregunta solo se justifica si estaba mal formulada, culpar a los estudiantes no resuelve nada y seguir adelante deja el vacío sin atender.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes actividades corresponde a una evaluación auténtica en ciencias sociales?",
+    "opciones": [
+      "Responder un examen de selección múltiple sobre fechas y personajes de la historia nacional",
+      "Completar un crucigrama con los conceptos de la unidad sobre organización del Estado",
+      "Ubicar en un mapa mudo los departamentos de Colombia con sus respectivas capitales",
+      "Elaborar una propuesta para un problema real del barrio con datos recogidos por los estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "La evaluación auténtica pide aplicar lo aprendido en tareas parecidas a las de la vida real, con productos que tienen sentido fuera del aula. Las demás actividades evalúan el recuerdo o la ubicación de información, que son útiles pero no reproducen situaciones reales.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el propósito principal de la evaluación sumativa?",
+    "opciones": [
+      "Identificar lo que saben los estudiantes antes de comenzar una unidad",
+      "Acompañar el proceso con comentarios para ajustar la enseñanza a tiempo",
+      "Valorar el nivel de logro alcanzado al finalizar un proceso de aprendizaje",
+      "Comparar a los estudiantes entre sí para ordenarlos del mejor al peor"
+    ],
+    "correcta": "C",
+    "explicacion": "La evaluación sumativa valora lo logrado al final de una unidad, un periodo o un curso. Identificar saberes previos es propio de la evaluación diagnóstica, acompañar el proceso es propio de la formativa y ordenar a los estudiantes no es su propósito.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Una docente califica con nota cada borrador de los ensayos, y nota que los estudiantes ya no se arriesgan a probar ideas nuevas por miedo a bajar su promedio. ¿Qué ajuste conviene?",
+    "opciones": [
+      "Calificar los borradores con notas más altas para que no afecten el promedio",
+      "Dar comentarios descriptivos a los borradores y calificar solo la versión final",
+      "Eliminar los borradores y pedir directamente la versión final del ensayo",
+      "Promediar las notas de todas las versiones para valorar el proceso completo"
+    ],
+    "correcta": "B",
+    "explicacion": "Si cada intento se califica, el error se vuelve costoso y los estudiantes dejan de arriesgarse. La retroalimentación sin nota en los borradores mantiene el propósito formativo y la calificación se reserva para el producto final. Subir las notas falsea la valoración, eliminar los borradores suprime el proceso y promediar sigue castigando los primeros intentos.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cómo debe evaluarse a un estudiante con discapacidad que cuenta con un Plan Individual de Ajustes Razonables (PIAR)?",
+    "opciones": [
+      "Con base en los aprendizajes y los ajustes razonables definidos en su PIAR",
+      "Con los mismos instrumentos que al resto del curso, sin ningún tipo de ajuste",
+      "No se le evalúa y se le promueve automáticamente al grado siguiente",
+      "Únicamente con evaluaciones orales, para facilitarle la presentación"
+    ],
+    "correcta": "A",
+    "explicacion": "Según el Decreto 1421 de 2017, el PIAR define los apoyos y ajustes razonables que requiere el estudiante, y su evaluación debe ser coherente con ellos. Evaluarlo sin ajustes desconoce sus necesidades, no evaluarlo vulnera su derecho a aprender, y reducirlo todo a lo oral es un ajuste que solo procede si está definido para él.",
+    "fuentes": "Decreto 1421 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica ayuda más a que los estudiantes tengan claro qué se espera que aprendan en una unidad?",
+    "opciones": [
+      "Anunciar la fecha del examen final para que los estudiantes organicen su tiempo",
+      "Entregar el listado de temas del periodo pegado en la primera página del cuaderno",
+      "Compartir al inicio los propósitos de aprendizaje y mostrar ejemplos de trabajos logrados",
+      "Explicar en la primera clase cuánto vale cada actividad en la nota del periodo"
+    ],
+    "correcta": "C",
+    "explicacion": "Cuando los estudiantes conocen el propósito y ven ejemplos de cómo luce un buen trabajo, pueden orientar su esfuerzo y autoevaluarse. Las fechas, el listado de temas y el peso de cada actividad son información útil, pero no aclaran qué significa aprender bien.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes aprendizajes es más difícil de evaluar con un examen de selección múltiple?",
+    "opciones": [
+      "El reconocimiento de la definición de un concepto",
+      "La identificación de un dato en una tabla",
+      "La resolución de un cálculo con una respuesta única",
+      "La capacidad de producir un texto argumentativo propio"
+    ],
+    "correcta": "D",
+    "explicacion": "La selección múltiple sirve para evaluar reconocimiento, identificación o cálculos con respuesta única, pero no permite observar cómo el estudiante produce un texto propio: para eso se necesita que escriba. Las demás opciones sí pueden evaluarse razonablemente con ese formato.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Al revisar las notas del periodo, una docente nota que los trabajos hechos en casa favorecen a los estudiantes que tienen más apoyo de sus familias. ¿Qué ajuste es el más equitativo?",
+    "opciones": [
+      "Subir la nota de las tareas a los estudiantes que no cuentan con apoyo en sus casas",
+      "Desarrollar en clase, con acompañamiento, las actividades que más pesan en la valoración",
+      "Eliminar todas las tareas para la casa y valorar solo las evaluaciones escritas",
+      "Exigir que las familias firmen cada tarea como constancia de que la revisaron"
+    ],
+    "correcta": "B",
+    "explicacion": "Si lo que más pesa se hace en clase, la valoración depende del trabajo del estudiante y no de los recursos de su hogar. Subir notas a algunos falsea la evaluación, eliminar todas las tareas y dejar solo exámenes empobrece la evaluación, y exigir firmas no corrige la desigualdad.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para valorar la participación de los estudiantes durante un trabajo en equipo, ¿qué instrumento es el más pertinente?",
+    "opciones": [
+      "Una lista de cotejo con conductas observables durante la actividad",
+      "Un examen escrito sobre las ventajas del trabajo colaborativo",
+      "La nota del producto final que entregó cada uno de los equipos",
+      "Una pregunta de autoevaluación al terminar el año escolar"
+    ],
+    "correcta": "A",
+    "explicacion": "La participación en un equipo se evidencia en lo que los estudiantes hacen durante la actividad; una lista de cotejo permite registrarlo de forma sistemática. Un examen mide lo que saben sobre el tema, la nota del producto no distingue los aportes individuales y una pregunta al final del año llega tarde y es muy general.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Qué caracteriza al portafolio como estrategia de evaluación?",
+    "opciones": [
+      "Reúne evidencias del proceso que muestran el progreso del estudiante en el tiempo",
+      "Recoge solo el mejor trabajo del estudiante para presentarlo al final del año",
+      "Reemplaza las demás formas de evaluación que se usan durante el periodo",
+      "Contiene los exámenes calificados para que la familia los revise y los firme"
+    ],
+    "correcta": "A",
+    "explicacion": "El portafolio es una colección organizada de trabajos, a menudo con reflexiones del estudiante, que permite ver cómo avanzó a lo largo del tiempo. No se limita al mejor producto, no tiene que reemplazar otras formas de evaluación y no es solo un archivo de exámenes.",
+    "fuentes": "Evaluación formativa del aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

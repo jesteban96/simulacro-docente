@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "En el descanso, dos estudiantes de quinto discuten a gritos por el uso de un balón, sin llegar a agredirse. ¿Cuál es la actuación más adecuada del docente de turno?",
+    "opciones": [
+      "Quitarles el balón a los dos para que la discusión termine de inmediato",
+      "Escuchar a cada uno y ayudarles a llegar a un acuerdo sobre el uso del balón",
+      "Enviarlos a coordinación para que allí les impongan una sanción",
+      "Dejar que lo resuelvan solos, porque se trata de un asunto menor"
+    ],
+    "correcta": "B",
+    "explicacion": "Un conflicto cotidiano sin agresión es una oportunidad para que los estudiantes aprendan a resolver diferencias: el docente escucha a las partes y facilita un acuerdo. Quitar el balón o sancionar cortan la discusión sin enseñar nada, y no intervenir deja a los niños sin el acompañamiento que necesitan para aprender a resolverlo.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Cuando un docente actúa como mediador en un conflicto entre dos estudiantes, ¿cuál es su papel principal?",
+    "opciones": [
+      "Decidir quién tiene la razón y fijar la sanción correspondiente",
+      "Defender al estudiante que parece más afectado por lo ocurrido",
+      "Facilitar que las partes se escuchen y construyan su propio acuerdo",
+      "Redactar el acuerdo y pedir a las partes que lo firmen sin cambios"
+    ],
+    "correcta": "C",
+    "explicacion": "El mediador es un tercero imparcial que facilita el diálogo; el acuerdo lo construyen las partes, lo que aumenta su compromiso con cumplirlo. Decidir y sancionar corresponde a otros procedimientos, tomar partido rompe la imparcialidad e imponer un acuerdo redactado anula el sentido de la mediación.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Dos colegas de su área llevan semanas en conflicto por el uso del laboratorio, y la situación ya está afectando las prácticas de los estudiantes. ¿Qué hace usted?",
+    "opciones": [
+      "Tomar partido por el colega que, según usted, tiene la razón en el conflicto",
+      "Informar al rector para que sancione a los dos docentes por su conducta",
+      "Mantenerse al margen, aunque el conflicto siga afectando a los estudiantes",
+      "Invitarlos a conversar y buscar con ellos una solución que priorice a los estudiantes"
+    ],
+    "correcta": "D",
+    "explicacion": "Como compañero, puede facilitar un diálogo que oriente la solución hacia lo que importa: el aprendizaje de los estudiantes. Tomar partido profundiza el conflicto, acudir al rector para sancionar sin intentar el diálogo es desproporcionado y mantenerse al margen deja que el daño continúe.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "En una reunión, un padre de familia empieza a levantar la voz y a señalarlo con el dedo mientras reclama por una sanción a su hijo. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Mantener la calma, reconocer su molestia y proponer una pausa o una nueva cita si es necesario",
+      "Subir también la voz para que el padre entienda que debe hablar con respeto",
+      "Terminar la reunión de inmediato y pedirle al padre que se retire de la institución",
+      "Aceptar sus peticiones sobre la sanción para que se calme y termine el reclamo"
+    ],
+    "correcta": "A",
+    "explicacion": "Ante una persona alterada, mantener un tono calmado y validar la emoción ayuda a bajar la tensión; si no es posible continuar, una pausa o una nueva cita protege la conversación. Responder con el mismo tono escala el conflicto, terminar abruptamente cierra el diálogo y ceder para calmarlo desconoce el debido proceso.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Durante varias semanas, un grupo de estudiantes se burla de un compañero, le esconde los útiles y lo excluye de los trabajos. ¿Cuál es la actuación más adecuada del docente que lo detecta?",
+    "opciones": [
+      "Proteger al estudiante, informar a las familias y activar el protocolo con el comité de convivencia",
+      "Hablar con el grupo para que dejen las bromas y no volver a mencionar el asunto",
+      "Sugerirle al estudiante afectado que ignore las burlas hasta que los demás se aburran",
+      "Proponer que trasladen de curso al estudiante afectado para que no lo sigan molestando"
+    ],
+    "correcta": "A",
+    "explicacion": "Las agresiones repetidas y sistemáticas configuran acoso escolar, que el Decreto 1965 de 2013 clasifica como situación tipo II: requieren proteger a la víctima, informar a las familias y seguir el protocolo institucional con el comité de convivencia. Una charla sin seguimiento, pedirle a la víctima que lo ignore o trasladarla la dejan sin protección y no detienen el acoso.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Dos grupos de estudiantes quieren usar la cancha a la misma hora para entrenar para el torneo interno. ¿Qué solución es la más adecuada para resolver el conflicto?",
+    "opciones": [
+      "Dar siempre la cancha al grupo que llegue primero ese día",
+      "Prohibir el uso de la cancha a ambos grupos hasta que dejen de discutir",
+      "Proponer que los dos grupos acuerden un horario rotativo para usar la cancha",
+      "Asignar la cancha al grupo que tenga a los mejores jugadores del torneo"
+    ],
+    "correcta": "C",
+    "explicacion": "Una solución negociada en la que ambos grupos ganan algo (un horario rotativo acordado entre ellos) atiende el interés de los dos y enseña a resolver conflictos. La regla del primero en llegar genera nuevas disputas, la prohibición castiga a todos sin resolver nada y favorecer a los mejores jugadores es injusto.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un estudiante lo insulta en medio de la clase y usted siente mucha rabia. ¿Cuál es la reacción más adecuada?",
+    "opciones": [
+      "Responderle de inmediato con la misma dureza, para no perder autoridad ante el curso",
+      "Salir del salón y dejar solo al curso hasta lograr calmarse por completo",
+      "Ignorar el insulto para que el estudiante no reciba la atención que busca",
+      "Tomarse unos segundos para calmarse antes de responder y tratar el tema con él después"
+    ],
+    "correcta": "D",
+    "explicacion": "Regular la propia emoción antes de actuar evita decisiones impulsivas, y abordar la falta después, con calma, permite aplicar el manual de convivencia de forma justa. Responder con dureza escala la situación, dejar solo al curso es un riesgo y una falta de responsabilidad, e ignorar un insulto deja sin tratar una falta de respeto.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante rompió, durante una discusión, la cartelera que su compañera había elaborado. Desde un enfoque de convivencia formativo, ¿qué medida favorece más el aprendizaje?",
+    "opciones": [
+      "Que el estudiante reciba una baja valoración en la nota de comportamiento",
+      "Que el estudiante repare el daño y reflexione con la compañera sobre lo ocurrido",
+      "Que se le prohíba al estudiante hablar con la compañera afectada",
+      "Que el caso se olvide pronto, para que no afecte el clima del curso"
+    ],
+    "correcta": "B",
+    "explicacion": "El enfoque formativo busca que quien causó el daño asuma su responsabilidad, lo repare y comprenda el efecto de sus actos sobre el otro. Una nota baja sola no enseña a reparar, prohibir el contacto impide reconstruir la relación y olvidar el caso deja a la afectada sin reparación.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante publica en una red social un meme que lo ridiculiza a usted, y varios compañeros lo comparten. ¿Qué hace?",
+    "opciones": [
+      "Tratar el caso por los canales institucionales, sin responder en redes, con apoyo de coordinación",
+      "Publicar una respuesta en la misma red para defender su reputación ante los estudiantes",
+      "Bajarle la nota al estudiante en su asignatura como consecuencia de la publicación",
+      "Pedirles a otros estudiantes que denuncien la publicación y presionen a su autor"
+    ],
+    "correcta": "A",
+    "explicacion": "Responder en redes alimenta la exposición; lo adecuado es tramitar la situación por los canales institucionales, conversar con el estudiante con apoyo de coordinación y aplicar el manual de convivencia. Usar la nota académica como castigo mezcla convivencia con evaluación, y movilizar a otros estudiantes contra el autor genera un nuevo conflicto.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Según la clasificación de situaciones que afectan la convivencia escolar del Decreto 1965 de 2013, ¿cuál de los siguientes casos corresponde a una situación tipo I?",
+    "opciones": [
+      "Un estudiante que, de manera repetida, envía mensajes ofensivos a un compañero",
+      "Una discusión ocasional entre dos estudiantes, con insultos, que no causa daño físico",
+      "Una pelea en la que un estudiante resulta golpeado, aunque sin incapacidad médica",
+      "Un caso de presunta violencia sexual contra un estudiante de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "Las situaciones tipo I son conflictos manejados inadecuadamente y situaciones esporádicas que afectan el clima escolar sin generar daños al cuerpo o a la salud. Las agresiones repetidas (como el ciberacoso) y las que causan daño sin incapacidad son tipo II, y las que constituyen presuntos delitos, como la violencia sexual, son tipo III.",
+    "fuentes": "Decreto 1965 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En una pelea durante el descanso, un estudiante es empujado y se lastima la rodilla. La herida es leve. ¿Qué debe hacer primero el docente que atiende la situación?",
+    "opciones": [
+      "Reunir a los dos estudiantes para que se pidan disculpas mutuamente",
+      "Llamar a la Policía de Infancia y Adolescencia para que intervenga",
+      "Anotar el hecho y presentarlo en la próxima reunión del comité de convivencia",
+      "Garantizar la atención inmediata en salud del estudiante lastimado"
+    ],
+    "correcta": "D",
+    "explicacion": "Cuando una agresión causa daño al cuerpo o a la salud, lo primero es garantizar la atención en salud de los involucrados; después se informa a las familias y se sigue el protocolo. La conciliación viene después y no siempre es adecuada, la Policía interviene en situaciones tipo III (presuntos delitos) y esperar a la reunión del comité deja al estudiante sin atención.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un estudiante llega muy enojado a contarle que un compañero le dañó su trabajo. ¿Cuál es la primera respuesta más adecuada?",
+    "opciones": [
+      "“Cálmate, que eso no es para tanto, ya lo puedes volver a hacer.”",
+      "“Te voy a explicar qué dice el manual de convivencia sobre esto.”",
+      "“Veo que estás muy enojado. Cuéntame qué fue lo que pasó.”",
+      "“Vuelve cuando estés tranquilo y ahí hablamos del problema.”"
+    ],
+    "correcta": "C",
+    "explicacion": "La escucha empática empieza por reconocer la emoción del estudiante y darle espacio para contar lo ocurrido. Minimizar su enojo lo invalida, pasar directamente al reglamento ignora lo que siente y aplazar la conversación lo deja solo en el momento en que busca ayuda.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Una familia se niega a que su hija participe en una actividad de educación para la sexualidad por motivos religiosos. ¿Cuál es la actuación más adecuada del docente?",
+    "opciones": [
+      "Exigir que la estudiante participe, porque la actividad hace parte del plan de estudios",
+      "Escuchar sus razones, explicar el propósito y acordar otra forma de que la estudiante participe",
+      "Excluir a la estudiante de la actividad sin explicaciones y sin ofrecerle otra opción",
+      "Cancelar la actividad para todo el curso, para evitar más conflictos con las familias"
+    ],
+    "correcta": "B",
+    "explicacion": "Ante un conflicto de valores, el diálogo permite que la familia conozca el propósito pedagógico y que se acuerde otra forma de participación que cumpla el propósito formativo, sin eximir a la estudiante de una enseñanza que es obligatoria. Imponer la participación sin diálogo escala el conflicto, excluirla sin alternativa la priva de aprendizajes y cancelar la actividad para todos afecta al resto del curso.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante afirma que un compañero le robó la calculadora, pero no hay pruebas. ¿Qué hace el docente?",
+    "opciones": [
+      "Escuchar a ambos por separado, evitar señalamientos públicos y buscar información antes de concluir",
+      "Revisar los morrales de todo el curso, uno por uno, hasta encontrar la calculadora perdida",
+      "Creerle al estudiante que denuncia, porque no tendría ninguna razón para mentir",
+      "Decirle al estudiante que denuncia que, sin pruebas, no se puede hacer nada al respecto"
+    ],
+    "correcta": "A",
+    "explicacion": "Ante una acusación sin pruebas, el docente debe proteger el buen nombre de ambos, escuchar por separado y reunir información antes de decidir. Revisar a todo el curso vulnera la intimidad de los estudiantes, dar por cierta la acusación desconoce el derecho del otro a ser escuchado y descartarla deja sin atender al afectado.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En un curso de séptimo se presentan roces frecuentes entre los estudiantes. ¿Qué medida preventiva es la más adecuada?",
+    "opciones": [
+      "Asignar a cada estudiante un puesto fijo lejos de sus amigos durante todo el año",
+      "Registrar en el observador cada una de las faltas, por pequeñas que sean",
+      "Suspender los trabajos en grupo hasta que mejore el comportamiento del curso",
+      "Construir con el curso acuerdos de convivencia del aula y revisarlos de forma periódica"
+    ],
+    "correcta": "D",
+    "explicacion": "Los acuerdos construidos con los estudiantes generan compromiso y, al revisarse, permiten ajustar lo que no funciona: es una estrategia de prevención. Separar a los amigos y multiplicar las anotaciones son medidas de control que no enseñan a convivir, y eliminar el trabajo en grupo quita oportunidades de aprender a relacionarse.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Dos estudiantes en conflicto le piden, cada uno por su lado, que usted le dé la razón. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Apoyar al estudiante que habitualmente tiene mejor comportamiento en el curso",
+      "Darle la razón a cada uno por separado para que los dos se sientan escuchados",
+      "Mantenerse imparcial, escuchar a ambos y centrarse en los hechos y en la solución",
+      "Decirles que no quiere saber nada del asunto y que lo resuelvan entre ellos"
+    ],
+    "correcta": "C",
+    "explicacion": "Quien ayuda a resolver un conflicto debe ser imparcial: escuchar a ambas partes y orientar la conversación hacia los hechos y los acuerdos. Juzgar por el comportamiento habitual es un prejuicio, darle la razón a los dos es incoherente y empeora el conflicto, y desentenderse los deja sin acompañamiento.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "La institución cuenta con estudiantes formados como mediadores escolares. Dos estudiantes de séptimo tienen un conflicto ocasional, sin agresiones físicas. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Ofrecerles una mediación con los mediadores escolares, con acompañamiento de un docente",
+      "No permitir la mediación entre estudiantes, porque solo los adultos pueden resolver conflictos",
+      "Remitir el caso de inmediato al comité escolar de convivencia para que lo resuelva",
+      "Permitir que los mediadores escolares impongan una sanción a los dos estudiantes"
+    ],
+    "correcta": "A",
+    "explicacion": "En las situaciones tipo I, el Decreto 1965 de 2013 prevé que participen estudiantes capacitados como mediadores o conciliadores escolares, con el acompañamiento de la institución. Descartar la mediación entre pares desaprovecha esa formación, remitir un conflicto ocasional directamente al comité es desproporcionado y los mediadores facilitan acuerdos, no imponen sanciones.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted reconoce que, en una discusión con un estudiante, le habló de manera humillante delante del curso. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Esperar a que el estudiante le pida disculpas primero, por respeto a la autoridad",
+      "Reconocer su error ante el estudiante y conversar con él para reparar la relación",
+      "Pedir que trasladen al estudiante a otro curso para evitar nuevos roces",
+      "Mantener la distancia con el estudiante durante lo que queda del año"
+    ],
+    "correcta": "B",
+    "explicacion": "Asumir la propia responsabilidad y reparar el daño es coherente con lo que se espera enseñar a los estudiantes, y fortalece la relación. Esperar a que el otro dé el primer paso, trasladar al estudiante o distanciarse evitan el problema sin repararlo y mantienen el daño causado.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En un trabajo grupal, tres integrantes se quejan de que un compañero no aportó nada, mientras él asegura que sí trabajó. ¿Qué hace el docente?",
+    "opciones": [
+      "Poner la misma nota a todos los integrantes, porque el trabajo se asignó en grupo",
+      "Ponerle la nota mínima al estudiante señalado sin escuchar su versión de los hechos",
+      "Pedir al grupo que resuelva el problema entre sus miembros sin ninguna intervención",
+      "Revisar con el grupo los aportes de cada uno y valorar a cada integrante según sus evidencias"
+    ],
+    "correcta": "D",
+    "explicacion": "Escuchar a todos y revisar las evidencias de los aportes individuales permite resolver el conflicto con justicia y valorar a cada estudiante por lo que hizo. Poner la misma nota ignora la queja, sancionar sin escuchar viola el debido proceso y no intervenir deja el conflicto sin resolver.",
+    "fuentes": "Competencias comportamentales: manejo de conflictos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

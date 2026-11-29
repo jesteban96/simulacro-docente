@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué propone Jerome Bruner con el aprendizaje por descubrimiento?",
+    "opciones": [
+      "Que el docente exponga primero las reglas generales y luego los estudiantes las apliquen en ejercicios",
+      "Que el estudiante encuentre relaciones y principios explorando situaciones con la guía del docente",
+      "Que el estudiante reciba un refuerzo inmediato cada vez que encuentra la respuesta correcta",
+      "Que el estudiante memorice los conceptos básicos antes de relacionarlos con su experiencia"
+    ],
+    "correcta": "B",
+    "explicacion": "Bruner propone que el estudiante construya el conocimiento descubriendo relaciones, regularidades y principios a partir de la exploración, con un docente que plantea situaciones y orienta. Exponer las reglas para luego aplicarlas es un enfoque expositivo, el refuerzo inmediato es conductista y memorizar primero invierte la lógica del descubrimiento.",
+    "fuentes": "Bruner, aprendizaje por descubrimiento",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Un estudiante no logra resolver solo un problema, pero lo resuelve cuando un compañero le hace preguntas que lo orientan. Desde la teoría de Vygotsky, ¿qué muestra esta situación?",
+    "opciones": [
+      "Que la tarea estaba por fuera de su etapa de desarrollo cognitivo",
+      "Que la tarea ya hacía parte de su nivel de desarrollo real",
+      "Que la tarea requería un refuerzo positivo para poder resolverse",
+      "Que la tarea estaba dentro de su zona de desarrollo próximo"
+    ],
+    "correcta": "D",
+    "explicacion": "Lo que el estudiante logra con la ayuda de alguien más capaz, aunque todavía no pueda hacerlo solo, está en su zona de desarrollo próximo. Si la tarea estuviera en su nivel de desarrollo real, la resolvería sin ayuda; la noción de etapas es de Piaget y el refuerzo es un concepto conductista.",
+    "fuentes": "Vygotsky, teoría sociocultural",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

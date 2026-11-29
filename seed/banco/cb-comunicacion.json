@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "A las 10 de la noche, el padre de un estudiante escribe en el grupo de WhatsApp del curso un reclamo airado contra usted por una nota. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Responderle de inmediato en el mismo grupo para aclarar ante todos lo que pasó con la nota",
+      "Borrar el mensaje y sacar al padre del grupo para que no vuelva a escribir reclamos",
+      "Al día siguiente, en horario laboral, escribirle en privado y proponerle una cita para hablar del tema",
+      "No responder el mensaje y esperar a que el padre olvide el asunto con el paso de los días"
+    ],
+    "correcta": "C",
+    "explicacion": "Una discusión pública y en caliente tiende a escalar; lo asertivo es llevar el tema a un canal privado, en horario de trabajo, y ofrecer un espacio para revisar la nota con evidencias. Responder en el grupo expone al estudiante y alimenta el conflicto, excluir al padre sin diálogo lo agrava, y no responder deja sin atender una inquietud legítima.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted debe informar a una familia que su hijo probablemente reprobará el año en su área. ¿Cuál es la forma más adecuada de hacerlo?",
+    "opciones": [
+      "Enviarle una nota en la agenda en la que se le informa que el estudiante perderá el área",
+      "Citarla con tiempo, mostrarle evidencias concretas y acordar con ella un plan de apoyo con fechas",
+      "Esperar a la entrega del informe final para no preocupar a la familia antes de tiempo",
+      "Explicarle que el estudiante no se esfuerza y que, por eso, ya no hay nada que se pueda hacer"
+    ],
+    "correcta": "B",
+    "explicacion": "Una noticia difícil se comunica a tiempo, en persona, con hechos y con una salida posible: así la familia entiende la situación y puede participar en el apoyo. Una nota escrita es fría y no permite dialogar, esperar al final elimina la oportunidad de mejorar, y culpar al estudiante sin proponer nada cierra la conversación.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En plena clase, un estudiante dice en voz alta: “Esta materia no sirve para nada”. Varios compañeros se ríen. ¿Qué responde usted?",
+    "opciones": [
+      "Le pide que salga del salón por faltarle al respeto a la clase delante de sus compañeros",
+      "Le contesta con ironía para que el curso entienda quién tiene la autoridad en el salón",
+      "Hace como si no hubiera oído el comentario y sigue adelante con la explicación del tema",
+      "Le dice con calma que le interesa su opinión y le propone conversar sobre ella al final de la clase"
+    ],
+    "correcta": "D",
+    "explicacion": "La respuesta asertiva no se engancha en la provocación ni la ignora: reconoce al estudiante, mantiene el rumbo de la clase y abre un espacio para entender qué hay detrás del comentario. Sacarlo o responder con ironía convierte la situación en una lucha de poder, e ignorarlo deja pasar una señal que vale la pena atender.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un colega se acerca preocupado a contarle que tuvo un problema serio con un estudiante. ¿Cuál de las siguientes actitudes corresponde mejor a la escucha activa?",
+    "opciones": [
+      "Escucharlo sin interrumpir, preguntarle qué pasó y resumir lo que entendió antes de opinar",
+      "Contarle enseguida una experiencia parecida que usted vivió con un estudiante el año pasado",
+      "Decirle que no se preocupe, que eso les pasa a todos los docentes en algún momento",
+      "Recomendarle de inmediato que reporte el caso a coordinación, sin pedirle más detalles"
+    ],
+    "correcta": "A",
+    "explicacion": "La escucha activa consiste en atender sin interrumpir, hacer preguntas para comprender y verificar lo entendido (parafrasear) antes de aconsejar. Contar una experiencia propia desplaza la atención hacia usted, minimizar el problema invalida la preocupación del colega y recomendar algo sin conocer los hechos es precipitado.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "La institución cambiará el horario de salida de la jornada de la tarde a partir del próximo mes. ¿Cuál es la mejor forma de comunicarlo a las familias?",
+    "opciones": [
+      "Pedir a los estudiantes que les cuenten el cambio a sus familias cuando lleguen a la casa",
+      "Publicar el cambio solamente en la cartelera que está ubicada en la sala de profesores",
+      "Enviar un comunicado con la fecha, el nuevo horario, el motivo y un contacto para dudas",
+      "Esperar a la próxima reunión de padres, dentro de dos meses, para explicar el nuevo horario"
+    ],
+    "correcta": "C",
+    "explicacion": "Un cambio que afecta la rutina de las familias exige un mensaje oportuno, completo (qué, cuándo, por qué) y con un canal para preguntas. Delegar el aviso en los estudiantes no garantiza que llegue, la cartelera de profesores no la ven las familias y esperar dos meses haría que el aviso llegara tarde.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Una decisión reciente del coordinador sobre el uso de los espacios ha afectado el desarrollo de sus clases de laboratorio. ¿Cómo le comunica su inconformidad?",
+    "opciones": [
+      "Comentar el problema con los colegas para que todos presionen juntos al coordinador",
+      "Pedirle un espacio, describir con datos el efecto que ha observado y proponerle un ajuste concreto",
+      "Aplicar la decisión a medias en sus cursos sin comentarle nada al coordinador",
+      "Enviarle un correo con copia al rector en el que se afirma que la decisión fue un error"
+    ],
+    "correcta": "B",
+    "explicacion": "El desacuerdo con un superior se expresa directamente, con hechos y con una propuesta: así se facilita que la decisión se revise. Organizar presión entre colegas o copiar al rector sin haber hablado antes con el coordinador escala el conflicto, y desobedecer en silencio no resuelve el problema y afecta la confianza.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En su curso hay un estudiante con hipoacusia que se apoya en la lectura de labios para seguir las explicaciones. ¿Qué ajuste en su forma de comunicarse es el más adecuado?",
+    "opciones": [
+      "Hablar de frente al grupo, sin taparse la boca, y apoyar las instrucciones con texto escrito",
+      "Hablar más fuerte durante toda la clase para que el estudiante alcance a escuchar mejor",
+      "Pedirle a un compañero que, al final, le repita al estudiante lo que se dijo en la clase",
+      "Darle guías al estudiante para que trabaje solo mientras usted explica al resto del grupo"
+    ],
+    "correcta": "A",
+    "explicacion": "Si el estudiante lee los labios, necesita ver la cara del docente y contar con apoyos visuales. Subir el volumen no resuelve el problema y puede distorsionar la vocalización, depender de un compañero al final lo deja por fuera durante la clase y trabajar aparte lo excluye del grupo.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Una madre le cuenta que “se dice” en el barrio que usted trata mal a su hijo. ¿Cuál es la respuesta más adecuada?",
+    "opciones": [
+      "Explicarle que se trata de un chisme y que no vale la pena seguir hablando de ese tema",
+      "Pedirle que le diga quién le contó, para aclarar el asunto directamente con esa persona",
+      "Asegurarle que usted trata a todos los estudiantes por igual y dar por terminada la conversación",
+      "Agradecerle que lo cuente, preguntarle qué situaciones concretas conoce y proponer revisarlas juntos"
+    ],
+    "correcta": "D",
+    "explicacion": "Ante un rumor, lo constructivo es pasar de lo que «se dice» a hechos concretos y revisarlos con la familia, sin ponerse a la defensiva. Descalificarlo como chisme o cerrar la conversación impide saber si hay algo que corregir, y buscar al autor del rumor desvía el foco de la preocupación de la madre.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted modera la reunión del área y un colega interrumpe una y otra vez a los demás. ¿Qué hace?",
+    "opciones": [
+      "Dejarlo hablar todo lo que quiera para evitar un enfrentamiento en medio de la reunión",
+      "Pedirle delante de todos que guarde silencio porque está dañando la reunión del área",
+      "Terminar la reunión antes de tiempo y dejar los temas pendientes para otra ocasión",
+      "Recordar el acuerdo de turnos y asegurarle al colega que tendrá un espacio para su aporte"
+    ],
+    "correcta": "D",
+    "explicacion": "Como moderador, lo asertivo es apoyarse en las reglas acordadas y, a la vez, reconocer al colega, garantizando que su aporte tendrá un turno. Dejarlo seguir es una respuesta pasiva que afecta a los demás, regañarlo en público es agresivo y suspender la reunión evita el problema sin resolverlo.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Usted redactó el informe de desempeño para las familias con términos como “competencia interpretativa” y “desempeño básico en el componente aleatorio”. Varias familias dicen que no lo entienden. ¿Qué hace?",
+    "opciones": [
+      "Mantener los términos técnicos, porque son los que exige el sistema institucional de evaluación",
+      "Agregar al final del informe un glosario largo con la definición de cada término técnico",
+      "Reescribirlo con palabras sencillas y con ejemplos de lo que el estudiante ya sabe hacer",
+      "Entregarlo tal como está y pedir a las familias que pregunten si no entienden alguna parte"
+    ],
+    "correcta": "C",
+    "explicacion": "Un informe cumple su función si la familia lo comprende. Expresarlo en lenguaje claro, con ejemplos de lo que el estudiante sabe hacer, permite que se involucre en el proceso. Mantener la jerga o añadir un glosario traslada el esfuerzo a la familia, y pedir que pregunten no resuelve un problema que ya identificó.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Al revisar una tarea, usted descubre que la mitad del curso entendió una instrucción distinta a la que quiso dar. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Reconocer que la instrucción pudo ser confusa, aclararla por escrito y dar un plazo razonable",
+      "Calificar con la instrucción original, porque usted la explicó en clase con suficiente detalle",
+      "Anular la tarea para todo el curso y no volver a asignar esa actividad en lo que queda del año",
+      "Pedir a los estudiantes que sí entendieron que les expliquen a los demás lo que había que hacer"
+    ],
+    "correcta": "A",
+    "explicacion": "Si la mitad del curso entendió otra cosa, lo más probable es que la instrucción no fuera clara. Asumirlo, aclararla por escrito y dar tiempo es justo y modela una comunicación responsable. Calificar sin más castiga a los estudiantes por una falla del mensaje, anular la tarea pierde el aprendizaje y delegar la aclaración no corrige la instrucción.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Una docente le dice a un estudiante “me interesa mucho lo que piensas”, pero mientras él habla ella revisa su celular. ¿Cuál es el efecto más probable de esa situación?",
+    "opciones": [
+      "El estudiante valorará la frase de la docente porque la dijo en voz alta y con claridad",
+      "El estudiante dará más crédito al gesto de distracción que a las palabras de la docente",
+      "El efecto será neutro, porque lo que cuenta en la comunicación es el contenido verbal",
+      "El estudiante entenderá que la docente es capaz de atender varias tareas a la vez"
+    ],
+    "correcta": "B",
+    "explicacion": "Cuando el lenguaje verbal y el no verbal se contradicen, las personas tienden a creerle más a los gestos y a la atención real. Revisar el celular comunica desinterés, aunque las palabras digan lo contrario. Por eso no basta con decir la frase y el efecto no es neutro.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "La abuela que tiene a cargo a un estudiante le cuenta que no sabe leer bien. Usted necesita acordar con ella un plan de apoyo para el niño. ¿Qué hace?",
+    "opciones": [
+      "Enviarle el plan por escrito en la agenda y pedirle que lo devuelva firmado como constancia",
+      "Explicarle el plan en persona o por teléfono y confirmar con ella que quedó claro lo acordado",
+      "Pedirle al estudiante que en la casa le lea a su abuela el plan de apoyo que se acordó",
+      "Dejar de enviarle comunicaciones, puesto que de todas formas ella no las puede leer"
+    ],
+    "correcta": "B",
+    "explicacion": "La comunicación debe ajustarse a quien la recibe: si la acudiente no lee con facilidad, hay que explicarle de forma oral y verificar que comprendió. Un documento escrito, aunque lo firme, no garantiza comprensión; poner al niño como intermediario le traslada una responsabilidad que no le corresponde, y dejar de comunicarse excluye a la familia.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante dejó de entregar trabajos hace tres semanas. Usted quiere entender qué le pasa. ¿Cuál de las siguientes frases es la más adecuada para iniciar la conversación?",
+    "opciones": [
+      "“He notado que no has entregado los últimos trabajos. ¿Qué ha pasado?”",
+      "“¿Verdad que no has entregado los trabajos porque te dio pereza?”",
+      "“¿Sabes que vas a perder la materia si sigues comportándote así?”",
+      "“¿Ya les contaste a tus papás sobre todos los trabajos que debes?”"
+    ],
+    "correcta": "A",
+    "explicacion": "La frase adecuada describe un hecho sin juzgar y hace una pregunta abierta que invita al estudiante a contar su situación. Las demás parten de una suposición (la pereza), de una amenaza o de una presión sobre la familia, y llevan al estudiante a defenderse en lugar de explicar lo que le ocurre.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "El consejo directivo tomó una decisión sobre las salidas pedagógicas que usted no comparte. Le corresponde comunicarla a sus estudiantes. ¿Cómo lo hace?",
+    "opciones": [
+      "Contarles que usted no está de acuerdo y que, en su opinión, la decisión es injusta",
+      "Comunicarla sin ninguna explicación, para no entrar en discusiones con el curso",
+      "Explicarla con claridad, con las razones del consejo, sin descalificar a quienes la tomaron",
+      "Decirles que pregunten a los directivos, porque usted no comparte la decisión"
+    ],
+    "correcta": "C",
+    "explicacion": "Comunicar decisiones institucionales es parte del rol docente: se informan con claridad y con sus fundamentos, sin deslegitimar al órgano que decidió. El desacuerdo personal se tramita por los canales institucionales, no ante los estudiantes. Informar sin explicación o desentenderse del mensaje también debilita la comunicación.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un estudiante que tenía dificultades en lectura ha mejorado mucho durante el periodo. ¿Cuál es la mejor forma de reconocérselo?",
+    "opciones": [
+      "Felicitarlo ante el curso diciéndole que por fin se decidió a estudiar",
+      "No decirle nada, para evitar que se confíe y deje de esforzarse",
+      "Subirle la nota como premio, aunque las evidencias no lo justifiquen",
+      "Decirle de forma concreta qué avances notó y qué hizo él para lograrlos"
+    ],
+    "correcta": "D",
+    "explicacion": "El reconocimiento eficaz es específico: nombra el avance y lo vincula con lo que el estudiante hizo, de modo que sepa qué repetir. «Por fin se decidió» es un elogio con reproche, callar desaprovecha la oportunidad de motivarlo, y subir la nota sin evidencias desvirtúa la evaluación.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un colega suele usar su salón sin avisarle y usted encuentra el espacio ocupado cuando llega con su curso. ¿Cuál de las siguientes frases expresa mejor su molestia de manera asertiva?",
+    "opciones": [
+      "“Me afecta encontrar el salón ocupado sin aviso. ¿Podemos acordar cómo avisarnos?”",
+      "“Usted siempre hace lo que quiere con los salones de los demás docentes.”",
+      "“No se preocupe, use el salón cuando lo necesite, que yo me acomodo.”",
+      "“Voy a pedirle al coordinador que no le vuelva a prestar mi salón.”"
+    ],
+    "correcta": "A",
+    "explicacion": "La frase asertiva expresa cómo le afecta la situación (mensaje en primera persona) y propone un acuerdo. Generalizar con «siempre» y atacar al colega es agresivo, ceder para evitar el roce es pasivo, y amenazar con el coordinador escala el conflicto sin haber dialogado.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "El personero le entrega a usted, como director de grupo, varias quejas de los estudiantes sobre la forma en que se organizan las evaluaciones del curso. ¿Qué hace?",
+    "opciones": [
+      "Decirle al personero que cada estudiante debe presentar su queja de forma individual",
+      "Recibir las quejas, revisarlas con calma y dar al personero una respuesta en un plazo acordado",
+      "Responderle que las quejas no tienen fundamento, porque los docentes cumplen su trabajo",
+      "Prometerle cambios inmediatos en todo lo que piden para tranquilizar a los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "El personero es un canal legítimo de participación: lo adecuado es recibir las quejas, analizarlas y comprometerse con una respuesta en un plazo. Exigir quejas individuales desconoce su papel, descalificarlas sin revisarlas cierra el diálogo, y prometer todo sin analizarlo genera compromisos que quizá no se puedan cumplir.",
+    "fuentes": "Competencias comportamentales: comunicación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

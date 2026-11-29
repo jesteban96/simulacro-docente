@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿De cuántas maneras se puede elegir un comité de 3 estudiantes entre 8 candidatos, si todos los cargos del comité son iguales?",
+    "opciones": [
+      "336",
+      "24",
+      "512",
+      "56"
+    ],
+    "correcta": "D",
+    "explicacion": "Como el orden no importa, se usan combinaciones: C(8, 3) = 8! ÷ (3! × 5!) = (8 × 7 × 6) ÷ 6 = 56. El valor 336 = 8 × 7 × 6 cuenta los arreglos ordenados (como si los cargos fueran distintos) y 512 = 8³ permitiría repetir estudiantes.",
+    "fuentes": "Técnicas de conteo: combinaciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿De cuántas maneras distintas se pueden ordenar 5 libros diferentes en un estante?",
+    "opciones": [
+      "25",
+      "120",
+      "60",
+      "5"
+    ],
+    "correcta": "B",
+    "explicacion": "El número de ordenaciones de 5 objetos distintos es 5! = 5 × 4 × 3 × 2 × 1 = 120. El 25 resulta de multiplicar 5 × 5 y el 60 de calcular 5 × 4 × 3, es decir, de ordenar solo tres de los libros.",
+    "fuentes": "Técnicas de conteo: permutaciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un grupo de 10 estudiantes se deben elegir un presidente, un secretario y un tesorero, y nadie puede ocupar dos cargos. ¿De cuántas maneras se puede hacer la elección?",
+    "opciones": [
+      "720",
+      "120",
+      "1.000",
+      "30"
+    ],
+    "correcta": "A",
+    "explicacion": "Como los cargos son distintos, el orden importa: hay 10 opciones para presidente, 9 para secretario y 8 para tesorero, es decir, 10 × 9 × 8 = 720. El valor 120 = C(10, 3) corresponde a elegir tres personas sin asignar cargos, y 1.000 = 10³ permitiría repetir personas.",
+    "fuentes": "Técnicas de conteo: variaciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra los resultados de 100 estudiantes en la evaluación final de matemáticas, según si asistieron o no a las sesiones de refuerzo:\n\n| | Aprobó | No aprobó |\n|---|---|---|\n| Asistió al refuerzo | 30 | 10 |\n| No asistió al refuerzo | 20 | 40 |\n\nSi se elige al azar uno de los estudiantes que asistieron al refuerzo, ¿cuál es la probabilidad de que haya aprobado?",
+    "opciones": [
+      "3/10",
+      "3/5",
+      "3/4",
+      "1/2"
+    ],
+    "correcta": "C",
+    "explicacion": "La condición reduce el espacio muestral a los 40 estudiantes que asistieron, de los cuales 30 aprobaron: 30/40 = 3/4. El valor 3/10 (30/100) es la probabilidad de asistir y aprobar a la vez, y 3/5 (30/50) es la probabilidad de haber asistido dado que aprobó.",
+    "fuentes": "Probabilidad condicional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "La tabla muestra los resultados de 100 estudiantes en la evaluación final de matemáticas, según si asistieron o no a las sesiones de refuerzo:\n\n| | Aprobó | No aprobó |\n|---|---|---|\n| Asistió al refuerzo | 30 | 10 |\n| No asistió al refuerzo | 20 | 40 |\n\nSi se elige al azar uno de los estudiantes que aprobaron, ¿cuál es la probabilidad de que haya asistido al refuerzo?",
+    "opciones": [
+      "3/4",
+      "3/10",
+      "2/5",
+      "3/5"
+    ],
+    "correcta": "D",
+    "explicacion": "La condición restringe el espacio a los 50 estudiantes que aprobaron (30 + 20), y de ellos 30 asistieron al refuerzo: 30/50 = 3/5. El valor 3/4 es la probabilidad inversa, P(aprobó | asistió), que es un error frecuente confundir con esta.",
+    "fuentes": "Probabilidad condicional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Se lanzan tres monedas corrientes. ¿Cuál es la probabilidad de obtener al menos una cara?",
+    "opciones": [
+      "3/8",
+      "1/8",
+      "7/8",
+      "1/2"
+    ],
+    "correcta": "C",
+    "explicacion": "El complemento de «al menos una cara» es «ninguna cara», es decir, tres sellos, cuya probabilidad es (1/2)³ = 1/8. Por tanto, la probabilidad buscada es 1 − 1/8 = 7/8. El valor 3/8 es la probabilidad de obtener exactamente una cara.",
+    "fuentes": "Probabilidad: suceso complementario",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los datos 2, 4, 4, 4, 5, 5, 7 y 9 corresponden a una población completa. ¿Cuál es su desviación estándar poblacional?",
+    "opciones": [
+      "4",
+      "2",
+      "5",
+      "32"
+    ],
+    "correcta": "B",
+    "explicacion": "La media es 40 ÷ 8 = 5. Las desviaciones al cuadrado son 9, 1, 1, 1, 0, 0, 4 y 16, que suman 32; la varianza poblacional es 32 ÷ 8 = 4 y la desviación estándar es √4 = 2. El 4 es la varianza, el 5 la media y el 32 la suma de cuadrados.",
+    "fuentes": "Medidas de dispersión: desviación estándar",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un diagrama de caja y bigotes, ¿qué representa la línea que divide la caja en dos partes?",
+    "opciones": [
+      "La mediana",
+      "La media",
+      "La moda",
+      "El rango"
+    ],
+    "correcta": "A",
+    "explicacion": "En el diagrama de caja, los bordes de la caja son el primer y el tercer cuartil, y la línea interior es la mediana (segundo cuartil). La media no se representa necesariamente, y el rango corresponde a la distancia entre los extremos de los bigotes cuando no hay valores atípicos.",
+    "fuentes": "Estadística descriptiva: diagrama de caja",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para conocer la opinión de los estudiantes de una institución, se eligen al azar 20 estudiantes de cada uno de los grados. ¿Qué tipo de muestreo se está usando?",
+    "opciones": [
+      "Muestreo estratificado",
+      "Muestreo aleatorio simple",
+      "Muestreo por conglomerados",
+      "Muestreo por conveniencia"
+    ],
+    "correcta": "A",
+    "explicacion": "Se divide la población en grupos (estratos: los grados) y se seleccionan elementos al azar dentro de cada uno: es un muestreo estratificado. En el aleatorio simple se elige de toda la población sin dividirla; en el de conglomerados se eligen grupos completos y en el de conveniencia no hay selección aleatoria.",
+    "fuentes": "Muestreo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para estimar cuánto leen los estudiantes de una institución, se encuesta solo a quienes visitan la biblioteca en una semana. ¿Cuál es el principal problema de este estudio?",
+    "opciones": [
+      "La muestra es demasiado grande para obtener resultados confiables",
+      "La muestra está sesgada, porque no representa al conjunto de los estudiantes",
+      "La encuesta debería aplicarse solo a los estudiantes que no leen",
+      "El estudio no tiene problemas, porque se trata de una muestra aleatoria"
+    ],
+    "correcta": "B",
+    "explicacion": "Quienes visitan la biblioteca probablemente leen más que el promedio, así que la muestra sobrestima el hábito lector: hay un sesgo de selección. Una muestra grande no corrige un sesgo, encuestar solo a quienes no leen generaría el sesgo contrario y la selección descrita no es aleatoria.",
+    "fuentes": "Muestreo: sesgo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una rifa escolar, un participante obtiene una ganancia neta de $10.000 con probabilidad 0,1 y pierde los $2.000 de la boleta con probabilidad 0,9. ¿Cuál es el valor esperado de la ganancia para el participante?",
+    "opciones": [
+      "$800",
+      "$8.000",
+      "−$800",
+      "−$1.800"
+    ],
+    "correcta": "C",
+    "explicacion": "El valor esperado es 10.000 × 0,1 + (−2.000) × 0,9 = 1.000 − 1.800 = −800. En promedio, cada participante pierde $800 por boleta. El valor −$1.800 considera solo la pérdida y el $800 resulta de un error de signo.",
+    "fuentes": "Probabilidad: valor esperado",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si P(A) = 0,5, P(B) = 0,3 y P(A ∩ B) = 0,1, ¿cuál es P(A ∪ B)?",
+    "opciones": [
+      "0,8",
+      "0,15",
+      "0,6",
+      "0,7"
+    ],
+    "correcta": "D",
+    "explicacion": "Por la regla de la adición, P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0,5 + 0,3 − 0,1 = 0,7. Sumar sin restar la intersección (0,8) cuenta dos veces los resultados comunes, y 0,15 es el producto 0,5 × 0,3.",
+    "fuentes": "Probabilidad: unión de sucesos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Se lanzan al mismo tiempo un dado de seis caras y una moneda. ¿Cuántos resultados tiene el espacio muestral?",
+    "opciones": [
+      "8",
+      "12",
+      "6",
+      "36"
+    ],
+    "correcta": "B",
+    "explicacion": "Por el principio multiplicativo, cada uno de los 6 resultados del dado se combina con los 2 de la moneda: 6 × 2 = 12. El 8 resulta de sumar los resultados y el 36 corresponde a lanzar dos dados.",
+    "fuentes": "Probabilidad: espacio muestral",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué gráfico es el más adecuado para mostrar qué porcentaje del total de estudiantes de una institución pertenece a cada estrato socioeconómico?",
+    "opciones": [
+      "Un diagrama de dispersión",
+      "Un gráfico de líneas",
+      "Un gráfico circular",
+      "Un histograma"
+    ],
+    "correcta": "C",
+    "explicacion": "El gráfico circular representa la distribución de un total en partes proporcionales. El diagrama de dispersión muestra la relación entre dos variables cuantitativas, el de líneas la evolución en el tiempo y el histograma la distribución de una variable continua agrupada en intervalos.",
+    "fuentes": "Representación de datos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere representar la distribución de las estaturas de sus estudiantes, agrupadas en intervalos de 5 cm. ¿Qué gráfico es el más adecuado?",
+    "opciones": [
+      "Un histograma",
+      "Un gráfico circular",
+      "Un pictograma",
+      "Un diagrama de barras separadas por categorías"
+    ],
+    "correcta": "A",
+    "explicacion": "La estatura es una variable cuantitativa continua; agrupada en intervalos se representa con un histograma, cuyas barras contiguas indican que los intervalos son consecutivos. Los diagramas de barras separadas son propios de variables cualitativas o discretas.",
+    "fuentes": "Representación de datos: histograma",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuántos números de tres cifras distintas se pueden formar con los dígitos 1, 2, 3, 4 y 5?",
+    "opciones": [
+      "125",
+      "10",
+      "15",
+      "60"
+    ],
+    "correcta": "D",
+    "explicacion": "Hay 5 opciones para la primera cifra, 4 para la segunda y 3 para la tercera: 5 × 4 × 3 = 60. El 125 = 5³ permitiría repetir dígitos, y el 10 = C(5, 3) cuenta grupos de tres dígitos sin importar el orden, cuando en un número el orden sí importa.",
+    "fuentes": "Técnicas de conteo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si se lanza una moneda corriente 1.000 veces, ¿qué se puede esperar de la frecuencia relativa de caras?",
+    "opciones": [
+      "Que salgan exactamente 500 caras en los 1.000 lanzamientos",
+      "Que se acerque a 0,5, aunque no sea exactamente ese valor",
+      "Que se acerque a 1, porque hay muchos lanzamientos",
+      "Que no se pueda anticipar nada sobre su valor"
+    ],
+    "correcta": "B",
+    "explicacion": "Según la ley de los grandes números, al aumentar el número de lanzamientos la frecuencia relativa tiende a acercarse a la probabilidad teórica (0,5), aunque no tiene por qué coincidir exactamente. No se garantizan 500 caras exactas, y sí se puede anticipar su comportamiento.",
+    "fuentes": "Probabilidad frecuencial: ley de los grandes números",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-aleatorio",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un diagrama de dispersión entre las horas de estudio semanales y la nota final de un curso muestra que los puntos tienden a subir de izquierda a derecha. ¿Qué se puede concluir?",
+    "opciones": [
+      "Estudiar más horas causa, con certeza, una mejor nota",
+      "Hay una correlación negativa entre las dos variables",
+      "No existe ninguna relación entre las dos variables",
+      "Hay una correlación positiva entre las dos variables"
+    ],
+    "correcta": "D",
+    "explicacion": "Si al aumentar una variable tiende a aumentar la otra, hay una correlación positiva. Sin embargo, la correlación no demuestra causalidad: pueden intervenir otros factores. Una correlación negativa se vería con puntos que bajan de izquierda a derecha.",
+    "fuentes": "Estadística bivariada: correlación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

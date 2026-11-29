@@ -1,0 +1,257 @@
+[
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Durante años se asumió que más tareas significaban más aprendizaje. Hoy la discusión es otra. Varias revisiones de investigación coinciden en que, en primaria, el efecto de las tareas sobre el rendimiento es pequeño, mientras que en secundaria es mayor cuando las tareas son breves y están conectadas con lo visto en clase. El problema aparece cuando la tarea exige recursos que no todos tienen en casa: un computador, conexión o un adulto que pueda explicar. En esos casos, la tarea deja de medir lo que el estudiante aprendió y empieza a medir las condiciones de su hogar. Por eso, más que eliminarlas, conviene diseñarlas para que puedan resolverse con lo que el estudiante ya sabe y con materiales a su alcance.»\n\nSegún el texto, en secundaria las tareas tienen mayor efecto cuando:",
+    "opciones": [
+      "se asignan todos los días, incluso los fines de semana",
+      "son breves y están conectadas con lo visto en clase",
+      "las revisa y las explica un adulto en la casa",
+      "requieren el uso de computador y conexión a internet"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto lo dice de forma explícita: en secundaria el efecto «es mayor cuando las tareas son breves y están conectadas con lo visto en clase». La frecuencia diaria no se menciona, y la ayuda de un adulto o el uso de computador aparecen como recursos que no todos tienen, no como condiciones de eficacia.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Durante años se asumió que más tareas significaban más aprendizaje. Hoy la discusión es otra. Varias revisiones de investigación coinciden en que, en primaria, el efecto de las tareas sobre el rendimiento es pequeño, mientras que en secundaria es mayor cuando las tareas son breves y están conectadas con lo visto en clase. El problema aparece cuando la tarea exige recursos que no todos tienen en casa: un computador, conexión o un adulto que pueda explicar. En esos casos, la tarea deja de medir lo que el estudiante aprendió y empieza a medir las condiciones de su hogar. Por eso, más que eliminarlas, conviene diseñarlas para que puedan resolverse con lo que el estudiante ya sabe y con materiales a su alcance.»\n\n¿Qué propone el autor del texto sobre las tareas escolares?",
+    "opciones": [
+      "Eliminarlas en primaria, porque allí su efecto sobre el rendimiento es pequeño",
+      "Reemplazarlas por actividades que se hagan únicamente dentro del aula",
+      "Asignarlas solo a los estudiantes que tienen computador y conexión en casa",
+      "Diseñarlas para que puedan resolverse con recursos al alcance del estudiante"
+    ],
+    "correcta": "D",
+    "explicacion": "La última oración contiene la propuesta: «más que eliminarlas, conviene diseñarlas para que puedan resolverse con lo que el estudiante ya sabe y con materiales a su alcance». El autor descarta expresamente eliminarlas, y no propone hacerlas solo en clase ni asignarlas según los recursos de cada hogar.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«En muchas sedes rurales un solo docente atiende a la vez estudiantes de varios grados. Para responder a esa situación surgió en Colombia, en la década de 1970, el modelo Escuela Nueva. Su propuesta combina guías de aprendizaje que los estudiantes trabajan en pequeños grupos, rincones de trabajo con materiales del entorno, un gobierno estudiantil que asume tareas reales en la escuela y una promoción flexible que permite avanzar al propio ritmo. El docente no desaparece: organiza los grupos, acompaña a quienes se atrasan y revisa los avances. El modelo ha sido adaptado en otros países, aunque sus defensores advierten que pierde fuerza cuando las guías se entregan sin formar a los maestros que deben usarlas.»\n\nSegún el texto, ¿cuál de los siguientes NO es un componente del modelo Escuela Nueva?",
+    "opciones": [
+      "Exámenes estandarizados al final de cada grado",
+      "Guías de aprendizaje trabajadas en pequeños grupos",
+      "Rincones de trabajo con materiales del entorno",
+      "Promoción flexible según el ritmo de cada estudiante"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto enumera cuatro componentes: guías de aprendizaje en pequeños grupos, rincones de trabajo con materiales del entorno, gobierno estudiantil y promoción flexible. Los exámenes estandarizados al final de cada grado no se mencionan.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«En muchas sedes rurales un solo docente atiende a la vez estudiantes de varios grados. Para responder a esa situación surgió en Colombia, en la década de 1970, el modelo Escuela Nueva. Su propuesta combina guías de aprendizaje que los estudiantes trabajan en pequeños grupos, rincones de trabajo con materiales del entorno, un gobierno estudiantil que asume tareas reales en la escuela y una promoción flexible que permite avanzar al propio ritmo. El docente no desaparece: organiza los grupos, acompaña a quienes se atrasan y revisa los avances. El modelo ha sido adaptado en otros países, aunque sus defensores advierten que pierde fuerza cuando las guías se entregan sin formar a los maestros que deben usarlas.»\n\nDe acuerdo con el texto, el modelo Escuela Nueva pierde fuerza cuando:",
+    "opciones": [
+      "un solo docente atiende estudiantes de varios grados a la vez",
+      "el gobierno estudiantil asume tareas reales dentro de la escuela",
+      "las guías se entregan sin formar a los docentes que deben usarlas",
+      "se adapta a las condiciones de escuelas de otros países"
+    ],
+    "correcta": "C",
+    "explicacion": "La última oración dice que, según sus defensores, el modelo «pierde fuerza cuando las guías se entregan sin formar a los maestros que deben usarlas». Atender varios grados es la situación que el modelo busca resolver, el gobierno estudiantil es uno de sus componentes y la adaptación en otros países se menciona sin presentarla como un problema.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Leer en voz alta a los niños no es una actividad exclusiva de los primeros grados. Cuando el docente lee un texto un poco más difícil del que los estudiantes podrían leer solos, les permite conocer palabras nuevas, estructuras de frases más complejas y formas de razonar propias de los libros. Además, al detenerse en algunos momentos para preguntar qué creen que pasará, el maestro muestra que leer es también anticipar y comprobar. La práctica tiene una condición: el texto debe elegirse con cuidado. Un cuento elegido solo para llenar el tiempo enseña poco; uno elegido porque plantea un problema, una duda o una emoción que vale la pena conversar puede convertirse en el centro de la clase.»\n\nSegún el texto, cuando el docente lee en voz alta un texto un poco más difícil del que los estudiantes leerían solos, les permite:",
+    "opciones": [
+      "leer en silencio con mayor velocidad y precisión",
+      "reemplazar la lectura individual en los grados superiores",
+      "conocer palabras nuevas y estructuras de frases más complejas",
+      "memorizar el texto para recitarlo después en clase"
+    ],
+    "correcta": "C",
+    "explicacion": "El texto afirma que esa lectura «les permite conocer palabras nuevas, estructuras de frases más complejas y formas de razonar propias de los libros». La velocidad de lectura silenciosa, el reemplazo de la lectura individual y la memorización no aparecen en el texto.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Leer en voz alta a los niños no es una actividad exclusiva de los primeros grados. Cuando el docente lee un texto un poco más difícil del que los estudiantes podrían leer solos, les permite conocer palabras nuevas, estructuras de frases más complejas y formas de razonar propias de los libros. Además, al detenerse en algunos momentos para preguntar qué creen que pasará, el maestro muestra que leer es también anticipar y comprobar. La práctica tiene una condición: el texto debe elegirse con cuidado. Un cuento elegido solo para llenar el tiempo enseña poco; uno elegido porque plantea un problema, una duda o una emoción que vale la pena conversar puede convertirse en el centro de la clase.»\n\nSegún el texto, ¿qué se requiere para que la lectura en voz alta funcione?",
+    "opciones": [
+      "Que el docente escoja con cuidado el texto que va a leer",
+      "Que se haga solo con los niños de los primeros grados",
+      "Que el docente lea sin interrumpir la lectura",
+      "Que cada estudiante siga el texto en su propio libro"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto lo dice literalmente: «La práctica tiene una condición: el texto debe elegirse con cuidado». También aclara que no es exclusiva de los primeros grados y valora que el docente se detenga a preguntar, lo que contradice la idea de leer sin interrupciones. Seguir el texto en un libro propio no se menciona.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«La institución decidió no prohibir el celular, pero tampoco dejarlo libre. El consejo directivo aprobó tres reglas después de consultar a estudiantes, familias y docentes. Primera: durante la clase, el teléfono permanece guardado, salvo que el docente lo pida para una actividad. Segunda: en los descansos puede usarse, excepto para grabar o fotografiar a otras personas sin su permiso. Tercera: quien incumpla la primera regla entrega el equipo al docente hasta el final de la jornada, y solo se cita a la familia si la falta se repite. Seis meses después, los docentes reportan menos interrupciones y los estudiantes valoran haber participado en la discusión, aunque algunos consideran que la tercera regla es demasiado estricta.»\n\nSegún el texto, en los descansos el celular puede usarse excepto para:",
+    "opciones": [
+      "hacer llamadas a la familia durante la jornada escolar",
+      "jugar en línea con otros compañeros del mismo curso",
+      "consultar redes sociales o ver videos durante el recreo",
+      "grabar o fotografiar a otras personas sin su permiso"
+    ],
+    "correcta": "D",
+    "explicacion": "La segunda regla dice que en los descansos el celular «puede usarse, excepto para grabar o fotografiar a otras personas sin su permiso». Las llamadas, los juegos y las redes sociales no se mencionan como restricciones.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«La institución decidió no prohibir el celular, pero tampoco dejarlo libre. El consejo directivo aprobó tres reglas después de consultar a estudiantes, familias y docentes. Primera: durante la clase, el teléfono permanece guardado, salvo que el docente lo pida para una actividad. Segunda: en los descansos puede usarse, excepto para grabar o fotografiar a otras personas sin su permiso. Tercera: quien incumpla la primera regla entrega el equipo al docente hasta el final de la jornada, y solo se cita a la familia si la falta se repite. Seis meses después, los docentes reportan menos interrupciones y los estudiantes valoran haber participado en la discusión, aunque algunos consideran que la tercera regla es demasiado estricta.»\n\nDe acuerdo con el texto, ¿en qué caso se cita a la familia de un estudiante?",
+    "opciones": [
+      "Cada vez que el estudiante usa el celular en clase",
+      "Cuando la falta a la primera regla se repite",
+      "Cuando el estudiante graba a un compañero en el descanso",
+      "Al final de cada periodo, para revisar el uso del celular"
+    ],
+    "correcta": "B",
+    "explicacion": "La tercera regla establece que quien incumple la primera entrega el equipo hasta el final de la jornada y que «solo se cita a la familia si la falta se repite». El primer incumplimiento no lleva citación, y el texto no dice qué ocurre cuando alguien graba en el descanso ni habla de revisiones por periodo.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«No toda retroalimentación ayuda a aprender. Un comentario como “buen trabajo” anima, pero no le dice al estudiante qué hizo bien ni cómo repetirlo. Un “debes mejorar” señala un problema sin indicar el camino. La retroalimentación útil tiene tres rasgos: se refiere a la tarea y no a la persona, describe con precisión lo logrado y lo que falta, y llega cuando el estudiante todavía puede usarla. Esto último es clave: corregir un ensayo un mes después de entregado, cuando el tema ya pasó, produce poco efecto. Por eso, algunos docentes prefieren comentar borradores en lugar de calificar solo la versión final, aunque eso les exige organizar mejor su tiempo.»\n\nSegún el texto, ¿cuál de los siguientes es un rasgo de la retroalimentación útil?",
+    "opciones": [
+      "Llega cuando el estudiante todavía puede usarla",
+      "Se acompaña siempre de una calificación numérica",
+      "Destaca las cualidades personales del estudiante",
+      "Se entrega por escrito al finalizar el periodo"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto enumera tres rasgos: se refiere a la tarea y no a la persona, describe con precisión lo logrado y lo que falta, y llega cuando el estudiante todavía puede usarla. Destacar cualidades personales contradice el primero, entregarla al final del periodo contradice el tercero y la calificación numérica no se menciona.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«No toda retroalimentación ayuda a aprender. Un comentario como “buen trabajo” anima, pero no le dice al estudiante qué hizo bien ni cómo repetirlo. Un “debes mejorar” señala un problema sin indicar el camino. La retroalimentación útil tiene tres rasgos: se refiere a la tarea y no a la persona, describe con precisión lo logrado y lo que falta, y llega cuando el estudiante todavía puede usarla. Esto último es clave: corregir un ensayo un mes después de entregado, cuando el tema ya pasó, produce poco efecto. Por eso, algunos docentes prefieren comentar borradores en lugar de calificar solo la versión final, aunque eso les exige organizar mejor su tiempo.»\n\nSegún el texto, ¿por qué algunos docentes prefieren comentar borradores en lugar de calificar solo la versión final?",
+    "opciones": [
+      "Porque calificar solo la versión final les exige más tiempo de trabajo",
+      "Porque los borradores muestran mejor las cualidades personales del estudiante",
+      "Porque así la retroalimentación llega cuando el estudiante aún puede usarla",
+      "Porque los estudiantes prefieren recibir comentarios en vez de una nota"
+    ],
+    "correcta": "C",
+    "explicacion": "La frase «Por eso» conecta esa práctica con la idea anterior: la retroalimentación debe llegar cuando el estudiante todavía puede usarla, y corregir un mes después produce poco efecto. El texto dice lo contrario sobre el tiempo (comentar borradores exige organizarlo mejor) y no habla de cualidades personales ni de preferencias de los estudiantes.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«La huerta escolar del colegio empezó como un proyecto del área de ciencias naturales, pero pronto involucró a otras asignaturas. En matemáticas, los estudiantes de sexto midieron las eras y calcularon cuántas plántulas cabían en cada una. En lenguaje, escribieron instructivos para el cuidado de cada cultivo. Las familias donaron semillas y herramientas, y un agricultor del barrio enseñó a preparar abono con residuos de la cafetería. El principal obstáculo no fue el dinero sino el calendario: durante las vacaciones nadie regaba, y la primera cosecha se perdió. Al año siguiente se organizó un turno de familias voluntarias para cubrir esas semanas.»\n\nSegún el texto, ¿cuál fue el principal obstáculo de la huerta escolar?",
+    "opciones": [
+      "La falta de dinero para comprar semillas y herramientas",
+      "Que nadie regaba los cultivos durante las vacaciones",
+      "El desinterés de las asignaturas distintas a ciencias",
+      "La escasez de residuos para preparar el abono"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto dice: «El principal obstáculo no fue el dinero sino el calendario: durante las vacaciones nadie regaba». Descarta el dinero de forma expresa, muestra que otras asignaturas se involucraron y no menciona escasez de residuos.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«La huerta escolar del colegio empezó como un proyecto del área de ciencias naturales, pero pronto involucró a otras asignaturas. En matemáticas, los estudiantes de sexto midieron las eras y calcularon cuántas plántulas cabían en cada una. En lenguaje, escribieron instructivos para el cuidado de cada cultivo. Las familias donaron semillas y herramientas, y un agricultor del barrio enseñó a preparar abono con residuos de la cafetería. El principal obstáculo no fue el dinero sino el calendario: durante las vacaciones nadie regaba, y la primera cosecha se perdió. Al año siguiente se organizó un turno de familias voluntarias para cubrir esas semanas.»\n\nDe acuerdo con el texto, en el área de lenguaje los estudiantes:",
+    "opciones": [
+      "midieron las eras y calcularon cuántas plántulas cabían",
+      "prepararon abono con residuos de la cafetería",
+      "organizaron turnos para regar durante las vacaciones",
+      "escribieron instructivos para el cuidado de cada cultivo"
+    ],
+    "correcta": "D",
+    "explicacion": "El texto dice: «En lenguaje, escribieron instructivos para el cuidado de cada cultivo». Medir las eras fue la actividad de matemáticas, el abono lo enseñó a preparar un agricultor del barrio y los turnos de vacaciones quedaron a cargo de familias voluntarias.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«El paso de quinto a sexto grado es uno de los momentos de mayor riesgo de abandono escolar. En primaria, el niño suele tener un solo docente que conoce a su familia y sigue de cerca su progreso; en secundaria, de un día para otro, pasa a tener ocho o diez profesores, cada uno con sus propias exigencias. Si además debe cambiar de sede y recorrer una distancia mayor, el riesgo aumenta. Algunas instituciones han respondido con medidas sencillas: visitas de los estudiantes de quinto a la sede de secundaria antes de terminar el año, un docente que acompaña a cada grupo de sexto durante el primer periodo y reuniones conjuntas entre los profesores de ambos grados.»\n\nSegún el texto, ¿qué circunstancia aumenta el riesgo de abandono en el paso de quinto a sexto grado?",
+    "opciones": [
+      "Que el docente de primaria no conozca a la familia del niño",
+      "Que los estudiantes de quinto visiten la sede de secundaria",
+      "Que un docente acompañe a cada grupo de sexto grado",
+      "Tener que cambiar de sede y recorrer una distancia mayor"
+    ],
+    "correcta": "D",
+    "explicacion": "El texto afirma: «Si además debe cambiar de sede y recorrer una distancia mayor, el riesgo aumenta». Sobre el docente de primaria dice lo contrario (suele conocer a la familia), y las visitas a la sede y el acompañamiento al grupo de sexto son medidas para reducir el riesgo, no causas.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Una biblioteca escolar no se mide por la cantidad de libros que guarda, sino por cuántos de ellos circulan. En el colegio del ejemplo, la colección superaba los tres mil títulos, pero el registro mostró que en un año solo se habían prestado doscientos. La bibliotecaria identificó tres causas: el horario de atención coincidía con las clases, los estudiantes no podían llevar libros a casa y la mayoría de títulos eran textos escolares desactualizados. Con apoyo del consejo directivo se amplió el horario a los descansos, se autorizó el préstamo externo por una semana y se pidió a los estudiantes que propusieran títulos para las siguientes compras.»\n\nSegún el texto, ¿cuál de las siguientes NO fue una causa del bajo préstamo de libros?",
+    "opciones": [
+      "El horario de atención coincidía con las clases",
+      "La biblioteca tenía muy pocos títulos en su colección",
+      "Los estudiantes no podían llevar libros a su casa",
+      "La mayoría de títulos eran textos escolares desactualizados"
+    ],
+    "correcta": "B",
+    "explicacion": "La bibliotecaria identificó tres causas: el horario, la imposibilidad de llevar libros a casa y los textos desactualizados. El tamaño de la colección no fue una causa: el texto dice que superaba los tres mil títulos.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Una biblioteca escolar no se mide por la cantidad de libros que guarda, sino por cuántos de ellos circulan. En el colegio del ejemplo, la colección superaba los tres mil títulos, pero el registro mostró que en un año solo se habían prestado doscientos. La bibliotecaria identificó tres causas: el horario de atención coincidía con las clases, los estudiantes no podían llevar libros a casa y la mayoría de títulos eran textos escolares desactualizados. Con apoyo del consejo directivo se amplió el horario a los descansos, se autorizó el préstamo externo por una semana y se pidió a los estudiantes que propusieran títulos para las siguientes compras.»\n\nSegún el texto, ¿qué medida se tomó para aumentar el préstamo de libros?",
+    "opciones": [
+      "Se compraron tres mil títulos nuevos para la colección",
+      "Se trasladó la biblioteca a un salón más amplio",
+      "Se autorizó el préstamo externo por una semana",
+      "Se exigió leer un libro por mes en cada asignatura"
+    ],
+    "correcta": "C",
+    "explicacion": "Entre las medidas, el texto menciona que «se autorizó el préstamo externo por una semana», junto con ampliar el horario a los descansos y pedir a los estudiantes que propusieran títulos. Los tres mil títulos son la colección que ya existía; el traslado y la lectura obligatoria no aparecen.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Una salida pedagógica puede ser la experiencia más recordada del año o un simple paseo. La diferencia está en lo que ocurre antes y después. Antes, el docente plantea preguntas que los estudiantes deberán responder durante la visita y acuerda con ellos qué observar y cómo registrarlo. Durante el recorrido, cada grupo toma notas, fotografías o muestras según lo acordado. Después, en clase, los grupos comparan sus registros, responden las preguntas iniciales y descubren otras nuevas. Sin esa preparación, los estudiantes regresan con recuerdos agradables pero sin haber aprendido lo que la salida pretendía. Además, toda salida requiere la autorización escrita de las familias y un plan para atender emergencias.»\n\nSegún el texto, ¿qué hace el docente ANTES de la salida pedagógica?",
+    "opciones": [
+      "Plantea preguntas que los estudiantes responderán durante la visita",
+      "Compara con los grupos los registros tomados en el recorrido",
+      "Revisa con cada grupo las fotografías y muestras recogidas",
+      "Pide a los estudiantes que formulen preguntas nuevas sobre lo visto"
+    ],
+    "correcta": "A",
+    "explicacion": "El texto dice que, antes, «el docente plantea preguntas que los estudiantes deberán responder durante la visita» y acuerda qué observar y cómo registrarlo. Comparar registros, revisar lo recogido y descubrir preguntas nuevas ocurre después, en clase.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Una salida pedagógica puede ser la experiencia más recordada del año o un simple paseo. La diferencia está en lo que ocurre antes y después. Antes, el docente plantea preguntas que los estudiantes deberán responder durante la visita y acuerda con ellos qué observar y cómo registrarlo. Durante el recorrido, cada grupo toma notas, fotografías o muestras según lo acordado. Después, en clase, los grupos comparan sus registros, responden las preguntas iniciales y descubren otras nuevas. Sin esa preparación, los estudiantes regresan con recuerdos agradables pero sin haber aprendido lo que la salida pretendía. Además, toda salida requiere la autorización escrita de las familias y un plan para atender emergencias.»\n\nDe acuerdo con el texto, ¿qué ocurre cuando una salida pedagógica se hace sin preparación?",
+    "opciones": [
+      "Las familias se niegan a firmar la autorización escrita de la salida",
+      "Los estudiantes regresan con buenos recuerdos, pero sin el aprendizaje buscado",
+      "Los grupos no logran tomar notas, fotografías ni muestras en el recorrido",
+      "La salida se convierte en la experiencia más recordada del año"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto afirma: «Sin esa preparación, los estudiantes regresan con recuerdos agradables pero sin haber aprendido lo que la salida pretendía». La autorización de las familias es un requisito de toda salida, no una consecuencia de la falta de preparación, y las demás opciones no se desprenden del texto.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  }
+]

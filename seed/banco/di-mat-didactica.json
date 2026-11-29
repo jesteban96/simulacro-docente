@@ -1,0 +1,257 @@
+[
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la teoría de Brousseau, una situación a-didáctica es aquella en la que:",
+    "opciones": [
+      "el docente explica el procedimiento y el estudiante lo repite en ejercicios similares",
+      "el estudiante trabaja sin ninguna intención de enseñanza por parte del docente",
+      "el docente evalúa con una prueba escrita lo aprendido durante la unidad",
+      "el estudiante resuelve el problema con sus conocimientos, sin que el docente le indique cómo hacerlo"
+    ],
+    "correcta": "D",
+    "explicacion": "En una situación a-didáctica, el docente ha diseñado el problema con una intención de enseñanza, pero no la hace explícita: el estudiante se hace cargo del problema y lo resuelve con sus conocimientos, sin que el docente le indique el procedimiento. No significa ausencia de intención didáctica, y no corresponde a la exposición ni a la evaluación.",
+    "fuentes": "Brousseau, Teoría de las situaciones didácticas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En la teoría de situaciones de Brousseau, ¿en qué fase los estudiantes deben convencer a sus compañeros de que su estrategia o resultado es correcto, argumentando con razones matemáticas?",
+    "opciones": [
+      "Acción",
+      "Formulación",
+      "Validación",
+      "Institucionalización"
+    ],
+    "correcta": "C",
+    "explicacion": "En la fase de validación, los estudiantes someten sus afirmaciones al juicio de otros y deben justificarlas. En la acción actúan sobre el problema, en la formulación comunican sus estrategias con un lenguaje comprensible para otros y en la institucionalización el docente reconoce y formaliza el saber.",
+    "fuentes": "Brousseau, Teoría de las situaciones didácticas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Ante el problema “En un barco hay 26 ovejas y 10 cabras. ¿Cuál es la edad del capitán?”, muchos estudiantes responden 36. ¿Qué fenómeno didáctico explica mejor esta respuesta?",
+    "opciones": [
+      "Un error de cálculo al sumar dos números de dos cifras que tienen distinto número de decenas",
+      "Un efecto del contrato didáctico: creen que todo problema escolar se resuelve operando los datos dados",
+      "Un obstáculo epistemológico propio del paso de los números naturales a los números enteros",
+      "Una dificultad de comprensión lectora causada por el vocabulario desconocido del enunciado"
+    ],
+    "correcta": "B",
+    "explicacion": "El contrato didáctico es el conjunto de expectativas implícitas sobre lo que docente y estudiantes deben hacer. Los estudiantes suponen que todo problema que propone el docente tiene solución y que esta se obtiene operando los datos, aunque no tengan relación con la pregunta. No hay un error de cálculo ni un obstáculo de los números enteros, y el vocabulario es sencillo.",
+    "fuentes": "Brousseau, contrato didáctico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante afirma que un rectángulo tiene cuatro ángulos rectos y lados opuestos iguales, pero no acepta que un cuadrado sea un rectángulo. Según el modelo de Van Hiele, ¿en qué nivel de razonamiento se encuentra?",
+    "opciones": [
+      "Análisis",
+      "Visualización",
+      "Deducción informal",
+      "Deducción formal"
+    ],
+    "correcta": "A",
+    "explicacion": "En el nivel de análisis, el estudiante reconoce las figuras por sus propiedades, pero aún no establece relaciones de inclusión entre clases de figuras. Aceptar que un cuadrado es un rectángulo es propio del nivel de deducción informal (u ordenación). En la visualización reconocería las figuras solo por su apariencia.",
+    "fuentes": "Modelo de Van Hiele",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuáles son las fases de resolución de problemas propuestas por George Pólya?",
+    "opciones": [
+      "Comprender el problema, concebir un plan, ejecutarlo y examinar la solución",
+      "Leer el problema, subrayar los datos, hacer la operación y escribir la respuesta",
+      "Plantear una hipótesis, experimentar, analizar los datos y concluir",
+      "Acción, formulación, validación e institucionalización"
+    ],
+    "correcta": "A",
+    "explicacion": "Pólya propuso cuatro fases: comprender el problema, concebir un plan, ejecutarlo y examinar la solución obtenida (visión retrospectiva). La segunda opción es una rutina escolar mecánica, la tercera describe el método experimental y la cuarta corresponde a las fases de la teoría de situaciones de Brousseau.",
+    "fuentes": "Pólya, Cómo plantear y resolver problemas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la teoría de los registros de representación de Raymond Duval, la comprensión de un objeto matemático requiere:",
+    "opciones": [
+      "memorizar la definición formal del objeto en el lenguaje algebraico",
+      "coordinar varios registros de representación y convertir entre ellos",
+      "trabajar exclusivamente con la representación gráfica del objeto",
+      "repetir muchos ejercicios en un único registro de representación"
+    ],
+    "correcta": "B",
+    "explicacion": "Duval sostiene que los objetos matemáticos solo son accesibles mediante representaciones, y que comprenderlos implica coordinar distintos registros (verbal, numérico, algebraico, gráfico, tabular) y realizar conversiones entre ellos. Quedarse en un único registro, sea el algebraico o el gráfico, limita la comprensión.",
+    "fuentes": "Duval, registros de representación semiótica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para que los estudiantes de segundo grado comprendan el valor posicional, ¿qué recurso es el más adecuado?",
+    "opciones": [
+      "Tablas de multiplicar para que memoricen los productos hasta el diez",
+      "Ejercicios de copia de números escritos en letras en el cuaderno",
+      "Una lista de números para ordenar del mayor al menor sin material",
+      "Bloques de base diez para agrupar y desagrupar unidades, decenas y centenas"
+    ],
+    "correcta": "D",
+    "explicacion": "Los bloques de base diez permiten representar físicamente las agrupaciones de diez y los canjes entre unidades, decenas y centenas, que son la base del valor posicional. Las tablas de multiplicar, la copia de números o el ordenamiento sin material no hacen visible la estructura del sistema decimal.",
+    "fuentes": "Didáctica del sistema de numeración decimal",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes afirman que “al multiplicar, el resultado siempre es mayor que los factores”. ¿Qué estrategia es la más adecuada para abordar esta idea?",
+    "opciones": [
+      "Explicar que la regla es correcta, pero que tiene algunas excepciones que deben memorizar",
+      "Pedir que practiquen más multiplicaciones con números naturales de varias cifras",
+      "Proponer productos con un factor entre 0 y 1, como 0,5 × 8, y discutirlos con representaciones",
+      "Corregir la afirmación y pasar al tema siguiente sin detenerse a discutirla"
+    ],
+    "correcta": "C",
+    "explicacion": "La idea proviene de una generalización de la experiencia con números naturales. Enfrentar a los estudiantes con casos en que un factor está entre 0 y 1, apoyados en representaciones (por ejemplo, la mitad de 8), les permite reconstruir el significado de la multiplicación. Más práctica con naturales refuerza la idea errónea y corregirla sin discutir no la modifica.",
+    "fuentes": "Didáctica de los números racionales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En didáctica de las matemáticas, un obstáculo epistemológico es:",
+    "opciones": [
+      "una dificultad del estudiante causada por falta de atención o de esfuerzo en clase",
+      "un error que se produce por un descuido al copiar los datos del tablero",
+      "un conocimiento que funciona bien en un dominio y produce errores al extenderlo a otro",
+      "una limitación de los recursos didácticos disponibles en la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "Un obstáculo epistemológico es un conocimiento que ha sido eficaz en cierto contexto (por ejemplo, «el número con más cifras es mayor» en los naturales) y que, al extenderse a otro (los decimales), genera errores persistentes. No se debe a falta de atención, a descuidos ni a la escasez de recursos.",
+    "fuentes": "Brousseau, obstáculos epistemológicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes actividades desarrolla principalmente el proceso de modelación?",
+    "opciones": [
+      "Representar con una función el costo de dos planes de telefonía y usarla para decidir cuál conviene",
+      "Resolver una lista de ecuaciones de primer grado siguiendo el procedimiento visto en clase",
+      "Memorizar las fórmulas de área de las figuras planas para aplicarlas en un examen",
+      "Copiar del tablero la demostración del teorema de Pitágoras y estudiarla en casa"
+    ],
+    "correcta": "A",
+    "explicacion": "Modelar es construir una representación matemática de una situación real para analizarla y tomar decisiones; comparar planes con funciones lo exige. Resolver ecuaciones siguiendo un procedimiento ejercita algoritmos, y memorizar fórmulas o copiar demostraciones no implica construir modelos.",
+    "fuentes": "MEN, Lineamientos Curriculares de Matemáticas; Estándares (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tarea favorece más el proceso de razonamiento matemático?",
+    "opciones": [
+      "Calcular el resultado de diez sumas de números impares de dos cifras",
+      "Memorizar la lista de los números impares menores que cincuenta",
+      "Copiar en el cuaderno la definición de número par y número impar",
+      "Justificar por qué la suma de dos números impares siempre es un número par"
+    ],
+    "correcta": "D",
+    "explicacion": "Razonar implica formular conjeturas, justificarlas y argumentar por qué algo se cumple siempre. Explicar por qué la suma de dos impares es par exige generalizar. Calcular casos, memorizar listas o copiar definiciones no requieren justificar ni argumentar.",
+    "fuentes": "MEN, Estándares Básicos de Competencias en Matemáticas (2006): procesos generales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el uso más potente de un programa de geometría dinámica, como GeoGebra, en la clase?",
+    "opciones": [
+      "Reemplazar el uso de la regla y el compás para que los dibujos queden más bonitos",
+      "Explorar qué propiedades se conservan al mover los elementos de una figura y formular conjeturas",
+      "Mostrar en el tablero las figuras ya construidas mientras los estudiantes copian",
+      "Obtener de inmediato los resultados de las áreas sin necesidad de razonar"
+    ],
+    "correcta": "B",
+    "explicacion": "La geometría dinámica permite arrastrar los elementos de una construcción y observar qué propiedades se mantienen invariantes, lo que favorece la exploración, la formulación de conjeturas y su posterior justificación. Usarla solo para mejorar dibujos, mostrar figuras o calcular áreas desaprovecha su potencial.",
+    "fuentes": "Uso de tecnologías en la enseñanza de la geometría",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia a un problema de un ejercicio, en el sentido que le da la didáctica de las matemáticas?",
+    "opciones": [
+      "Un problema siempre tiene un enunciado verbal y un ejercicio siempre tiene solo números",
+      "Un problema es más largo que un ejercicio y requiere hacer más operaciones",
+      "Un problema tiene varias respuestas correctas y un ejercicio tiene una sola",
+      "En un problema, el estudiante no dispone de antemano de un procedimiento conocido para resolverlo"
+    ],
+    "correcta": "D",
+    "explicacion": "Una tarea es un problema para un estudiante cuando no tiene a la mano un procedimiento que la resuelva de inmediato y debe idear una estrategia; un ejercicio aplica un procedimiento ya conocido. Un enunciado verbal puede ser un simple ejercicio, la longitud no lo define y un problema puede tener una sola respuesta.",
+    "fuentes": "Didáctica de la resolución de problemas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En los Estándares Básicos de Competencias en Matemáticas, ¿qué se entiende por coherencia vertical?",
+    "opciones": [
+      "La relación de un estándar con los de otros pensamientos en el mismo grupo de grados",
+      "La relación de un estándar con los de su mismo pensamiento en los grupos de grados anteriores y siguientes",
+      "La relación entre los estándares de matemáticas y los de las demás áreas del currículo",
+      "La relación entre los estándares y los resultados de las pruebas externas nacionales"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Estándares distinguen la coherencia vertical, que relaciona un estándar con los de su mismo tipo de pensamiento en los grupos de grados anteriores y posteriores (progresión), y la coherencia horizontal, que lo relaciona con los estándares de los demás pensamientos en el mismo grupo de grados. Las otras opciones no corresponden a esas definiciones.",
+    "fuentes": "MEN, Estándares Básicos de Competencias en Matemáticas (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Una docente pide a sus estudiantes que expliquen por escrito, con sus propias palabras, cómo resolvieron un problema y por qué eligieron esa estrategia. ¿Qué proceso general de la actividad matemática favorece principalmente?",
+    "opciones": [
+      "La comunicación",
+      "La ejercitación de procedimientos",
+      "La modelación",
+      "La formulación y resolución de problemas"
+    ],
+    "correcta": "A",
+    "explicacion": "Expresar por escrito el procedimiento y las razones de una estrategia desarrolla el proceso de comunicación, que implica usar el lenguaje para expresar ideas matemáticas. La ejercitación de procedimientos, la modelación y la formulación y resolución de problemas son otros procesos generales: el problema ya está resuelto, y lo que se pide es expresar cómo y por qué se hizo.",
+    "fuentes": "MEN, Estándares Básicos de Competencias en Matemáticas (2006): procesos generales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

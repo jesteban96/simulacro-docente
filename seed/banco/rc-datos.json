@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra la matrícula de una institución por jornada:\n\n| Jornada | 2023 | 2024 |\n|---|---|---|\n| Mañana | 620 | 651 |\n| Tarde | 480 | 432 |\n| Nocturna | 100 | 117 |\n\n¿Cómo cambió la matrícula total de la institución de 2023 a 2024?",
+    "opciones": [
+      "Aumentó en 31 estudiantes",
+      "Disminuyó en 48 estudiantes",
+      "Se mantuvo igual",
+      "Aumentó en 17 estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "En 2023 el total es 620 + 480 + 100 = 1.200 y en 2024 es 651 + 432 + 117 = 1.200. Las otras cifras corresponden al cambio de una sola jornada (31 en la mañana, 48 en la tarde, 17 en la nocturna), no al total.",
+    "fuentes": "Lectura de tablas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra la matrícula de una institución por jornada:\n\n| Jornada | 2023 | 2024 |\n|---|---|---|\n| Mañana | 620 | 651 |\n| Tarde | 480 | 432 |\n| Nocturna | 100 | 117 |\n\n¿Qué jornada tuvo el mayor aumento porcentual de matrícula entre 2023 y 2024?",
+    "opciones": [
+      "La mañana",
+      "La nocturna",
+      "La tarde",
+      "La mañana y la nocturna, en el mismo porcentaje"
+    ],
+    "correcta": "B",
+    "explicacion": "La mañana creció 31 sobre 620, es decir 5 %; la nocturna creció 17 sobre 100, es decir 17 %; la tarde disminuyó. Aunque la mañana ganó más estudiantes en número, la nocturna creció más en porcentaje.",
+    "fuentes": "Variación porcentual",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra la matrícula de una institución por jornada:\n\n| Jornada | 2023 | 2024 |\n|---|---|---|\n| Mañana | 620 | 651 |\n| Tarde | 480 | 432 |\n| Nocturna | 100 | 117 |\n\n¿En qué porcentaje disminuyó la matrícula de la jornada de la tarde?",
+    "opciones": [
+      "10 %",
+      "4,8 %",
+      "8 %",
+      "12 %"
+    ],
+    "correcta": "A",
+    "explicacion": "La tarde pasó de 480 a 432: disminuyó 48 estudiantes. 48 ÷ 480 = 0,10, es decir, 10 %. El 4,8 % resulta de confundir los 48 estudiantes con un porcentaje, y la variación se calcula sobre el valor inicial (480), no sobre el final.",
+    "fuentes": "Variación porcentual",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "La tabla muestra cuántos estudiantes de grado noveno quedaron en cada nivel de una prueba diagnóstica:\n\n| Curso | Bajo | Básico | Alto | Superior |\n|---|---|---|---|---|\n| 9A | 8 | 14 | 10 | 4 |\n| 9B | 5 | 15 | 12 | 8 |\n| 9C | 10 | 12 | 6 | 2 |\n\n¿Cuántos estudiantes de los tres cursos quedaron en el nivel bajo?",
+    "opciones": [
+      "21",
+      "25",
+      "18",
+      "23"
+    ],
+    "correcta": "D",
+    "explicacion": "Se suman los valores de la columna «Bajo»: 8 + 5 + 10 = 23.",
+    "fuentes": "Lectura de tablas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra cuántos estudiantes de grado noveno quedaron en cada nivel de una prueba diagnóstica:\n\n| Curso | Bajo | Básico | Alto | Superior |\n|---|---|---|---|---|\n| 9A | 8 | 14 | 10 | 4 |\n| 9B | 5 | 15 | 12 | 8 |\n| 9C | 10 | 12 | 6 | 2 |\n\n¿Qué curso tiene el mayor porcentaje de sus estudiantes en los niveles alto o superior?",
+    "opciones": [
+      "9A",
+      "9B",
+      "9C",
+      "9A y 9B tienen el mismo porcentaje"
+    ],
+    "correcta": "B",
+    "explicacion": "9A tiene 14 de 36 estudiantes en alto o superior (cerca de 39 %); 9B tiene 20 de 40 (50 %); 9C tiene 8 de 30 (cerca de 27 %). Hay que comparar porcentajes, porque los cursos tienen distinto número de estudiantes.",
+    "fuentes": "Porcentajes a partir de una tabla",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "La tabla muestra cuántos estudiantes de grado noveno quedaron en cada nivel de una prueba diagnóstica:\n\n| Curso | Bajo | Básico | Alto | Superior |\n|---|---|---|---|---|\n| 9A | 8 | 14 | 10 | 4 |\n| 9B | 5 | 15 | 12 | 8 |\n| 9C | 10 | 12 | 6 | 2 |\n\nLa coordinadora afirma: “En 9C, la tercera parte de los estudiantes quedó en nivel bajo”. ¿Es correcta su afirmación?",
+    "opciones": [
+      "Sí, porque 10 de los 30 estudiantes de 9C quedaron en nivel bajo",
+      "No, porque 9C tiene menos estudiantes en nivel bajo que 9A",
+      "No, porque en 9C quedaron en nivel bajo 10 de 36 estudiantes",
+      "Sí, porque 9C es el curso que tiene menos estudiantes"
+    ],
+    "correcta": "A",
+    "explicacion": "9C tiene 10 + 12 + 6 + 2 = 30 estudiantes, y 10 de 30 es la tercera parte. 9C tiene más estudiantes en nivel bajo que 9A (10 frente a 8), 36 es el total de 9A y no de 9C, y que 9C sea el curso más pequeño no justifica la afirmación.",
+    "fuentes": "Fracciones a partir de una tabla",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "La tabla muestra el porcentaje de asistencia a las sesiones de refuerzo durante cinco semanas:\n\n| Semana | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| Asistencia | 80 % | 75 % | 72 % | 85 % | 88 % |\n\n¿Entre qué semanas se presentó la mayor disminución de la asistencia?",
+    "opciones": [
+      "Entre la semana 2 y la semana 3",
+      "Entre la semana 3 y la semana 4",
+      "Entre la semana 4 y la semana 5",
+      "Entre la semana 1 y la semana 2"
+    ],
+    "correcta": "D",
+    "explicacion": "La asistencia baja 5 puntos de la semana 1 a la 2 (de 80 % a 75 %) y 3 puntos de la 2 a la 3 (de 75 % a 72 %). De la semana 3 a la 5 la asistencia aumenta.",
+    "fuentes": "Lectura de datos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra el porcentaje de asistencia a las sesiones de refuerzo durante cinco semanas:\n\n| Semana | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| Asistencia | 80 % | 75 % | 72 % | 85 % | 88 % |\n\n¿Cuál fue el promedio de asistencia en las cinco semanas?",
+    "opciones": [
+      "78 %",
+      "82 %",
+      "80 %",
+      "85 %"
+    ],
+    "correcta": "C",
+    "explicacion": "80 + 75 + 72 + 85 + 88 = 400, y 400 ÷ 5 = 80. El promedio es 80 %.",
+    "fuentes": "Media aritmética",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "El presupuesto del proyecto de lectura de una institución es de $8.000.000 y se distribuye así:\n\n| Rubro | Porcentaje |\n|---|---|\n| Libros | 45 % |\n| Talleres | 25 % |\n| Mobiliario | 20 % |\n| Refrigerios | 10 % |\n\n¿Cuánto dinero se destina a talleres?",
+    "opciones": [
+      "$2.500.000",
+      "$1.600.000",
+      "$250.000",
+      "$2.000.000"
+    ],
+    "correcta": "D",
+    "explicacion": "El 25 % de $8.000.000 es 8.000.000 × 0,25 = $2.000.000. Las demás cifras resultan de usar otro porcentaje (20 % da $1.600.000) o de ubicar mal la coma.",
+    "fuentes": "Cálculo de porcentajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El presupuesto del proyecto de lectura de una institución es de $8.000.000 y se distribuye así:\n\n| Rubro | Porcentaje |\n|---|---|\n| Libros | 45 % |\n| Talleres | 25 % |\n| Mobiliario | 20 % |\n| Refrigerios | 10 % |\n\n¿Cuánto dinero más se destina a libros que a mobiliario?",
+    "opciones": [
+      "$1.600.000",
+      "$3.600.000",
+      "$2.000.000",
+      "$2.500.000"
+    ],
+    "correcta": "C",
+    "explicacion": "La diferencia es 45 % − 20 % = 25 %, y el 25 % de $8.000.000 es $2.000.000. También puede calcularse $3.600.000 − $1.600.000 = $2.000.000. Las cifras $3.600.000 y $1.600.000 son lo asignado a cada rubro, no su diferencia.",
+    "fuentes": "Cálculo de porcentajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "El presupuesto del proyecto de lectura de una institución es de $8.000.000 y se distribuye así:\n\n| Rubro | Porcentaje |\n|---|---|\n| Libros | 45 % |\n| Talleres | 25 % |\n| Mobiliario | 20 % |\n| Refrigerios | 10 % |\n\nSi el próximo año el presupuesto total sube a $10.000.000 y se mantienen los mismos porcentajes, ¿en cuánto aumenta el dinero destinado a refrigerios?",
+    "opciones": [
+      "$1.000.000",
+      "$200.000",
+      "$2.000.000",
+      "$100.000"
+    ],
+    "correcta": "B",
+    "explicacion": "Hoy los refrigerios reciben el 10 % de $8.000.000, es decir $800.000; el próximo año recibirían el 10 % de $10.000.000, es decir $1.000.000. El aumento es $200.000. $1.000.000 es el nuevo valor, no el aumento, y $2.000.000 es el aumento del presupuesto total.",
+    "fuentes": "Porcentajes y variación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "La tabla muestra el número de estudiantes que visitaron la biblioteca durante una semana:\n\n| Grado | Lunes | Martes | Miércoles | Jueves | Viernes |\n|---|---|---|---|---|---|\n| 6° | 12 | 8 | 15 | 10 | 5 |\n| 7° | 9 | 11 | 6 | 15 | 10 |\n| 8° | 7 | 13 | 9 | 8 | 13 |\n\n¿Qué día visitaron la biblioteca más estudiantes en total?",
+    "opciones": [
+      "El jueves",
+      "El martes",
+      "El miércoles",
+      "El lunes"
+    ],
+    "correcta": "A",
+    "explicacion": "Los totales por día son: lunes 28, martes 32, miércoles 30, jueves 33 y viernes 28. El jueves tiene el mayor total.",
+    "fuentes": "Lectura de tablas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra el número de estudiantes que visitaron la biblioteca durante una semana:\n\n| Grado | Lunes | Martes | Miércoles | Jueves | Viernes |\n|---|---|---|---|---|---|\n| 6° | 12 | 8 | 15 | 10 | 5 |\n| 7° | 9 | 11 | 6 | 15 | 10 |\n| 8° | 7 | 13 | 9 | 8 | 13 |\n\n¿Qué grado registró más visitas en total durante la semana?",
+    "opciones": [
+      "7°",
+      "6°",
+      "8°",
+      "Los tres grados tuvieron el mismo número de visitas"
+    ],
+    "correcta": "A",
+    "explicacion": "6° suma 12 + 8 + 15 + 10 + 5 = 50; 7° suma 9 + 11 + 6 + 15 + 10 = 51; 8° suma 7 + 13 + 9 + 8 + 13 = 50. El total semanal mayor es el de 7°, por una sola visita.",
+    "fuentes": "Lectura de tablas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra el número de estudiantes que visitaron la biblioteca durante una semana:\n\n| Grado | Lunes | Martes | Miércoles | Jueves | Viernes |\n|---|---|---|---|---|---|\n| 6° | 12 | 8 | 15 | 10 | 5 |\n| 7° | 9 | 11 | 6 | 15 | 10 |\n| 8° | 7 | 13 | 9 | 8 | 13 |\n\n¿Qué porcentaje de las visitas semanales de 6° se hizo el miércoles?",
+    "opciones": [
+      "15 %",
+      "25 %",
+      "30 %",
+      "50 %"
+    ],
+    "correcta": "C",
+    "explicacion": "6° hizo 50 visitas en la semana y 15 de ellas el miércoles: 15 ÷ 50 = 0,30, es decir, 30 %. El 15 % confunde el número de visitas con el porcentaje.",
+    "fuentes": "Porcentajes a partir de una tabla",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "En una encuesta, 600 estudiantes respondieron cómo llegan a la institución:\n\n| Medio | Estudiantes |\n|---|---|\n| A pie | 210 |\n| Bus escolar | 150 |\n| Bicicleta | 60 |\n| Moto o carro familiar | 180 |\n\n¿Qué fracción de los estudiantes encuestados llega en bicicleta?",
+    "opciones": [
+      "1/6",
+      "1/5",
+      "1/12",
+      "1/10"
+    ],
+    "correcta": "D",
+    "explicacion": "60 de 600 estudiantes es 60/600, que simplificado es 1/10.",
+    "fuentes": "Fracciones a partir de una tabla",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En una encuesta, 600 estudiantes respondieron cómo llegan a la institución:\n\n| Medio | Estudiantes |\n|---|---|\n| A pie | 210 |\n| Bus escolar | 150 |\n| Bicicleta | 60 |\n| Moto o carro familiar | 180 |\n\nSi esta información se representa en una gráfica circular, ¿cuántos grados le corresponden al sector de los estudiantes que llegan a pie?",
+    "opciones": [
+      "210°",
+      "126°",
+      "35°",
+      "105°"
+    ],
+    "correcta": "B",
+    "explicacion": "Los que llegan a pie son 210 de 600, es decir el 35 %. El 35 % de 360° es 0,35 × 360 = 126°. 210 es el número de estudiantes y 35 es el porcentaje, no los grados del sector.",
+    "fuentes": "Gráficas circulares",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "En una encuesta, 600 estudiantes respondieron cómo llegan a la institución:\n\n| Medio | Estudiantes |\n|---|---|\n| A pie | 210 |\n| Bus escolar | 150 |\n| Bicicleta | 60 |\n| Moto o carro familiar | 180 |\n\nUn docente afirma: “Más de la mitad de los estudiantes llega en un medio motorizado”. ¿Es correcta su afirmación?",
+    "opciones": [
+      "No, porque solo 180 estudiantes llegan en moto o carro familiar",
+      "No, porque el grupo más numeroso es el de quienes llegan a pie",
+      "Sí, porque 360 de 600 estudiantes llegan en bus escolar o en vehículo familiar",
+      "Sí, porque 330 de 600 estudiantes llegan en bus escolar o en vehículo familiar"
+    ],
+    "correcta": "D",
+    "explicacion": "Los medios motorizados son el bus escolar y la moto o carro familiar: 150 + 180 = 330 estudiantes, el 55 % de 600. Contar solo la moto o el carro deja por fuera el bus, que el grupo a pie sea el mayor no impide que la suma de los motorizados supere la mitad, y 360 es una suma mal hecha.",
+    "fuentes": "Porcentajes a partir de una tabla",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La tabla muestra el resultado promedio de una institución en una prueba interna (escala de 0 a 100):\n\n| Año | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|\n| Promedio | 52 | 55 | 61 | 58 | 64 |\n\n¿En qué año el resultado fue inferior al del año anterior?",
+    "opciones": [
+      "2021",
+      "2023",
+      "2022",
+      "2024"
+    ],
+    "correcta": "B",
+    "explicacion": "El único descenso ocurre en 2023, cuando el promedio pasó de 61 a 58. En 2021, 2022 y 2024 el resultado subió respecto al año anterior.",
+    "fuentes": "Lectura de datos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

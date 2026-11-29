@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el perímetro de un rectángulo de 12 cm de largo y 5 cm de ancho?",
+    "opciones": [
+      "60 cm",
+      "17 cm",
+      "24 cm",
+      "34 cm"
+    ],
+    "correcta": "D",
+    "explicacion": "El perímetro es la suma de los cuatro lados: 2 × 12 + 2 × 5 = 34 cm. El valor 60 corresponde al área (en cm²) y 17 es la suma de solo dos lados.",
+    "fuentes": "Geometría plana: perímetro",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿A cuántos centímetros cuadrados equivalen 2,5 m²?",
+    "opciones": [
+      "25.000 cm²",
+      "250 cm²",
+      "2.500 cm²",
+      "250.000 cm²"
+    ],
+    "correcta": "A",
+    "explicacion": "Como 1 m = 100 cm, 1 m² = 100 × 100 = 10.000 cm². Entonces 2,5 m² = 2,5 × 10.000 = 25.000 cm². Multiplicar solo por 100, como en las unidades de longitud, da 250 cm², un error frecuente.",
+    "fuentes": "Pensamiento métrico: conversión de unidades de área",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un triángulo rectángulo tiene catetos de 5 cm y 12 cm. ¿Cuánto mide su hipotenusa?",
+    "opciones": [
+      "17 cm",
+      "15 cm",
+      "13 cm",
+      "11 cm"
+    ],
+    "correcta": "C",
+    "explicacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es 5² + 12² = 25 + 144 = 169, y √169 = 13 cm. Sumar los catetos (17 cm) es un error frecuente.",
+    "fuentes": "Teorema de Pitágoras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuánto suman los ángulos internos de un hexágono?",
+    "opciones": [
+      "540°",
+      "720°",
+      "360°",
+      "1.080°"
+    ],
+    "correcta": "B",
+    "explicacion": "La suma de los ángulos internos de un polígono de n lados es (n − 2) × 180°. Para el hexágono, (6 − 2) × 180° = 720°. El valor 540° corresponde al pentágono y 360° al cuadrilátero; 360° es también la suma de los ángulos externos de cualquier polígono convexo.",
+    "fuentes": "Geometría plana: ángulos de polígonos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el área de un círculo de 4 cm de radio?",
+    "opciones": [
+      "16π cm²",
+      "8π cm²",
+      "4π cm²",
+      "64π cm²"
+    ],
+    "correcta": "A",
+    "explicacion": "El área del círculo es π × r² = π × 4² = 16π cm². El valor 8π corresponde a la longitud de la circunferencia (2πr), y 64π resulta de usar el diámetro como si fuera el radio.",
+    "fuentes": "Geometría plana: círculo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el volumen de un cubo cuya arista mide 3 cm?",
+    "opciones": [
+      "9 cm³",
+      "18 cm³",
+      "54 cm³",
+      "27 cm³"
+    ],
+    "correcta": "D",
+    "explicacion": "El volumen del cubo es arista³ = 3³ = 27 cm³. El valor 9 es el área de una cara y 54 cm² es el área total de las seis caras, no el volumen.",
+    "fuentes": "Geometría del espacio: volumen",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Dos ángulos son suplementarios y uno de ellos mide el triple del otro. ¿Cuánto mide el ángulo mayor?",
+    "opciones": [
+      "45°",
+      "67,5°",
+      "135°",
+      "90°"
+    ],
+    "correcta": "C",
+    "explicacion": "Si el menor mide x, el mayor mide 3x, y como son suplementarios, x + 3x = 180°, de donde x = 45° y el mayor mide 135°. El valor 67,5° resulta de suponer que son complementarios (suman 90°).",
+    "fuentes": "Geometría plana: ángulos suplementarios",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la imagen del punto (3, −2) al reflejarlo respecto al eje x?",
+    "opciones": [
+      "(−3, −2)",
+      "(3, 2)",
+      "(−3, 2)",
+      "(2, 3)"
+    ],
+    "correcta": "B",
+    "explicacion": "La reflexión respecto al eje x conserva la abscisa y cambia el signo de la ordenada: (3, −2) → (3, 2). Cambiar el signo de la abscisa corresponde a la reflexión respecto al eje y, y cambiar ambos signos a una rotación de 180° respecto al origen.",
+    "fuentes": "Transformaciones en el plano: reflexión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si el punto (2, 5) se traslada según el vector (−4, 3), ¿cuál es el punto que se obtiene?",
+    "opciones": [
+      "(−2, 8)",
+      "(6, 2)",
+      "(−2, 2)",
+      "(−8, 15)"
+    ],
+    "correcta": "A",
+    "explicacion": "En una traslación se suman las componentes del vector a las coordenadas del punto: (2 + (−4), 5 + 3) = (−2, 8). Restar las componentes da (6, 2), y multiplicarlas da (−8, 15).",
+    "fuentes": "Transformaciones en el plano: traslación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "A cierta hora, un poste de 4 m de altura proyecta una sombra de 6 m. A la misma hora, un árbol proyecta una sombra de 15 m. ¿Cuál es la altura del árbol?",
+    "opciones": [
+      "22,5 m",
+      "10 m",
+      "13 m",
+      "9 m"
+    ],
+    "correcta": "B",
+    "explicacion": "Los triángulos que forman los objetos con sus sombras son semejantes, así que altura y sombra son proporcionales: 4/6 = h/15, de donde h = 15 × 4 ÷ 6 = 10 m. El valor 22,5 m resulta de invertir la proporción, y 13 m de sumar la diferencia de las sombras a la altura del poste.",
+    "fuentes": "Semejanza de triángulos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si se duplica la medida de los lados de un cuadrado, ¿qué ocurre con su área?",
+    "opciones": [
+      "Se duplica",
+      "Se multiplica por 8",
+      "Se multiplica por 4",
+      "No cambia"
+    ],
+    "correcta": "C",
+    "explicacion": "Si el lado pasa de a a 2a, el área pasa de a² a (2a)² = 4a²: se multiplica por 4. En general, al multiplicar las longitudes por k, el área se multiplica por k² y el volumen por k³; por eso multiplicar por 8 correspondería al volumen de un cubo.",
+    "fuentes": "Pensamiento métrico: área y escala",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un tanque con forma de prisma rectangular mide 2 m de largo, 1,5 m de ancho y 1 m de alto. ¿Cuál es su capacidad en litros?",
+    "opciones": [
+      "300 L",
+      "30.000 L",
+      "4.500 L",
+      "3.000 L"
+    ],
+    "correcta": "D",
+    "explicacion": "El volumen es 2 × 1,5 × 1 = 3 m³. Como 1 m³ equivale a 1.000 litros, la capacidad es 3.000 L. Las demás opciones resultan de errores en la conversión entre metros cúbicos y litros.",
+    "fuentes": "Pensamiento métrico: volumen y capacidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un triángulo tiene lados de 5 cm, 5 cm y 8 cm. Según la medida de sus lados, ¿cómo se clasifica?",
+    "opciones": [
+      "Equilátero",
+      "Escaleno",
+      "Rectángulo",
+      "Isósceles"
+    ],
+    "correcta": "D",
+    "explicacion": "Un triángulo con exactamente dos lados iguales es isósceles. Sería equilátero si los tres lados fueran iguales y escaleno si los tres fueran distintos. «Rectángulo» es una clasificación según los ángulos, y además 5² + 5² ≠ 8², así que no tiene un ángulo recto.",
+    "fuentes": "Geometría plana: clasificación de triángulos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el área de un trapecio cuyas bases miden 10 cm y 6 cm y cuya altura es 4 cm?",
+    "opciones": [
+      "64 cm²",
+      "32 cm²",
+      "240 cm²",
+      "20 cm²"
+    ],
+    "correcta": "B",
+    "explicacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (10 + 6) × 4 ÷ 2 = 32 cm². Olvidar dividir entre 2 da 64 cm², y multiplicar las tres medidas da 240.",
+    "fuentes": "Geometría plana: área del trapecio",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuántos ejes de simetría tiene un cuadrado?",
+    "opciones": [
+      "4",
+      "2",
+      "8",
+      "1"
+    ],
+    "correcta": "A",
+    "explicacion": "El cuadrado tiene cuatro ejes de simetría: las dos diagonales y las dos rectas que unen los puntos medios de los lados opuestos. Un rectángulo que no es cuadrado tiene solo dos.",
+    "fuentes": "Geometría plana: simetría",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una escalera de 5 m de longitud está apoyada en una pared vertical, con su base a 3 m de la pared sobre un piso horizontal. ¿A qué altura de la pared llega la escalera?",
+    "opciones": [
+      "2 m",
+      "√34 m",
+      "4 m",
+      "8 m"
+    ],
+    "correcta": "C",
+    "explicacion": "La escalera es la hipotenusa del triángulo rectángulo que forma con la pared y el piso: h² + 3² = 5², de donde h² = 16 y h = 4 m. El valor √34 resulta de tratar la escalera como cateto, y 2 m de restar las longitudes.",
+    "fuentes": "Teorema de Pitágoras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la longitud de una circunferencia de 10 cm de diámetro?",
+    "opciones": [
+      "25π cm",
+      "5π cm",
+      "100π cm",
+      "10π cm"
+    ],
+    "correcta": "D",
+    "explicacion": "La longitud de la circunferencia es π × diámetro = 10π cm (aproximadamente 31,4 cm). El valor 25π corresponde al área del círculo de radio 5, y 100π resulta de usar el diámetro al cuadrado.",
+    "fuentes": "Geometría plana: longitud de la circunferencia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-espacial",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Dos ángulos internos de un triángulo miden 50° y 60°. ¿Cuánto mide el tercer ángulo?",
+    "opciones": [
+      "70°",
+      "90°",
+      "110°",
+      "80°"
+    ],
+    "correcta": "A",
+    "explicacion": "Los ángulos internos de un triángulo suman 180°, así que el tercero mide 180° − 50° − 60° = 70°. El valor 110° es la suma de los dos ángulos dados, que corresponde al ángulo externo en el tercer vértice.",
+    "fuentes": "Geometría plana: ángulos del triángulo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

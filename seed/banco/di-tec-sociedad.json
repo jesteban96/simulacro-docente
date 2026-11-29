@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué es la obsolescencia programada?",
+    "opciones": [
+      "Actualizar el software de un equipo de manera automática cada cierto tiempo",
+      "Reciclar los aparatos electrónicos al final de su vida útil",
+      "Programar el mantenimiento preventivo de los equipos de una institución",
+      "Diseñar un producto para que deje de funcionar o se vuelva inútil en un tiempo predeterminado"
+    ],
+    "correcta": "D",
+    "explicacion": "La obsolescencia programada es la práctica de diseñar productos con una vida útil limitada de forma intencional, para que el consumidor deba reemplazarlos. Tiene efectos ambientales (más residuos) y económicos. Las demás opciones describen actualizaciones, reciclaje o mantenimiento.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008), componente tecnología y sociedad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿A qué se refiere la expresión «brecha digital»?",
+    "opciones": [
+      "A la desigualdad en el acceso, el uso y la apropiación de las tecnologías digitales entre personas o territorios",
+      "A la diferencia de velocidad entre las conexiones de internet por cable y las conexiones inalámbricas",
+      "A la falla de comunicación que se presenta cuando una red pierde la conexión con el servidor",
+      "Al espacio de memoria que queda libre en un computador después de instalar los programas"
+    ],
+    "correcta": "A",
+    "explicacion": "La brecha digital es la desigualdad entre personas, grupos o regiones en el acceso a las tecnologías digitales, en su uso y en la capacidad de aprovecharlas. No se refiere a velocidades de conexión, fallas de red ni espacio de almacenamiento.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008), componente tecnología y sociedad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere publicar en la página web del colegio fotografías de sus estudiantes durante una actividad. ¿Qué debe tener en cuenta?",
+    "opciones": [
+      "Publicarlas libremente, porque las actividades escolares son de interés público",
+      "Publicarlas sin autorización, siempre que no se vea claramente la cara de los estudiantes",
+      "Contar con la autorización de sus representantes legales y respetar el interés superior de los menores",
+      "Pedir permiso únicamente al rector, porque la página es de la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "Las imágenes de los estudiantes son datos personales de niños, niñas y adolescentes; su tratamiento está protegido por la Ley 1581 de 2012 de protección de datos personales y debe respetar su interés superior. Por eso se requiere la autorización de sus representantes legales. El permiso del rector, el carácter de la actividad o que los rostros no se vean con nitidez no reemplazan esa autorización.",
+    "fuentes": "Ley 1581 de 2012; Ley 1098 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un estudiante recibe por un chat una noticia alarmante sobre el colegio y quiere compartirla. ¿Qué le recomienda el docente?",
+    "opciones": [
+      "Compartirla de inmediato para que todos estén informados lo antes posible",
+      "Verificar la fuente, contrastar con medios confiables y revisar la fecha antes de compartirla",
+      "Compartirla solo si la mayoría de sus contactos ya la ha reenviado",
+      "Compartirla con una advertencia de que puede ser falsa, para que otros la revisen"
+    ],
+    "correcta": "B",
+    "explicacion": "Antes de compartir una información es necesario verificar su origen, contrastarla con fuentes confiables y revisar si es actual, para no difundir noticias falsas. Que muchas personas la hayan reenviado no la hace verdadera, y compartirla con una advertencia igual contribuye a propagarla.",
+    "fuentes": "Ciudadanía digital: desinformación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la huella de carbono?",
+    "opciones": [
+      "El registro de los sitios web que visita una persona y que queda guardado en su navegador",
+      "El residuo de tinta que dejan las impresoras láser en las hojas y en el ambiente",
+      "La marca que deja en el suelo la maquinaria pesada utilizada en la construcción",
+      "La cantidad de gases de efecto invernadero emitidos, directa o indirectamente, por una persona, actividad o producto"
+    ],
+    "correcta": "D",
+    "explicacion": "La huella de carbono mide el total de gases de efecto invernadero (expresados como CO₂ equivalente) que genera una persona, una organización, una actividad o un producto a lo largo de su ciclo de vida. El registro de navegación se relaciona con la huella digital, y las demás opciones no corresponden al concepto.",
+    "fuentes": "Impacto ambiental de la tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una comunidad rural sin acueducto construye, con materiales locales, un filtro de arena y carbón para potabilizar el agua de lluvia, y aprende a mantenerlo. Este es un ejemplo de:",
+    "opciones": [
+      "Tecnología apropiada",
+      "Obsolescencia programada",
+      "Brecha digital",
+      "Automatización industrial"
+    ],
+    "correcta": "A",
+    "explicacion": "Una tecnología apropiada es la que se adapta a las condiciones económicas, sociales, culturales y ambientales de la comunidad que la usa, con recursos locales y conocimientos que la comunidad puede apropiar y mantener. Las demás opciones no describen esta situación.",
+    "fuentes": "Tecnologías apropiadas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Guía 30 del MEN, el componente «tecnología y sociedad» comprende, entre otros aspectos:",
+    "opciones": [
+      "La identificación de las partes y del funcionamiento de los artefactos de uso cotidiano",
+      "La valoración social de la tecnología y el análisis de sus impactos sociales, ambientales y culturales",
+      "La formulación de problemas y el diseño de prototipos para resolverlos",
+      "La historia de los inventos y los conceptos de sistema, estructura y función"
+    ],
+    "correcta": "B",
+    "explicacion": "En la Guía 30, este componente incluye las actitudes hacia la tecnología, la valoración social que el estudiante hace de ella (con el análisis de sus impactos sociales, ambientales y culturales) y la participación social con ética y responsabilidad. Las demás opciones corresponden a los componentes de apropiación y uso, solución de problemas, y naturaleza y evolución.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008), componente tecnología y sociedad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿A qué se refiere la «huella digital» de una persona en internet?",
+    "opciones": [
+      "A la imagen de la huella del dedo que se usa para desbloquear el celular",
+      "A la contraseña que usa para ingresar a sus redes sociales y su correo",
+      "Al rastro de información que deja con su actividad en línea, que puede ser permanente",
+      "A la cantidad de dispositivos tecnológicos que tiene en su casa"
+    ],
+    "correcta": "C",
+    "explicacion": "La huella digital es el conjunto de datos y rastros que una persona deja al usar internet: publicaciones, fotos, comentarios, búsquedas. Puede ser difícil de borrar y afectar su reputación o privacidad, por eso conviene cuidarla. No se refiere a la huella dactilar biométrica ni a las contraseñas.",
+    "fuentes": "Ciudadanía digital",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué recomendación es la más adecuada para los estudiantes que pasan muchas horas frente al computador?",
+    "opciones": [
+      "Hacer pausas activas, mantener una buena postura y descansar la vista periódicamente",
+      "Subir al máximo el brillo de la pantalla para no forzar los ojos",
+      "Usar el computador acostados para estar más cómodos",
+      "Trabajar sin interrupciones hasta terminar todas las tareas"
+    ],
+    "correcta": "A",
+    "explicacion": "Las pausas activas, la postura adecuada y el descanso visual (por ejemplo, mirar a lo lejos cada cierto tiempo) previenen molestias musculares y fatiga visual. El brillo excesivo, las posturas inadecuadas y el trabajo prolongado sin pausas aumentan los riesgos para la salud.",
+    "fuentes": "Tecnología y salud",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante entrega como propio un ensayo que fue generado completamente por una herramienta de inteligencia artificial, sin mencionarlo. ¿Cómo debe valorarse esta situación?",
+    "opciones": [
+      "Como una muestra positiva de habilidad tecnológica, que debe premiarse con buena nota",
+      "Como una falta de honestidad académica, porque el uso de la herramienta debía declararse",
+      "Como una situación aceptable, porque el ensayo trata el tema que pidió el docente",
+      "Como un asunto que no tiene que ver con la ética, sino solo con la tecnología"
+    ],
+    "correcta": "B",
+    "explicacion": "Presentar como propio un trabajo que no se elaboró es una falta de honestidad académica, independientemente de la herramienta. El uso de la inteligencia artificial debe ser transparente, declararse y ajustarse a lo que el docente permita. Que el tema sea el correcto no cambia la autoría.",
+    "fuentes": "Ética en el uso de la inteligencia artificial",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica corresponde mejor a un consumo responsable de los aparatos electrónicos?",
+    "opciones": [
+      "Cambiar el celular cada vez que sale un modelo nuevo",
+      "Botar los aparatos dañados en la basura común de la casa",
+      "Comprar siempre el aparato más barato, aunque dure poco",
+      "Repararlos y prolongar su vida útil antes de reemplazarlos"
+    ],
+    "correcta": "D",
+    "explicacion": "El consumo responsable busca reducir el impacto ambiental: reparar, reutilizar y prolongar la vida útil de los aparatos, y disponer correctamente de los residuos electrónicos. Reemplazarlos por moda, botarlos con la basura común o preferir productos de corta duración aumenta los residuos.",
+    "fuentes": "Consumo responsable de tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una fábrica automatiza su línea de empaque con robots. ¿Cuál es el análisis más completo de este cambio desde el componente tecnología y sociedad?",
+    "opciones": [
+      "Solo trae beneficios, porque los robots trabajan más rápido y cometen menos errores que las personas",
+      "Solo trae perjuicios, porque toda automatización destruye empleos y debe prohibirse en el país",
+      "Puede aumentar la productividad y, a la vez, eliminar o transformar puestos de trabajo que exigen nuevas competencias",
+      "No tiene relación con la sociedad, porque es una decisión técnica que solo afecta a la empresa"
+    ],
+    "correcta": "C",
+    "explicacion": "Valorar una tecnología implica considerar sus beneficios y sus efectos negativos: la automatización puede mejorar la productividad, pero también desplazar trabajadores y crear la necesidad de nuevas competencias. Las visiones que solo ven beneficios o solo perjuicios, o que niegan su efecto social, son incompletas.",
+    "fuentes": "Tecnología, trabajo y sociedad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes hacen un video para un proyecto y lo van a publicar en internet. Quieren usar de fondo una canción comercial famosa. ¿Qué les recomienda el docente?",
+    "opciones": [
+      "Usar música con una licencia que permita ese uso o pedir la autorización correspondiente",
+      "Usarla libremente, porque el video tiene fines educativos y no se va a vender",
+      "Usarla siempre que en los créditos se escriba el nombre del cantante",
+      "Usar solo los primeros segundos, porque así no se violan los derechos de autor"
+    ],
+    "correcta": "A",
+    "explicacion": "Publicar una obra protegida requiere la autorización de los titulares o una licencia que permita ese uso; existen bancos de música con licencias libres para estos casos. El fin educativo o la mención del artista no autorizan por sí solos la publicación, y la duración del fragmento no elimina la protección.",
+    "fuentes": "Derechos de autor en entornos digitales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Al diseñar la página web del colegio, los estudiantes agregan texto alternativo a las imágenes y usan buen contraste entre el texto y el fondo. ¿Qué logran principalmente con estas decisiones?",
+    "opciones": [
+      "Que la página cargue más rápido en los celulares",
+      "Facilitar el acceso a personas con discapacidad visual",
+      "Que la página ocupe menos espacio en el servidor",
+      "Que la página aparezca primero en los buscadores"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto alternativo permite que los lectores de pantalla describan las imágenes, y el buen contraste facilita la lectura a personas con baja visión: son prácticas de accesibilidad. No son, en sí mismas, medidas para acelerar la carga, ahorrar espacio o mejorar la posición en buscadores.",
+    "fuentes": "Accesibilidad digital",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una vereda recibe un sistema de bombeo de agua con paneles solares, pero a los pocos meses falla, nadie sabe repararlo y queda abandonado. ¿Qué aspecto se descuidó principalmente?",
+    "opciones": [
+      "La potencia de los paneles solares, que debió ser mucho mayor desde el comienzo",
+      "La compra de un sistema más costoso y de una marca más reconocida",
+      "La construcción de una cerca para proteger el sistema de los animales",
+      "La apropiación social: la capacitación, el mantenimiento local y la participación de la comunidad"
+    ],
+    "correcta": "D",
+    "explicacion": "Una tecnología se sostiene cuando la comunidad participa, la comprende y puede mantenerla; sin capacitación ni mantenimiento local, el sistema queda abandonado ante la primera falla. Más potencia, un precio mayor o una cerca no resuelven la falta de apropiación.",
+    "fuentes": "Apropiación social de la tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes recomendaciones sobre privacidad en redes sociales es la más adecuada para los estudiantes?",
+    "opciones": [
+      "Aceptar todas las solicitudes de amistad para tener más contactos",
+      "Publicar la dirección de la casa para que sus amigos puedan visitarlos",
+      "Configurar el perfil como privado y no publicar su ubicación ni datos personales",
+      "Usar la misma contraseña en todas las redes para no olvidarla"
+    ],
+    "correcta": "C",
+    "explicacion": "Configurar la privacidad del perfil y no compartir ubicación, dirección, documentos u otros datos personales reduce los riesgos de suplantación, acoso o fraude. Aceptar a desconocidos, publicar la dirección o repetir contraseñas aumentan esos riesgos.",
+    "fuentes": "Ciudadanía digital: privacidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué medida reduce el consumo de energía en la sala de sistemas de la institución?",
+    "opciones": [
+      "Dejar los equipos encendidos toda la noche para que arranquen más rápido al día siguiente",
+      "Subir el brillo de todas las pantallas para que los estudiantes vean mejor",
+      "Apagar los equipos y monitores cuando no se usan y activar el modo de ahorro de energía",
+      "Mantener los protectores de pantalla animados activos durante todo el día"
+    ],
+    "correcta": "C",
+    "explicacion": "Apagar los equipos que no se usan y configurar el ahorro de energía disminuye el consumo eléctrico y su impacto ambiental. Dejarlos encendidos, subir el brillo o mantener protectores de pantalla animados consume más energía.",
+    "fuentes": "Uso eficiente de la energía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-sociedad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes de grado décimo usan mapas digitales y datos que ellos mismos recogieron para presentar al concejo municipal una propuesta sobre la movilidad cerca del colegio. ¿Con qué aspecto del componente tecnología y sociedad se relaciona más esta actividad?",
+    "opciones": [
+      "Con el conocimiento de la evolución histórica de los medios de transporte",
+      "Con el uso seguro de las herramientas manuales en el aula taller",
+      "Con la identificación de las partes de un computador y sus periféricos",
+      "Con la participación social, mediante propuestas de solución a problemas de la comunidad"
+    ],
+    "correcta": "D",
+    "explicacion": "La Guía 30 incluye en el componente tecnología y sociedad la participación social, que involucra la ética, la responsabilidad social, la comunicación y la presentación de propuestas de solución a problemas de la comunidad. Las demás opciones corresponden a otros componentes o contenidos.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008), componente tecnología y sociedad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

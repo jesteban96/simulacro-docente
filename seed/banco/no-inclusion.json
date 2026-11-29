@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Qué reglamenta el Decreto 1421 de 2017?",
+    "opciones": [
+      "La evaluación de los aprendizajes y la promoción de los estudiantes de básica y media",
+      "La atención educativa a la población con discapacidad en el marco de la educación inclusiva",
+      "La creación de instituciones de educación especial separadas de las regulares",
+      "El ingreso de los docentes de apoyo a la carrera docente mediante concurso"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 1421 de 2017 reglamenta, en el marco de la educación inclusiva, la atención educativa a la población con discapacidad. La evaluación de los aprendizajes la regula el Decreto 1290 de 2009, el decreto no promueve instituciones segregadas y el ingreso a la carrera docente se rige por otras normas.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué hizo la Ley 1346 de 2009?",
+    "opciones": [
+      "Creó el Plan Individual de Ajustes Razonables para los estudiantes con discapacidad",
+      "Reglamentó la oferta bilingüe bicultural para la población sorda del país",
+      "Estableció la escala de valoración nacional para los estudiantes con discapacidad",
+      "Aprobó la Convención sobre los derechos de las personas con discapacidad de las Naciones Unidas"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1346 de 2009 aprobó la Convención sobre los derechos de las personas con discapacidad, adoptada por la Asamblea General de las Naciones Unidas en 2006. El PIAR y la oferta bilingüe bicultural los regula el Decreto 1421 de 2017, y no existe una escala de valoración especial para estos estudiantes.",
+    "fuentes": "Ley 1346 de 2009 (Convención sobre los derechos de las personas con discapacidad)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el objeto de la Ley Estatutaria 1618 de 2013?",
+    "opciones": [
+      "Garantizar el ejercicio efectivo de los derechos de las personas con discapacidad mediante inclusión, acción afirmativa y ajustes razonables",
+      "Crear un sistema educativo paralelo para atender a las personas con discapacidad en instituciones especializadas",
+      "Definir los requisitos médicos para que las personas con discapacidad puedan acceder al sistema educativo",
+      "Regular la jornada laboral de los docentes que atienden a estudiantes con discapacidad en las instituciones"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 1618 de 2013 tiene por objeto garantizar y asegurar el ejercicio efectivo de los derechos de las personas con discapacidad, mediante medidas de inclusión, acción afirmativa y ajustes razonables, y eliminando toda forma de discriminación por razón de discapacidad. No crea un sistema paralelo, no establece requisitos médicos de acceso ni regula la jornada docente.",
+    "fuentes": "Ley Estatutaria 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, el currículo flexible es aquel que:",
+    "opciones": [
+      "fija objetivos generales distintos y reducidos para cada estudiante con discapacidad",
+      "permite que cada estudiante elija las áreas del plan de estudios que quiere cursar",
+      "mantiene los mismos objetivos generales para todos, pero da diferentes oportunidades de alcanzarlos",
+      "elimina las áreas obligatorias para los estudiantes que tienen alguna discapacidad"
+    ],
+    "correcta": "C",
+    "explicacion": "El decreto define el currículo flexible como el que mantiene los mismos objetivos generales para todos los estudiantes, pero da diferentes oportunidades de acceder a ellos, con distintas formas de organizar la enseñanza y la evaluación. No reduce los objetivos de antemano, no permite elegir áreas a voluntad y no elimina las áreas obligatorias.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, la educación inclusiva busca promover el desarrollo, el aprendizaje y la participación de los estudiantes:",
+    "opciones": [
+      "con pares de su misma edad, en un ambiente de aprendizaje común, sin discriminación ni exclusión",
+      "en aulas especiales con estudiantes que tienen el mismo tipo de discapacidad o diagnóstico",
+      "en horarios diferentes a los del resto de la institución, para darles atención personalizada",
+      "en su casa, con la visita periódica de un docente de apoyo enviado por la secretaría de educación"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto define la educación inclusiva como un proceso permanente que reconoce, valora y responde a la diversidad, con el objetivo de promover el desarrollo, el aprendizaje y la participación de los estudiantes con pares de su misma edad, en un ambiente de aprendizaje común, sin discriminación o exclusión. Las aulas especiales, los horarios separados o la atención en casa como regla contradicen ese enfoque.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿cuándo se debe elaborar el Plan Individual de Ajustes Razonables (PIAR) de un estudiante con discapacidad?",
+    "opciones": [
+      "Al finalizar el año escolar, para definir si el estudiante es promovido",
+      "Solo cuando la familia presenta un diagnóstico médico actualizado",
+      "Cada vez que el estudiante obtiene un desempeño bajo en un periodo",
+      "Durante el primer trimestre del año escolar, y se actualiza anualmente"
+    ],
+    "correcta": "D",
+    "explicacion": "El decreto establece que el PIAR se elabora durante el primer trimestre del año escolar y se actualiza anualmente, para que los ajustes orienten todo el año. Elaborarlo al final no permite aplicar los apoyos, no depende solo de un diagnóstico médico y no se rehace cada vez que hay un desempeño bajo.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿qué contiene el Plan Individual de Ajustes Razonables (PIAR)?",
+    "opciones": [
+      "El diagnóstico médico del estudiante como único insumo para decidir los apoyos que necesita",
+      "La valoración pedagógica del estudiante y los ajustes curriculares, didácticos, evaluativos y metodológicos que requiere",
+      "El registro de las faltas de convivencia del estudiante y las sanciones aplicadas durante el año",
+      "La nota final del estudiante en cada área y la decisión sobre su promoción al grado siguiente"
+    ],
+    "correcta": "B",
+    "explicacion": "El PIAR recoge, entre otros elementos, la descripción del contexto del estudiante, su valoración pedagógica, los objetivos y metas de aprendizaje y los ajustes curriculares, didácticos, evaluativos y metodológicos, así como los recursos y apoyos requeridos. El diagnóstico de salud puede aportar información, pero no es el único insumo, y el PIAR no es un registro de faltas ni un acta de notas.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿en qué sistema de información deben reportar las instituciones educativas la matrícula de los estudiantes con discapacidad?",
+    "opciones": [
+      "En el Sistema de Información Unificado de Convivencia Escolar",
+      "En el sistema institucional de evaluación de los estudiantes",
+      "En el Sistema Integrado de Matrícula (SIMAT)",
+      "En el registro de la Comisión Nacional del Servicio Civil"
+    ],
+    "correcta": "C",
+    "explicacion": "El Decreto 1421 de 2017 dispone que los estudiantes con discapacidad se reporten en el SIMAT, donde queda registrada su matrícula. El sistema de convivencia escolar registra casos de violencia y acoso, el SIEE es el sistema de evaluación de cada institución y la CNSC administra la carrera de los servidores públicos.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿qué relación existe entre el Diseño Universal para el Aprendizaje (DUA) y los ajustes razonables?",
+    "opciones": [
+      "Los ajustes atienden necesidades específicas que persisten pese a aplicar el DUA",
+      "Los ajustes razonables reemplazan al DUA cuando en el curso hay estudiantes con discapacidad",
+      "El DUA se aplica solo a los estudiantes con discapacidad y los ajustes a todo el curso",
+      "El DUA y los ajustes razonables son dos nombres para la misma estrategia de aula"
+    ],
+    "correcta": "A",
+    "explicacion": "El DUA es un diseño de la enseñanza pensado desde el inicio para todos los estudiantes; los ajustes razonables son acciones, apoyos o modificaciones basadas en las necesidades específicas de cada estudiante que persisten a pesar de que se incorpore el DUA. No se reemplazan entre sí, el DUA no es solo para estudiantes con discapacidad y no son la misma cosa.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Convención sobre los derechos de las personas con discapacidad, aprobada en Colombia por la Ley 1346 de 2009, la denegación de ajustes razonables:",
+    "opciones": [
+      "es válida cuando la institución no cuenta con un docente de apoyo",
+      "solo es reprochable si la familia presentó una solicitud por escrito",
+      "constituye una forma de discriminación por motivos de discapacidad",
+      "corresponde a una decisión pedagógica del docente de cada área"
+    ],
+    "correcta": "C",
+    "explicacion": "La Convención define la discriminación por motivos de discapacidad e incluye en ella todas sus formas, incluida la denegación de ajustes razonables. Por eso no se justifica por la falta de un docente de apoyo, no depende de una solicitud escrita y no queda a criterio de cada docente.",
+    "fuentes": "Ley 1346 de 2009 (Convención sobre los derechos de las personas con discapacidad)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 24 de la Convención sobre los derechos de las personas con discapacidad (Ley 1346 de 2009), los Estados deben asegurar:",
+    "opciones": [
+      "una red de escuelas especiales en cada región para que las personas con discapacidad estudien entre sí",
+      "la educación de las personas con discapacidad únicamente hasta terminar el nivel de básica primaria",
+      "la educación en casa como modalidad principal para las personas con discapacidad severa",
+      "un sistema de educación inclusivo en todos los niveles, sin exclusión del sistema general"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 24 de la Convención establece que los Estados asegurarán un sistema de educación inclusivo a todos los niveles y que las personas con discapacidad no queden excluidas del sistema general de educación por motivos de discapacidad. Las escuelas segregadas, el límite en la primaria o la educación en casa como regla contradicen ese mandato.",
+    "fuentes": "Ley 1346 de 2009 (Convención sobre los derechos de las personas con discapacidad)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿cuál es una función del docente de apoyo pedagógico?",
+    "opciones": [
+      "Atender en un aula aparte a los estudiantes con discapacidad durante toda la jornada",
+      "Acompañar pedagógicamente a los docentes de aula que atienden estudiantes con discapacidad",
+      "Calificar en lugar de los docentes de aula a los estudiantes con discapacidad",
+      "Expedir el certificado de discapacidad de los estudiantes de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "El docente de apoyo pedagógico acompaña a los docentes de aula en la atención de los estudiantes con discapacidad: participa en el diseño del PIAR, orienta los ajustes y apoya la gestión institucional. No atiende a los estudiantes en un aula separada, no reemplaza al docente de aula en la evaluación y no expide certificados de discapacidad.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿cuál es una responsabilidad de la familia de un estudiante con discapacidad?",
+    "opciones": [
+      "Contratar por su cuenta al docente de apoyo que acompañará a su hijo",
+      "Cumplir y firmar los compromisos señalados en el PIAR y en el acta de acuerdo",
+      "Definir los criterios de promoción que se aplicarán a su hijo",
+      "Elaborar sola el plan de ajustes que la institución debe aplicar"
+    ],
+    "correcta": "B",
+    "explicacion": "El decreto asigna a las familias, entre otras responsabilidades, aportar y actualizar la información del estudiante, cumplir y firmar los compromisos del PIAR y del acta de acuerdo, y participar en los procesos de la institución. No les corresponde contratar docentes de apoyo, definir criterios de promoción ni elaborar solas el PIAR.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Para los estudiantes sordos usuarios de la Lengua de Señas Colombiana, el Decreto 1421 de 2017 contempla:",
+    "opciones": [
+      "una oferta bilingüe bicultural, con la lengua de señas como primera lengua y el castellano escrito como segunda",
+      "una oferta en castellano oral exclusivamente, con apoyo de audífonos proporcionados por la familia",
+      "una oferta en la que los estudiantes sordos reciben clases solo por medio de guías escritas",
+      "una oferta en instituciones especiales para sordos, separadas de las instituciones regulares"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto contempla para la población sorda una oferta bilingüe bicultural, en la que la Lengua de Señas Colombiana es la primera lengua y el castellano escrito la segunda, con intérpretes y modelos lingüísticos. El castellano oral exclusivo, las guías como único medio o las instituciones separadas no corresponden a esa oferta.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿a quién le corresponde garantizar los docentes de apoyo pedagógico para la atención de los estudiantes con discapacidad en las instituciones oficiales?",
+    "opciones": [
+      "A las familias de los estudiantes con discapacidad, según sus recursos",
+      "A los docentes de aula, que deben asumir también ese rol",
+      "A las entidades promotoras de salud de cada estudiante",
+      "A las secretarías de educación de las entidades territoriales certificadas"
+    ],
+    "correcta": "D",
+    "explicacion": "El decreto asigna a las secretarías de educación de las entidades territoriales certificadas la responsabilidad de garantizar los apoyos, entre ellos los docentes de apoyo pedagógico, para las instituciones oficiales. No es una carga de las familias, no se trasladan sin más a los docentes de aula y no corresponden al sector salud.",
+    "fuentes": "Decreto 1421 de 2017 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1618 de 2013 y la Convención sobre los derechos de las personas con discapacidad, la discapacidad resulta de:",
+    "opciones": [
+      "una condición médica individual que la persona debe superar para integrarse a la sociedad",
+      "la falta de esfuerzo de la persona para adaptarse a las exigencias de su entorno",
+      "la interacción entre las deficiencias de la persona y las barreras del entorno",
+      "una decisión administrativa que certifica la condición de la persona ante el Estado"
+    ],
+    "correcta": "C",
+    "explicacion": "Desde el modelo social que adoptan estas normas, las personas con discapacidad son aquellas con deficiencias físicas, mentales, intelectuales o sensoriales a mediano y largo plazo que, al interactuar con diversas barreras, incluidas las actitudinales, ven limitada su participación plena y efectiva. La discapacidad no se reduce a una condición médica individual ni a la falta de esfuerzo.",
+    "fuentes": "Ley Estatutaria 1618 de 2013; Ley 1346 de 2009 (Convención sobre los derechos de las personas con discapacidad)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1618 de 2013, las acciones afirmativas son:",
+    "opciones": [
+      "sanciones que se imponen a las instituciones que no cumplen las normas de inclusión",
+      "certificados que acreditan que una persona tiene una discapacidad permanente",
+      "medidas dirigidas a favorecer a personas o grupos con discapacidad para eliminar o reducir desigualdades",
+      "acuerdos firmados entre la familia y la institución para el cumplimiento del PIAR"
+    ],
+    "correcta": "C",
+    "explicacion": "La ley define las acciones afirmativas como políticas, medidas o acciones dirigidas a favorecer a personas o grupos con algún tipo de discapacidad, con el fin de eliminar o reducir las desigualdades y barreras que los afectan. No son sanciones ni certificados, y el acuerdo entre familia e institución sobre el PIAR es el acta de acuerdo.",
+    "fuentes": "Ley Estatutaria 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Un docente afirma que un estudiante con síndrome de Down “no va a poder aprender a leer” y, por eso, no le propone actividades de lectura. Según la clasificación de la Ley 1618 de 2013, ¿qué tipo de barrera representa esa creencia?",
+    "opciones": [
+      "Una barrera comunicativa",
+      "Una barrera física",
+      "Una barrera tecnológica",
+      "Una barrera actitudinal"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1618 distingue barreras actitudinales, comunicativas y físicas. Las actitudinales son las conductas, prejuicios y estereotipos que impiden o dificultan el acceso en igualdad de condiciones, como la creencia de que un estudiante no puede aprender. Las comunicativas afectan el acceso a la información, y las físicas se refieren a los espacios y objetos; la ley no define una categoría de barreras tecnológicas.",
+    "fuentes": "Ley Estatutaria 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "En una institución, las circulares para las familias solo se envían en texto impreso con letra pequeña, y una madre con baja visión no puede leerlas. Según la Ley 1618 de 2013, ¿qué tipo de barrera enfrenta?",
+    "opciones": [
+      "Una barrera comunicativa",
+      "Una barrera actitudinal",
+      "Una barrera física",
+      "Una barrera económica"
+    ],
+    "correcta": "A",
+    "explicacion": "Las barreras comunicativas son los obstáculos que impiden o dificultan el acceso a la información, la consulta, el conocimiento y la comunicación. Un único formato impreso con letra pequeña impide a la madre acceder a la información. No se trata de un prejuicio (actitudinal) ni de un obstáculo en los espacios (física), y la ley no clasifica esta situación como barrera económica.",
+    "fuentes": "Ley Estatutaria 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

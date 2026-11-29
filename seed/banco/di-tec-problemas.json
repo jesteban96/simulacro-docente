@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el primer paso del proceso de diseño para resolver un problema con tecnología?",
+    "opciones": [
+      "Identificar y definir el problema o la necesidad",
+      "Construir un prototipo con los materiales disponibles",
+      "Comprar las herramientas necesarias para el proyecto",
+      "Evaluar el producto terminado con los usuarios"
+    ],
+    "correcta": "A",
+    "explicacion": "El proceso de diseño empieza por comprender y definir con claridad el problema o la necesidad, incluidos los requerimientos y las restricciones. Construir, conseguir herramientas o evaluar el producto son etapas posteriores que dependen de esa definición.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el diseño de un comedero para aves, el grupo establece que «el costo total no puede superar los $20.000». En el proceso de diseño, esta condición es:",
+    "opciones": [
+      "una alternativa de solución",
+      "un prototipo",
+      "una restricción",
+      "una prueba de funcionamiento"
+    ],
+    "correcta": "C",
+    "explicacion": "Las restricciones son condiciones o límites que la solución debe respetar, como el presupuesto, el tiempo o los materiales disponibles. Una alternativa es una posible solución, el prototipo es un modelo para probarla y la prueba verifica su funcionamiento.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un proyecto de diseño tecnológico, ¿qué es un prototipo?",
+    "opciones": [
+      "El dibujo artístico del objeto que se presenta al final del proyecto",
+      "Un modelo preliminar que permite probar y mejorar la solución antes de producirla",
+      "El informe escrito que resume los resultados obtenidos en el proyecto",
+      "La versión definitiva del producto que ya no necesita más ajustes"
+    ],
+    "correcta": "B",
+    "explicacion": "El prototipo es una primera versión funcional de la solución que se construye para ponerla a prueba, detectar fallas y mejorarla antes de la versión final. No es un dibujo, un informe ni el producto definitivo.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Por qué conviene que los estudiantes generen varias alternativas de solución antes de elegir una?",
+    "opciones": [
+      "Para entregar al docente varios trabajos y obtener una mejor calificación",
+      "Para construir todas las alternativas al mismo tiempo y presentarlas en la feria",
+      "Para evitar que los estudiantes tengan que definir antes el problema",
+      "Para compararlas con los requerimientos y restricciones y escoger la más adecuada"
+    ],
+    "correcta": "D",
+    "explicacion": "Generar varias alternativas permite compararlas con criterios definidos (requerimientos, restricciones, costos) y seleccionar la que mejor responde al problema. No se trata de acumular trabajos, construirlas todas ni saltarse la definición del problema.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una docente propone tres diseños de comedero para aves y los evalúa con estos criterios y pesos: costo (50 %), resistencia (30 %) y apariencia (20 %). Cada diseño recibió una calificación de 1 a 5 en cada criterio:\n\n| Diseño | Costo | Resistencia | Apariencia |\n|---|---|---|---|\n| A | 4 | 3 | 5 |\n| B | 3 | 5 | 2 |\n| C | 5 | 2 | 3 |\n\nSegún la puntuación ponderada, ¿qué diseño debe elegirse?",
+    "opciones": [
+      "El diseño B",
+      "El diseño C",
+      "El diseño A",
+      "Los diseños A y C, que empatan"
+    ],
+    "correcta": "C",
+    "explicacion": "Se multiplica cada calificación por su peso y se suman los resultados: A = 4 × 0,5 + 3 × 0,3 + 5 × 0,2 = 3,9; B = 3 × 0,5 + 5 × 0,3 + 2 × 0,2 = 3,4; C = 5 × 0,5 + 2 × 0,3 + 3 × 0,2 = 3,7. El diseño A obtiene la puntuación más alta. Sin ponderar, A y B sumarían 12 y C sumaría 10.",
+    "fuentes": "Proceso de diseño tecnológico: matriz de decisión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En el dibujo técnico, ¿cuáles son las tres vistas principales de una proyección ortogonal?",
+    "opciones": [
+      "La frontal (alzado), la superior (planta) y la lateral (perfil)",
+      "La isométrica, la caballera y la cónica",
+      "La interna, la externa y la de detalle",
+      "La perspectiva, el boceto y la maqueta"
+    ],
+    "correcta": "A",
+    "explicacion": "La proyección ortogonal representa un objeto mediante vistas perpendiculares entre sí; las principales son la frontal o alzado, la superior o planta y la lateral o perfil. La isométrica, la caballera y la cónica son tipos de perspectiva, y los demás términos no corresponden a vistas ortogonales.",
+    "fuentes": "Dibujo técnico: proyecciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un plano a escala 1:20, el largo de una mesa mide 6 cm. ¿Cuál es el largo real de la mesa?",
+    "opciones": [
+      "26 cm",
+      "120 cm",
+      "0,3 cm",
+      "1.200 cm"
+    ],
+    "correcta": "B",
+    "explicacion": "En una escala 1:20, cada centímetro del plano representa 20 cm reales: 6 × 20 = 120 cm. Sumar 20 da 26 cm y dividir entre 20 da 0,3 cm, dos errores frecuentes al interpretar escalas.",
+    "fuentes": "Dibujo técnico: escalas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un plano aparece la escala 2:1. ¿Qué significa?",
+    "opciones": [
+      "Que el dibujo es la mitad del tamaño real del objeto",
+      "Que el objeto mide 2 cm por cada metro del dibujo",
+      "Que el dibujo tiene el mismo tamaño que el objeto",
+      "Que el dibujo es el doble del tamaño real del objeto"
+    ],
+    "correcta": "D",
+    "explicacion": "En una escala, el primer número corresponde al dibujo y el segundo a la realidad: 2:1 indica que 2 unidades del dibujo equivalen a 1 unidad real, es decir, una ampliación al doble. Una escala de reducción a la mitad sería 1:2, y el tamaño real sería 1:1.",
+    "fuentes": "Dibujo técnico: escalas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un plano técnico, ¿cuál es la función de la acotación?",
+    "opciones": [
+      "Indicar las medidas reales del objeto representado",
+      "Señalar los colores que debe tener el objeto",
+      "Mostrar la perspectiva artística del objeto",
+      "Indicar el precio de los materiales del objeto"
+    ],
+    "correcta": "A",
+    "explicacion": "La acotación consiste en indicar en el plano, mediante líneas de cota y cifras, las dimensiones reales del objeto, de modo que pueda fabricarse correctamente. No indica colores, perspectivas artísticas ni precios.",
+    "fuentes": "Dibujo técnico: acotación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Diseñar el mango de una herramienta para que se adapte a la forma de la mano y reduzca el esfuerzo de quien la usa responde a un criterio:",
+    "opciones": [
+      "estético",
+      "económico",
+      "ergonómico",
+      "ambiental"
+    ],
+    "correcta": "C",
+    "explicacion": "La ergonomía estudia la adaptación de los objetos y los espacios a las características y capacidades de las personas, para mejorar la comodidad y la seguridad y reducir el esfuerzo. El criterio estético se refiere a la apariencia, el económico a los costos y el ambiental al impacto en el entorno.",
+    "fuentes": "Criterios de diseño: ergonomía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Al probar el prototipo de un filtro de agua, los estudiantes encuentran que no elimina la turbiedad. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Presentar el prototipo tal como está en la feria de ciencias",
+      "Analizar la falla, ajustar el diseño y volver a probarlo",
+      "Abandonar el proyecto y empezar otro distinto desde cero",
+      "Cambiar los requerimientos para que el prototipo los cumpla"
+    ],
+    "correcta": "B",
+    "explicacion": "Las pruebas sirven para detectar fallas y mejorar la solución: se analiza por qué no funciona, se ajusta el diseño y se vuelve a probar. Presentarlo sin cambios no resuelve el problema, abandonar desaprovecha el aprendizaje y modificar los requerimientos para que encajen con el prototipo desvirtúa el proceso.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes enunciados plantea mejor un problema tecnológico para trabajar con los estudiantes?",
+    "opciones": [
+      "Hacer algo bonito con las botellas plásticas que se recogieron durante la semana ambiental del colegio",
+      "Construir un robot para participar en la próxima feria tecnológica que se realizará en el municipio",
+      "En la sede rural no hay dónde guardar 30 pares de botas; se necesita un sistema con materiales reciclados y menos de $50.000",
+      "Usar los computadores de la sala de sistemas en todas las clases de tecnología de este periodo"
+    ],
+    "correcta": "C",
+    "explicacion": "Un problema tecnológico bien planteado describe una necesidad real, para quién es y qué condiciones (requerimientos y restricciones) debe cumplir la solución. Las demás opciones son actividades o productos sin un problema definido que oriente el diseño.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para construir la estructura de un pequeño invernadero escolar que quedará expuesto a la lluvia, ¿qué material es el más adecuado?",
+    "opciones": [
+      "Cartón corrugado",
+      "Madera sin ningún tratamiento",
+      "Papel periódico enrollado",
+      "Tubería de PVC"
+    ],
+    "correcta": "D",
+    "explicacion": "La tubería de PVC es liviana, resistente a la humedad y fácil de ensamblar, por lo que resulta adecuada para una estructura expuesta a la lluvia. El cartón y el papel se deterioran con el agua, y la madera sin tratar se pudre con la humedad constante.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes construyen una estructura cuadrada con palos de balso y notan que se deforma con facilidad al empujarla de lado. ¿Qué modificación la hace más rígida?",
+    "opciones": [
+      "Agregar una diagonal para formar triángulos",
+      "Usar palos más largos en los cuatro lados",
+      "Pegar los palos con más cantidad de pegante",
+      "Pintar la estructura con varias capas de vinilo"
+    ],
+    "correcta": "A",
+    "explicacion": "El triángulo es la única figura que no se deforma sin cambiar la longitud de sus lados; por eso, agregar una diagonal (triangular) le da rigidez a la estructura. Alargar los palos, poner más pegante o pintar no impiden que el cuadrado se deforme.",
+    "fuentes": "Estructuras",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza al proceso de diseño tecnológico?",
+    "opciones": [
+      "Es lineal: cada etapa se realiza una sola vez y no se puede regresar a la anterior",
+      "Es iterativo: se puede volver a etapas anteriores según los resultados de las pruebas",
+      "Termina cuando se construye el prototipo, sin necesidad de probarlo ni evaluarlo",
+      "Lo realiza solo el docente, y los estudiantes se limitan a seguir sus instrucciones"
+    ],
+    "correcta": "B",
+    "explicacion": "El diseño es un proceso iterativo: las pruebas y la evaluación pueden llevar a redefinir requerimientos, generar nuevas alternativas o ajustar el prototipo. No es una secuencia rígida, no termina con el prototipo y, en el aula, son los estudiantes quienes lo desarrollan con la orientación del docente.",
+    "fuentes": "Proceso de diseño tecnológico",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para un prototipo se necesitan 3 m de tubo a $4.500 el metro, 8 codos a $1.200 cada uno y un pegante de $6.000. ¿Cuál es el costo total de los materiales?",
+    "opciones": [
+      "$11.700",
+      "$23.100",
+      "$29.100",
+      "$27.900"
+    ],
+    "correcta": "C",
+    "explicacion": "Tubo: 3 × 4.500 = $13.500; codos: 8 × 1.200 = $9.600; pegante: $6.000. Total: 13.500 + 9.600 + 6.000 = $29.100. El valor 11.700 suma los precios unitarios sin multiplicar por las cantidades y 23.100 olvida el pegante.",
+    "fuentes": "Costos en proyectos tecnológicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la Guía 30 del MEN, ¿a qué se refiere el componente «solución de problemas con tecnología»?",
+    "opciones": [
+      "Al manejo de estrategias para identificar, formular y resolver problemas con tecnología",
+      "A las características y conceptos fundamentales de la tecnología y su evolución",
+      "A la utilización adecuada, pertinente y segura de los artefactos tecnológicos",
+      "A las actitudes críticas frente a los efectos de la tecnología en la sociedad"
+    ],
+    "correcta": "A",
+    "explicacion": "En la Guía 30, el componente de solución de problemas con tecnología se refiere al manejo de estrategias en y para la identificación, formulación y solución de problemas con tecnología, así como a la comunicación de ideas. Las demás opciones describen los componentes de naturaleza y evolución, apropiación y uso, y tecnología y sociedad.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué documentación permite que otra persona construya un objeto tal como lo pensaron sus diseñadores?",
+    "opciones": [
+      "Una fotografía del boceto inicial del objeto",
+      "Los planos con vistas y cotas, y la lista de materiales",
+      "Una descripción oral en la socialización del proyecto",
+      "El presupuesto total del proyecto con sus facturas"
+    ],
+    "correcta": "B",
+    "explicacion": "Los planos con sus vistas y medidas (cotas), acompañados de la lista de materiales, comunican con precisión cómo es el objeto y con qué se fabrica. Un boceto o una descripción oral no dan medidas exactas, y el presupuesto no indica cómo construirlo.",
+    "fuentes": "Dibujo técnico y comunicación del diseño",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

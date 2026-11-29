@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Qué ley estableció la Cátedra de la Paz en las instituciones educativas del país?",
+    "opciones": [
+      "La Ley 1620 de 2013",
+      "La Ley 1732 de 2014",
+      "La Ley 1098 de 2006",
+      "La Ley 1874 de 2017"
+    ],
+    "correcta": "B",
+    "explicacion": "La Ley 1732 de 2014 estableció la Cátedra de la Paz con el fin de garantizar la creación y el fortalecimiento de una cultura de paz. La Ley 1620 creó el sistema nacional de convivencia escolar, la Ley 1098 es el Código de la Infancia y la Adolescencia y la Ley 1874 restableció la enseñanza obligatoria de la historia de Colombia.",
+    "fuentes": "Ley 1732 de 2014",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿En qué instituciones es obligatoria la Cátedra de la Paz?",
+    "opciones": [
+      "En las instituciones oficiales de preescolar, básica y media, pero no en las privadas",
+      "En las instituciones de básica secundaria y media, oficiales y privadas",
+      "En todas las instituciones de preescolar, básica y media, oficiales y privadas",
+      "En las instituciones cuyo consejo directivo decida incluirla en el PEI"
+    ],
+    "correcta": "C",
+    "explicacion": "La Cátedra de la Paz es obligatoria en todas las instituciones educativas de preescolar, básica y media, de carácter oficial y privado, según la Ley 1732 de 2014 y su reglamentación en el Decreto 1038 de 2015. No excluye a los colegios privados ni a la primaria y el preescolar, y no depende de una decisión del consejo directivo.",
+    "fuentes": "Ley 1732 de 2014; Decreto 1038 de 2015",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1732 de 2014, ¿cuál es el objetivo de la Cátedra de la Paz?",
+    "opciones": [
+      "Crear y consolidar un espacio para el aprendizaje, la reflexión y el diálogo sobre la cultura de paz y el desarrollo sostenible",
+      "Enseñar la historia de los grupos armados del país para que los estudiantes los puedan identificar en su región",
+      "Formar a los estudiantes como mediadores para que integren el comité escolar de convivencia de la institución",
+      "Preparar a los estudiantes de la media para presentar la prueba de competencias ciudadanas de las pruebas Saber"
+    ],
+    "correcta": "A",
+    "explicacion": "La ley señala que la Cátedra de la Paz debe fomentar el proceso de apropiación de conocimientos y competencias relacionados con el territorio, la cultura, el contexto económico y social y la memoria histórica, y que su objetivo es crear y consolidar un espacio para el aprendizaje, la reflexión y el diálogo sobre la cultura de paz y el desarrollo sostenible. Las demás opciones no corresponden a ese objetivo.",
+    "fuentes": "Ley 1732 de 2014",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el Decreto 1038 de 2015, ¿cuántas de las temáticas que enumera el decreto debe desarrollar cada institución en su Cátedra de la Paz?",
+    "opciones": [
+      "Todas las temáticas, cada año y en todos los grados de la institución",
+      "Solo una, que debe ser siempre la historia de los acuerdos de paz",
+      "Ninguna en particular, porque cada docente define libremente los temas",
+      "Al menos dos de ellas, como la resolución pacífica de conflictos o la memoria histórica"
+    ],
+    "correcta": "D",
+    "explicacion": "El Decreto 1038 de 2015 enumera temáticas como justicia y derechos humanos, uso sostenible de los recursos naturales, resolución pacífica de conflictos, prevención del acoso escolar, diversidad y pluralidad, participación política, memoria histórica, dilemas morales e historia de los acuerdos de paz, entre otras, y dispone que las instituciones desarrollen al menos dos de ellas. No exige todas, no impone una sola y no deja los temas sin referente.",
+    "fuentes": "Decreto 1038 de 2015",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué norma reglamenta la Cátedra de Estudios Afrocolombianos en las instituciones educativas?",
+    "opciones": [
+      "El Decreto 1122 de 1998",
+      "El Decreto 1038 de 2015",
+      "El Decreto 1743 de 1994",
+      "El Decreto 1421 de 2017"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto 1122 de 1998 establece la Cátedra de Estudios Afrocolombianos. El Decreto 1038 de 2015 reglamenta la Cátedra de la Paz, el 1743 de 1994 el proyecto de educación ambiental y el 1421 de 2017 la atención educativa a la población con discapacidad.",
+    "fuentes": "Decreto 1122 de 1998",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "La Cátedra de Estudios Afrocolombianos tiene su origen en:",
+    "opciones": [
+      "la Ley 1098 de 2006, que establece la protección integral de la infancia",
+      "la Ley 1620 de 2013, que crea el sistema nacional de convivencia escolar",
+      "la Ley 1732 de 2014, que establece la Cátedra de la Paz en el país",
+      "la Ley 70 de 1993, que reconoce los derechos de las comunidades negras"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 70 de 1993, que desarrolla el artículo transitorio 55 de la Constitución y reconoce los derechos de las comunidades negras, dispuso la creación de la Cátedra de Estudios Afrocolombianos, reglamentada luego por el Decreto 1122 de 1998. Las demás leyes regulan otros asuntos.",
+    "fuentes": "Ley 70 de 1993; Decreto 1122 de 1998",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿En qué establecimientos es obligatoria la Cátedra de Estudios Afrocolombianos?",
+    "opciones": [
+      "En los oficiales de preescolar, básica y media, pero no en los privados",
+      "En los ubicados en municipios con población afrocolombiana",
+      "En todos los de preescolar, básica y media, oficiales y privados",
+      "En los de básica secundaria y media, oficiales y privados"
+    ],
+    "correcta": "C",
+    "explicacion": "El Decreto 1122 de 1998 establece que todos los establecimientos estatales y privados de educación formal que ofrezcan preescolar, básica y media deben incluir la Cátedra de Estudios Afrocolombianos en sus PEI. Conocer los aportes de las comunidades afrocolombianas es un aprendizaje para todos los estudiantes, no solo para quienes pertenecen a ellas.",
+    "fuentes": "Decreto 1122 de 1998",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1122 de 1998, la Cátedra de Estudios Afrocolombianos se desarrolla principalmente como parte del área de:",
+    "opciones": [
+      "educación física, recreación y deportes",
+      "ciencias sociales, historia, geografía, constitución política y democracia",
+      "tecnología e informática",
+      "matemáticas"
+    ],
+    "correcta": "B",
+    "explicacion": "El decreto establece que la cátedra comprende un conjunto de temas, problemas y actividades pedagógicas que se desarrollan como parte de las áreas obligatorias y fundamentales, principalmente en ciencias sociales, historia, geografía, constitución política y democracia. Puede tener presencia en otras áreas, pero ese es su espacio principal.",
+    "fuentes": "Decreto 1122 de 1998",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué estableció la Ley 1874 de 2017?",
+    "opciones": [
+      "Creó la Cátedra de la Paz como asignatura independiente en el plan de estudios",
+      "Eliminó el área de ciencias sociales y la reemplazó por la asignatura de historia",
+      "Hizo obligatoria la enseñanza de la historia universal en la educación media",
+      "Restableció la enseñanza obligatoria de la historia de Colombia en ciencias sociales"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1874 de 2017 restableció la enseñanza obligatoria de la historia de Colombia como una disciplina integrada en los lineamientos curriculares de las ciencias sociales en la educación básica y media. No creó la Cátedra de la Paz, no eliminó el área de ciencias sociales y no se refiere a la historia universal.",
+    "fuentes": "Ley 1874 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué norma institucionalizó el Proyecto de Educación Ambiental para todos los niveles de la educación formal, base de los Proyectos Ambientales Escolares (PRAE)?",
+    "opciones": [
+      "El Decreto 1122 de 1998",
+      "El Decreto 1743 de 1994",
+      "El Decreto 1290 de 2009",
+      "El Decreto 1965 de 2013"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 1743 de 1994 institucionalizó el Proyecto de Educación Ambiental para todos los niveles de educación formal, desarrollado en las instituciones a través de los PRAE. El Decreto 1122 trata la Cátedra de Estudios Afrocolombianos, el 1290 la evaluación de estudiantes y el 1965 la convivencia escolar.",
+    "fuentes": "Decreto 1743 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué es el PESCC que promueve el Ministerio de Educación Nacional?",
+    "opciones": [
+      "El Programa de Educación para la Sexualidad y Construcción de Ciudadanía",
+      "El Plan Escolar de Seguridad y Convivencia Comunitaria",
+      "El Proyecto Educativo de Salud y Cuidado Corporal",
+      "El Programa Especial de Seguimiento a la Calidad Curricular"
+    ],
+    "correcta": "A",
+    "explicacion": "El PESCC es el Programa de Educación para la Sexualidad y Construcción de Ciudadanía, una propuesta del Ministerio para que las instituciones desarrollen sus proyectos pedagógicos de educación para la sexualidad desde un enfoque de derechos y de ciudadanía. Las demás siglas no corresponden a programas del Ministerio.",
+    "fuentes": "MEN, Programa de Educación para la Sexualidad y Construcción de Ciudadanía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes temas NO hace parte de la enseñanza obligatoria que establece el artículo 14 de la Ley 115 de 1994?",
+    "opciones": [
+      "La educación sexual",
+      "La protección del ambiente y la preservación de los recursos naturales",
+      "El aprendizaje de una tercera lengua extranjera",
+      "La educación para la justicia, la paz, la democracia y la solidaridad"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 14 incluye, entre otros temas de enseñanza obligatoria, el estudio de la Constitución y la instrucción cívica, el aprovechamiento del tiempo libre y la práctica de la educación física, la protección del ambiente, la educación para la justicia, la paz, la democracia y la solidaridad, y la educación sexual. El aprendizaje de una tercera lengua extranjera no hace parte de esa lista.",
+    "fuentes": "Ley 115 de 1994, art. 14",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué fomenta la Ley 1014 de 2006 en las instituciones educativas?",
+    "opciones": [
+      "La cultura del emprendimiento",
+      "La educación vial y la movilidad segura",
+      "La educación para la sexualidad",
+      "La enseñanza de la historia nacional"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 1014 de 2006 es la ley de fomento a la cultura del emprendimiento, que promueve en las instituciones la formación de competencias para emprender. La educación vial se promueve con la Ley 1503 de 2011 y la enseñanza de la historia de Colombia con la Ley 1874 de 2017.",
+    "fuentes": "Ley 1014 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito de la Ley 1503 de 2011 en el ámbito educativo?",
+    "opciones": [
+      "Regular el transporte escolar contratado por las secretarías de educación",
+      "Establecer la jornada única en las instituciones educativas oficiales",
+      "Promover la formación de hábitos, comportamientos y conductas seguros en la vía",
+      "Fijar la edad mínima para que los estudiantes conduzcan vehículos"
+    ],
+    "correcta": "C",
+    "explicacion": "La Ley 1503 de 2011 promueve la formación de hábitos, comportamientos y conductas seguros en la vía, e incorpora la educación en seguridad vial en los procesos formativos. No regula el transporte escolar, la jornada única ni la edad para conducir.",
+    "fuentes": "Ley 1503 de 2011",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la reglamentación del Ministerio de Educación (Resolución 4210 de 1996), ¿cuál es la intensidad mínima del servicio social estudiantil obligatorio de la educación media?",
+    "opciones": [
+      "40 horas",
+      "120 horas",
+      "200 horas",
+      "80 horas"
+    ],
+    "correcta": "D",
+    "explicacion": "La Resolución 4210 de 1996, que reglamenta el servicio social estudiantil obligatorio previsto en el artículo 97 de la Ley 115 de 1994, establece una intensidad mínima de 80 horas de trabajo, como parte de un proyecto pedagógico definido en el PEI.",
+    "fuentes": "Ley 115 de 1994, art. 97; Resolución 4210 de 1996",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Una institución quiere fortalecer su Proyecto Ambiental Escolar (PRAE). ¿Cuál de las siguientes acciones es la más coherente con el propósito de ese proyecto?",
+    "opciones": [
+      "Celebrar el día del medio ambiente con una jornada de carteleras sin relación con las clases",
+      "Diagnosticar con los estudiantes un problema ambiental del entorno y atenderlo desde varias áreas",
+      "Asignar el proyecto al docente de ciencias naturales para que lo desarrolle solo con su curso",
+      "Organizar una campaña de reciclaje anual a cargo de una empresa externa sin participación estudiantil"
+    ],
+    "correcta": "B",
+    "explicacion": "Los PRAE buscan que la institución, desde el aula y de manera interdisciplinaria, contribuya a comprender y resolver problemáticas ambientales concretas de su contexto, con participación de la comunidad. Una celebración aislada, delegar el proyecto en un solo docente o una campaña sin participación de los estudiantes no cumplen ese propósito.",
+    "fuentes": "Decreto 1743 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "La elección del personero, la conformación del consejo de estudiantes y el ejercicio del gobierno escolar son experiencias que concretan, principalmente, la enseñanza obligatoria de:",
+    "opciones": [
+      "la protección del ambiente y de los recursos naturales",
+      "el aprovechamiento del tiempo libre y la recreación",
+      "la educación para la justicia, la paz y la democracia",
+      "la educación sexual y la construcción de ciudadanía"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 14 de la Ley 115 incluye la educación para la justicia, la paz, la democracia, la solidaridad y la formación en valores humanos; el gobierno escolar y la elección de representantes estudiantiles son prácticas democráticas que la concretan. Los demás temas de enseñanza obligatoria se desarrollan con otros proyectos.",
+    "fuentes": "Ley 115 de 1994, art. 14",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un colegio organiza escuelas deportivas y artísticas en la jornada contraria para sus estudiantes. ¿Con qué tema de enseñanza obligatoria del artículo 14 de la Ley 115 se relaciona más esta iniciativa?",
+    "opciones": [
+      "La educación para la justicia, la paz, la democracia y la solidaridad",
+      "La protección del ambiente, la ecología y los recursos naturales",
+      "El estudio, la comprensión y la práctica de la Constitución",
+      "El aprovechamiento del tiempo libre, el fomento de las culturas y la práctica deportiva"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 14 incluye el aprovechamiento del tiempo libre, el fomento de las diversas culturas y la práctica de la educación física, la recreación y el deporte formativo. Las escuelas deportivas y artísticas en la jornada contraria responden directamente a ese tema.",
+    "fuentes": "Ley 115 de 1994, art. 14",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Una institución quiere cumplir con la Cátedra de Estudios Afrocolombianos. ¿Cuál de las siguientes acciones es la más coherente con lo que dispone el Decreto 1122 de 1998?",
+    "opciones": [
+      "Incorporar en las áreas contenidos sobre la historia y los aportes de las comunidades afrocolombianas",
+      "Conmemorar el Día de la Afrocolombianidad cada 21 de mayo, sin incluir contenidos en las áreas",
+      "Desarrollarla solo en los cursos en los que estudian niños y niñas afrocolombianos",
+      "Ofrecerla como actividad extracurricular voluntaria para los estudiantes interesados"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto dispone que la cátedra se incluya en el PEI y se desarrolle como parte de las áreas obligatorias, con contenidos sobre la historia, los aportes y la cultura de las comunidades afrocolombianas. La conmemoración del 21 de mayo es valiosa, pero no reemplaza su incorporación al currículo, y la cátedra es obligatoria para todos los estudiantes.",
+    "fuentes": "Decreto 1122 de 1998",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

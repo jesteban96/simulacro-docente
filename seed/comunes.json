@@ -1,0 +1,812 @@
+[
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«La evaluación formativa no se limita a asignar una nota al final de un periodo. Su propósito es recoger evidencias durante el proceso para que el docente ajuste la enseñanza y el estudiante comprenda qué le falta para alcanzar la meta. Por eso, una prueba aplicada el último día del periodo, cuyos resultados se entregan cuando ya no hay tiempo para corregir, cumple una función más certificadora que formativa. No se trata de eliminar las calificaciones, sino de reconocer que una evaluación solo es formativa cuando la información que produce se usa para mejorar.»\n\nSegún el texto, una evaluación es formativa cuando:",
+    "opciones": [
+      "se aplica al final de cada periodo académico",
+      "la información que produce se usa para mejorar",
+      "reemplaza las calificaciones por comentarios",
+      "la diseñan los estudiantes junto con el docente"
+    ],
+    "correcta": "B",
+    "explicacion": "La última oración lo dice de forma explícita: una evaluación solo es formativa cuando la información que produce se usa para mejorar. Las demás opciones no aparecen en el texto o lo contradicen (el texto aclara que no se trata de eliminar calificaciones).",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-inferencial",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«La evaluación formativa no se limita a asignar una nota al final de un periodo. Su propósito es recoger evidencias durante el proceso para que el docente ajuste la enseñanza y el estudiante comprenda qué le falta para alcanzar la meta. Por eso, una prueba aplicada el último día del periodo, cuyos resultados se entregan cuando ya no hay tiempo para corregir, cumple una función más certificadora que formativa. No se trata de eliminar las calificaciones, sino de reconocer que una evaluación solo es formativa cuando la información que produce se usa para mejorar.»\n\nUn docente aplica un quiz corto cada semana, lo devuelve al día siguiente con comentarios y dedica la clase siguiente a repasar los temas con más errores. Según el autor, esta práctica:",
+    "opciones": [
+      "es certificadora, porque el quiz lleva una nota",
+      "es formativa, porque usa la información para ajustar la enseñanza a tiempo",
+      "no es evaluación, porque no se aplica al final del periodo",
+      "es formativa solo si el quiz no tiene calificación"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto define lo formativo por el uso de la información para mejorar mientras aún hay tiempo. El docente recoge evidencias, retroalimenta y ajusta su enseñanza. Que el quiz tenga nota no lo vuelve certificador: el autor aclara que no se trata de eliminar calificaciones.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«La evaluación formativa no se limita a asignar una nota al final de un periodo. Su propósito es recoger evidencias durante el proceso para que el docente ajuste la enseñanza y el estudiante comprenda qué le falta para alcanzar la meta. Por eso, una prueba aplicada el último día del periodo, cuyos resultados se entregan cuando ya no hay tiempo para corregir, cumple una función más certificadora que formativa. No se trata de eliminar las calificaciones, sino de reconocer que una evaluación solo es formativa cuando la información que produce se usa para mejorar.»\n\n¿Cuál de los siguientes enunciados contradice la postura del autor del texto sobre evaluación formativa?",
+    "opciones": [
+      "La retroalimentación oportuna es parte esencial de la evaluación formativa.",
+      "Una prueba final puede cumplir una función certificadora.",
+      "La evaluación formativa exige eliminar las calificaciones numéricas.",
+      "El docente puede ajustar su enseñanza a partir de las evidencias que recoge."
+    ],
+    "correcta": "C",
+    "explicacion": "El autor afirma: «No se trata de eliminar las calificaciones». Por tanto, sostener que la evaluación formativa exige eliminarlas contradice su postura. Las demás opciones coinciden con lo que plantea.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«En muchas sedes rurales la llegada de tabletas se celebró como el fin de la brecha digital. Sin embargo, dos años después, buena parte de los equipos permanece en sus cajas. Las razones son conocidas: falta de conectividad, ausencia de formación docente y contenidos que no dialogan con el contexto de los estudiantes. La tecnología, por sí sola, no transforma la escuela; lo hace cuando se integra a un proyecto pedagógico que define para qué y cómo se usará.»\n\n¿Cuál de las siguientes NO es una razón mencionada para que los equipos sigan guardados?",
+    "opciones": [
+      "La falta de conectividad",
+      "La ausencia de formación docente",
+      "Contenidos alejados del contexto de los estudiantes",
+      "El rechazo de los padres de familia"
+    ],
+    "correcta": "D",
+    "explicacion": "El texto enumera tres razones: conectividad, formación docente y contenidos descontextualizados. El rechazo de los padres no se menciona.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-inferencial",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«En muchas sedes rurales la llegada de tabletas se celebró como el fin de la brecha digital. Sin embargo, dos años después, buena parte de los equipos permanece en sus cajas. Las razones son conocidas: falta de conectividad, ausencia de formación docente y contenidos que no dialogan con el contexto de los estudiantes. La tecnología, por sí sola, no transforma la escuela; lo hace cuando se integra a un proyecto pedagógico que define para qué y cómo se usará.»\n\nEn el texto sobre las tabletas en sedes rurales, la expresión «se celebró como el fin de la brecha digital» sugiere que:",
+    "opciones": [
+      "las tabletas resolvieron el problema de acceso a internet",
+      "existía una expectativa exagerada sobre el efecto de entregar dispositivos",
+      "los docentes rurales organizaron celebraciones por la entrega",
+      "la brecha digital ya no existe en las zonas rurales"
+    ],
+    "correcta": "B",
+    "explicacion": "El conector «Sin embargo» y el dato de que los equipos siguen en cajas muestran que la celebración inicial fue desproporcionada: entregar dispositivos no bastó para cerrar la brecha.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«En muchas sedes rurales la llegada de tabletas se celebró como el fin de la brecha digital. Sin embargo, dos años después, buena parte de los equipos permanece en sus cajas. Las razones son conocidas: falta de conectividad, ausencia de formación docente y contenidos que no dialogan con el contexto de los estudiantes. La tecnología, por sí sola, no transforma la escuela; lo hace cuando se integra a un proyecto pedagógico que define para qué y cómo se usará.»\n\n¿Cuál es la tesis principal del texto sobre las tabletas en sedes rurales?",
+    "opciones": [
+      "Las sedes rurales no deberían recibir tecnología.",
+      "La conectividad es el único obstáculo para usar las tabletas.",
+      "La tecnología transforma la escuela solo cuando se integra a un proyecto pedagógico.",
+      "Los docentes rurales rechazan el uso de dispositivos digitales."
+    ],
+    "correcta": "C",
+    "explicacion": "La idea central aparece en la última oración: la tecnología por sí sola no transforma la escuela, lo hace cuando se integra a un proyecto pedagógico. Lo demás son datos que la sustentan.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-literal",
+    "module": "lectura_critica",
+    "dificultad": 1,
+    "enunciado": "Lee el texto:\n\n«Un manual de convivencia redactado únicamente por los directivos suele percibirse como un reglamento ajeno. Cuando estudiantes, familias y docentes participan en su construcción, las normas tienden a ser más comprendidas y respetadas, aunque el proceso tome más tiempo. Algunos critican esta participación porque consideran que retrasa decisiones urgentes. El argumento tiene algo de cierto, pero confunde la rapidez en la redacción con la eficacia de la norma.»\n\n¿Qué crítica a la construcción participativa menciona el texto?",
+    "opciones": [
+      "Que las familias no conocen la normativa",
+      "Que retrasa decisiones urgentes",
+      "Que los estudiantes proponen normas muy permisivas",
+      "Que los directivos pierden autoridad"
+    ],
+    "correcta": "B",
+    "explicacion": "El texto dice: «Algunos critican esta participación porque consideran que retrasa decisiones urgentes». Las demás críticas no aparecen.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-inferencial",
+    "module": "lectura_critica",
+    "dificultad": 2,
+    "enunciado": "Lee el texto:\n\n«Un manual de convivencia redactado únicamente por los directivos suele percibirse como un reglamento ajeno. Cuando estudiantes, familias y docentes participan en su construcción, las normas tienden a ser más comprendidas y respetadas, aunque el proceso tome más tiempo. Algunos critican esta participación porque consideran que retrasa decisiones urgentes. El argumento tiene algo de cierto, pero confunde la rapidez en la redacción con la eficacia de la norma.»\n\nEn el texto sobre el manual de convivencia, ¿qué quiere decir el autor con que la crítica «confunde la rapidez en la redacción con la eficacia de la norma»?",
+    "opciones": [
+      "Que redactar rápido siempre produce normas injustas",
+      "Que una norma escrita rápido no necesariamente se cumple mejor",
+      "Que la participación hace que las normas se redacten más rápido",
+      "Que las normas eficaces deben redactarse sin consultar a nadie"
+    ],
+    "correcta": "B",
+    "explicacion": "El autor distingue dos cosas: terminar pronto el documento y lograr que la norma funcione. Señala que los críticos mezclan ambas, cuando lo importante es que la norma sea comprendida y respetada.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "lc-critica",
+    "module": "lectura_critica",
+    "dificultad": 3,
+    "enunciado": "Lee el texto:\n\n«Un manual de convivencia redactado únicamente por los directivos suele percibirse como un reglamento ajeno. Cuando estudiantes, familias y docentes participan en su construcción, las normas tienden a ser más comprendidas y respetadas, aunque el proceso tome más tiempo. Algunos critican esta participación porque consideran que retrasa decisiones urgentes. El argumento tiene algo de cierto, pero confunde la rapidez en la redacción con la eficacia de la norma.»\n\n¿Cuál de las siguientes evidencias fortalecería MÁS el argumento del autor del texto sobre el manual de convivencia?",
+    "opciones": [
+      "Una encuesta en la que los directivos prefieren redactar solos el manual",
+      "Un estudio que muestra menos faltas al manual en colegios que lo construyeron con participación de la comunidad",
+      "Un dato sobre el tiempo promedio que tarda un colegio en actualizar su manual",
+      "La opinión de un experto que considera innecesarios los manuales de convivencia"
+    ],
+    "correcta": "B",
+    "explicacion": "El autor sostiene que la participación hace que las normas sean más respetadas. Un estudio que asocie la construcción participativa con menos faltas respalda directamente esa afirmación. Las otras opciones no la apoyan o son irrelevantes.",
+    "fuentes": "Texto de la pregunta (elaboración propia)"
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "La tabla muestra los resultados de un periodo:\n\n| Grado | Estudiantes | Aprobaron |\n|---|---|---|\n| 6° | 40 | 30 |\n| 7° | 35 | 28 |\n| 8° | 50 | 35 |\n\n¿Qué grado tuvo el mayor porcentaje de aprobación?",
+    "opciones": [
+      "6°",
+      "7°",
+      "8°",
+      "Los tres tienen el mismo porcentaje"
+    ],
+    "correcta": "B",
+    "explicacion": "6°: 30/40 = 75 %. 7°: 28/35 = 80 %. 8°: 35/50 = 70 %. El mayor es 7°, aunque 8° tenga más aprobados en número absoluto.",
+    "fuentes": "Cálculo de porcentajes"
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Una institución tiene 800 estudiantes y el 15 % está en preescolar. ¿Cuántos estudiantes hay en preescolar?",
+    "opciones": [
+      "80",
+      "100",
+      "120",
+      "150"
+    ],
+    "correcta": "C",
+    "explicacion": "15 % de 800 = 0,15 × 800 = 120.",
+    "fuentes": "Cálculo de porcentajes"
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Un estudiante obtuvo en un periodo las notas 3,0; 4,0; 4,5 y 3,5, todas con el mismo peso. ¿Cuál es su promedio?",
+    "opciones": [
+      "3,50",
+      "3,75",
+      "4,00",
+      "3,25"
+    ],
+    "correcta": "B",
+    "explicacion": "(3,0 + 4,0 + 4,5 + 3,5) / 4 = 15 / 4 = 3,75.",
+    "fuentes": "Media aritmética"
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La asistencia promedio a la jornada de la tarde pasó de 500 a 450 estudiantes. ¿En qué porcentaje disminuyó?",
+    "opciones": [
+      "5 %",
+      "10 %",
+      "11,1 %",
+      "50 %"
+    ],
+    "correcta": "B",
+    "explicacion": "La disminución es 50 estudiantes. Respecto al valor inicial: 50 / 500 = 0,10 = 10 %. El 11,1 % sale de dividir entre 450, que es el valor final, no el inicial.",
+    "fuentes": "Variación porcentual"
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Una secretaría de educación asigna un docente por cada 32 estudiantes. Si una institución tiene 960 estudiantes, ¿cuántos docentes le corresponden?",
+    "opciones": [
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "correcta": "B",
+    "explicacion": "960 / 32 = 30 docentes.",
+    "fuentes": "Razones y proporciones"
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Los tiempos (en minutos) que tardaron seis estudiantes en resolver un ejercicio fueron: 2, 5, 7, 9, 10 y 12. ¿Cuál es la mediana?",
+    "opciones": [
+      "7",
+      "8",
+      "7,5",
+      "9"
+    ],
+    "correcta": "B",
+    "explicacion": "Con seis datos ordenados, la mediana es el promedio de los dos centrales: (7 + 9) / 2 = 8.",
+    "fuentes": "Medidas de tendencia central"
+  },
+  {
+    "topic": "rc-estadistica",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "En una bolsa hay 4 balotas rojas y 6 azules. Si se saca una al azar, ¿cuál es la probabilidad de que sea roja?",
+    "opciones": [
+      "0,4",
+      "0,6",
+      "0,25",
+      "0,67"
+    ],
+    "correcta": "A",
+    "explicacion": "Casos favorables / casos posibles = 4 / 10 = 0,4.",
+    "fuentes": "Probabilidad clásica"
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "En una prueba de 24 preguntas un estudiante respondió bien 18. Si el puntaje se expresa sobre 100, ¿cuánto obtuvo?",
+    "opciones": [
+      "70",
+      "72",
+      "75",
+      "80"
+    ],
+    "correcta": "C",
+    "explicacion": "18 / 24 = 0,75 → 75 sobre 100.",
+    "fuentes": "Proporcionalidad"
+  },
+  {
+    "topic": "rc-datos",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El promedio de un curso en matemáticas por periodo fue: P1 = 60, P2 = 65, P3 = 63 y P4 = 70. ¿Entre qué periodos se dio el mayor aumento?",
+    "opciones": [
+      "Entre P1 y P2",
+      "Entre P2 y P3",
+      "Entre P3 y P4",
+      "Entre P1 y P4"
+    ],
+    "correcta": "C",
+    "explicacion": "P1→P2: +5. P2→P3: −2. P3→P4: +7. Entre periodos consecutivos, el mayor aumento es de P3 a P4. P1→P4 no es un cambio entre periodos consecutivos.",
+    "fuentes": "Lectura de datos"
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El fondo de servicios educativos de una institución tiene $12.000.000. El 35 % se destina a materiales y, del dinero restante, la mitad va a mantenimiento. ¿Cuánto dinero se destina a mantenimiento?",
+    "opciones": [
+      "$2.100.000",
+      "$3.900.000",
+      "$4.200.000",
+      "$6.000.000"
+    ],
+    "correcta": "B",
+    "explicacion": "Restante = 65 % de 12.000.000 = 7.800.000. La mitad = 3.900.000.",
+    "fuentes": "Porcentajes encadenados"
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un padre de familia llega molesto, sin cita, a reclamar por la nota de su hija en tu área. Estás a punto de entrar a clase. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Decirle que no atiendes padres sin cita y entrar a clase.",
+      "Escucharlo un momento, reconocer su inquietud y acordar una cita cercana para revisar juntos las evidencias de la nota.",
+      "Remitirlo directamente al rector para que resuelva el reclamo.",
+      "Cambiar la nota para evitar un conflicto mayor."
+    ],
+    "correcta": "B",
+    "explicacion": "La comunicación asertiva combina escucha y límites: se valida la preocupación, se cumple con la clase y se ofrece un espacio concreto para revisar evidencias. Negarse sin más escala el conflicto; remitir al rector salta el conducto regular; cambiar la nota sin evidencias es una falta ética.",
+    "fuentes": "Competencias comportamentales: comunicación"
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "En tu equipo de área, un colega no ha entregado su parte de la planeación en dos ocasiones. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Hacer su parte para cumplir con la fecha y no decir nada.",
+      "Informar al coordinador para que lo sancione.",
+      "Conversar en privado con él, preguntar qué dificultades tiene y acordar tareas y fechas claras.",
+      "Exponer el incumplimiento en la siguiente reunión de área."
+    ],
+    "correcta": "C",
+    "explicacion": "El trabajo en equipo se fortalece con diálogo directo y acuerdos verificables. Asumir su trabajo en silencio no resuelve el problema; escalar o exponerlo sin conversar primero deteriora la relación.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo"
+  },
+  {
+    "topic": "cb-conflictos",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Durante tu clase, dos estudiantes empiezan a insultarse en voz alta. ¿Qué haces primero?",
+    "opciones": [
+      "Sacarlos del salón y continuar la clase.",
+      "Detener la situación con calma, separarlos y, después, hablar con cada uno para aplicar lo previsto en el manual de convivencia.",
+      "Ignorar la situación para no darle importancia.",
+      "Poner una nota baja a ambos en tu asignatura."
+    ],
+    "correcta": "B",
+    "explicacion": "Primero se protege a los involucrados y se baja la tensión; luego se escucha a las partes y se actúa según el manual de convivencia. Sacarlos sin más, ignorar o usar la nota como castigo no resuelven el conflicto y la última opción mezcla convivencia con evaluación académica.",
+    "fuentes": "Competencias comportamentales; Ley 1620 de 2013"
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un colega te pide subir la nota de un estudiante porque es familiar de un directivo. El estudiante no presentó las evidencias requeridas. ¿Qué haces?",
+    "opciones": [
+      "Subir la nota para evitar problemas.",
+      "Subirla solo un poco.",
+      "Explicar con respeto que la nota debe reflejar las evidencias según el sistema institucional de evaluación y ofrecer las actividades de apoyo previstas.",
+      "Aceptar y pedir un favor a cambio más adelante."
+    ],
+    "correcta": "C",
+    "explicacion": "La valoración debe basarse en evidencias y en los criterios del SIEE, iguales para todos. Ofrecer las actividades de apoyo previstas es la vía legítima para que el estudiante mejore.",
+    "fuentes": "Decreto 1290 de 2009; ética profesional"
+  },
+  {
+    "topic": "cb-liderazgo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Te asignan liderar el proyecto ambiental escolar, que el año anterior tuvo poca participación. ¿Cuál es la mejor forma de empezar?",
+    "opciones": [
+      "Diseñar tú solo todas las actividades para garantizar la calidad.",
+      "Construir con el equipo metas concretas, repartir roles según las fortalezas de cada uno y acordar momentos de seguimiento.",
+      "Pedir al rector que obligue a los docentes a participar.",
+      "Repetir las actividades del año anterior."
+    ],
+    "correcta": "B",
+    "explicacion": "El liderazgo efectivo genera compromiso: metas compartidas, roles claros y seguimiento. Imponer o hacerlo todo solo reduce la apropiación del equipo.",
+    "fuentes": "Competencias comportamentales: liderazgo"
+  },
+  {
+    "topic": "cb-comunicacion",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Observaste la clase de un colega como parte de un ejercicio de acompañamiento entre pares y notaste que casi no dio participación a los estudiantes. ¿Cómo le das la retroalimentación?",
+    "opciones": [
+      "Le digo que su clase fue aburrida.",
+      "No le digo nada para no afectar la relación.",
+      "Le describo con hechos concretos lo que observé, reconozco lo que funcionó y le propongo una estrategia para aumentar la participación.",
+      "Le comento al coordinador antes de hablar con él."
+    ],
+    "correcta": "C",
+    "explicacion": "Una buena retroalimentación es específica, basada en evidencias, equilibrada y orientada a mejorar. Juicios generales, silencio o saltarse al colega no ayudan a su desarrollo.",
+    "fuentes": "Competencias comportamentales: comunicación"
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "El consejo académico aprobó por mayoría un cambio en los criterios de evaluación con el que no estás de acuerdo. ¿Qué haces?",
+    "opciones": [
+      "Aplico mis propios criterios en mis clases.",
+      "Acato la decisión y, si tengo argumentos, propongo su revisión por los canales institucionales con evidencias.",
+      "Me niego a aplicarla hasta que la cambien.",
+      "Critico la decisión con los estudiantes."
+    ],
+    "correcta": "B",
+    "explicacion": "Las decisiones de los órganos del gobierno escolar se cumplen; el desacuerdo se tramita por los canales previstos y con argumentos. Desconocerla o deslegitimarla ante los estudiantes afecta la institucionalidad.",
+    "fuentes": "Ley 115 de 1994, gobierno escolar"
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Después de reportar las notas del periodo, descubres un error tuyo que subió la nota de un estudiante. ¿Qué haces?",
+    "opciones": [
+      "Lo dejo así porque ya se reportó.",
+      "Corrijo el error mediante el procedimiento institucional y lo comunico al estudiante y a su familia.",
+      "Lo compenso bajándole la nota el próximo periodo.",
+      "Le pido a otro docente que lo corrija por mí."
+    ],
+    "correcta": "B",
+    "explicacion": "La transparencia exige corregir los errores por los procedimientos formales e informar a los afectados. Compensar en otro periodo distorsiona la evaluación.",
+    "fuentes": "Ética profesional; Decreto 1290 de 2009"
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes prácticas es más propia de la evaluación formativa?",
+    "opciones": [
+      "Aplicar un examen final sin devolverlo a los estudiantes.",
+      "Dar retroalimentación oportuna y ajustar la enseñanza según las evidencias recogidas.",
+      "Calificar solo la presentación de los cuadernos.",
+      "Comparar a cada estudiante con el promedio del curso."
+    ],
+    "correcta": "B",
+    "explicacion": "La evaluación formativa recoge evidencias durante el proceso y las usa para retroalimentar al estudiante y reorientar la enseñanza.",
+    "fuentes": "Evaluación formativa (MEN); Decreto 1290 de 2009, art. 3"
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Al planear una unidad, una docente define primero qué deben lograr los estudiantes, luego qué evidencias mostrarán ese logro y, al final, las actividades. Este enfoque busca principalmente:",
+    "opciones": [
+      "Cubrir todos los temas del libro de texto.",
+      "Que objetivos, evaluación y actividades estén alineados.",
+      "Reducir el tiempo de planeación.",
+      "Evitar la evaluación sumativa."
+    ],
+    "correcta": "B",
+    "explicacion": "Es la lógica del diseño inverso o alineación constructiva: las actividades se eligen porque llevan a las evidencias que demuestran el logro de los objetivos.",
+    "fuentes": "Diseño inverso (Wiggins y McTighe); alineación constructiva (Biggs)"
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "El Diseño Universal para el Aprendizaje (DUA) propone principalmente:",
+    "opciones": [
+      "Crear un currículo distinto para cada estudiante con discapacidad.",
+      "Ofrecer múltiples formas de representación, de acción y expresión, y de implicación desde la planeación para todos.",
+      "Ubicar a los estudiantes con discapacidad en aulas especiales.",
+      "Reducir los contenidos para todo el grupo."
+    ],
+    "correcta": "B",
+    "explicacion": "El DUA planea desde el inicio para la diversidad mediante tres principios: múltiples medios de representación, de acción y expresión, y de implicación. El Decreto 1421 de 2017 lo incorpora como referente.",
+    "fuentes": "Decreto 1421 de 2017; CAST, Diseño Universal para el Aprendizaje"
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Según Vygotsky, la zona de desarrollo próximo es:",
+    "opciones": [
+      "Lo que el estudiante ya sabe hacer solo.",
+      "La distancia entre lo que el estudiante logra solo y lo que puede lograr con ayuda de otro más experto.",
+      "La etapa de desarrollo en que se encuentra según su edad.",
+      "El espacio físico donde ocurre el aprendizaje."
+    ],
+    "correcta": "B",
+    "explicacion": "La zona de desarrollo próximo es la distancia entre el nivel de desarrollo real (lo que logra solo) y el potencial (lo que logra con mediación). Allí la ayuda del docente o de pares es más efectiva.",
+    "fuentes": "Vygotsky, teoría sociocultural"
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Para Ausubel, el aprendizaje es significativo cuando:",
+    "opciones": [
+      "El estudiante memoriza la información de forma literal.",
+      "La nueva información se relaciona de manera sustancial con lo que el estudiante ya sabe.",
+      "El docente expone el tema con ayudas audiovisuales.",
+      "Se aprende por ensayo y error."
+    ],
+    "correcta": "B",
+    "explicacion": "Ausubel plantea que el aprendizaje significativo ocurre cuando lo nuevo se ancla en conocimientos previos relevantes de la estructura cognitiva del estudiante.",
+    "fuentes": "Ausubel, teoría del aprendizaje significativo"
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál característica es esencial en el aprendizaje basado en proyectos?",
+    "opciones": [
+      "El docente resuelve el problema y los estudiantes copian el procedimiento.",
+      "Los estudiantes investigan una pregunta o problema real durante un tiempo y elaboran un producto que comparten.",
+      "Se evalúa solo con un examen escrito al final.",
+      "Cada estudiante trabaja de forma aislada."
+    ],
+    "correcta": "B",
+    "explicacion": "El ABP parte de una pregunta o problema auténtico, exige indagación sostenida y termina en un producto público, con evaluación a lo largo del proceso.",
+    "fuentes": "Aprendizaje basado en proyectos"
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Para qué sirve principalmente una rúbrica?",
+    "opciones": [
+      "Para reemplazar la retroalimentación del docente.",
+      "Para hacer explícitos los criterios y niveles de desempeño esperados.",
+      "Para calificar solo trabajos escritos.",
+      "Para que el docente evalúe más rápido sin revisar el trabajo."
+    ],
+    "correcta": "B",
+    "explicacion": "La rúbrica describe criterios y niveles de desempeño; ayuda a que la evaluación sea transparente y permite la autoevaluación y la coevaluación.",
+    "fuentes": "Instrumentos de evaluación"
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con baja visión se integra a tu curso. ¿Cuál es un ajuste razonable adecuado?",
+    "opciones": [
+      "Eximirlo de las actividades de lectura.",
+      "Ampliar el tamaño de letra de los materiales, ubicarlo cerca del tablero y registrar los apoyos en su PIAR.",
+      "Pedir a sus compañeros que hagan las tareas por él.",
+      "Evaluarlo con criterios más bajos sin informar a la familia."
+    ],
+    "correcta": "B",
+    "explicacion": "Los ajustes razonables eliminan barreras sin reducir las expectativas de aprendizaje y se registran en el Plan Individual de Ajustes Razonables (PIAR), según el Decreto 1421 de 2017.",
+    "fuentes": "Decreto 1421 de 2017"
+  },
+  {
+    "topic": "pe-convivencia",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Para mejorar el clima de aula al inicio del año, ¿qué estrategia es más efectiva?",
+    "opciones": [
+      "Imponer una lista de prohibiciones el primer día.",
+      "Construir con los estudiantes unos acuerdos de aula, explicar su sentido y revisarlos periódicamente.",
+      "Cambiar de puesto a los estudiantes cada semana.",
+      "Aplicar sanciones ejemplares desde la primera falta."
+    ],
+    "correcta": "B",
+    "explicacion": "Los acuerdos construidos y comprendidos por el grupo generan corresponsabilidad y se cumplen más que las normas impuestas.",
+    "fuentes": "Convivencia escolar; Ley 1620 de 2013 (componente de promoción)"
+  },
+  {
+    "topic": "pe-evaluacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el propósito principal de una evaluación diagnóstica al inicio de una unidad?",
+    "opciones": [
+      "Asignar la primera nota del periodo.",
+      "Identificar los saberes previos y las dificultades para ajustar la planeación.",
+      "Clasificar a los estudiantes en buenos y malos.",
+      "Cumplir un requisito administrativo."
+    ],
+    "correcta": "B",
+    "explicacion": "La evaluación diagnóstica identifica conocimientos previos, fortalezas y vacíos para planear la enseñanza desde donde están los estudiantes.",
+    "fuentes": "Tipos de evaluación"
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 67 de la Constitución Política, la educación será obligatoria:",
+    "opciones": [
+      "Entre los 3 y los 18 años, con tres años de preescolar.",
+      "Entre los 5 y los 15 años, y comprenderá como mínimo un año de preescolar y nueve de educación básica.",
+      "Solo en la básica primaria.",
+      "Hasta terminar la educación media, sin importar la edad."
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 67 establece que la educación es obligatoria entre los cinco y los quince años de edad y comprende como mínimo un año de preescolar y nueve de educación básica.",
+    "fuentes": "Constitución Política de Colombia, art. 67"
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, la educación formal se organiza en los niveles de:",
+    "opciones": [
+      "Preescolar, básica (primaria de cinco grados y secundaria de cuatro grados) y media (dos grados).",
+      "Preescolar, primaria de seis grados y bachillerato de cinco grados.",
+      "Inicial, básica y superior.",
+      "Básica de once grados y media técnica."
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 11 de la Ley 115 organiza la educación formal en preescolar, básica (cinco grados de primaria y cuatro de secundaria) y media (dos grados).",
+    "fuentes": "Ley 115 de 1994, art. 11"
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes NO hace parte de las áreas obligatorias y fundamentales de la educación básica según el artículo 23 de la Ley 115?",
+    "opciones": [
+      "Tecnología e informática",
+      "Educación religiosa",
+      "Filosofía",
+      "Educación ética y en valores humanos"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 23 enumera nueve grupos de áreas para la básica, entre ellos tecnología e informática, educación religiosa y educación ética. Filosofía se agrega como área obligatoria de la educación media (art. 31).",
+    "fuentes": "Ley 115 de 1994, arts. 23 y 31"
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, el documento que cada establecimiento debe elaborar y poner en práctica para lograr la formación integral, y que especifica sus principios, recursos, estrategias pedagógicas y reglamento, es:",
+    "opciones": [
+      "El Plan de Mejoramiento Institucional",
+      "El Proyecto Educativo Institucional (PEI)",
+      "El Sistema Institucional de Evaluación",
+      "El Plan de Área"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 73 de la Ley 115 establece que cada establecimiento educativo debe elaborar y poner en práctica un Proyecto Educativo Institucional.",
+    "fuentes": "Ley 115 de 1994, art. 73"
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, los órganos del gobierno escolar en los establecimientos estatales son:",
+    "opciones": [
+      "Consejo directivo, consejo académico y rector",
+      "Consejo de padres, personero y rector",
+      "Comité de convivencia, consejo académico y coordinador",
+      "Asamblea de padres, consejo estudiantil y secretaría de educación"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 142 de la Ley 115 dispone que el gobierno escolar de las instituciones estatales está conformado por el rector, el consejo directivo y el consejo académico.",
+    "fuentes": "Ley 115 de 1994, art. 142"
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "El personero de los estudiantes debe ser:",
+    "opciones": [
+      "Un docente elegido por el consejo académico.",
+      "Un estudiante del último grado que ofrezca la institución, elegido por los estudiantes.",
+      "El presidente del consejo de padres.",
+      "Cualquier estudiante de secundaria elegido por los docentes."
+    ],
+    "correcta": "B",
+    "explicacion": "La Ley 115 (art. 94) y su reglamentación establecen que el personero es un estudiante del último grado que ofrezca la institución, elegido por los estudiantes, encargado de promover sus derechos y deberes.",
+    "fuentes": "Ley 115 de 1994, art. 94; Decreto 1075 de 2015"
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 1290 de 2009, la escala de valoración nacional que debe equivaler a la escala de cada institución es:",
+    "opciones": [
+      "Excelente, sobresaliente, aceptable, insuficiente, deficiente",
+      "Desempeño superior, desempeño alto, desempeño básico y desempeño bajo",
+      "De 1 a 5 con aprobación desde 3",
+      "Aprobado y reprobado"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 5 del Decreto 1290 define la escala nacional: desempeño superior, alto, básico y bajo. Cada establecimiento define su propia escala y su equivalencia con esta.",
+    "fuentes": "Decreto 1290 de 2009, art. 5 (compilado en el Decreto 1075 de 2015)"
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de 4° demuestra durante el primer periodo un rendimiento superior en el desarrollo cognitivo, personal y social. Según el Decreto 1290, ¿qué procede?",
+    "opciones": [
+      "Promoverlo de inmediato por decisión del docente director de grupo.",
+      "El consejo académico recomienda ante el consejo directivo su promoción anticipada al grado siguiente, con consentimiento de los padres.",
+      "Esperar a fin de año para promoverlo con los demás.",
+      "Solicitar autorización a la secretaría de educación."
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 7 del Decreto 1290 prevé la promoción anticipada: durante el primer periodo, el consejo académico, previo consentimiento de los padres, recomienda ante el consejo directivo la promoción del estudiante que demuestre rendimiento superior.",
+    "fuentes": "Decreto 1290 de 2009, art. 7"
+  },
+  {
+    "topic": "no-1290",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1290 de 2009, ¿quién define los criterios de promoción escolar?",
+    "opciones": [
+      "El Ministerio de Educación, con un porcentaje único nacional.",
+      "La secretaría de educación de cada entidad territorial.",
+      "Cada establecimiento educativo, en su sistema institucional de evaluación, aprobado por el consejo directivo.",
+      "Cada docente en su asignatura."
+    ],
+    "correcta": "C",
+    "explicacion": "El Decreto 1290 da autonomía a cada establecimiento para definir en su SIEE los criterios de promoción y el porcentaje de asistencia, entre otros. El consejo directivo lo aprueba.",
+    "fuentes": "Decreto 1290 de 2009, arts. 4, 6 y 8"
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 1620 de 2013, ¿quién preside el comité escolar de convivencia?",
+    "opciones": [
+      "El docente orientador",
+      "El personero estudiantil",
+      "El rector del establecimiento educativo",
+      "El presidente del consejo de padres"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 12 de la Ley 1620 establece que el comité escolar de convivencia está conformado, entre otros, por el rector, quien lo preside.",
+    "fuentes": "Ley 1620 de 2013, art. 12"
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "La Ruta de Atención Integral para la Convivencia Escolar tiene cuatro componentes. ¿Cuáles son?",
+    "opciones": [
+      "Denuncia, investigación, sanción y cierre",
+      "Promoción, prevención, atención y seguimiento",
+      "Diagnóstico, planeación, ejecución y evaluación",
+      "Identificación, remisión, tratamiento y alta"
+    ],
+    "correcta": "B",
+    "explicacion": "La Ley 1620 de 2013 (art. 30) define los componentes de la Ruta de Atención Integral: promoción, prevención, atención y seguimiento.",
+    "fuentes": "Ley 1620 de 2013, arts. 29 y 30"
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Una estudiante informa que un compañero la amenaza con divulgar fotografías íntimas suyas si no le entrega dinero. Según el Decreto 1965 de 2013, ¿cómo se clasifica la situación y qué corresponde?",
+    "opciones": [
+      "Tipo I: se resuelve con mediación entre los dos estudiantes.",
+      "Tipo II: se informa a los padres y se aplica el manual.",
+      "Tipo III: es un presunto delito; se pone en conocimiento de la Policía de Infancia y Adolescencia y se protege a la estudiante, además de informar a los padres.",
+      "No es asunto del colegio porque ocurrió por redes sociales."
+    ],
+    "correcta": "C",
+    "explicacion": "Las situaciones tipo III son las que constituyen presuntos delitos contra la libertad, integridad y formación sexual u otros delitos. El protocolo exige informar a las autoridades competentes, proteger a la víctima e informar a las familias.",
+    "fuentes": "Ley 1620 de 2013; Decreto 1965 de 2013 (compilado en el Decreto 1075 de 2015)"
+  },
+  {
+    "topic": "no-inclusion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto 1421 de 2017, el instrumento que se elabora para cada estudiante con discapacidad, con los apoyos y ajustes que requiere, se llama:",
+    "opciones": [
+      "Plan de Mejoramiento Individual (PMI)",
+      "Plan Individual de Ajustes Razonables (PIAR)",
+      "Proyecto Pedagógico de Aula (PPA)",
+      "Informe de Desempeño Especial (IDE)"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 1421 de 2017 establece el PIAR como herramienta para garantizar los procesos de enseñanza y aprendizaje de los estudiantes con discapacidad, basada en la valoración pedagógica y social.",
+    "fuentes": "Decreto 1421 de 2017"
+  },
+  {
+    "topic": "no-infancia",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Cuando los derechos de un niño entran en conflicto con los de un adulto, el Código de la Infancia y la Adolescencia ordena aplicar el principio de:",
+    "opciones": [
+      "Igualdad formal",
+      "Prevalencia de los derechos de niños, niñas y adolescentes",
+      "Libre desarrollo de la personalidad del adulto",
+      "Autonomía institucional"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 9 de la Ley 1098 de 2006 establece la prevalencia de los derechos de niños, niñas y adolescentes: en caso de conflicto, prevalecen los suyos.",
+    "fuentes": "Ley 1098 de 2006, art. 9; Constitución, art. 44"
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, un licenciado sin posgrado que supera el periodo de prueba se inscribe en el escalafón docente en el:",
+    "opciones": [
+      "Grado 1",
+      "Grado 2",
+      "Grado 3",
+      "Grado 14"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 1278 organiza el escalafón en tres grados según la formación: grado 1 (normalista superior o tecnólogo en educación), grado 2 (licenciado o profesional) y grado 3 (licenciado o profesional con maestría o doctorado). El grado 14 pertenece al régimen anterior (Decreto 2277 de 1979).",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 21"
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, quien supera el concurso es nombrado en periodo de prueba:",
+    "opciones": [
+      "Por un año calendario completo.",
+      "Hasta culminar el año académico en que fue nombrado, siempre que haya laborado al menos cuatro meses.",
+      "Por seis meses, sin importar el calendario académico.",
+      "Por dos años académicos."
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 31 del Decreto 1278 establece que el periodo de prueba va hasta la terminación del año académico en que fue nombrado, siempre que haya laborado por lo menos cuatro meses; al final se aplica la evaluación de periodo de prueba.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 31"
+  },
+  {
+    "topic": "no-catedras",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1038 de 2015, la Cátedra de la Paz debe incorporarse en el plan de estudios dentro de alguna de estas áreas:",
+    "opciones": [
+      "Matemáticas, tecnología o educación física",
+      "Ciencias sociales (historia, geografía, constitución política y democracia), ciencias naturales y educación ambiental, o educación ética y en valores humanos",
+      "Solo como asignatura independiente con intensidad propia",
+      "Humanidades, idioma extranjero o educación artística"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 1038 de 2015, que reglamenta la Ley 1732 de 2014, dispone que la Cátedra de la Paz se incorpore en alguna de esas tres áreas fundamentales.",
+    "fuentes": "Ley 1732 de 2014; Decreto 1038 de 2015"
+  }
+]

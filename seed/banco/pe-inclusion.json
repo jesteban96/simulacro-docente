@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "En el marco de la educación inclusiva, los ajustes razonables son:",
+    "opciones": [
+      "los apoyos y modificaciones que se hacen según las necesidades del estudiante para que participe y aprenda",
+      "la reducción de los contenidos del plan de estudios para todos los estudiantes del curso por igual",
+      "la promoción automática al grado siguiente de los estudiantes que tienen alguna discapacidad",
+      "la ubicación del estudiante con discapacidad en un aula especial, separada del resto del curso"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto 1421 de 2017 define los ajustes razonables como las acciones, adaptaciones, estrategias, apoyos y recursos que se requieren, según las características de cada estudiante, para garantizar su participación, permanencia y aprendizaje. No son una reducción general de contenidos, no implican promoción automática y separar al estudiante contradice la inclusión.",
+    "fuentes": "Decreto 1421 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿quiénes elaboran el Plan Individual de Ajustes Razonables (PIAR) de un estudiante con discapacidad?",
+    "opciones": [
+      "Los docentes de aula y el docente de apoyo, sin la participación de la familia",
+      "El docente de apoyo y la familia, con base en el diagnóstico médico",
+      "Los docentes de aula con el docente de apoyo, la familia y el estudiante",
+      "El orientador escolar y el profesional de salud que atiende al estudiante"
+    ],
+    "correcta": "C",
+    "explicacion": "El decreto establece que el PIAR lo elaboran los docentes de aula con el docente de apoyo, la familia y el estudiante. Es una construcción conjunta y pedagógica: no puede hacerse sin la familia, ni sin los docentes de aula que enseñan al estudiante, y no es un documento clínico elaborado por profesionales de salud.",
+    "fuentes": "Decreto 1421 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Una familia solicita cupo en una institución oficial para su hijo, que tiene una discapacidad intelectual. ¿Cómo debe proceder la institución?",
+    "opciones": [
+      "Negar el cupo mientras la institución no cuente con un docente de apoyo asignado",
+      "Remitir al estudiante a una institución de educación especial de la ciudad",
+      "Recibirlo solo si la familia paga un acompañante permanente para el niño",
+      "Garantizar el acceso, porque no puede negar el cupo por razón de la discapacidad"
+    ],
+    "correcta": "D",
+    "explicacion": "La educación inclusiva garantiza el derecho de las personas con discapacidad a estudiar en las instituciones regulares; negar el cupo por la discapacidad es discriminatorio. La falta de un docente de apoyo no justifica el rechazo, la remisión a una institución especial contradice el enfoque inclusivo y cobrarle a la familia un acompañante es una barrera indebida.",
+    "fuentes": "Decreto 1421 de 2017; Ley 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuáles son los principios del Diseño Universal para el Aprendizaje (DUA)?",
+    "opciones": [
+      "Diseñar una actividad distinta para cada estudiante con discapacidad del curso",
+      "Ofrecer múltiples formas de representación, de acción y expresión y de implicación",
+      "Adaptar el currículo solo para los estudiantes que tienen un diagnóstico clínico",
+      "Usar recursos tecnológicos en todas las clases para motivar a los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "El DUA propone planear desde el inicio con múltiples formas de presentar la información (representación), de que los estudiantes muestren lo que saben (acción y expresión) y de involucrarlos (implicación), de modo que la enseñanza sirva a todos. No es una actividad distinta para cada estudiante, no se limita a quienes tienen diagnóstico y no equivale a usar tecnología.",
+    "fuentes": "Diseño Universal para el Aprendizaje (DUA)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia a la educación inclusiva de la simple integración escolar?",
+    "opciones": [
+      "La inclusión se ocupa solo de la discapacidad, mientras que la integración atiende a toda la diversidad",
+      "La inclusión transforma las prácticas para que todos aprendan; la integración ubica al estudiante sin cambiarlas",
+      "La inclusión organiza aulas especiales dentro del colegio; la integración las ubica en otras sedes",
+      "No hay diferencia de fondo: son dos nombres distintos para el mismo enfoque de atención"
+    ],
+    "correcta": "B",
+    "explicacion": "En la integración, el estudiante se incorpora a una escuela que no cambia y es él quien debe adaptarse; la inclusión implica transformar la cultura, las políticas y las prácticas para que todos participen y aprendan. La inclusión abarca toda la diversidad, no crea aulas separadas y supone un cambio de enfoque real.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En su curso hay un estudiante con diagnóstico de trastorno por déficit de atención e hiperactividad (TDAH). ¿Qué estrategia de aula es la más adecuada?",
+    "opciones": [
+      "Ubicarlo al fondo del salón para que no distraiga a sus compañeros",
+      "Asignarle menos tareas que a los demás para que no se sienta presionado",
+      "Permitirle salir del salón cada vez que lo necesite, sin ningún acuerdo",
+      "Dar instrucciones cortas, dividir las tareas en pasos y ofrecer pausas activas"
+    ],
+    "correcta": "D",
+    "explicacion": "Las instrucciones breves, la segmentación de las tareas y las pausas planeadas ayudan a sostener la atención y a organizar el trabajo. Ubicarlo al fondo aumenta las distracciones, reducir tareas sin un propósito baja las expectativas y salir sin acuerdos le hace perder la clase.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Un estudiante de su curso tiene baja visión. ¿Qué ajuste es el más pertinente?",
+    "opciones": [
+      "Eximirlo de las actividades de lectura y de escritura que se hagan en clase",
+      "Pedirle a un compañero que le dicte todo lo que el docente escribe en el tablero",
+      "Ampliar la letra de los materiales y ubicarlo donde pueda ver mejor el tablero",
+      "Entregarle los mismos materiales que a todos para no hacerle sentir diferente"
+    ],
+    "correcta": "C",
+    "explicacion": "Ampliar los materiales y cuidar la ubicación responden directamente a su necesidad visual y le permiten participar como los demás. Eximirlo le quita oportunidades de aprender, depender siempre de un compañero limita su autonomía y no hacer ajustes ignora una barrera real.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Una estudiante de séptimo resuelve con rapidez todas las actividades de matemáticas y se aburre en clase. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Proponerle retos de mayor complejidad y profundización sobre el mismo tema",
+      "Darle más ejercicios del mismo tipo para que siga ocupada durante la clase",
+      "Pedirle que siempre ayude a sus compañeros cuando termine sus actividades",
+      "Solicitar que la promuevan al grado siguiente sin hacer ninguna valoración"
+    ],
+    "correcta": "A",
+    "explicacion": "Los estudiantes con capacidades destacadas necesitan retos que amplíen y profundicen su aprendizaje (enriquecimiento). Más ejercicios iguales no la desafían, convertirla siempre en tutora la deja sin aprender cosas nuevas y una promoción sin valoración no responde a sus necesidades.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Desde un enfoque de derechos, ¿cuál es la forma más adecuada de referirse a un estudiante?",
+    "opciones": [
+      "Estudiante discapacitado",
+      "Estudiante minusválido",
+      "Estudiante especial",
+      "Estudiante con discapacidad"
+    ],
+    "correcta": "D",
+    "explicacion": "La expresión «persona con discapacidad», usada en la Ley 1618 de 2013 y en la Convención sobre los derechos de las personas con discapacidad, nombra primero a la persona y no la reduce a su condición. «Discapacitado» y «minusválido» la definen por la discapacidad, y «especial» es un eufemismo que no se usa en este enfoque.",
+    "fuentes": "Ley 1618 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con discapacidad motriz escribe con mucha lentitud y no alcanza a terminar las evaluaciones escritas. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Eximirlo de las evaluaciones escritas y asignarle la nota del promedio del curso",
+      "Darle más tiempo o permitir respuestas orales o en computador, sin cambiar el propósito",
+      "Aplicarle la evaluación igual que a todos, para no darle un trato preferencial",
+      "Reducir los contenidos que se le evalúan para que alcance a terminar a tiempo"
+    ],
+    "correcta": "B",
+    "explicacion": "El ajuste debe eliminar la barrera (la velocidad de escritura) sin rebajar lo que se evalúa: más tiempo o un medio distinto de respuesta. Eximirlo o asignarle una nota no evalúa su aprendizaje, no ajustar nada lo pone en desventaja y reducir contenidos baja la exigencia sin necesidad.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, una vez elaborado el PIAR, ¿qué documento formaliza los compromisos de la institución y de la familia para cumplirlo?",
+    "opciones": [
+      "Un acta de acuerdo",
+      "Un contrato de matrícula especial",
+      "Un plan de mejoramiento académico",
+      "Un anexo al manual de convivencia"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto prevé que la institución y la familia firmen un acta de acuerdo en la que se comprometen con el cumplimiento del PIAR. No existe un contrato de matrícula especial para estos estudiantes, el plan de mejoramiento académico es otra figura del seguimiento escolar y el manual de convivencia no es el instrumento que formaliza esos compromisos.",
+    "fuentes": "Decreto 1421 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Llega a su curso un estudiante de una comunidad indígena cuya lengua materna no es el español y que todavía no lo domina. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Pedirle que hable solo en español dentro del colegio para que aprenda más rápido",
+      "Ubicarlo en un grado inferior hasta que hable español con fluidez",
+      "Apoyarlo en el aprendizaje del español y valorar en el aula su lengua y su cultura",
+      "Esperar a que aprenda el español por su cuenta antes de exigirle en las clases"
+    ],
+    "correcta": "C",
+    "explicacion": "La inclusión reconoce la diversidad lingüística y cultural como un valor: se apoya el aprendizaje del español sin negar la lengua materna. Prohibir su lengua, bajarlo de grado o esperar sin apoyo lo excluyen y afectan su aprendizaje y su identidad.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Desde el enfoque de la educación inclusiva, ¿dónde se ubican principalmente las barreras para el aprendizaje y la participación?",
+    "opciones": [
+      "En las limitaciones propias de la condición de cada estudiante",
+      "En el entorno, las prácticas y las actitudes, que pueden transformarse",
+      "En las familias, que no apoyan suficientemente a sus hijos en la casa",
+      "En los diagnósticos médicos, que determinan lo que el estudiante puede lograr"
+    ],
+    "correcta": "B",
+    "explicacion": "El enfoque inclusivo traslada la mirada del déficit del estudiante a las barreras del contexto (físicas, pedagógicas, actitudinales), que la escuela puede eliminar. Ubicar las barreras solo en el estudiante, en la familia o en el diagnóstico lleva a no transformar las prácticas.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "En su curso hay una estudiante sorda usuaria de la Lengua de Señas Colombiana. ¿Qué apoyo es el más adecuado para garantizar su participación en las clases?",
+    "opciones": [
+      "Pedirle que lea los labios del docente durante toda la explicación de cada clase",
+      "Hablarle más despacio y en voz más alta cada vez que se le explique algo",
+      "Contar con un intérprete de Lengua de Señas Colombiana y apoyos visuales en las clases",
+      "Darle las copias del cuaderno de un compañero al final de cada jornada"
+    ],
+    "correcta": "C",
+    "explicacion": "Para una estudiante usuaria de la lengua de señas, el acceso a la información se garantiza con intérpretes o modelos lingüísticos, apoyos que contempla el Decreto 1421 de 2017, junto con recursos visuales. La lectura de labios no es su lengua, hablar más fuerte no sirve a una persona sorda y las copias del cuaderno no le permiten participar en la clase.",
+    "fuentes": "Decreto 1421 de 2017",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un docente decide bajar el nivel de exigencia para todos los estudiantes con discapacidad de su curso, sin distinguir sus necesidades. ¿Cómo se valora esta decisión?",
+    "opciones": [
+      "Es inadecuada, porque los ajustes deben responder a cada estudiante y mantener altas expectativas",
+      "Es adecuada, porque así se evita que los estudiantes con discapacidad se frustren en las clases",
+      "Es adecuada, siempre que las familias de los estudiantes estén de acuerdo con la medida",
+      "Es la medida que exige la norma para todos los estudiantes con discapacidad"
+    ],
+    "correcta": "A",
+    "explicacion": "Los ajustes se definen para cada estudiante según sus características (en el PIAR) y buscan eliminar barreras, no reducir lo que puede aprender. Bajar la exigencia de manera general refleja bajas expectativas, no está justificado por el acuerdo de las familias y no es lo que dispone la norma.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Un estudiante que usa silla de ruedas está en un curso cuyo salón queda en el segundo piso, y la sede no tiene rampa ni ascensor. ¿Qué es lo más adecuado mientras se resuelve la accesibilidad?",
+    "opciones": [
+      "Pedir a los compañeros que lo suban cargado por las escaleras cada día",
+      "Ubicar al estudiante solo en la biblioteca y enviarle allí las guías",
+      "Recomendar a la familia que busque una institución con mejores accesos",
+      "Gestionar que el curso reciba clase en un salón accesible del primer piso"
+    ],
+    "correcta": "D",
+    "explicacion": "Trasladar el curso a un salón accesible elimina la barrera física y mantiene al estudiante con su grupo. Cargarlo es riesgoso y afecta su dignidad, aislarlo en la biblioteca lo excluye y sugerir otra institución traslada a la familia un problema que debe resolver la escuela.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En su curso hay estudiantes afrocolombianos, indígenas y mestizos. ¿Qué práctica refleja mejor una educación intercultural?",
+    "opciones": [
+      "Tratar a todos por igual, sin mencionar nunca las diferencias culturales entre los estudiantes",
+      "Incorporar en las clases saberes, historias y referentes de las culturas presentes en el aula",
+      "Dedicar un día al año a una celebración con las comidas y bailes de cada cultura",
+      "Pedir a los estudiantes que en el colegio hablen y se comporten según la cultura mayoritaria"
+    ],
+    "correcta": "B",
+    "explicacion": "La interculturalidad integra en el currículo cotidiano los saberes y referentes de las distintas culturas, lo que reconoce y valora la identidad de cada estudiante. Ignorar las diferencias las invisibiliza, una celebración anual se queda en lo folclórico y exigir asimilación a la cultura mayoritaria es excluyente.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-inclusion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para un trabajo colaborativo en un curso con estudiantes de distintas capacidades, ¿qué forma de organizar los grupos favorece más la inclusión?",
+    "opciones": [
+      "Agrupar a los estudiantes con discapacidad en un mismo equipo de trabajo",
+      "Dejar que los estudiantes elijan siempre a sus compañeros de grupo",
+      "Asignar a los estudiantes con discapacidad solo tareas de apoyo menores",
+      "Formar grupos heterogéneos con roles definidos para que todos aporten"
+    ],
+    "correcta": "D",
+    "explicacion": "Los grupos heterogéneos con roles claros permiten que cada estudiante aporte desde sus fortalezas y aprenda de los demás. Reunir a los estudiantes con discapacidad en un solo grupo los segrega, la libre elección suele dejar por fuera a algunos y darles solo tareas menores refleja bajas expectativas.",
+    "fuentes": "Educación inclusiva y atención a la diversidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

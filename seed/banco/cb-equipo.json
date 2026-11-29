@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "El área debe diseñar un proyecto transversal sobre el cuidado del agua para toda la secundaria. ¿Cuál es la mejor forma de organizar el trabajo del equipo?",
+    "opciones": [
+      "Que cada docente diseñe su parte por separado y que el equipo las reúna al final del periodo",
+      "Acordar los objetivos, repartir tareas según las fortalezas de cada uno y fijar fechas de revisión",
+      "Que el docente con más experiencia decida todo el proyecto y los demás lo ejecuten",
+      "Que cada docente decida libremente si participa o no en el proyecto del área"
+    ],
+    "correcta": "B",
+    "explicacion": "El trabajo en equipo eficaz parte de metas compartidas, roles claros que aprovechan las fortalezas y momentos de seguimiento. Trabajar por separado hasta el final produce partes desarticuladas, concentrar las decisiones en una persona reduce el compromiso de los demás y dejar la participación a voluntad debilita un proyecto institucional.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Llega a su área un docente recién nombrado que no conoce la institución. ¿Cuál es la actitud más adecuada del equipo?",
+    "opciones": [
+      "Esperar a que él pregunte lo que necesite, para no parecer invasivos con su trabajo",
+      "Asignarle los cursos más difíciles para que se adapte rápido a la institución",
+      "Presentarlo a los compañeros, compartirle la planeación del área y acompañarlo las primeras semanas",
+      "Entregarle el manual de convivencia y dejar que se organice por su propia cuenta"
+    ],
+    "correcta": "C",
+    "explicacion": "Integrar a un nuevo miembro es responsabilidad del equipo: presentarlo, darle acceso a los acuerdos y acompañarlo facilita que aporte pronto. Esperar a que pregunte lo deja solo en un momento crítico, cargarle los cursos difíciles es injusto y entregarle documentos sin acompañamiento no es suficiente.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "En la reunión de área hay dos posturas sobre cómo enseñar la producción de textos y la discusión lleva tres sesiones sin avanzar. ¿Qué propuesta favorece más el trabajo en equipo?",
+    "opciones": [
+      "Probar las dos estrategias en cursos distintos y comparar los resultados con criterios acordados",
+      "Votar de inmediato y que la minoría acepte la decisión sin seguir con la discusión",
+      "Que cada docente siga aplicando la estrategia que prefiera, sin coordinarse con los demás",
+      "Pedir al coordinador que decida por el área, para no seguir discutiendo el tema"
+    ],
+    "correcta": "A",
+    "explicacion": "Cuando un desacuerdo es técnico, convertirlo en una prueba con criterios compartidos permite decidir con evidencias y mantiene el compromiso de todos. Votar sin más deja a una parte sin convencer, renunciar a coordinarse rompe la coherencia del área y trasladar la decisión al coordinador evita la responsabilidad del equipo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted no envió a tiempo los datos que el área necesitaba para el informe del periodo y eso retrasó a todo el equipo. ¿Qué hace?",
+    "opciones": [
+      "Explicar que el retraso se debió a la sobrecarga de trabajo que tienen todos los docentes",
+      "Enviar los datos sin comentar nada y esperar a que nadie note lo que sucedió",
+      "Atribuir el retraso a una falla del sistema de información que no guardó el archivo",
+      "Reconocer el error ante el equipo, explicar cómo lo corregirá y cumplir el nuevo plazo"
+    ],
+    "correcta": "D",
+    "explicacion": "Asumir los propios errores y repararlos fortalece la confianza en un equipo. Justificarse con la carga general diluye la responsabilidad, callar no repara el daño y culpar a otro factor sin que sea cierto es una falta de honestidad.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un colega de otra sede le pide la secuencia didáctica que usted elaboró sobre fracciones. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "No compartirla, porque usted invirtió muchas horas en elaborar ese material",
+      "Compartirla y proponer que el área cree un repositorio común de materiales",
+      "Compartirla solo si el colega le entrega a cambio uno de sus propios materiales",
+      "Decirle que busque en internet, porque allí hay muchas secuencias parecidas"
+    ],
+    "correcta": "B",
+    "explicacion": "Compartir recursos y crear espacios comunes multiplica el trabajo de cada docente y mejora la enseñanza de toda el área. Negarse o condicionar la entrega privilegia el interés individual, y remitir a internet desaprovecha un material ya adaptado al contexto de la institución.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Usted coordina las reuniones del área. Un colega habla la mayor parte del tiempo y otros dos casi nunca intervienen. ¿Qué hace?",
+    "opciones": [
+      "Organizar rondas de intervención para que todos aporten y registrar los acuerdos",
+      "Pedirle al colega que habla mucho que deje de asistir a las reuniones del área",
+      "Dejar que todo siga igual, porque las ideas de ese colega suelen ser buenas",
+      "Tomar usted solo las decisiones para que nadie predomine en el grupo"
+    ],
+    "correcta": "A",
+    "explicacion": "Quien coordina debe garantizar que todas las voces se escuchen: las rondas y el registro de acuerdos equilibran la participación sin excluir a nadie. Apartar al colega es excesivo, dejarlo todo igual desaprovecha los aportes de los demás y decidir solo elimina el trabajo en equipo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted y la docente de ciencias sociales van a desarrollar un proyecto conjunto con el grado octavo. ¿Qué forma de trabajo es la más adecuada?",
+    "opciones": [
+      "Que cada área trabaje el tema por separado y en momentos distintos del año",
+      "Que una sola de las dos áreas asuma el proyecto, para no duplicar esfuerzos",
+      "Sumar las notas de ambas áreas sin modificar las actividades de cada clase",
+      "Definir un problema común y acordar qué aportará cada área a su solución"
+    ],
+    "correcta": "D",
+    "explicacion": "Un proyecto interdisciplinario se construye alrededor de un problema compartido al que cada área aporta desde su saber. Trabajar por separado o dejar el proyecto en una sola área anula la integración, y combinar notas sin cambiar las actividades es solo un cambio administrativo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Una colega revisa su planeación del periodo y le señala que algunas actividades no corresponden a los desempeños propuestos. ¿Cómo responde?",
+    "opciones": [
+      "Explicarle que cada docente planea a su manera y que no necesita sus sugerencias",
+      "Aceptar los comentarios durante la reunión, pero no cambiar nada después",
+      "Agradecerle el comentario, revisar los puntos señalados y ajustar lo que corresponda",
+      "Responderle señalando, a su vez, los errores que tiene la planeación de ella"
+    ],
+    "correcta": "C",
+    "explicacion": "La retroalimentación entre pares es una herramienta de mejora: se recibe con apertura, se analiza y se usa. Rechazarla por autonomía, aceptarla solo en apariencia o contraatacar con las fallas de la otra persona impide aprovecharla y deteriora la relación.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "En la comisión de evaluación y promoción, la mayoría opina que un estudiante debe reprobar, pero usted tiene evidencias de avances importantes en su área. ¿Qué hace?",
+    "opciones": [
+      "Guardar silencio, para no contradecir la opinión de la mayoría de la comisión",
+      "Cambiar su valoración para que coincida con la del resto de los docentes",
+      "Presentar con respeto sus evidencias, para que la comisión decida con toda la información",
+      "Abstenerse de participar en la decisión que se tome sobre ese estudiante"
+    ],
+    "correcta": "C",
+    "explicacion": "Una decisión colectiva justa necesita toda la información disponible. Aportar las evidencias con respeto es una contribución al equipo, aunque no coincida con la mayoría. Callar, cambiar la valoración sin razones o abstenerse priva a la comisión de datos relevantes sobre el estudiante.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "En su área, las tareas adicionales (actos culturales, informes, comisiones) casi siempre terminan asignadas a usted. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Aceptar todas las tareas, para mantener un buen ambiente de trabajo en el área",
+      "Plantear en reunión, con datos, cómo se han repartido las tareas y proponer un turno rotativo",
+      "Dejar de cumplir algunas de las tareas, para que el resto del equipo note la sobrecarga que tiene",
+      "Quejarse en privado con algunos colegas, sin plantear nunca el tema de manera formal en el área"
+    ],
+    "correcta": "B",
+    "explicacion": "Una distribución desigual se corrige planteándola de forma directa, con hechos y con una propuesta equitativa. Aceptarlo todo es una respuesta pasiva que genera desgaste, incumplir a propósito afecta a los estudiantes y a la institución, y quejarse en privado no cambia la situación.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Al revisar los acuerdos del área, se observa que varios docentes no los aplicaron durante el periodo. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Revisarlos en reunión, entender por qué no se cumplieron y ajustarlos entre todos",
+      "Informar a coordinación los nombres de los docentes que no cumplieron los acuerdos",
+      "Concluir que los acuerdos no funcionan y dejar de proponerlos en el área",
+      "Cumplir usted los acuerdos y no preocuparse por lo que hagan los demás"
+    ],
+    "correcta": "A",
+    "explicacion": "Cuando un acuerdo no se cumple, el equipo debe analizar las causas (falta de claridad, tiempo, recursos) y ajustarlo. Reportar nombres sin diálogo previo genera desconfianza, abandonar los acuerdos debilita el trabajo colectivo y desentenderse de los demás renuncia a la responsabilidad compartida.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "El área acordó usar una plataforma digital para compartir planeaciones, pero un docente con muchos años de experiencia no sabe utilizarla. ¿Qué propuesta es la más adecuada?",
+    "opciones": [
+      "Que el docente aprenda a usarla por su propia cuenta antes de la reunión",
+      "Que el área deje de usar herramientas digitales para compartir planeaciones",
+      "Que a ese docente se le asignen solo tareas que pueda hacer en papel",
+      "Que un colega que domina la plataforma lo acompañe mientras aprende a usarla"
+    ],
+    "correcta": "D",
+    "explicacion": "En un equipo, las diferencias de experiencia son una oportunidad de aprendizaje mutuo: unos pueden apoyar en lo digital y otros aportar su experiencia pedagógica. Dejarlo solo, renunciar a la herramienta o apartarlo de ciertas tareas no fortalece al equipo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Los resultados del área en la prueba institucional mejoraron notablemente respecto al año anterior. ¿Cuál es la mejor manera de manejar este logro?",
+    "opciones": [
+      "Reconocer el aporte de cada miembro y analizar juntos qué estrategias funcionaron",
+      "Atribuir el logro, sobre todo, al liderazgo del jefe del área",
+      "No mencionar el logro, para evitar que el equipo se confíe el próximo año",
+      "Reconocer solo al docente cuyos cursos obtuvieron los mejores resultados"
+    ],
+    "correcta": "A",
+    "explicacion": "Reconocer el trabajo colectivo y analizar qué funcionó refuerza el compromiso y permite repetir lo que dio resultado. Atribuir el logro a una sola persona o premiar solo al mejor resultado desconoce el aporte de los demás, y callar desaprovecha el aprendizaje.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un compañero del área atraviesa el duelo por la muerte de un familiar y se ha atrasado en sus compromisos con el equipo. ¿Qué hace usted?",
+    "opciones": [
+      "Informar de inmediato a coordinación que el compañero no está cumpliendo sus tareas",
+      "Hacer su trabajo sin consultarle, para no incomodarlo en un momento difícil",
+      "Ofrecerle apoyo y, con su acuerdo, redistribuir por un tiempo algunas de sus tareas",
+      "Esperar a que se recupere, sin hacer ningún cambio en la distribución de tareas"
+    ],
+    "correcta": "C",
+    "explicacion": "Un equipo solidario ajusta temporalmente la carga ante una situación personal difícil, pero respetando la voluntad de la persona. Reportarlo sin hablar con él es insensible, asumir su trabajo sin consultarle desconoce su autonomía y no hacer nada deja sin resolver tanto su situación como la del equipo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En su curso hay un estudiante con discapacidad que cuenta con el acompañamiento de una docente de apoyo pedagógico. ¿Cómo debería organizarse el trabajo entre ustedes?",
+    "opciones": [
+      "Que la docente de apoyo atienda al estudiante fuera del salón durante las clases",
+      "Que la docente de apoyo elabore las guías del estudiante sin que usted intervenga",
+      "Reunirse con la docente de apoyo únicamente al final de cada periodo académico",
+      "Planear juntos los ajustes para el estudiante y acordar quién hace qué en el aula"
+    ],
+    "correcta": "D",
+    "explicacion": "La inclusión exige corresponsabilidad: el docente de aula y el de apoyo planean juntos los ajustes y se coordinan dentro del aula. Sacar al estudiante del salón lo segrega, delegar todo en la docente de apoyo desliga al docente de aula del aprendizaje del estudiante, y reunirse solo al final impide hacer ajustes a tiempo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "El equipo debe entregar mañana la propuesta de ajuste al plan de estudios y aún no hay acuerdo. Al inicio del año, el área acordó votar cuando no lograra consenso. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Entregar dos versiones distintas de la propuesta para que el coordinador elija una de ellas",
+      "Votar, como se acordó, y dejar constancia de las distintas posturas",
+      "Pedir una prórroga indefinida hasta que todos los miembros estén completamente de acuerdo",
+      "Que el docente con más antigüedad en la institución decida en nombre de todo el equipo"
+    ],
+    "correcta": "B",
+    "explicacion": "Cuando el consenso no es posible a tiempo, un equipo maduro usa el mecanismo de decisión que acordó y registra las posturas distintas, de modo que el desacuerdo queda visible sin bloquear el trabajo. Entregar dos versiones traslada la responsabilidad, una prórroga indefinida incumple el compromiso y la antigüedad no es un criterio de decisión legítimo.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "En su área, la información sobre fechas, acuerdos y tareas circula por correos, chats y conversaciones de pasillo, y con frecuencia alguien se queda sin enterarse. ¿Qué propone?",
+    "opciones": [
+      "Acordar un canal y un formato comunes para compartir la información y los acuerdos",
+      "Que cada docente pregunte a los demás cuando tenga dudas sobre alguna tarea",
+      "Enviar toda la información por todos los canales posibles al mismo tiempo",
+      "Que solo el jefe del área maneje la información y la comunique cuando lo crea necesario"
+    ],
+    "correcta": "A",
+    "explicacion": "Un canal único y un formato claro aseguran que todos reciban la misma información y que los acuerdos queden registrados. Depender de preguntas individuales o centralizar todo en una persona mantiene las fallas, y multiplicar los canales aumenta la confusión.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-equipo",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "La institución premia cada año al docente con mejores resultados. Usted nota que un colega ya no comparte sus estrategias con el área. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Hacer lo mismo que el colega y dejar de compartir también sus estrategias con el resto del área",
+      "Denunciar al colega ante el rector por su falta de compañerismo con el área",
+      "Proponer al área un espacio para compartir prácticas exitosas y analizar juntos los resultados",
+      "Exigir que la institución elimine cualquier tipo de reconocimiento a los docentes"
+    ],
+    "correcta": "C",
+    "explicacion": "Frente a un incentivo que promueve la competencia, lo constructivo es crear espacios que valoren la colaboración y el aprendizaje colectivo. Imitar la actitud del colega empeora el problema, denunciarlo es desproporcionado y exigir que se eliminen los reconocimientos no aborda la colaboración dentro del área.",
+    "fuentes": "Competencias comportamentales: trabajo en equipo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

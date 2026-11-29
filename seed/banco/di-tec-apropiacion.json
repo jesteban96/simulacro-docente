@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes capacidades de almacenamiento es la mayor?",
+    "opciones": [
+      "1.500 MB",
+      "1.200.000 KB",
+      "0,001 TB",
+      "1,6 GB"
+    ],
+    "correcta": "D",
+    "explicacion": "Cada unidad equivale aproximadamente a mil veces la anterior (exactamente 1.024 en el sistema binario). Así, 1,6 GB son unos 1.600 MB, mayor que 1.500 MB; 1.200.000 KB son unos 1.200 MB y 0,001 TB es aproximadamente 1 GB. Con cualquiera de las dos convenciones, 1,6 GB es la mayor capacidad.",
+    "fuentes": "Informática: unidades de almacenamiento",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la celda C2 de una hoja de cálculo está la fórmula =B2*$E$1. Si se copia esa fórmula en la celda C3, ¿cómo queda?",
+    "opciones": [
+      "=B3*$E$2",
+      "=B2*$E$1",
+      "=B3*$E$1",
+      "=C3*$E$1"
+    ],
+    "correcta": "C",
+    "explicacion": "Al copiar una fórmula una fila hacia abajo, las referencias relativas se ajustan (B2 pasa a B3), mientras que las absolutas, marcadas con el signo $, no cambian ($E$1 se mantiene). Por eso la fórmula queda =B3*$E$1.",
+    "fuentes": "Hojas de cálculo: referencias absolutas y relativas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En una hoja de cálculo, las celdas A1, A2 y A3 contienen 5, 7 y 8. ¿Qué resultado da la fórmula =SUMA(A1:A3)*2?",
+    "opciones": [
+      "40",
+      "20",
+      "22",
+      "10"
+    ],
+    "correcta": "A",
+    "explicacion": "SUMA(A1:A3) da 5 + 7 + 8 = 20, y al multiplicar por 2 se obtiene 40. El valor 20 omite la multiplicación y 22 resulta de sumar 2 en lugar de multiplicar.",
+    "fuentes": "Hojas de cálculo: fórmulas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una hoja de cálculo, la celda B2 contiene 2,9 y la celda C2 contiene la fórmula =SI(B2>=3;\"Aprobó\";\"Reprobó\"). ¿Qué muestra la celda C2?",
+    "opciones": [
+      "Aprobó",
+      "Reprobó",
+      "2,9",
+      "VERDADERO"
+    ],
+    "correcta": "B",
+    "explicacion": "La función SI evalúa la condición B2>=3; como 2,9 no es mayor ni igual que 3, la condición es falsa y la función devuelve el tercer argumento, «Reprobó». Solo mostraría «Aprobó» si B2 fuera 3 o más.",
+    "fuentes": "Hojas de cálculo: función condicional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de los siguientes elementos es software?",
+    "opciones": [
+      "El teclado",
+      "La memoria RAM",
+      "Un procesador de texto",
+      "El disco duro"
+    ],
+    "correcta": "C",
+    "explicacion": "El software son los programas e instrucciones que ejecuta el computador, como un procesador de texto. El teclado, la memoria RAM y el disco duro son componentes físicos, es decir, hardware.",
+    "fuentes": "Informática: hardware y software",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la diferencia principal entre la memoria RAM y el disco duro de un computador?",
+    "opciones": [
+      "La RAM almacena de forma permanente los archivos; el disco se borra al apagar el equipo",
+      "La RAM guarda de forma temporal los datos en uso; el disco los almacena de forma permanente",
+      "La RAM conecta el equipo a internet; el disco controla la pantalla y el teclado",
+      "No hay diferencia: los dos son nombres distintos para el mismo componente"
+    ],
+    "correcta": "B",
+    "explicacion": "La memoria RAM es volátil: guarda temporalmente los datos y programas que se están usando y se borra al apagar el equipo. El disco duro (o la unidad de estado sólido) conserva la información de forma permanente. La segunda opción invierte sus funciones.",
+    "fuentes": "Informática: memoria y almacenamiento",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué es el phishing?",
+    "opciones": [
+      "Un programa que acelera la conexión a internet en las salas de sistemas",
+      "Una técnica para recuperar archivos borrados accidentalmente del disco",
+      "Un tipo de licencia que permite copiar libremente el software educativo",
+      "Un engaño que suplanta a una entidad confiable para obtener contraseñas o datos personales"
+    ],
+    "correcta": "D",
+    "explicacion": "El phishing es una forma de fraude en la que se suplanta a un banco, una empresa o una institución, por lo general mediante correos o mensajes, para que la víctima entregue contraseñas, datos bancarios o información personal. Las demás opciones describen otras cosas.",
+    "fuentes": "Seguridad informática: suplantación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes prácticas corresponde a una contraseña segura?",
+    "opciones": [
+      "Usar una frase larga con mayúsculas, minúsculas, números y símbolos, sin datos personales",
+      "Usar la fecha de nacimiento, porque es fácil de recordar y nadie la conoce",
+      "Usar la misma contraseña en todas las cuentas para no olvidarla",
+      "Usar una palabra corta del diccionario y cambiarla una vez al año"
+    ],
+    "correcta": "A",
+    "explicacion": "Una contraseña segura es larga, combina distintos tipos de caracteres y no contiene datos personales que otros puedan averiguar. La fecha de nacimiento es fácil de adivinar, repetir la misma contraseña expone todas las cuentas si una se filtra y las palabras del diccionario se descifran con facilidad.",
+    "fuentes": "Seguridad informática: contraseñas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza al software libre?",
+    "opciones": [
+      "Es siempre gratuito, pero su código no se puede modificar",
+      "Permite usar, estudiar, modificar y redistribuir el programa",
+      "Solo puede usarse en instituciones educativas oficiales",
+      "Se puede usar durante un tiempo de prueba y luego se paga"
+    ],
+    "correcta": "B",
+    "explicacion": "El software libre garantiza las libertades de usar el programa con cualquier propósito, estudiar cómo funciona, modificarlo y redistribuir copias, con o sin cambios. Un programa gratuito cuyo código no se puede modificar es freeware, y el que se paga después de un periodo de prueba es shareware.",
+    "fuentes": "Licencias de software",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un recurso educativo tiene una licencia Creative Commons «Atribución-NoComercial» (CC BY-NC). ¿Qué permite esta licencia?",
+    "opciones": [
+      "Venderlo libremente, siempre que se mencione al autor original",
+      "Usarlo solo en la institución del autor, sin modificarlo",
+      "Usarlo sin mencionar al autor, siempre que sea en clase",
+      "Compartirlo y adaptarlo dando crédito al autor, sin fines comerciales"
+    ],
+    "correcta": "D",
+    "explicacion": "La licencia CC BY-NC permite copiar, distribuir y adaptar la obra siempre que se reconozca la autoría (BY) y no se use con fines comerciales (NC). No permite venderla, no restringe su uso a una institución y siempre exige dar crédito.",
+    "fuentes": "Licencias Creative Commons",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un estudiante quiere encontrar en un buscador páginas que contengan exactamente la frase «ciclo del agua», en ese orden. ¿Qué debe hacer?",
+    "opciones": [
+      "Escribir site: antes de la frase",
+      "Escribir un signo menos antes de cada palabra",
+      "Escribir la frase entre comillas",
+      "Escribir OR entre las palabras"
+    ],
+    "correcta": "C",
+    "explicacion": "En la mayoría de los buscadores, las comillas indican que se busca la frase exacta, con las palabras juntas y en ese orden. El operador site: limita la búsqueda a un sitio web, el signo menos excluye palabras y OR busca páginas que contengan una u otra palabra.",
+    "fuentes": "Búsqueda de información en internet",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué criterio es el más adecuado para evaluar si la información de una página web es confiable?",
+    "opciones": [
+      "Verificar el autor, la fecha y el respaldo de la fuente, y contrastarla con otras fuentes",
+      "Comprobar que la página aparezca entre los primeros resultados del buscador",
+      "Revisar que la página tenga un diseño atractivo y muchas imágenes",
+      "Confiar en ella si muchas personas la compartieron en redes sociales"
+    ],
+    "correcta": "A",
+    "explicacion": "La confiabilidad se evalúa revisando quién es el autor, cuándo se publicó, qué institución la respalda y si coincide con otras fuentes serias. La posición en el buscador, el diseño o la cantidad de veces que se compartió no garantizan que la información sea correcta.",
+    "fuentes": "Alfabetización informacional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué práctica protege mejor los trabajos de los estudiantes ante una falla del computador de la sala de sistemas?",
+    "opciones": [
+      "Guardar todos los archivos en el escritorio del computador",
+      "Guardarlos solo en una memoria USB que se lleva a la casa",
+      "Hacer copias de seguridad periódicas en otro medio o en la nube",
+      "Guardarlos en la carpeta Documentos del mismo equipo"
+    ],
+    "correcta": "C",
+    "explicacion": "Las copias de seguridad periódicas en otro dispositivo o en un servicio en la nube permiten recuperar la información si el equipo falla. Guardar en el escritorio o en otra carpeta del mismo equipo no protege ante una falla del disco, y tener una única copia en una memoria USB la expone a pérdida o daño.",
+    "fuentes": "Gestión de la información: copias de seguridad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué formato de archivo es el más adecuado para que un documento conserve su diseño y se vea igual en cualquier equipo?",
+    "opciones": [
+      "TXT",
+      "PDF",
+      "MP3",
+      "CSV"
+    ],
+    "correcta": "B",
+    "explicacion": "El formato PDF conserva el diseño, las fuentes y las imágenes de un documento, y se ve igual en distintos equipos y sistemas. TXT guarda solo texto sin formato, MP3 es un formato de audio y CSV almacena datos tabulares separados por comas.",
+    "fuentes": "Formatos de archivo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Para qué se usa principalmente la compresión de archivos en formato ZIP?",
+    "opciones": [
+      "Para eliminar los virus que contienen los archivos",
+      "Para convertir un documento de texto en una imagen",
+      "Para aumentar la calidad de las fotografías",
+      "Para reducir el tamaño y agrupar varios archivos en uno solo"
+    ],
+    "correcta": "D",
+    "explicacion": "La compresión ZIP reduce el espacio que ocupan los archivos y permite agruparlos en un único archivo, lo que facilita enviarlos o almacenarlos. No elimina virus, no convierte formatos y no mejora la calidad de las imágenes.",
+    "fuentes": "Gestión de archivos: compresión",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Antes de que los estudiantes usen un taladro de banco en el aula taller, ¿qué es lo más adecuado?",
+    "opciones": [
+      "Explicar las normas de seguridad, usar protección visual y verificar el estado de la herramienta",
+      "Dejar que los estudiantes exploren la herramienta libremente para que aprendan por su cuenta",
+      "Permitir su uso solo a los estudiantes que ya tengan experiencia en sus casas",
+      "Pedir a las familias que firmen una autorización y dejar el resto a criterio de cada estudiante"
+    ],
+    "correcta": "A",
+    "explicacion": "El uso seguro de herramientas exige conocer las normas, usar elementos de protección personal y verificar el estado del equipo antes de usarlo, bajo la supervisión del docente. La exploración libre, confiar en la experiencia previa o trasladar la responsabilidad a las familias no garantizan la seguridad.",
+    "fuentes": "Seguridad en el uso de herramientas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-apropiacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué función cumple un router en la red de una institución educativa?",
+    "opciones": [
+      "Almacenar los archivos y los trabajos de todos los estudiantes",
+      "Aumentar la memoria RAM de los computadores conectados",
+      "Imprimir los documentos que se envían desde la red",
+      "Dirigir el tráfico de datos entre la red local de la institución e internet"
+    ],
+    "correcta": "D",
+    "explicacion": "El router enruta los paquetes de datos entre redes; en una institución, conecta la red local con internet y dirige el tráfico hacia cada equipo. El almacenamiento corresponde a un servidor o a la nube, y el router no modifica la memoria de los equipos ni imprime.",
+    "fuentes": "Redes de computadores",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "En el aprendizaje basado en problemas, ¿cuál es el punto de partida de la secuencia de trabajo?",
+    "opciones": [
+      "Una explicación completa del tema por parte del docente antes de cualquier actividad",
+      "Un examen diagnóstico con preguntas cerradas sobre los conceptos de la unidad",
+      "La lectura del capítulo del texto escolar que corresponde al tema de la unidad",
+      "Un problema real o realista que los estudiantes deben investigar y resolver"
+    ],
+    "correcta": "D",
+    "explicacion": "En el aprendizaje basado en problemas, el problema abre el proceso: los estudiantes identifican lo que necesitan saber, investigan y construyen soluciones. Empezar con la explicación completa o con la lectura del texto invierte la lógica de la estrategia, y el diagnóstico es útil pero no es su punto de partida.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué rasgo distingue al aprendizaje cooperativo de un simple trabajo en grupo?",
+    "opciones": [
+      "Cada integrante tiene un rol necesario para que el grupo logre la meta común",
+      "Los estudiantes se sientan juntos, aunque cada uno resuelve su propia guía",
+      "El estudiante más aventajado del grupo resuelve la tarea y la explica a los demás",
+      "El grupo entrega un único producto y todos reciben la misma valoración final"
+    ],
+    "correcta": "A",
+    "explicacion": "El aprendizaje cooperativo se basa en la interdependencia positiva y la responsabilidad individual: nadie logra la meta sin el aporte de los demás. Sentarse juntos sin depender unos de otros, delegar en el más aventajado o calificar igual un producto común no garantizan que todos participen y aprendan.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En didáctica, el andamiaje consiste en:",
+    "opciones": [
+      "darle al estudiante la respuesta correcta cuando se bloquea para evitar que se frustre",
+      "mantener el mismo nivel de ayuda durante todo el año para asegurar el aprendizaje",
+      "ofrecer apoyos temporales que se retiran a medida que el estudiante gana autonomía",
+      "dejar que el estudiante resuelva solo la tarea desde el principio para que sea autónomo"
+    ],
+    "correcta": "C",
+    "explicacion": "El andamiaje es una ayuda ajustada a lo que el estudiante necesita, que se va retirando progresivamente hasta que puede hacerlo solo. Dar la respuesta le quita la oportunidad de aprender, una ayuda que no se retira genera dependencia y dejarlo solo desde el inicio ignora que todavía necesita apoyo.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para enseñar a resolver problemas, una docente resuelve uno en el tablero mientras dice en voz alta lo que piensa: qué datos tiene, qué estrategia elige y cómo verifica el resultado. ¿Qué busca principalmente con esta estrategia?",
+    "opciones": [
+      "Demostrar ante el curso que ella domina con seguridad el tema de la clase",
+      "Hacer visibles los procesos de pensamiento que los estudiantes deben aprender",
+      "Avanzar más rápido en el programa al resolver ella misma los ejercicios",
+      "Que los estudiantes copien la solución completa en el cuaderno para estudiarla"
+    ],
+    "correcta": "B",
+    "explicacion": "El modelado con pensamiento en voz alta muestra cómo razona un experto: qué se pregunta, cómo decide y cómo verifica. Así los estudiantes pueden imitar ese proceso. No se trata de demostrar dominio, de ahorrar tiempo ni de que copien una solución.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "En una clase de ciencias naturales sobre las plantas, ¿qué pregunta promueve más el pensamiento de orden superior?",
+    "opciones": [
+      "¿Cómo se llama el proceso con el que las plantas fabrican su alimento?",
+      "¿Qué le pasaría a una planta que dejamos varios días sin luz, y por qué?",
+      "¿Cuáles son las partes principales de una planta y cuál es su función?",
+      "¿En qué parte de la planta se encuentra la clorofila y de qué color es?"
+    ],
+    "correcta": "B",
+    "explicacion": "La primera pregunta pide predecir y explicar una situación nueva aplicando lo aprendido sobre la fotosíntesis, lo que exige razonar. Las otras piden recordar un nombre, enumerar partes y funciones o ubicar un dato: son preguntas de memoria.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Un estudiante comete un error frecuente al resolver un ejercicio. ¿Cuál es la estrategia más formativa?",
+    "opciones": [
+      "Marcar el error en rojo y escribir al lado el procedimiento correcto completo",
+      "No mencionar el error para que el estudiante no se desmotive con la materia",
+      "Pedirle que repita el ejercicio correcto varias veces hasta memorizarlo",
+      "Analizar con él su razonamiento para que identifique dónde y por qué falló"
+    ],
+    "correcta": "D",
+    "explicacion": "El error es una fuente de información sobre cómo piensa el estudiante; analizarlo con él le permite entender qué falló y corregir su idea. Escribir la respuesta correcta no muestra el origen del error, ignorarlo lo deja intacto y repetir de memoria no corrige la comprensión.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes actividades favorece más la metacognición de los estudiantes?",
+    "opciones": [
+      "Al terminar una tarea, explicar qué estrategia usaron, qué les funcionó y qué cambiarían",
+      "Resolver una guía con muchos ejercicios del mismo tipo para afianzar el procedimiento",
+      "Copiar en el cuaderno el resumen de la clase que el docente escribió en el tablero",
+      "Responder al final de la clase un quiz corto con preguntas sobre los conceptos vistos"
+    ],
+    "correcta": "A",
+    "explicacion": "La metacognición es reflexionar sobre el propio aprendizaje: cómo se abordó una tarea, qué funcionó y qué se podría mejorar. Ejercitar un procedimiento, copiar un resumen o responder un quiz pueden ser útiles, pero no llevan a los estudiantes a pensar sobre su forma de aprender.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿En qué consiste la estrategia conocida como aula invertida?",
+    "opciones": [
+      "El docente explica el tema en clase y los ejercicios de aplicación se resuelven en la casa",
+      "Los estudiantes preparan y dictan las clases en lugar del docente durante todo el periodo",
+      "Los estudiantes revisan el material antes de clase y en el aula se dedican a aplicarlo y discutirlo",
+      "Se elimina por completo la explicación del docente y los estudiantes aprenden solos en casa"
+    ],
+    "correcta": "C",
+    "explicacion": "En el aula invertida, el primer contacto con el contenido (videos, lecturas) ocurre antes de la clase, y el tiempo presencial se usa para aplicar, resolver dudas y discutir con el acompañamiento del docente. Lo que describe la segunda opción es el esquema tradicional, y el docente no desaparece ni se convierte en espectador.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Una docente de tercer grado va a iniciar el tema de fracciones. ¿Qué estrategia es la más adecuada para empezar?",
+    "opciones": [
+      "Presentar la definición formal de fracción y pedir que los estudiantes la copien",
+      "Usar material concreto, como tiras de papel o regletas, para representar partes de un todo",
+      "Pedir que memoricen una tabla con las fracciones equivalentes más comunes",
+      "Resolver en el cuaderno operaciones de suma con fracciones de igual denominador"
+    ],
+    "correcta": "B",
+    "explicacion": "En los primeros grados, la comprensión de las fracciones se construye mejor manipulando material que muestre las partes de un todo, antes de pasar a los símbolos y a las operaciones. La definición formal, la memorización y las operaciones tempranas ocultan el sentido del concepto.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿En cuál de los siguientes casos resulta más adecuada una exposición breve del docente?",
+    "opciones": [
+      "Durante toda la clase, para alcanzar a cubrir más contenidos del programa del periodo",
+      "Como estrategia principal en todas las áreas, porque es la forma más ordenada de enseñar",
+      "Para presentar información nueva y organizada que los estudiantes aplicarán enseguida",
+      "Al final de cada clase, para repetir lo que los estudiantes ya hicieron en las actividades"
+    ],
+    "correcta": "C",
+    "explicacion": "Una explicación breve y bien estructurada es útil para introducir información nueva, siempre que se combine con actividades en las que los estudiantes la usen. Exponer toda la clase o convertirlo en la estrategia principal limita la participación, y repetir al final lo ya trabajado no es su mejor uso.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad muestra mejor que los estudiantes transfieren lo que aprendieron sobre porcentajes a situaciones nuevas?",
+    "opciones": [
+      "Repetir los ejercicios del ejemplo de la clase cambiando solamente los números",
+      "Explicar con sus palabras la fórmula para calcular el porcentaje de una cantidad",
+      "Resolver de nuevo la guía de la clase anterior, esta vez sin mirar el cuaderno",
+      "Analizar si en una compra conviene más un descuento del 20 % o una promoción de 2x1"
+    ],
+    "correcta": "D",
+    "explicacion": "Transferir es usar lo aprendido en una situación distinta de la que se practicó; comparar dos promociones reales exige decidir cómo aplicar los porcentajes. Cambiar los números, explicar la fórmula o repetir la guía muestran dominio del procedimiento en la misma situación, no transferencia.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En el aprendizaje basado en proyectos, ¿cuál de las siguientes características es esencial?",
+    "opciones": [
+      "Que los estudiantes elaboren un producto que responda a una pregunta o necesidad real",
+      "Que el proyecto se desarrolle durante todo el año escolar en todas las áreas",
+      "Que cada estudiante desarrolle su propio proyecto de forma individual",
+      "Que el docente defina con anticipación cada paso y el resultado del proyecto"
+    ],
+    "correcta": "A",
+    "explicacion": "Los proyectos se organizan alrededor de una pregunta o necesidad auténtica y culminan en un producto que se comparte. Su duración puede variar, suelen trabajarse en equipo y, aunque el docente orienta, si define cada paso y el resultado, los estudiantes pierden la oportunidad de investigar y decidir.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué secuencia de trabajo corresponde a un enfoque de indagación en ciencias naturales?",
+    "opciones": [
+      "Leer la teoría, reproducir el experimento del libro y responder el cuestionario",
+      "Ver un video sobre el fenómeno y elaborar un resumen con las ideas principales",
+      "Memorizar los pasos del método científico y aplicarlos en una evaluación escrita",
+      "Plantear una pregunta, formular hipótesis, experimentar, analizar los datos y concluir"
+    ],
+    "correcta": "D",
+    "explicacion": "La indagación parte de una pregunta y lleva a los estudiantes a proponer explicaciones, ponerlas a prueba y sacar conclusiones a partir de evidencias. Reproducir un experimento del libro con resultados conocidos, resumir un video o memorizar pasos no implica indagar.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Antes de leer con el curso un texto informativo sobre los volcanes, ¿qué estrategia apoya más la comprensión?",
+    "opciones": [
+      "Explorar el título y las imágenes, recordar lo que saben y definir para qué van a leer",
+      "Pedir que lean rápido y en silencio para alcanzar a terminar en el tiempo de la clase",
+      "Entregar el cuestionario de evaluación y pedirles que lean buscando las respuestas",
+      "Leer el texto completo en voz alta sin hacer pausas para no perder el hilo"
+    ],
+    "correcta": "A",
+    "explicacion": "Las estrategias previas a la lectura (anticipar con el título y las imágenes, activar conocimientos previos y fijar un propósito) preparan al lector para comprender. Leer con prisa, leer solo para buscar respuestas o leer sin pausas para conversar no apoyan la construcción de sentido.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Un docente usa en todas sus clases una plataforma de juegos de preguntas con puntajes y clasificaciones. ¿Cuál es el principal riesgo pedagógico de esa decisión?",
+    "opciones": [
+      "Que los estudiantes se distraigan con los colores y sonidos de la plataforma",
+      "Que los resultados obtenidos en los juegos no puedan usarse para la nota del periodo",
+      "Que la motivación dependa de los puntos y las actividades se limiten a recordar datos",
+      "Que la entrega de premios a los ganadores ocupe demasiado tiempo de la clase"
+    ],
+    "correcta": "C",
+    "explicacion": "El uso exclusivo de juegos de preguntas tiende a centrar la motivación en la competencia y a privilegiar preguntas de respuesta rápida, que miden memoria más que comprensión. Las distracciones, la nota o el tiempo de premiación son inconvenientes menores frente a ese efecto sobre el tipo de aprendizaje.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En un curso, los estudiantes tienen niveles de lectura muy distintos. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Entregar a todos el mismo texto y la misma tarea para garantizar un trato igualitario",
+      "Trabajar el mismo propósito con textos de distinta complejidad y apoyos según el nivel",
+      "Separar de forma permanente a los estudiantes en grupos según su nivel de lectura",
+      "Pedir que los estudiantes más avanzados expliquen siempre el texto a los demás"
+    ],
+    "correcta": "B",
+    "explicacion": "La enseñanza diferenciada mantiene un mismo propósito para todos y ajusta los materiales y los apoyos según las necesidades de cada estudiante. Dar lo mismo a todos ignora las diferencias, separar de forma permanente limita las expectativas y depender siempre de los más avanzados los sobrecarga y no garantiza el aprendizaje de los demás.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el principal propósito formativo de organizar un debate en clase?",
+    "opciones": [
+      "Determinar qué estudiantes tienen la opinión correcta sobre el tema",
+      "Desarrollar la argumentación y la escucha de posturas distintas",
+      "Reemplazar la evaluación escrita por una nota de participación oral",
+      "Ocupar el tiempo de clase con una actividad dinámica y entretenida"
+    ],
+    "correcta": "B",
+    "explicacion": "El debate busca que los estudiantes construyan argumentos, los sustenten y escuchen con respeto otras posturas. No pretende decidir quién tiene la razón, no es solo un mecanismo de calificación y su valor no se reduce a que sea dinámico.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes comprendan cómo se relacionan los conceptos de un tema, ¿qué estrategia es la más útil?",
+    "opciones": [
+      "Dictar las definiciones de cada concepto para que las tengan completas en el cuaderno",
+      "Pedir un resumen del capítulo del libro en el que aparecen los conceptos del tema",
+      "Construir con ellos un mapa conceptual que muestre las relaciones entre los conceptos",
+      "Hacer una sopa de letras en la que encuentren cada uno de los conceptos clave"
+    ],
+    "correcta": "C",
+    "explicacion": "Un mapa conceptual hace explícitas las relaciones entre conceptos y obliga a pensar cómo se conectan. Dictar definiciones o resumir el libro presenta los conceptos de forma aislada, y la sopa de letras solo exige reconocer palabras.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-didactica",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes recuerden un tema a largo plazo, ¿qué práctica es la más eficaz?",
+    "opciones": [
+      "Retomar el tema en sesiones cortas, distribuidas a lo largo de varias semanas",
+      "Concentrar todo el repaso en una sesión larga la noche antes del examen",
+      "Releer muchas veces el mismo resumen hasta sentir que ya se domina",
+      "Estudiar el tema una sola vez, pero con mucha profundidad y detalle"
+    ],
+    "correcta": "A",
+    "explicacion": "La práctica distribuida en el tiempo, que obliga a recuperar lo aprendido varias veces, favorece la retención a largo plazo. Concentrar el estudio en una sola sesión da resultados que se olvidan pronto, y releer el mismo resumen produce una falsa sensación de dominio.",
+    "fuentes": "Didáctica general: estrategias de enseñanza",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

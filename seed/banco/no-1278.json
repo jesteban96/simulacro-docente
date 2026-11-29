@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Qué regula el Decreto Ley 1278 de 2002?",
+    "opciones": [
+      "El sistema institucional de evaluación de los aprendizajes y la promoción de los estudiantes",
+      "El sistema nacional de convivencia escolar y la ruta de atención integral",
+      "El Estatuto de Profesionalización Docente: ingreso, permanencia, ascenso y retiro de los educadores",
+      "La organización del servicio educativo en niveles, ciclos y grados de la educación formal"
+    ],
+    "correcta": "C",
+    "explicacion": "El Decreto Ley 1278 de 2002 establece el Estatuto de Profesionalización Docente, que regula las relaciones del Estado con los docentes y directivos docentes en lo referente al ingreso, la permanencia, el ascenso y el retiro. La evaluación de estudiantes la regula el Decreto 1290 de 2009, la convivencia la Ley 1620 de 2013 y la organización por niveles la Ley 115 de 1994.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 1",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿A quiénes se aplica el Estatuto de Profesionalización Docente (Decreto Ley 1278 de 2002)?",
+    "opciones": [
+      "A los docentes y directivos docentes que se vinculen al servicio estatal a partir de su vigencia",
+      "A todos los docentes oficiales, sin importar la fecha en que se vincularon al servicio",
+      "Únicamente a los directivos docentes de los establecimientos educativos estatales",
+      "A los docentes de los colegios privados que cuenten con licencia de funcionamiento"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto Ley 1278 se aplica a quienes se vinculen a partir de su vigencia para desempeñar cargos docentes y directivos docentes al servicio del Estado. Quienes ya estaban vinculados conservan el régimen del Decreto 2277 de 1979, y el estatuto no rige a los docentes de colegios privados.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 2",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Los docentes oficiales vinculados antes de la entrada en vigencia del Decreto Ley 1278 de 2002 se rigen por:",
+    "opciones": [
+      "la Ley 115 de 1994",
+      "la Ley 715 de 2001",
+      "el Decreto 1290 de 2009",
+      "el Decreto 2277 de 1979"
+    ],
+    "correcta": "D",
+    "explicacion": "Los docentes vinculados antes del Decreto Ley 1278 continúan rigiéndose por el Estatuto Docente del Decreto 2277 de 1979. La Ley 115 es la ley general de educación, la Ley 715 regula competencias y recursos del sector, y el Decreto 1290 la evaluación de estudiantes: ninguna es el estatuto docente de quienes se vincularon antes.",
+    "fuentes": "Decreto 2277 de 1979; Decreto Ley 1278 de 2002, art. 2",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿quiénes son directivos docentes?",
+    "opciones": [
+      "El rector, el docente orientador y el coordinador",
+      "El rector, el director rural y el coordinador",
+      "El rector, el secretario de educación y el coordinador",
+      "El rector, los jefes de área y el coordinador"
+    ],
+    "correcta": "B",
+    "explicacion": "El decreto define como directivos docentes a quienes desempeñan las funciones de dirección, planeación, coordinación, administración, orientación y programación en las instituciones: el director rural, el rector y el coordinador. El orientador y los jefes de área son docentes, y el secretario de educación es un cargo de la administración territorial.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 6",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿cómo se ingresa al servicio educativo estatal como docente o directivo docente de carrera?",
+    "opciones": [
+      "Por designación del alcalde",
+      "Por antigüedad en listas de espera",
+      "Por recomendación de la secretaría de educación",
+      "Mediante concurso"
+    ],
+    "correcta": "D",
+    "explicacion": "El estatuto establece que el ingreso al servicio educativo estatal se hace mediante concurso, que permite evaluar la aptitud, las competencias, la experiencia y las condiciones de personalidad de los aspirantes. La designación política, la antigüedad en listas o las recomendaciones no son mecanismos de ingreso a la carrera.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 8",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cómo está organizado el escalafón docente del Decreto Ley 1278 de 2002?",
+    "opciones": [
+      "En tres grados, cada uno con cuatro niveles salariales (A, B, C y D)",
+      "En catorce grados que se ascienden según el tiempo de servicio",
+      "En cinco grados, cada uno con tres niveles salariales",
+      "En dos grados que dependen solo del título profesional"
+    ],
+    "correcta": "A",
+    "explicacion": "El escalafón del Decreto Ley 1278 tiene tres grados, definidos por la formación académica, y cada grado tiene cuatro niveles salariales (A, B, C y D). Los catorce grados corresponden al escalafón del Decreto 2277 de 1979.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿en qué grado del escalafón se inscribe un normalista superior que supera el periodo de prueba?",
+    "opciones": [
+      "Grado 2",
+      "Grado 3",
+      "Grado 1",
+      "No puede inscribirse en el escalafón"
+    ],
+    "correcta": "C",
+    "explicacion": "El grado 1 corresponde a los normalistas superiores; el grado 2, a los licenciados en educación o profesionales con formación pedagógica; y el grado 3, a licenciados o profesionales con maestría o doctorado. El normalista superior sí puede inscribirse.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 21",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿qué requisito de formación se exige para el grado 3 del escalafón?",
+    "opciones": [
+      "Título de especialización en educación otorgado por una universidad acreditada",
+      "Título de maestría o doctorado en un área afín a su especialidad o desempeño",
+      "Título de licenciatura y una experiencia mínima de diez años en el aula",
+      "Título de normalista superior y una especialización en pedagogía"
+    ],
+    "correcta": "B",
+    "explicacion": "Para el grado 3 se exige ser licenciado en educación o profesional y tener título de maestría o doctorado en un área afín a la especialidad o desempeño, o en un área considerada fundamental en el proceso de enseñanza-aprendizaje, además de los demás requisitos. Una especialización no basta para el grado 3, y la experiencia no reemplaza el título.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 21",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un profesional con título diferente al de licenciado en educación ingresa por concurso como docente. Según el Decreto Ley 1278 de 2002, al término del periodo de prueba debe acreditar que:",
+    "opciones": [
+      "cursa o terminó un posgrado en educación, o realizó un programa de pedagogía",
+      "obtuvo un título de licenciatura en el área que enseña en la institución",
+      "aprobó un nuevo concurso de méritos para docentes no licenciados",
+      "acumuló por lo menos tres años de experiencia en instituciones privadas"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto exige a los profesionales no licenciados acreditar, al término del periodo de prueba, que cursan o han terminado un posgrado en educación, o que han realizado un programa de pedagogía bajo la responsabilidad de una institución de educación superior. No se les exige una licenciatura, un nuevo concurso ni experiencia adicional.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 12",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, el docente que obtiene una calificación satisfactoria en la evaluación del periodo de prueba:",
+    "opciones": [
+      "debe presentar un nuevo concurso de méritos",
+      "es inscrito en el escalafón docente",
+      "queda vinculado como docente provisional",
+      "asciende de manera automática al grado 3"
+    ],
+    "correcta": "B",
+    "explicacion": "Superado satisfactoriamente el periodo de prueba, el docente o directivo docente es inscrito en el escalafón docente, en el grado que le corresponda según su formación. No debe repetir el concurso, no pasa a provisionalidad y el grado depende de los títulos, no de un ascenso automático.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 31",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿qué ocurre con quien no supera satisfactoriamente la evaluación del periodo de prueba?",
+    "opciones": [
+      "Repite el periodo de prueba al año siguiente",
+      "Pasa a ser docente provisional en la misma plaza",
+      "Es retirado del servicio",
+      "Se inscribe en el grado 1 del escalafón"
+    ],
+    "correcta": "C",
+    "explicacion": "El decreto dispone que quien no supere satisfactoriamente la evaluación del periodo de prueba será retirado del servicio. El periodo de prueba no se repite, no hay conversión a provisionalidad y la inscripción en el escalafón requiere haberlo superado.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 31",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿quién realiza la evaluación anual de desempeño de los docentes?",
+    "opciones": [
+      "La Comisión Nacional del Servicio Civil",
+      "El Instituto Colombiano para la Evaluación de la Educación",
+      "El consejo de padres de familia de la institución",
+      "El rector o director rural del establecimiento educativo"
+    ],
+    "correcta": "D",
+    "explicacion": "La evaluación de desempeño de los docentes es anual y la realiza el rector o director del establecimiento educativo, como superior inmediato. La CNSC participa en los concursos y el ICFES en evaluaciones externas, pero ninguno de ellos ni el consejo de padres realiza esta evaluación.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 32",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿qué consecuencia tiene obtener una calificación inferior al 60 % en la evaluación de desempeño durante dos años consecutivos?",
+    "opciones": [
+      "La exclusión del escalafón y el retiro del servicio",
+      "La pérdida de un nivel salarial dentro del mismo grado",
+      "El traslado obligatorio a otra institución educativa",
+      "La obligación de repetir el periodo de prueba"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto establece que el docente o directivo docente que obtenga una calificación inferior al 60 % en la evaluación de desempeño durante dos años consecutivos será excluido del escalafón y retirado del servicio. No se prevé como consecuencia la pérdida de nivel, el traslado ni un nuevo periodo de prueba.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 32",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿para qué se realiza principalmente la evaluación de competencias?",
+    "opciones": [
+      "Para decidir el ingreso de los aspirantes al servicio educativo estatal",
+      "Para el ascenso de grado o la reubicación de nivel salarial en el escalafón",
+      "Para determinar el retiro del servicio de los docentes en propiedad",
+      "Para valorar los aprendizajes de los estudiantes de cada docente"
+    ],
+    "correcta": "B",
+    "explicacion": "La evaluación de competencias es la que permite ascender de grado o ser reubicado en un nivel salarial superior dentro del escalafón. El ingreso se decide por concurso, el retiro por bajo desempeño se asocia a la evaluación de desempeño y los aprendizajes de los estudiantes se evalúan con el SIEE.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 35",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, cuando un docente del grado 2 pasa del nivel salarial A al nivel B, sin cambiar de grado, se habla de:",
+    "opciones": [
+      "ascenso de grado",
+      "traslado",
+      "encargo",
+      "reubicación salarial"
+    ],
+    "correcta": "D",
+    "explicacion": "Pasar a un nivel salarial superior dentro del mismo grado es una reubicación; el ascenso implica cambiar de grado (por ejemplo, del 2 al 3) con base en nuevos títulos. El traslado es un cambio de lugar de trabajo y el encargo es una situación administrativa en la que se asumen las funciones de otro cargo.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 20",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, la función docente comprende, además de la asignación académica:",
+    "opciones": [
+      "funciones de tesorería y manejo de los recursos del fondo de servicios educativos",
+      "la vigilancia de los estudiantes fuera de la jornada escolar y en los fines de semana",
+      "actividades curriculares no lectivas, como atención a padres, planeación y evaluación institucional",
+      "la elaboración del presupuesto anual y la contratación de los servicios del establecimiento"
+    ],
+    "correcta": "C",
+    "explicacion": "El decreto define la función docente como la de carácter profesional que implica la realización de actividades de enseñanza-aprendizaje, así como actividades curriculares no lectivas complementarias: atención a la comunidad, en especial a los padres, actividades de formación, planeación, evaluación institucional, dirección y orientación de estudiantes y reuniones de profesores, entre otras. Las funciones financieras y de contratación no hacen parte de ella.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 4",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿cuál es la función del coordinador?",
+    "opciones": [
+      "Presidir el comité escolar de convivencia cuando el rector delegue esa función",
+      "Auxiliar al rector en funciones de disciplina o en funciones académicas o curriculares no lectivas",
+      "Representar a los docentes ante el consejo directivo de la institución educativa",
+      "Evaluar el desempeño anual del rector y presentar el informe a la secretaría de educación"
+    ],
+    "correcta": "B",
+    "explicacion": "El coordinador auxilia y colabora con el rector en las labores propias de su cargo y en funciones de disciplina de los alumnos o en funciones académicas o curriculares no lectivas. El comité escolar de convivencia lo preside el rector según la Ley 1620 de 2013, y el coordinador no representa a los docentes ni evalúa al rector.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 6",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1278",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto Ley 1278 de 2002, ¿cuál es la responsabilidad de los rectores y directores rurales?",
+    "opciones": [
+      "Dirigir técnica, pedagógica y administrativamente la labor de un establecimiento educativo",
+      "Presidir las comisiones de evaluación de cada una de las áreas del plan de estudios",
+      "Dictar la asignación académica de las áreas que no tienen docente en la institución",
+      "Diseñar los instrumentos de la evaluación de competencias de los docentes del país"
+    ],
+    "correcta": "A",
+    "explicacion": "El decreto señala que los rectores y directores rurales tienen la responsabilidad de dirigir técnica, pedagógica y administrativamente la labor de un establecimiento educativo, una función de carácter profesional basada en el liderazgo y la administración. Las demás opciones no corresponden a las funciones que el decreto asigna a ese cargo.",
+    "fuentes": "Decreto Ley 1278 de 2002, art. 6",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  }
+]

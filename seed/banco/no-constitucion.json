@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 1 de la Constitución Política, Colombia es:",
+    "opciones": [
+      "un Estado federal, compuesto por departamentos autónomos con constitución propia",
+      "un Estado confesional, que reconoce una religión oficial en la educación pública",
+      "un Estado de derecho centralizado, sin autonomía para las entidades territoriales",
+      "un Estado social de derecho, organizado en forma de república unitaria, descentralizada y pluralista"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 1 define a Colombia como un Estado social de derecho, organizado en forma de república unitaria, descentralizada, con autonomía de sus entidades territoriales, democrática, participativa y pluralista, fundada en el respeto de la dignidad humana. No es federal ni confesional, y reconoce autonomía a las entidades territoriales.",
+    "fuentes": "Constitución Política de Colombia, art. 1",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "De acuerdo con el artículo 67 de la Constitución, ¿quiénes son responsables de la educación?",
+    "opciones": [
+      "Únicamente el Estado, a través del Ministerio de Educación",
+      "Las instituciones educativas y los docentes",
+      "El Estado, la sociedad y la familia",
+      "La familia, como primera y única responsable"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 67 establece que el Estado, la sociedad y la familia son responsables de la educación. La responsabilidad no recae solo en el Estado, en las instituciones o en la familia: es compartida.",
+    "fuentes": "Constitución Política de Colombia, art. 67",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 67 de la Constitución, la educación en las instituciones del Estado:",
+    "opciones": [
+      "es gratuita, sin perjuicio del cobro de derechos académicos a quienes puedan sufragarlos",
+      "es gratuita solo para los estudiantes de los estratos uno y dos de cada municipio",
+      "puede cobrarse a todas las familias, según lo decida el consejo directivo",
+      "es gratuita únicamente en el nivel de preescolar y en el grado primero"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 67 dispone que la educación será gratuita en las instituciones del Estado, sin perjuicio del cobro de derechos académicos a quienes puedan sufragarlos. La Constitución no limita la gratuidad a ciertos estratos o grados, ni deja el cobro a decisión de cada institución.",
+    "fuentes": "Constitución Política de Colombia, art. 67",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 44 de la Constitución, los derechos de los niños:",
+    "opciones": [
+      "están al mismo nivel que los derechos de los adultos",
+      "prevalecen sobre los derechos de los demás",
+      "dependen de lo que decidan sus padres o representantes",
+      "se reconocen únicamente a partir de los siete años"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 44 enumera los derechos fundamentales de los niños y establece expresamente que sus derechos prevalecen sobre los derechos de los demás. No se condicionan a la decisión de los padres ni a una edad mínima.",
+    "fuentes": "Constitución Política de Colombia, art. 44",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 68 de la Constitución, en los establecimientos educativos del Estado:",
+    "opciones": [
+      "la educación religiosa es obligatoria para todos los estudiantes",
+      "ninguna persona podrá ser obligada a recibir educación religiosa",
+      "está prohibido enseñar cualquier contenido relacionado con religiones",
+      "cada docente decide si sus estudiantes reciben formación religiosa"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 68 dispone que en los establecimientos del Estado ninguna persona podrá ser obligada a recibir educación religiosa. Eso no prohíbe el área (la educación religiosa es un área de la Ley 115), pero sí obligar a recibirla, y la decisión no depende del docente.",
+    "fuentes": "Constitución Política de Colombia, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 68 de la Constitución, la enseñanza estará a cargo de personas:",
+    "opciones": [
+      "de reconocida idoneidad ética y pedagógica",
+      "con título de posgrado en el área que enseñan",
+      "con al menos cinco años de experiencia docente",
+      "inscritas en el escalafón docente nacional"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 68 establece que la enseñanza estará a cargo de personas de reconocida idoneidad ética y pedagógica, y que la ley garantizará la profesionalización y dignificación de la actividad docente. El artículo no exige posgrados ni años de experiencia, y el escalafón docente es una figura que regulan las leyes y decretos, no este artículo.",
+    "fuentes": "Constitución Política de Colombia, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "El artículo 41 de la Constitución establece que en todas las instituciones de educación, oficiales o privadas, será obligatorio:",
+    "opciones": [
+      "la enseñanza de una segunda lengua extranjera",
+      "la práctica diaria de un deporte de competencia",
+      "el estudio de la historia de cada departamento",
+      "el estudio de la Constitución y la instrucción cívica"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 41 ordena que en todas las instituciones de educación, oficiales o privadas, sean obligatorios el estudio de la Constitución y la instrucción cívica, y que se fomenten prácticas democráticas para aprender los principios y valores de la participación ciudadana.",
+    "fuentes": "Constitución Política de Colombia, art. 41",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Qué reconoce y protege el Estado colombiano según el artículo 7 de la Constitución?",
+    "opciones": [
+      "La unidad de lengua y de religión en el territorio",
+      "La cultura de la región andina como cultura nacional",
+      "La diversidad étnica y cultural de la Nación",
+      "Únicamente las tradiciones de los pueblos indígenas"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 7 dispone que el Estado reconoce y protege la diversidad étnica y cultural de la Nación colombiana. No impone una lengua o religión única, no privilegia una región y no se limita a los pueblos indígenas.",
+    "fuentes": "Constitución Política de Colombia, art. 7",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 10 de la Constitución, la enseñanza que se imparta en las comunidades con tradiciones lingüísticas propias será:",
+    "opciones": [
+      "exclusivamente en castellano",
+      "bilingüe",
+      "exclusivamente en la lengua propia",
+      "en castellano y en inglés"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 10 establece que el castellano es el idioma oficial, que las lenguas de los grupos étnicos también son oficiales en sus territorios y que la enseñanza en las comunidades con tradiciones lingüísticas propias será bilingüe.",
+    "fuentes": "Constitución Política de Colombia, art. 10",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un manual de convivencia prohíbe a los estudiantes llevar el cabello largo o teñido. ¿Qué derecho fundamental podría estar en tensión con esa norma?",
+    "opciones": [
+      "El derecho de petición ante autoridades",
+      "El derecho a la libertad de conciencia",
+      "El libre desarrollo de la personalidad",
+      "El derecho a la libre asociación"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 16 de la Constitución consagra el derecho al libre desarrollo de la personalidad, sin más limitaciones que las que imponen los derechos de los demás y el orden jurídico. Las normas sobre la apariencia personal de los estudiantes tienen relación directa con ese derecho. La libertad de conciencia protege las convicciones y creencias, y los demás derechos no se relacionan con esta situación.",
+    "fuentes": "Constitución Política de Colombia, art. 16",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Una madre de familia radica por escrito una solicitud ante la rectoría y, tras varias semanas, no ha recibido respuesta. ¿Qué derecho constitucional ampara su solicitud de obtener una pronta resolución?",
+    "opciones": [
+      "El derecho a la libre expresión",
+      "El derecho al buen nombre",
+      "El derecho a la libre circulación",
+      "El derecho de petición"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 23 reconoce a toda persona el derecho a presentar peticiones respetuosas a las autoridades por motivos de interés general o particular y a obtener pronta resolución. Las demás opciones son derechos distintos que no regulan la respuesta a una solicitud.",
+    "fuentes": "Constitución Política de Colombia, art. 23",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué mecanismo consagra el artículo 86 de la Constitución para reclamar ante los jueces la protección inmediata de los derechos fundamentales?",
+    "opciones": [
+      "La acción de tutela",
+      "La acción de cumplimiento",
+      "La revocatoria del mandato",
+      "El cabildo abierto"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 86 establece la acción de tutela, que toda persona puede ejercer para reclamar ante los jueces la protección inmediata de sus derechos fundamentales cuando resulten vulnerados o amenazados. La acción de cumplimiento busca que se cumpla una ley o un acto administrativo, y la revocatoria y el cabildo son mecanismos de participación.",
+    "fuentes": "Constitución Política de Colombia, art. 86",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "El artículo 27 de la Constitución garantiza las libertades de:",
+    "opciones": [
+      "prensa, culto, reunión y asociación sindical",
+      "empresa, comercio, industria y competencia",
+      "circulación, residencia, domicilio y viaje",
+      "enseñanza, aprendizaje, investigación y cátedra"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 27 dispone que el Estado garantiza las libertades de enseñanza, aprendizaje, investigación y cátedra. Las demás libertades existen en la Constitución, pero están consagradas en otros artículos.",
+    "fuentes": "Constitución Política de Colombia, art. 27",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el artículo 68 de la Constitución, ¿cuál de las siguientes es una obligación especial del Estado en materia educativa?",
+    "opciones": [
+      "La financiación total de los establecimientos educativos fundados por particulares",
+      "La erradicación del analfabetismo y la educación de personas con limitaciones o con capacidades excepcionales",
+      "La definición de un único modelo pedagógico obligatorio para todas las instituciones",
+      "La designación de los rectores de los colegios privados en cada entidad territorial"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 68 señala que la erradicación del analfabetismo y la educación de personas con limitaciones físicas o mentales, o con capacidades excepcionales, son obligaciones especiales del Estado. Los particulares pueden fundar establecimientos, pero el Estado no los financia totalmente ni designa sus rectores, y la libertad de enseñanza impide imponer un modelo pedagógico único.",
+    "fuentes": "Constitución Política de Colombia, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 68 de la Constitución, los integrantes de los grupos étnicos tienen derecho a:",
+    "opciones": [
+      "estudiar únicamente en instituciones ubicadas en sus territorios",
+      "ser eximidos de las áreas obligatorias del plan de estudios",
+      "una formación que respete y desarrolle su identidad cultural",
+      "recibir la educación exclusivamente en la lengua castellana"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 68 establece que los integrantes de los grupos étnicos tienen derecho a una formación que respete y desarrolle su identidad cultural. No se les restringe a estudiar en sus territorios, no se les exime de las áreas obligatorias y, según el artículo 10, la educación en sus comunidades es bilingüe.",
+    "fuentes": "Constitución Política de Colombia, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el artículo 67 de la Constitución, la educación tiene un doble carácter. ¿Cuál es?",
+    "opciones": [
+      "Es un derecho de la persona y un servicio público que tiene una función social",
+      "Es un deber de los padres y una actividad comercial regulada por el Estado",
+      "Es un privilegio de quienes pueden pagarla y una obligación de los municipios",
+      "Es una actividad privada y una competencia exclusiva de la Nación"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 67 dispone que la educación es un derecho de la persona y un servicio público que tiene una función social, con la que se busca el acceso al conocimiento, a la ciencia, a la técnica y a los demás bienes y valores de la cultura. No se define como actividad comercial, privilegio ni actividad privada.",
+    "fuentes": "Constitución Política de Colombia, art. 67",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "El artículo 68 de la Constitución dispone que, en la dirección de las instituciones de educación, participará:",
+    "opciones": [
+      "la comunidad educativa",
+      "la asociación de egresados",
+      "la junta administradora local",
+      "el consejo municipal de política social"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 68 establece que la comunidad educativa participará en la dirección de las instituciones de educación. Esa participación se concreta, por ejemplo, en el gobierno escolar que regula la Ley 115 de 1994, con representación de docentes, estudiantes, padres y egresados.",
+    "fuentes": "Constitución Política de Colombia, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes es un mecanismo de participación del pueblo en ejercicio de su soberanía, según el artículo 103 de la Constitución?",
+    "opciones": [
+      "La acción de tutela",
+      "El cabildo abierto",
+      "El derecho de petición",
+      "La acción de cumplimiento"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 103 enumera como mecanismos de participación el voto, el plebiscito, el referendo, la consulta popular, el cabildo abierto, la iniciativa legislativa y la revocatoria del mandato. La tutela, el derecho de petición y la acción de cumplimiento son mecanismos de protección de derechos, consagrados en otros artículos.",
+    "fuentes": "Constitución Política de Colombia, art. 103",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-constitucion",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "El derecho de todas las personas a gozar de un ambiente sano, que sustenta la educación ambiental en las instituciones, está consagrado en el artículo:",
+    "opciones": [
+      "44 de la Constitución",
+      "86 de la Constitución",
+      "23 de la Constitución",
+      "79 de la Constitución"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 79 consagra el derecho de todas las personas a gozar de un ambiente sano y el deber del Estado de proteger la diversidad e integridad del ambiente y fomentar la educación para lograr esos fines. El 44 trata de los derechos de los niños, el 86 de la acción de tutela y el 23 del derecho de petición.",
+    "fuentes": "Constitución Política de Colombia, art. 79",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  }
+]

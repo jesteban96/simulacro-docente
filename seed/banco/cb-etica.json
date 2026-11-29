@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Una semana antes de la entrega de notas, la familia de un estudiante le lleva a usted un regalo costoso. ¿Qué hace?",
+    "opciones": [
+      "Aceptarlo, porque rechazar un regalo sería una ofensa para la familia del estudiante",
+      "Aceptarlo y compartirlo con los demás docentes del área para que no parezca personal",
+      "Agradecer el gesto y no aceptarlo, porque podría verse como un favor a cambio de la nota",
+      "Aceptarlo, aclarando a la familia que el regalo no va a influir en la nota del estudiante"
+    ],
+    "correcta": "C",
+    "explicacion": "Un regalo de valor en un momento de evaluación compromete la imparcialidad, o al menos su apariencia. Lo ético es agradecer y rechazarlo con cortesía. Aceptarlo, aunque se comparta o se aclare que no influirá, mantiene la duda sobre la objetividad de la nota.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes de su curso le piden clases particulares pagadas para prepararse en la asignatura que usted mismo les dicta y califica. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Dárselas solo a quienes van perdiendo, para ayudarles a aprobar la asignatura",
+      "No dárselas, porque tendría un conflicto de interés al evaluarlos después",
+      "Dárselas, siempre que sea fuera de la institución y del horario escolar",
+      "Dárselas, si las familias firman una autorización para las clases"
+    ],
+    "correcta": "B",
+    "explicacion": "Cobrar a los propios estudiantes por clases de la asignatura que se les califica crea un conflicto de interés: quien paga podría esperar un trato distinto, y quien no puede pagar queda en desventaja. Ni la intención de ayudar, ni hacerlo fuera del colegio, ni la autorización de las familias eliminan ese conflicto.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante le contó que su familia está pasando por graves dificultades económicas. En la sala de profesores, un colega que no le dicta clase le pregunta por qué el estudiante anda tan decaído. ¿Qué hace?",
+    "opciones": [
+      "No contarle lo que sabe, porque es información confidencial que el colega no necesita",
+      "Contarle todo, porque entre docentes se puede compartir cualquier información",
+      "Contarle solo a él, porque es uno de los colegas de mayor confianza",
+      "Contarlo en el grupo de chat de docentes para buscar entre todos una ayuda"
+    ],
+    "correcta": "A",
+    "explicacion": "La información personal que un estudiante confía se maneja con reserva y solo se comparte con quien deba intervenir para ayudarlo (por ejemplo, orientación escolar). La curiosidad de un colega que no tiene relación con el caso no justifica revelarla, y difundirla en un chat expone al estudiante.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Una estudiante le confiesa que está pensando en hacerse daño y le pide que no se lo cuente a nadie. ¿Cuál es la actuación correcta?",
+    "opciones": [
+      "Guardar el secreto para no perder la confianza que la estudiante depositó en usted",
+      "Esperar a ver si la estudiante muestra otras señales de riesgo antes de contarle a alguien",
+      "Contarlo solo a las amigas más cercanas de la estudiante para que estén pendientes de ella",
+      "Explicarle que no puede guardar el secreto porque hay riesgo y activar la ruta de atención"
+    ],
+    "correcta": "D",
+    "explicacion": "La confidencialidad tiene un límite: cuando hay riesgo para la vida o la integridad, el docente debe actuar de inmediato, explicándole a la estudiante por qué y activando la ruta institucional (orientación escolar, directivas y familia). Guardar el secreto o esperar pone en peligro su vida, y delegar el cuidado en otras estudiantes es inadecuado.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un estudiante que llegó de otro país es llamado por algunos compañeros con apodos burlones referidos a su nacionalidad. ¿Qué hace usted?",
+    "opciones": [
+      "Hablar en privado con quienes se burlan y no tratar el tema con el resto del curso",
+      "Pedirle al estudiante que les cuente a sus compañeros sobre su país para que lo conozcan",
+      "Ubicar al estudiante junto a compañeros amables para que se sienta acompañado",
+      "Detener las burlas, explicar que son discriminación y trabajar el respeto con el curso"
+    ],
+    "correcta": "D",
+    "explicacion": "Las burlas por el origen nacional son una forma de discriminación que el docente debe detener y convertir en una oportunidad formativa sobre el respeto y la igualdad. Hablar solo en privado con quienes se burlan desaprovecha la oportunidad formativa con el curso, y pedirle al estudiante que se exponga o rodearlo de compañeros amables no detiene la discriminación ni la aborda.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Usted encontró un material didáctico muy bueno elaborado por otra docente y publicado en internet. Quiere usarlo en sus clases. ¿Qué es lo correcto?",
+    "opciones": [
+      "Fotocopiarlo y repartirlo sin indicar su origen, porque es de libre acceso",
+      "Presentarlo como propio en el portafolio de su evaluación de desempeño",
+      "Usarlo citando a la autora y respetando las condiciones de uso que ella indicó",
+      "Adaptarlo a su curso y presentarlo como una creación propia del área"
+    ],
+    "correcta": "C",
+    "explicacion": "Usar materiales de otros es legítimo si se reconoce la autoría y se respetan las condiciones de uso. Repartirlo sin indicar su origen omite la autoría aunque sea de libre acceso, y adaptarlo no autoriza presentarlo como propio, ni en el portafolio ni como creación del área.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Durante las vacaciones, un docente quiere llevarse a su casa dos computadores portátiles de la institución para uso de su familia. ¿Qué es lo correcto?",
+    "opciones": [
+      "No hacerlo, porque los bienes de la institución son públicos y deben usarse para sus fines",
+      "Llevárselos, porque en vacaciones ningún estudiante los está usando",
+      "Usarlos en casa y devolverlos en buen estado al regreso de vacaciones",
+      "Llevárselos si un colega del área de tecnología lo autoriza de palabra"
+    ],
+    "correcta": "A",
+    "explicacion": "Los bienes de una institución oficial son recursos públicos destinados a la educación; usarlos para fines personales es una falta, aunque no se estén usando o se devuelvan en buen estado. El permiso de un colega no tiene ningún valor para autorizarlo.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Se acercan las elecciones de alcalde y un docente quiere hablar del tema en clase. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Recomendar a los estudiantes el candidato que considera mejor para el municipio",
+      "Analizar las elecciones con varias posturas, sin promover a ningún candidato",
+      "Pedir a los estudiantes que convenzan a sus familias de votar por su candidato",
+      "Prohibir cualquier conversación sobre las elecciones dentro del aula de clase"
+    ],
+    "correcta": "B",
+    "explicacion": "Las elecciones son una oportunidad para formar en ciudadanía: analizar propuestas, el valor del voto y la deliberación. El docente no debe usar su posición para hacer proselitismo ante estudiantes que están bajo su autoridad. Prohibir el tema desaprovecha la oportunidad formativa.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Usted se entera de que un colega cobra dinero a los estudiantes para dejarlos presentar actividades de recuperación. ¿Qué hace?",
+    "opciones": [
+      "Hablar con los estudiantes para que dejen de pagar, sin hacer nada más al respecto",
+      "No intervenir, porque es un asunto entre el colega y sus estudiantes",
+      "Publicarlo en redes sociales para que toda la comunidad educativa se entere",
+      "Informarlo a las directivas o a la autoridad competente por los canales formales"
+    ],
+    "correcta": "D",
+    "explicacion": "Cobrar por las actividades de recuperación es una irregularidad grave que afecta los derechos de los estudiantes; quien la conoce debe informarla por los canales formales para que se investigue. Advertir solo a los estudiantes no detiene la práctica, callar la tolera y publicarlo en redes expone al colega sin el debido proceso.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Un colega le pide que firme una constancia de que él asistió a un taller de formación al que en realidad no fue. ¿Qué hace?",
+    "opciones": [
+      "Firmarla, porque el colega conoce bien los temas que se trataron en el taller",
+      "Firmarla solo si el colega se compromete a leer las memorias del taller",
+      "Negarse, porque certificar algo que no ocurrió es una falta grave de honestidad",
+      "Pedirle a otro docente que la firme en su lugar para no comprometerse"
+    ],
+    "correcta": "C",
+    "explicacion": "Certificar un hecho falso es deshonesto y puede tener consecuencias disciplinarias y legales, sin importar lo que el colega sepa del tema. Que el colega lea luego las memorias no cambia que no asistió, y pedirle a otro que firme traslada la falta a esa persona.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En la campaña para elegir personero, un candidato promete que los estudiantes podrán salir antes de la jornada todos los viernes. ¿Qué debería hacer el docente que acompaña el proceso?",
+    "opciones": [
+      "Retirar la candidatura del estudiante por presentar promesas imposibles de cumplir",
+      "Orientar al curso para analizar si las propuestas son viables y propias del cargo",
+      "Indicarle al curso por cuál de los candidatos debería votar en la elección",
+      "No intervenir en nada que tenga que ver con la elección del personero"
+    ],
+    "correcta": "B",
+    "explicacion": "La elección del personero es un ejercicio de formación ciudadana: el docente orienta a los estudiantes para que evalúen críticamente las propuestas (si son viables y si corresponden al cargo), sin decidir por ellos. Retirar la candidatura o indicar el voto vulnera la participación, y no intervenir pierde el sentido formativo.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un estudiante es objeto de burlas constantes de sus compañeros por su orientación sexual. ¿Cuál es la actuación más adecuada del docente?",
+    "opciones": [
+      "Proteger al estudiante y trabajar con el curso el respeto por la diversidad",
+      "Hablar en privado con los agresores y evitar que el tema se trate con el curso",
+      "Informar a la familia del estudiante sobre su orientación sexual para que intervenga",
+      "Remitir el caso a orientación escolar y no intervenir directamente en el aula"
+    ],
+    "correcta": "A",
+    "explicacion": "La escuela debe garantizar un entorno libre de discriminación: proteger al estudiante y trabajar con el grupo el respeto a la diversidad. Tratarlo solo en privado con los agresores o remitirlo a orientación sin intervenir en el aula deja intacto el ambiente que permite la discriminación, y revelar la orientación sexual del estudiante a su familia vulnera su intimidad.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Para un proyecto de ciencias, se pide a cada estudiante comprar materiales. Un estudiante le dice en privado que su familia no puede pagarlos. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Exigirle los materiales igual que a todos, para no dar un trato diferente",
+      "Eximirlo del proyecto y registrar la valoración mínima en esa actividad",
+      "Pedir al curso una colecta para el estudiante, explicando su situación",
+      "Ofrecerle una alternativa con materiales disponibles que le permita lograr el objetivo"
+    ],
+    "correcta": "D",
+    "explicacion": "La equidad implica ajustar las condiciones para que todos puedan aprender: una alternativa con materiales disponibles mantiene el objetivo sin excluirlo. Exigir lo mismo a quien no puede pagarlo es injusto, eximirlo con la nota mínima lo castiga por su situación económica y una colecta pública expone lo que contó en confianza.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 1,
+    "enunciado": "Varios estudiantes le envían solicitudes de amistad a su perfil personal en una red social. ¿Cuál es la actitud más adecuada?",
+    "opciones": [
+      "Comunicarse con ellos solo por canales institucionales y mantener separada su vida personal",
+      "Aceptar a todos los estudiantes, para conocerlos mejor fuera del contexto de la clase",
+      "Aceptarlos, pero responder solo los mensajes relacionados con la asignatura",
+      "Aceptarlos y usar esa red social como canal oficial para enviar las tareas"
+    ],
+    "correcta": "A",
+    "explicacion": "Mantener la relación con los estudiantes en canales institucionales protege a ambas partes y conserva límites profesionales claros. Aceptarlos, aunque se limiten los temas, mezcla la vida personal con la profesional, y usar una red personal como canal oficial expone a ambas partes y se aparta de los canales institucionales.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En su curso está el hijo de un compañero docente de la institución. ¿Cómo debe evaluarlo?",
+    "opciones": [
+      "Con más flexibilidad que a los demás, por consideración con el colega",
+      "Con más exigencia que a los demás, para que nadie piense que hay favoritismo",
+      "Con los mismos criterios y evidencias que utiliza para el resto del curso",
+      "Permitiendo que el colega revise y ajuste las notas de su propio hijo"
+    ],
+    "correcta": "C",
+    "explicacion": "La imparcialidad exige aplicar los mismos criterios a todos los estudiantes. Ser más flexible o más exigente por la relación con el padre es igualmente injusto, y permitir que el colega intervenga en las notas de su hijo es un conflicto de interés evidente.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 3,
+    "enunciado": "Un directivo le pide a usted promover a todos sus estudiantes, aunque varios no alcanzaron los desempeños, para mejorar los indicadores de la institución. ¿Qué hace?",
+    "opciones": [
+      "Promover a todos los estudiantes, porque es una instrucción de un superior",
+      "Expresar su desacuerdo y ceñirse a los criterios de evaluación y promoción del SIEE",
+      "Promover a todos ahora y compensar bajando las notas del periodo siguiente",
+      "Promover a todos, pero dejar constancia escrita de su desacuerdo"
+    ],
+    "correcta": "B",
+    "explicacion": "La promoción debe basarse en los criterios del sistema institucional de evaluación de los estudiantes (SIEE), que el Decreto 1290 de 2009 exige definir en cada institución. Una instrucción que los desconoce no los reemplaza: lo correcto es manifestar el desacuerdo y actuar conforme a ellos. Manipular las notas en otro periodo es deshonesto, y dejar constancia del desacuerdo no justifica aplicar una promoción contraria al SIEE.",
+    "fuentes": "Ética profesional; Decreto 1290 de 2009",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "Un padre de familia exige que retiren del curso a un estudiante porque escuchó que vive con VIH. ¿Cuál es la respuesta adecuada del docente?",
+    "opciones": [
+      "Atender la petición del padre, para proteger la salud de los demás estudiantes del curso",
+      "Explicarle que el estudiante tiene derecho a estudiar y a la reserva sobre su salud",
+      "Informar a las demás familias sobre la condición del estudiante para que decidan qué hacer",
+      "Ubicar al estudiante en un puesto aparte del resto del curso mientras se aclara la situación"
+    ],
+    "correcta": "B",
+    "explicacion": "Excluir o aislar a un estudiante por su condición de salud es discriminatorio y vulnera su derecho a la educación; además, la información sobre su salud es reservada. La convivencia escolar cotidiana no implica riesgo de contagio. Por eso no se debe atender la petición, difundir la condición ni separar al estudiante.",
+    "fuentes": "Competencias comportamentales: ética profesional",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "cb-etica",
+    "module": "competencias_blandas",
+    "dificultad": 2,
+    "enunciado": "En un colegio oficial, un docente quiere iniciar todas sus clases con una oración de su religión y pedir a todos los estudiantes que participen. ¿Qué es lo correcto?",
+    "opciones": [
+      "Respetar la libertad de cultos y no imponer la oración a los estudiantes",
+      "Mantener la oración, porque la mayoría del curso comparte esa religión",
+      "Incluir la participación en la oración en la valoración de comportamiento",
+      "Pedir a quienes no quieran orar que salgan del salón durante la oración"
+    ],
+    "correcta": "A",
+    "explicacion": "La Constitución garantiza la libertad de cultos (art. 19): ningún estudiante puede ser obligado a participar en prácticas religiosas. Que la mayoría comparta la creencia no autoriza imponerla, calificar la participación es coercitivo y hacer salir a quienes no oran los señala y excluye.",
+    "fuentes": "Constitución Política de 1991, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

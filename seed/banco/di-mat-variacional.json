@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la solución del sistema x + y = 10, x − y = 4?",
+    "opciones": [
+      "x = 7, y = 3",
+      "x = 3, y = 7",
+      "x = 6, y = 4",
+      "x = 5, y = 5"
+    ],
+    "correcta": "A",
+    "explicacion": "Al sumar las dos ecuaciones se obtiene 2x = 14, de donde x = 7; al reemplazar, y = 10 − 7 = 3. Comprobación: 7 − 3 = 4. La pareja x = 3, y = 7 cumple la primera ecuación pero no la segunda (3 − 7 = −4).",
+    "fuentes": "Sistemas de ecuaciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el término 20 de la sucesión 5, 9, 13, 17, …?",
+    "opciones": [
+      "85",
+      "80",
+      "81",
+      "77"
+    ],
+    "correcta": "C",
+    "explicacion": "Es una sucesión aritmética con primer término 5 y diferencia 4, así que aₙ = 5 + 4(n − 1). Para n = 20: 5 + 4 × 19 = 81. Calcular 5 + 4 × 20 = 85 es un error frecuente, porque al primer término se le suman 19 diferencias, no 20.",
+    "fuentes": "Sucesiones aritméticas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el sexto término de la sucesión 3, 6, 12, 24, …?",
+    "opciones": [
+      "192",
+      "48",
+      "36",
+      "96"
+    ],
+    "correcta": "D",
+    "explicacion": "Es una sucesión geométrica con primer término 3 y razón 2: aₙ = 3 × 2ⁿ⁻¹. El sexto término es 3 × 2⁵ = 96. El valor 48 es el quinto término y 192 el séptimo; 36 resultaría de tratarla como aritmética con diferencia 6.",
+    "fuentes": "Sucesiones geométricas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el vértice de la parábola f(x) = x² − 6x + 5?",
+    "opciones": [
+      "(−3, 32)",
+      "(3, −4)",
+      "(3, 4)",
+      "(6, 5)"
+    ],
+    "correcta": "B",
+    "explicacion": "La abscisa del vértice es x = −b ÷ 2a = 6 ÷ 2 = 3, y f(3) = 9 − 18 + 5 = −4. Por tanto, el vértice es (3, −4). Usar x = −3 por un error de signo da (−3, 32).",
+    "fuentes": "Funciones cuadráticas: vértice",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la factorización de x² − 9?",
+    "opciones": [
+      "(x − 3)(x + 3)",
+      "(x − 3)²",
+      "(x + 3)²",
+      "(x − 9)(x + 1)"
+    ],
+    "correcta": "A",
+    "explicacion": "x² − 9 es una diferencia de cuadrados: a² − b² = (a − b)(a + b), con a = x y b = 3. (x − 3)² = x² − 6x + 9 y (x + 3)² = x² + 6x + 9 tienen término lineal, y (x − 9)(x + 1) = x² − 8x − 9.",
+    "fuentes": "Factorización",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es el conjunto solución de la inecuación 2x − 5 > 7?",
+    "opciones": [
+      "x < 6",
+      "x > 1",
+      "x > 6",
+      "x > 12"
+    ],
+    "correcta": "C",
+    "explicacion": "Se suma 5 a ambos lados: 2x > 12; luego se divide entre 2, que es positivo, por lo que el sentido de la desigualdad no cambia: x > 6. El sentido solo se invierte al multiplicar o dividir por un número negativo.",
+    "fuentes": "Inecuaciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es la ecuación de la recta que tiene pendiente 2 y corta al eje y en el punto (0, −3)?",
+    "opciones": [
+      "y = −3x + 2",
+      "y = 2x + 3",
+      "y = −2x − 3",
+      "y = 2x − 3"
+    ],
+    "correcta": "D",
+    "explicacion": "La forma pendiente-intercepto es y = mx + b, con m = 2 y b = −3: y = 2x − 3. La segunda opción intercambia la pendiente y el intercepto, y las otras dos cambian un signo.",
+    "fuentes": "Función lineal: ecuación de la recta",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un taxi cobra un valor fijo de $4.000 más $1.200 por cada kilómetro recorrido. ¿Qué función representa el costo C de un viaje de x kilómetros?",
+    "opciones": [
+      "C(x) = 4.000x + 1.200",
+      "C(x) = 1.200x + 4.000",
+      "C(x) = 5.200x",
+      "C(x) = 1.200(x + 4.000)"
+    ],
+    "correcta": "B",
+    "explicacion": "El valor fijo es el término independiente y el costo por kilómetro multiplica a x: C(x) = 1.200x + 4.000. La segunda opción invierte los papeles, la tercera trata el cobro fijo como si se pagara por kilómetro y la cuarta multiplica el valor fijo por 1.200.",
+    "fuentes": "Modelación con funciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Qué se puede afirmar sobre las soluciones de la ecuación x² + 2x + 5 = 0?",
+    "opciones": [
+      "Tiene dos soluciones reales distintas",
+      "Tiene una única solución real",
+      "Tiene dos soluciones reales negativas",
+      "No tiene soluciones reales"
+    ],
+    "correcta": "D",
+    "explicacion": "El discriminante es b² − 4ac = 4 − 20 = −16. Como es negativo, la ecuación no tiene soluciones reales (sus soluciones son complejas). Un discriminante positivo indicaría dos soluciones reales distintas y uno igual a cero, una única solución real; que los coeficientes sean positivos no basta para que haya soluciones negativas.",
+    "fuentes": "Ecuaciones cuadráticas: discriminante",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una población de bacterias se duplica cada hora. Si al inicio hay 500 bacterias, ¿cuántas habrá después de 4 horas?",
+    "opciones": [
+      "8.000",
+      "4.000",
+      "2.500",
+      "1.000"
+    ],
+    "correcta": "A",
+    "explicacion": "El crecimiento es exponencial: P(t) = 500 × 2ᵗ. Para t = 4, P = 500 × 16 = 8.000. El valor 4.000 corresponde a 3 horas, y 2.500 resulta de un crecimiento lineal (sumar 500 cada hora).",
+    "fuentes": "Funciones exponenciales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuál es el valor de log₂ 32?",
+    "opciones": [
+      "16",
+      "6",
+      "5",
+      "2,5"
+    ],
+    "correcta": "C",
+    "explicacion": "log₂ 32 es el exponente al que hay que elevar 2 para obtener 32. Como 2⁵ = 32, el valor es 5. El 16 resulta de dividir 32 entre 2.",
+    "fuentes": "Logaritmos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la fórmula del área del triángulo, A = (b × h) ÷ 2, ¿cuál es la expresión correcta para la altura h?",
+    "opciones": [
+      "h = A ÷ (2b)",
+      "h = 2A ÷ b",
+      "h = 2b ÷ A",
+      "h = (A × b) ÷ 2"
+    ],
+    "correcta": "B",
+    "explicacion": "Se multiplica por 2 ambos lados (2A = b × h) y luego se divide entre b: h = 2A ÷ b. La expresión A ÷ (2b) divide en lugar de multiplicar por 2, y las otras invierten o mezclan operaciones.",
+    "fuentes": "Despeje de variables en fórmulas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si f(x) = 3x² − 2x + 1, ¿cuál es el valor de f(−2)?",
+    "opciones": [
+      "9",
+      "−7",
+      "17",
+      "13"
+    ],
+    "correcta": "C",
+    "explicacion": "f(−2) = 3(−2)² − 2(−2) + 1 = 3 × 4 + 4 + 1 = 17. Olvidar que −2(−2) es positivo da 12 − 4 + 1 = 9, un error de signos frecuente.",
+    "fuentes": "Evaluación de funciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuál es la pendiente de una recta perpendicular a y = −3x + 7?",
+    "opciones": [
+      "1/3",
+      "−3",
+      "3",
+      "−1/3"
+    ],
+    "correcta": "A",
+    "explicacion": "Dos rectas no verticales son perpendiculares si el producto de sus pendientes es −1. Si una pendiente es −3, la perpendicular tiene pendiente 1/3, porque (−3) × (1/3) = −1. La pendiente −3 corresponde a una recta paralela.",
+    "fuentes": "Geometría analítica: rectas perpendiculares",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Con palillos se forma una fila de cuadrados unidos: 1 cuadrado usa 4 palillos, 2 cuadrados usan 7 y 3 cuadrados usan 10. ¿Qué expresión indica el número de palillos para n cuadrados?",
+    "opciones": [
+      "4n",
+      "3n",
+      "n + 3",
+      "3n + 1"
+    ],
+    "correcta": "D",
+    "explicacion": "Cada cuadrado nuevo agrega 3 palillos, porque comparte uno con el anterior; el primer cuadrado necesita uno adicional. Por eso, el número de palillos es 3n + 1 (con n = 3: 10). La expresión 4n supone cuadrados separados.",
+    "fuentes": "Patrones y generalización",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes funciones representa una relación de proporcionalidad directa entre x y y?",
+    "opciones": [
+      "y = 5x + 2",
+      "y = 5x",
+      "y = 5/x",
+      "y = x² + 5"
+    ],
+    "correcta": "B",
+    "explicacion": "Hay proporcionalidad directa cuando y = kx, es decir, cuando el cociente y/x es constante y la gráfica es una recta que pasa por el origen. y = 5x + 2 es lineal pero no pasa por el origen, y = 5/x es una proporcionalidad inversa y y = x² + 5 es cuadrática.",
+    "fuentes": "Proporcionalidad directa como función",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-mat-variacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "El ahorro de un estudiante, en pesos, después de t semanas se modela con A(t) = 1.500t + 20.000. ¿Qué representa el número 1.500 en este modelo?",
+    "opciones": [
+      "Lo que el estudiante ahorra cada semana",
+      "El dinero que tenía ahorrado al comienzo",
+      "El total que habrá ahorrado al cabo de un año",
+      "El número de semanas que lleva ahorrando"
+    ],
+    "correcta": "A",
+    "explicacion": "En una función lineal, la pendiente indica la variación de la variable dependiente por cada unidad de la independiente: aquí, 1.500 pesos por semana. El 20.000 es el valor inicial (cuando t = 0) y t representa las semanas.",
+    "fuentes": "Interpretación de funciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

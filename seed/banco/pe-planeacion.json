@@ -1,0 +1,325 @@
+[
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, el esquema estructurado de las áreas obligatorias y fundamentales y de las áreas optativas, con sus respectivas asignaturas, se denomina:",
+    "opciones": [
+      "currículo",
+      "Proyecto Educativo Institucional",
+      "sistema institucional de evaluación",
+      "plan de estudios"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 79 de la Ley 115 define el plan de estudios como el esquema estructurado de las áreas obligatorias y fundamentales y de las áreas optativas con sus asignaturas. El currículo es un concepto más amplio, el PEI es el proyecto general de la institución y el sistema de evaluación lo regula el Decreto 1290 de 2009.",
+    "fuentes": "Ley 115 de 1994, art. 79",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "De acuerdo con la Ley 115 de 1994, el currículo es:",
+    "opciones": [
+      "el conjunto de criterios, planes, programas, metodologías y procesos para la formación integral",
+      "el listado de contenidos que cada docente debe enseñar en su área durante el año escolar",
+      "el conjunto de áreas obligatorias y fundamentales que fija el Ministerio para todos los grados",
+      "el documento que reúne los derechos, deberes y procedimientos de convivencia de la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 76 define el currículo como el conjunto de criterios, planes de estudio, programas, metodologías y procesos que contribuyen a la formación integral y a la construcción de la identidad cultural, incluidos los recursos para llevar a cabo el PEI. No se reduce a una lista de contenidos ni a las áreas obligatorias, y el documento de convivencia es el manual de convivencia.",
+    "fuentes": "Ley 115 de 1994, art. 76",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "En ejercicio de la autonomía escolar que reconoce la Ley 115 de 1994, una institución puede:",
+    "opciones": [
+      "suprimir áreas obligatorias que no considere pertinentes para el contexto de sus estudiantes",
+      "organizar las áreas, introducir asignaturas optativas y adaptar algunas áreas a las necesidades regionales",
+      "crear sus propios niveles educativos, distintos de los que establece la ley general de educación",
+      "definir requisitos propios para otorgar el título de bachiller, diferentes de los legales"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 77 permite a las instituciones, dentro de los lineamientos del Ministerio, organizar las áreas fundamentales, introducir asignaturas optativas, adaptar algunas áreas a las necesidades regionales y adoptar métodos de enseñanza. La autonomía no alcanza para suprimir áreas obligatorias, crear niveles distintos de los legales ni cambiar los requisitos de los títulos.",
+    "fuentes": "Ley 115 de 1994, art. 77",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Los Derechos Básicos de Aprendizaje (DBA) publicados por el Ministerio de Educación son:",
+    "opciones": [
+      "el plan de estudios obligatorio que reemplazó a los Estándares Básicos de Competencias",
+      "una prueba nacional que mide al final del año los aprendizajes de cada grado escolar",
+      "un conjunto de aprendizajes estructurantes por grado que sirven de referente para planear",
+      "el capítulo del manual de convivencia que recoge los derechos de los estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "Los DBA explicitan, grado a grado, aprendizajes estructurantes en varias áreas y sirven como referente para la planeación de aula. No son un plan de estudios obligatorio ni reemplazan a los Estándares, no son una prueba y no tienen relación con el manual de convivencia.",
+    "fuentes": "MEN, Derechos Básicos de Aprendizaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Los Estándares Básicos de Competencias del Ministerio de Educación están organizados por:",
+    "opciones": [
+      "conjuntos de grados, como de primero a tercero o de cuarto a quinto",
+      "cada grado por separado, desde el preescolar hasta el grado once",
+      "los cuatro periodos académicos del calendario escolar de cada año",
+      "los niveles de desempeño bajo, básico, alto y superior del Decreto 1290"
+    ],
+    "correcta": "A",
+    "explicacion": "Los Estándares se formulan por grupos de grados (1.° a 3.°, 4.° a 5.°, 6.° a 7.°, 8.° a 9.° y 10.° a 11.°), lo que da flexibilidad para distribuir los aprendizajes. La organización grado a grado es propia de los DBA, y los niveles de desempeño corresponden a la escala de valoración del Decreto 1290.",
+    "fuentes": "MEN, Estándares Básicos de Competencias (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Al planear una unidad didáctica, ¿cuál es el orden más coherente para tomar las decisiones?",
+    "opciones": [
+      "Escoger las actividades más llamativas y luego definir qué aprenderán los estudiantes",
+      "Seguir el orden del texto escolar y, al terminar la unidad, aplicar un examen final",
+      "Diseñar el examen final y luego usar sus mismas preguntas como actividades de clase",
+      "Definir los aprendizajes esperados, luego las evidencias de evaluación y después las actividades"
+    ],
+    "correcta": "D",
+    "explicacion": "Planear a partir de los aprendizajes esperados permite definir qué evidencias mostrarán que se alcanzaron y, en función de eso, elegir las actividades. Partir de actividades atractivas o del texto escolar puede dejar el aprendizaje sin dirección, y usar las preguntas del examen como actividades reduce la enseñanza a entrenar para la prueba.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Al iniciar el año, una prueba diagnóstica muestra que el curso no domina un aprendizaje previo necesario para la primera unidad. ¿Qué hace el docente?",
+    "opciones": [
+      "Seguir la planeación prevista, para no atrasarse en el programa del año",
+      "Pedir a las familias que refuercen el tema en la casa por su cuenta",
+      "Ajustar la planeación para incluir actividades que fortalezcan ese aprendizaje",
+      "Asignar un taller sobre el tema y continuar con la unidad al día siguiente"
+    ],
+    "correcta": "C",
+    "explicacion": "El diagnóstico sirve para planear: si falta un aprendizaje previo, hay que incorporarlo antes de avanzar. Seguir sin ajustes compromete lo que viene, trasladar la responsabilidad a las familias no garantiza el aprendizaje y un taller aislado sin acompañamiento difícilmente resuelve la dificultad.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "El desempeño esperado de una unidad es: “Argumenta su postura frente a un problema ambiental del municipio”. ¿Qué actividad de evaluación es la más coherente con ese desempeño?",
+    "opciones": [
+      "Responder un cuestionario de selección múltiple sobre conceptos ambientales",
+      "Escribir un texto en el que defienda una postura con razones y evidencias",
+      "Elaborar un mapa conceptual con los tipos de contaminación del municipio",
+      "Exponer ante el curso la definición de desarrollo sostenible y sus pilares"
+    ],
+    "correcta": "B",
+    "explicacion": "Si el desempeño es argumentar una postura, la evidencia debe pedir exactamente eso: defender una posición con razones y datos. El cuestionario, el mapa conceptual y la exposición de definiciones evalúan conocimientos útiles, pero no la capacidad de argumentar.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Un docente de una sede rural planea la unidad de fracciones para quinto grado. ¿Qué decisión contextualiza mejor el aprendizaje?",
+    "opciones": [
+      "Plantear problemas de la vida de la vereda, como repartir cosechas o medir terrenos",
+      "Usar solo los ejercicios del texto escolar, porque ya están organizados por niveles",
+      "Evitar los ejemplos cotidianos para que los estudiantes se concentren en el concepto",
+      "Trabajar primero todas las definiciones formales y dejar los problemas para el final"
+    ],
+    "correcta": "A",
+    "explicacion": "Contextualizar significa partir de situaciones significativas para los estudiantes; los problemas de su entorno dan sentido a las fracciones y facilitan su comprensión. Depender solo del texto, evitar lo cotidiano o aplazar los problemas desaprovecha la experiencia de los estudiantes.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "La institución debe desarrollar el proyecto de educación ambiental, que es de enseñanza obligatoria. De acuerdo con la Ley 115 de 1994, ¿cuál es la forma de incorporarlo al currículo?",
+    "opciones": [
+      "Crear una asignatura de educación ambiental con intensidad horaria y valoración propias",
+      "Asignarlo por completo al área de ciencias naturales, que es la más afín al tema",
+      "Desarrollarlo a través del plan de estudios, articulado con los desempeños de varias áreas",
+      "Concentrarlo en una semana ambiental al año, desligada de las clases regulares"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 14 de la Ley 115 establece que la formación en temas como la educación ambiental no exige una asignatura específica y que debe incorporarse al currículo y desarrollarse a través de todo el plan de estudios. Por eso se articula con varias áreas, en lugar de convertirlo en una asignatura, delegarlo a un área o reducirlo a un evento aislado.",
+    "fuentes": "Ley 115 de 1994, art. 14",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es la función principal del momento de inicio o exploración en una secuencia didáctica?",
+    "opciones": [
+      "Valorar con una nota lo que se aprendió durante la unidad",
+      "Activar los saberes previos y despertar el interés por el tema",
+      "Presentar de una vez todas las definiciones formales del tema",
+      "Asignar los ejercicios que se resolverán como tarea en casa"
+    ],
+    "correcta": "B",
+    "explicacion": "El inicio de una secuencia busca conectar con lo que los estudiantes ya saben y motivarlos hacia lo nuevo. Valorar lo aprendido corresponde al cierre, presentar todas las definiciones de entrada suprime la exploración y las tareas no son la función de ese momento.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "A mitad del periodo, un docente se da cuenta de que no alcanzará a desarrollar todos los temas que planeó. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Acelerar el ritmo y explicar los temas restantes en clases magistrales rápidas",
+      "Dejar los temas pendientes como talleres para que los estudiantes los hagan en casa",
+      "Mantener la planeación y trasladar al periodo siguiente lo que no alcance a ver",
+      "Priorizar los aprendizajes esenciales y ajustar la planeación del resto del periodo"
+    ],
+    "correcta": "D",
+    "explicacion": "La planeación es flexible: ante la falta de tiempo, se priorizan los aprendizajes estructurantes y se reorganiza lo que sigue. Acelerar sacrifica la comprensión, enviar los temas a la casa deja a los estudiantes sin acompañamiento y trasladar todo sin ajustes acumula el problema.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes enunciados está formulado como un desempeño, en términos de lo que el estudiante es capaz de hacer?",
+    "opciones": [
+      "Resuelve problemas de proporcionalidad en situaciones de compra y venta",
+      "Las razones, las proporciones y la regla de tres simple y compuesta",
+      "El docente explicará la regla de tres con ejemplos del entorno escolar",
+      "Unidad 3: razones y proporciones en el contexto de la economía local"
+    ],
+    "correcta": "A",
+    "explicacion": "Un desempeño describe una acción observable del estudiante en un contexto (resolver problemas de proporcionalidad en situaciones de compra y venta). Las demás opciones son una lista de contenidos, una acción del docente y el título de una unidad.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué órgano del gobierno escolar tiene entre sus funciones organizar el plan de estudios y orientar su ejecución?",
+    "opciones": [
+      "El consejo directivo",
+      "El consejo de padres",
+      "El consejo académico",
+      "El comité escolar de convivencia"
+    ],
+    "correcta": "C",
+    "explicacion": "El Decreto 1860 de 1994 asigna al consejo académico, como instancia superior para participar en la orientación pedagógica, el estudio del currículo y la organización del plan de estudios. El consejo directivo es la instancia de dirección, el consejo de padres es un órgano de participación de las familias y el comité de convivencia atiende la convivencia escolar.",
+    "fuentes": "Decreto 1860 de 1994 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué relación existe entre los Derechos Básicos de Aprendizaje (DBA) y los Estándares Básicos de Competencias?",
+    "opciones": [
+      "Los DBA reemplazaron a los Estándares, que ya no se usan como referente nacional",
+      "Los DBA precisan, grado a grado, aprendizajes que aportan al logro de los Estándares",
+      "Los Estándares rigen para la primaria y los DBA para la secundaria y la media",
+      "Son independientes: los DBA están pensados solo para preparar pruebas externas"
+    ],
+    "correcta": "B",
+    "explicacion": "Los DBA se construyeron en coherencia con los Lineamientos Curriculares y los Estándares, y concretan por grado aprendizajes que contribuyen a alcanzarlos: son complementarios. No los reemplazan, ambos referentes cubren varios grados y los DBA no fueron diseñados para preparar pruebas.",
+    "fuentes": "MEN, Derechos Básicos de Aprendizaje; Estándares Básicos de Competencias (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Al planear una clase, un docente quiere usar un video. ¿Cuál es el criterio más importante para elegirlo?",
+    "opciones": [
+      "Que tenga animaciones que capten la atención del curso",
+      "Que lo haya publicado una entidad reconocida",
+      "Que su duración no supere los cinco minutos",
+      "Que contribuya al aprendizaje esperado de esa clase"
+    ],
+    "correcta": "D",
+    "explicacion": "Los recursos se eligen en función del aprendizaje que se busca. Las animaciones, el prestigio de quien lo publica o una duración corta pueden ser deseables, pero no sirven de nada si el video no aporta al aprendizaje esperado.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué decisión de planeación atiende mejor la diversidad de un curso desde el comienzo de la unidad?",
+    "opciones": [
+      "Planear una sola actividad para todos y ajustarla solo cuando algún estudiante no la logre",
+      "Ofrecer distintas formas de presentar la información, de participar y de mostrar lo aprendido",
+      "Planear actividades diferentes únicamente para los estudiantes que tienen un diagnóstico",
+      "Reducir la cantidad de contenidos de la unidad para todo el curso por igual"
+    ],
+    "correcta": "B",
+    "explicacion": "Anticipar la diversidad con múltiples formas de representación, participación y expresión (principios del Diseño Universal para el Aprendizaje) beneficia a todos desde el inicio. Ajustar solo cuando alguien falla es reactivo, reservar los ajustes a quienes tienen diagnóstico ignora otras diferencias y recortar contenidos para todos baja las expectativas.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Una docente planea evaluar su unidad únicamente con un examen al final. ¿Qué ajuste mejora más su planeación?",
+    "opciones": [
+      "Hacer el examen final más largo para cubrir con detalle todos los temas de la unidad",
+      "Aplicar el mismo examen dos veces, al comienzo y al final de la unidad",
+      "Incluir momentos de evaluación durante la unidad para ajustar la enseñanza a tiempo",
+      "Asignar más tareas para la casa y sumarlas al examen final de la unidad"
+    ],
+    "correcta": "C",
+    "explicacion": "Evaluar durante el proceso permite detectar dificultades y ajustar la enseñanza mientras aún hay tiempo. Alargar el examen o sumarle tareas sigue concentrando la evaluación al final, y repetir el mismo examen no orienta la enseñanza durante la unidad.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-planeacion",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "El área de matemáticas descubre que en sexto se repiten temas de quinto sin profundizar en ellos. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Eliminar de sexto todos los temas que ya se trabajaron en el grado quinto",
+      "Dejar que cada docente decida qué enseñar, sin coordinar entre los grados",
+      "Repetir en sexto los temas de quinto hasta que todos los estudiantes los dominen",
+      "Revisar la secuencia de aprendizajes entre grados para dar continuidad y progresión"
+    ],
+    "correcta": "D",
+    "explicacion": "La coherencia vertical del plan de estudios exige que los aprendizajes progresen de un grado a otro, retomando lo anterior para profundizarlo. Eliminar los temas impide consolidarlos, la falta de coordinación mantiene el problema y repetirlos sin profundizar es justamente lo que se quiere corregir.",
+    "fuentes": "Planeación curricular",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

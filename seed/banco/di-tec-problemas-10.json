@@ -1,0 +1,19 @@
+[
+  {
+    "topic": "di-tec-problemas",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al analizar un sacapuntas en clase, los estudiantes explican qué ocurre cuando se gira el lápiz dentro de él y cómo la cuchilla va formando la punta. ¿Qué tipo de análisis están realizando?",
+    "opciones": [
+      "Estructural",
+      "Histórico",
+      "Económico",
+      "Funcional"
+    ],
+    "correcta": "D",
+    "explicacion": "El análisis funcional examina cómo funciona el objeto y qué función cumple cada parte. El estructural se ocupa de las partes, su forma y sus materiales; el histórico, de su origen y evolución; y el económico, de sus costos y su relación con el mercado.",
+    "fuentes": "Análisis de productos tecnológicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió (segunda revisión tras ajustar el enunciado)."
+  }
+]

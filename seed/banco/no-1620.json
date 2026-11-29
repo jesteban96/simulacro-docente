@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Qué sistema crea la Ley 1620 de 2013?",
+    "opciones": [
+      "El Sistema Nacional de Bienestar Familiar y de Protección Integral de la Primera Infancia y la Adolescencia en los establecimientos educativos",
+      "El Sistema Nacional de Evaluación Estandarizada de la Educación Básica y Media para medir las competencias ciudadanas",
+      "El Sistema de Responsabilidad Penal para Adolescentes aplicado a las faltas cometidas dentro de las instituciones",
+      "El Sistema Nacional de Convivencia Escolar y Formación para el Ejercicio de los Derechos Humanos, la Educación para la Sexualidad y la Prevención y Mitigación de la Violencia Escolar"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 1620 de 2013 crea el Sistema Nacional de Convivencia Escolar y Formación para el Ejercicio de los Derechos Humanos, la Educación para la Sexualidad y la Prevención y Mitigación de la Violencia Escolar. Los demás sistemas mencionados no son los que crea esta ley.",
+    "fuentes": "Ley 1620 de 2013, art. 1",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 5 de la Ley 1620 de 2013, ¿cuáles son los principios del Sistema Nacional de Convivencia Escolar?",
+    "opciones": [
+      "Participación, corresponsabilidad, autonomía, diversidad e integralidad",
+      "Legalidad, publicidad, eficacia, economía y celeridad",
+      "Prevalencia, interés superior, protección integral y perspectiva de género",
+      "Igualdad, gratuidad, obligatoriedad, calidad y pertinencia"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 5 establece como principios del sistema la participación, la corresponsabilidad, la autonomía, la diversidad y la integralidad. La segunda opción reúne principios de la función administrativa y la tercera, principios del Código de la Infancia y la Adolescencia.",
+    "fuentes": "Ley 1620 de 2013, art. 5",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1620 de 2013, ¿qué caracteriza al acoso escolar (bullying)?",
+    "opciones": [
+      "Cualquier discusión entre estudiantes en la que se presentan insultos o palabras ofensivas",
+      "Una agresión intencional y sistemática, reiterada en el tiempo, con una relación de poder asimétrica",
+      "Un conflicto ocasional entre compañeros que se resuelve mediante el diálogo y la mediación",
+      "Una agresión física única entre estudiantes que causa incapacidad médica a uno de ellos"
+    ],
+    "correcta": "B",
+    "explicacion": "La ley define el acoso escolar como una conducta negativa, intencional, metódica y sistemática de agresión, intimidación, humillación, ridiculización, difamación, coacción, aislamiento deliberado o amenaza, que se presenta de forma reiterada o a lo largo de un tiempo y en una relación de poder asimétrica. Una discusión o un conflicto ocasional no cumplen esas condiciones, y una agresión única no es acoso por sí misma.",
+    "fuentes": "Ley 1620 de 2013, art. 2",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1620 de 2013, el ciberacoso escolar es:",
+    "opciones": [
+      "cualquier publicación de un estudiante en redes sociales que no haya sido autorizada por sus padres",
+      "el uso del celular durante las clases sin autorización del docente responsable del área",
+      "una intimidación con uso deliberado de tecnologías para ejercer maltrato psicológico continuado",
+      "el envío de mensajes a los docentes por fuera del horario escolar establecido por la institución"
+    ],
+    "correcta": "C",
+    "explicacion": "La ley define el ciberacoso escolar como una forma de intimidación con uso deliberado de tecnologías de información (internet, redes sociales, telefonía móvil, videojuegos en línea) para ejercer maltrato psicológico y continuado. Las demás opciones describen situaciones que pueden regularse en el manual de convivencia, pero no constituyen ciberacoso.",
+    "fuentes": "Ley 1620 de 2013, art. 2",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 12 de la Ley 1620 de 2013, ¿cuál de los siguientes NO integra el comité escolar de convivencia?",
+    "opciones": [
+      "El representante del sector productivo",
+      "El personero estudiantil",
+      "El docente con función de orientación",
+      "El presidente del consejo de padres de familia"
+    ],
+    "correcta": "A",
+    "explicacion": "El comité escolar de convivencia está conformado por el rector, el personero estudiantil, el docente con función de orientación, el coordinador cuando exista, el presidente del consejo de padres, el presidente del consejo de estudiantes y un docente que lidere procesos de convivencia. El representante del sector productivo integra el consejo directivo, no este comité.",
+    "fuentes": "Ley 1620 de 2013, art. 12",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes es una función del comité escolar de convivencia según la Ley 1620 de 2013?",
+    "opciones": [
+      "Adoptar el plan de estudios y la intensidad horaria de cada una de las áreas de la institución",
+      "Definir la escala de valoración institucional y su equivalencia con la escala nacional",
+      "Asignar la carga académica y la dirección de grupo de cada uno de los docentes",
+      "Liderar acciones que fomenten la convivencia y prevengan la violencia escolar"
+    ],
+    "correcta": "D",
+    "explicacion": "Entre las funciones del comité está liderar en los establecimientos acciones que fomenten la convivencia, la construcción de ciudadanía, el ejercicio de los derechos humanos y la prevención y mitigación de la violencia escolar. El plan de estudios, la escala de valoración y la asignación académica corresponden a otras instancias.",
+    "fuentes": "Ley 1620 de 2013, art. 13",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 19 de la Ley 1620 de 2013, ¿cuál es una responsabilidad de los docentes en el Sistema Nacional de Convivencia Escolar?",
+    "opciones": [
+      "Imponer de manera directa las sanciones del manual de convivencia en todos los casos que conozcan",
+      "Identificar, reportar y hacer seguimiento a los casos de acoso escolar y violencia escolar que afecten a estudiantes",
+      "Atender por su cuenta los casos de presuntos delitos sin informar al comité escolar de convivencia",
+      "Presidir el comité escolar de convivencia cuando el rector no pueda asistir a las sesiones"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 19 asigna a los docentes, entre otras responsabilidades, identificar, reportar y realizar el seguimiento a los casos de acoso escolar, violencia escolar y vulneración de derechos sexuales y reproductivos que afecten a estudiantes, de acuerdo con la Ruta de Atención Integral. No les corresponde imponer todas las sanciones, atender solos presuntos delitos ni presidir el comité, que preside el rector.",
+    "fuentes": "Ley 1620 de 2013, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Un docente se entera, por publicaciones en redes sociales, de que una estudiante está siendo intimidada por varios compañeros. Según la Ley 1620 de 2013, ¿qué debe hacer?",
+    "opciones": [
+      "No intervenir, porque la situación ocurre por fuera del horario y de la institución",
+      "Pedirle a la estudiante que cierre sus redes sociales para evitar más agresiones",
+      "Reportar la situación al comité escolar de convivencia para que se active el protocolo",
+      "Publicar en el grupo del curso una advertencia dirigida a los estudiantes agresores"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 19 dispone que, si la situación de intimidación se presenta a través de medios electrónicos, el docente igualmente debe reportarla al comité escolar de convivencia para activar el protocolo. Que ocurra por fuera del colegio no exime de actuar, pedirle a la víctima que se aísle la responsabiliza a ella y una advertencia pública expone a todos sin seguir la ruta.",
+    "fuentes": "Ley 1620 de 2013, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 1620 de 2013, el manual de convivencia debe:",
+    "opciones": [
+      "Limitarse a enumerar las faltas disciplinarias y las sanciones que corresponden a cada una",
+      "Incluir alternativas para fortalecer la convivencia y los procedimientos de la Ruta de Atención Integral",
+      "Ser elaborado exclusivamente por el rector y aprobado por la secretaría de educación",
+      "Excluir las situaciones relacionadas con la sexualidad, que se regulan por otras normas"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 21 establece que el manual debe identificar nuevas formas y alternativas para incentivar y fortalecer la convivencia escolar, y que en él se incluyen las pautas y los acuerdos, así como la ruta de atención y sus protocolos. No se limita a sanciones, se construye con participación de la comunidad y sí abarca las situaciones que afectan los derechos sexuales y reproductivos.",
+    "fuentes": "Ley 1620 de 2013, art. 21",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1965 de 2013, ¿con qué periodicidad mínima debe sesionar el comité escolar de convivencia?",
+    "opciones": [
+      "Una vez al año",
+      "Una vez cada semana",
+      "Solo cuando ocurra una situación tipo III",
+      "Una vez cada dos meses"
+    ],
+    "correcta": "D",
+    "explicacion": "El Decreto 1965 de 2013 dispone que el comité escolar de convivencia sesionará como mínimo una vez cada dos meses, además de las sesiones extraordinarias que se convoquen cuando las circunstancias lo exijan. No basta con una sesión anual ni con reunirse solo ante situaciones tipo III.",
+    "fuentes": "Decreto 1965 de 2013 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1965 de 2013, ¿cuál de las siguientes corresponde a una situación tipo II?",
+    "opciones": [
+      "Una agresión, acoso o ciberacoso que no es delito y que es repetida o causa daño a la salud sin incapacidad",
+      "Un conflicto esporádico entre estudiantes que afecta el clima escolar pero no causa daño al cuerpo",
+      "Una agresión escolar que constituye un presunto delito contra la libertad, integridad y formación sexual",
+      "Cualquier falta académica, como copiar en una evaluación o no entregar los trabajos a tiempo"
+    ],
+    "correcta": "A",
+    "explicacion": "Las situaciones tipo II son las de agresión escolar, acoso escolar y ciberacoso que no tienen características de delito y que se presentan de manera repetida o sistemática, o que causan daños al cuerpo o a la salud sin generar incapacidad. Los conflictos esporádicos sin daño son tipo I, los presuntos delitos son tipo III y las faltas académicas no hacen parte de esta clasificación.",
+    "fuentes": "Decreto 1965 de 2013 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1965 de 2013, ¿qué incluye el protocolo para atender una situación tipo I?",
+    "opciones": [
+      "Remitir de inmediato el caso a la Policía de Infancia y Adolescencia para que inicie una investigación",
+      "Informar a la Fiscalía y al ICBF para que se abra un proceso de restablecimiento de derechos",
+      "Reunir a las partes, mediar para que expongan sus puntos de vista y buscar la reparación y la reconciliación",
+      "Suspender a los estudiantes involucrados mientras el comité escolar de convivencia estudia el caso"
+    ],
+    "correcta": "C",
+    "explicacion": "El protocolo para situaciones tipo I consiste en reunir a las partes, mediar de manera pedagógica para que expongan sus puntos de vista y buscar la reparación de los daños, la reconciliación y el restablecimiento de un clima constructivo, dejando constancia y haciendo seguimiento. La remisión a la Policía o a otras autoridades corresponde a situaciones más graves, y la suspensión no es parte de este protocolo.",
+    "fuentes": "Decreto 1965 de 2013 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "La Ley 1620 de 2013 creó un sistema de información para identificar, registrar y hacer seguimiento a los casos de acoso, violencia escolar y vulneración de derechos sexuales y reproductivos. ¿Cómo se llama?",
+    "opciones": [
+      "Sistema Integrado de Matrícula (SIMAT)",
+      "Sistema Institucional de Evaluación de los Estudiantes",
+      "Sistema de Monitoreo para la Prevención y Análisis de la Deserción Escolar",
+      "Sistema de Información Unificado de Convivencia Escolar"
+    ],
+    "correcta": "D",
+    "explicacion": "La ley creó el Sistema de Información Unificado de Convivencia Escolar para el registro y seguimiento de esos casos. El SIMAT registra la matrícula, el SIEE es el sistema de evaluación de cada institución y el sistema de monitoreo de la deserción tiene otro propósito.",
+    "fuentes": "Ley 1620 de 2013, art. 28",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué componente de la Ruta de Atención Integral para la Convivencia Escolar busca asistir de manera inmediata, pertinente e integral a los involucrados cuando se presenta un caso de violencia o acoso escolar?",
+    "opciones": [
+      "Atención",
+      "Promoción",
+      "Prevención",
+      "Seguimiento"
+    ],
+    "correcta": "A",
+    "explicacion": "El componente de atención desarrolla estrategias para asistir de manera inmediata, pertinente, ética e integral al estudiante, a su familia y a la comunidad cuando se presenta un caso. La promoción fomenta el mejoramiento de la convivencia, la prevención interviene sobre factores de riesgo antes de que ocurran los hechos y el seguimiento verifica la atención de los casos reportados.",
+    "fuentes": "Ley 1620 de 2013, arts. 29 a 31",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Un colegio identifica en su diagnóstico un riesgo de consumo de sustancias psicoactivas en su entorno y organiza talleres con estudiantes y familias para reducirlo antes de que se presenten casos. ¿A qué componente de la Ruta de Atención Integral corresponde esta acción?",
+    "opciones": [
+      "Promoción",
+      "Atención",
+      "Prevención",
+      "Seguimiento"
+    ],
+    "correcta": "C",
+    "explicacion": "El componente de prevención busca intervenir oportunamente sobre los factores de riesgo identificados en el contexto, antes de que se presenten las situaciones. La promoción se orienta a fortalecer la convivencia de manera general, sin partir de un riesgo específico; la atención actúa cuando ya ocurrió un caso y el seguimiento verifica lo realizado.",
+    "fuentes": "Ley 1620 de 2013, arts. 29 a 31",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 1620 de 2013, ¿cuál de las siguientes es una responsabilidad de la familia frente a la convivencia escolar?",
+    "opciones": [
+      "Imponer sanciones a los estudiantes que agredan a sus hijos en el colegio",
+      "Acompañar de forma permanente y activa a sus hijos en el proceso pedagógico",
+      "Integrar el comité nacional de convivencia escolar en representación del colegio",
+      "Definir los protocolos de la Ruta de Atención Integral de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 22 asigna a la familia, entre otras responsabilidades, acompañar de forma permanente y activa a sus hijos en el proceso pedagógico, participar en la revisión del manual de convivencia y cumplir con lo que este establece. Las familias no sancionan a otros estudiantes, no integran el comité nacional por cada colegio y no definen los protocolos de la institución.",
+    "fuentes": "Ley 1620 de 2013, art. 22",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-1620",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 18 de la Ley 1620 de 2013, ¿cuál es una responsabilidad del rector?",
+    "opciones": [
+      "Imponer personalmente las sanciones en todos los casos de situaciones tipo I que se presenten",
+      "Liderar la revisión y el ajuste anual del PEI, el manual de convivencia y el SIEE en un proceso participativo",
+      "Elaborar sin participación de la comunidad el manual de convivencia de la institución",
+      "Designar directamente al personero de los estudiantes entre los alumnos del último grado"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 18 establece, entre las responsabilidades del rector, liderar la revisión y el ajuste del PEI, el manual de convivencia y el SIEE anualmente, en un proceso participativo, además de liderar el comité escolar de convivencia. Las situaciones tipo I se atienden con mediación, el manual se construye con participación y el personero es elegido por los estudiantes.",
+    "fuentes": "Ley 1620 de 2013, art. 18",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  }
+]

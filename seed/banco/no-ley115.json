@@ -1,0 +1,257 @@
+[
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 6 de la Ley 115 de 1994, la comunidad educativa está conformada por:",
+    "opciones": [
+      "docentes, directivos docentes, estudiantes y funcionarios de la secretaría de educación",
+      "estudiantes, padres de familia, docentes y miembros de la junta de acción comunal",
+      "rector, coordinadores, docentes, orientadores y personal administrativo del colegio",
+      "estudiantes, educadores, padres de familia, egresados, directivos docentes y administradores escolares"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 6 establece que la comunidad educativa está conformada por estudiantes o educandos, educadores, padres de familia, egresados, directivos docentes y administradores escolares, y que todos participan en el diseño, ejecución y evaluación del PEI. Las demás opciones dejan por fuera a varios de esos estamentos.",
+    "fuentes": "Ley 115 de 1994, art. 6",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 115 de 1994, la educación formal es:",
+    "opciones": [
+      "la que se adquiere de manera libre y espontánea a partir de personas, medios de comunicación y tradiciones",
+      "la que se imparte en establecimientos aprobados, en ciclos lectivos regulares y conducente a grados y títulos",
+      "la que se ofrece para complementar o actualizar conocimientos, sin sujeción a grados ni títulos",
+      "la que se dirige exclusivamente a las personas adultas que no terminaron la educación básica"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 10 define la educación formal como la que se imparte en establecimientos aprobados, en una secuencia regular de ciclos lectivos, con sujeción a pautas curriculares progresivas, y conducente a grados y títulos. La segunda opción describe la educación informal, la tercera la educación no formal y la cuarta es solo una de sus modalidades de atención.",
+    "fuentes": "Ley 115 de 1994, art. 10",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 115 de 1994, el conocimiento que se adquiere de manera libre y espontánea, a partir de personas, entidades, medios de comunicación, tradiciones y costumbres, se denomina:",
+    "opciones": [
+      "educación no formal",
+      "educación formal",
+      "educación informal",
+      "educación para adultos"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 43 define la educación informal como todo conocimiento libre y espontáneamente adquirido, proveniente de personas, entidades, medios masivos de comunicación, medios impresos, tradiciones, costumbres y otros no estructurados. La no formal es una oferta organizada, aunque no conducente a grados, y la formal sigue ciclos lectivos regulares.",
+    "fuentes": "Ley 115 de 1994, art. 43",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "La Ley 1064 de 2006 reemplazó en la normatividad la denominación «educación no formal» por:",
+    "opciones": [
+      "educación para el trabajo y el desarrollo humano",
+      "educación técnica profesional y tecnológica",
+      "educación informal certificada",
+      "educación media técnica"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 1064 de 2006 sustituyó la expresión «educación no formal», usada en la Ley 115 de 1994, por «educación para el trabajo y el desarrollo humano». La educación técnica profesional y tecnológica pertenece a la educación superior, la media técnica es un nivel de la educación formal y la informal es otra categoría.",
+    "fuentes": "Ley 1064 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, el nivel de preescolar comprende, como mínimo:",
+    "opciones": [
+      "dos grados obligatorios",
+      "tres grados obligatorios",
+      "ningún grado obligatorio",
+      "un grado obligatorio"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 17 establece que el nivel de educación preescolar comprenderá, como mínimo, un grado obligatorio en los establecimientos estatales para niños menores de seis años, en concordancia con el artículo 67 de la Constitución, que exige como mínimo un año de preescolar.",
+    "fuentes": "Ley 115 de 1994, art. 17",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 115 de 1994, la educación media:",
+    "opciones": [
+      "tiene carácter exclusivamente académico y prepara para la universidad",
+      "tiene carácter académico o técnico y conduce al título de bachiller",
+      "es técnica y conduce a un título de técnico profesional",
+      "es obligatoria para todas las personas menores de 18 años"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 28 dispone que la educación media tendrá el carácter de académica o técnica y que a su término se obtiene el título de bachiller, que habilita para ingresar a la educación superior. No es solo académica, el título de técnico profesional corresponde a la educación superior y la obligatoriedad constitucional va de los 5 a los 15 años.",
+    "fuentes": "Ley 115 de 1994, art. 28",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 87 de la Ley 115 de 1994, en el reglamento o manual de convivencia de los establecimientos educativos se definen:",
+    "opciones": [
+      "las asignaciones salariales de los docentes",
+      "las áreas y asignaturas del plan de estudios",
+      "los derechos y obligaciones de los estudiantes",
+      "los requisitos para ingresar a la carrera docente"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 87 establece que los establecimientos tendrán un reglamento o manual de convivencia en el cual se definan los derechos y obligaciones de los estudiantes, y que los padres o tutores y los educandos, al firmar la matrícula, aceptan el mismo. Los salarios, el plan de estudios y el ingreso a la carrera docente se regulan en otras normas o instrumentos.",
+    "fuentes": "Ley 115 de 1994, art. 87",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 91 de la Ley 115 de 1994, el centro del proceso educativo es:",
+    "opciones": [
+      "el alumno o educando",
+      "el docente de cada área",
+      "el plan de estudios",
+      "el rector de la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 91 establece que el alumno o educando es el centro del proceso educativo y debe participar activamente en su propia formación integral. El docente, el plan de estudios y el rector son actores o instrumentos del proceso, pero no su centro.",
+    "fuentes": "Ley 115 de 1994, art. 91",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 97 de la Ley 115 de 1994, los estudiantes de educación media:",
+    "opciones": [
+      "prestarán un servicio social obligatorio durante los dos grados de estudio",
+      "deberán realizar prácticas laborales remuneradas en empresas de la región",
+      "podrán elegir libremente si prestan o no un servicio a la comunidad",
+      "deberán prestar el servicio militar antes de recibir el título de bachiller"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 97 dispone que los estudiantes de educación media prestarán un servicio social obligatorio durante los dos grados de estudio, de acuerdo con la reglamentación del Gobierno Nacional. No se trata de prácticas laborales ni es voluntario, y el servicio militar es una obligación distinta que no regula esta ley.",
+    "fuentes": "Ley 115 de 1994, art. 97",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 3,
+    "enunciado": "Según el artículo 143 de la Ley 115 de 1994, el consejo directivo de los establecimientos educativos estatales está integrado por:",
+    "opciones": [
+      "el rector, los coordinadores, un docente por cada área del plan de estudios y el personero de los estudiantes",
+      "el rector, un representante de los docentes, un representante de los padres y el presidente del consejo de estudiantes",
+      "el rector, el orientador escolar, el personero, el presidente del consejo de padres y un docente que lidere la convivencia",
+      "el rector, dos representantes de los docentes, dos de los padres, uno de los estudiantes, uno de los exalumnos y uno del sector productivo"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 143 establece que el consejo directivo está integrado por el rector, dos representantes del personal docente, dos representantes de los padres de familia, un representante de los estudiantes, un representante de los exalumnos y un representante del sector productivo. La segunda opción se parece al consejo académico y la cuarta al comité escolar de convivencia.",
+    "fuentes": "Ley 115 de 1994, art. 143",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 145 de la Ley 115 de 1994, el consejo académico está integrado por:",
+    "opciones": [
+      "el rector, dos representantes de los docentes y dos representantes de los padres de familia",
+      "los jefes de área y el coordinador académico, sin ninguna participación del rector",
+      "los directivos docentes y un docente por cada área o grado que ofrezca la institución, convocados por el rector",
+      "el rector, el personero de los estudiantes y un docente por cada grado ofrecido"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 145 dispone que el consejo académico, convocado y presidido por el rector, está integrado por los directivos docentes y un docente por cada área o grado que ofrezca la institución; el Decreto 1860 de 1994 lo precisa como un docente por cada área definida en el plan de estudios. Los representantes de padres pertenecen al consejo directivo, el rector sí participa y el personero no hace parte de él.",
+    "fuentes": "Ley 115 de 1994, art. 145; Decreto 1860 de 1994, art. 24",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 1,
+    "enunciado": "Según el artículo 104 de la Ley 115 de 1994, el educador es:",
+    "opciones": [
+      "el único responsable del aprendizaje de los estudiantes de su curso",
+      "el orientador de un proceso de formación, enseñanza y aprendizaje de los educandos",
+      "el encargado de transmitir los contenidos del plan de estudios",
+      "el funcionario encargado de vigilar la disciplina de los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 104 define al educador como el orientador, en los establecimientos educativos, de un proceso de formación, enseñanza y aprendizaje de los educandos, acorde con las expectativas sociales, culturales, éticas y morales de la familia y la sociedad. La ley no lo presenta como único responsable, como transmisor de contenidos ni como vigilante de la disciplina.",
+    "fuentes": "Ley 115 de 1994, art. 104",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 115 de 1994, la educación que se ofrece a grupos o comunidades que integran la nacionalidad y que poseen una cultura, una lengua, unas tradiciones y unos fueros propios y autóctonos se denomina:",
+    "opciones": [
+      "educación rural",
+      "etnoeducación",
+      "educación informal",
+      "educación para la rehabilitación social"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 55 define la educación para grupos étnicos, conocida como etnoeducación (denominación que usa también el Decreto 804 de 1995), como la que se ofrece a grupos o comunidades con cultura, lengua, tradiciones y fueros propios y autóctonos, ligada al ambiente, al proceso productivo, social y cultural, con respeto de sus creencias y tradiciones. La educación rural y la de rehabilitación social son otras modalidades de atención.",
+    "fuentes": "Ley 115 de 1994, art. 55",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de las siguientes NO es uno de los fines de la educación establecidos en el artículo 5 de la Ley 115 de 1994?",
+    "opciones": [
+      "El pleno desarrollo de la personalidad dentro de un proceso de formación integral",
+      "La adquisición de una conciencia para la conservación y protección del medio ambiente",
+      "La preparación de los estudiantes para presentar con éxito las pruebas de Estado",
+      "La formación en el respeto a la vida y a los demás derechos humanos"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 5 incluye entre los fines de la educación el pleno desarrollo de la personalidad, la formación en el respeto a la vida y a los derechos humanos y la conciencia para la conservación del ambiente, entre otros. La preparación para las pruebas de Estado no figura entre los fines de la educación del artículo 5.",
+    "fuentes": "Ley 115 de 1994, art. 5",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "no-ley115",
+    "module": "normatividad",
+    "dificultad": 2,
+    "enunciado": "¿Qué órgano del gobierno escolar tiene la función de adoptar el manual de convivencia de la institución?",
+    "opciones": [
+      "El consejo académico",
+      "El comité escolar de convivencia",
+      "El consejo de estudiantes",
+      "El consejo directivo"
+    ],
+    "correcta": "D",
+    "explicacion": "Entre las funciones del consejo directivo está adoptar el manual de convivencia y el reglamento de la institución. El consejo académico se ocupa de la orientación pedagógica, el comité escolar de convivencia participa en su actualización y promoción, y el consejo de estudiantes es una instancia de participación estudiantil.",
+    "fuentes": "Ley 115 de 1994, art. 144; Decreto 1860 de 1994 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  }
+]

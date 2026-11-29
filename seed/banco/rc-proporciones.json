@@ -1,0 +1,291 @@
+[
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "En un curso de 36 estudiantes, el 25 % no aprobó matemáticas en el primer periodo. ¿Cuántos estudiantes no aprobaron?",
+    "opciones": [
+      "25",
+      "11",
+      "9",
+      "12"
+    ],
+    "correcta": "C",
+    "explicacion": "El 25 % equivale a la cuarta parte: 36 ÷ 4 = 9. El 25 es el porcentaje, no la cantidad de estudiantes.",
+    "fuentes": "Cálculo de porcentajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Para una salida pedagógica se exige un docente acompañante por cada 15 estudiantes. ¿Cuántos docentes se necesitan para 120 estudiantes?",
+    "opciones": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correcta": "B",
+    "explicacion": "120 ÷ 15 = 8 docentes. Cada grupo de 15 estudiantes requiere un acompañante, y en 120 caben exactamente 8 grupos.",
+    "fuentes": "Razones y proporciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Una fotocopiadora imprime 240 guías en 8 minutos. A la misma velocidad, ¿cuánto tarda en imprimir 390 guías?",
+    "opciones": [
+      "13 minutos",
+      "12 minutos",
+      "15 minutos",
+      "16 minutos"
+    ],
+    "correcta": "A",
+    "explicacion": "La máquina imprime 240 ÷ 8 = 30 guías por minuto. Para 390 guías necesita 390 ÷ 30 = 13 minutos.",
+    "fuentes": "Proporcionalidad directa",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Seis docentes, trabajando al mismo ritmo, tardan 10 días en revisar los portafolios de la institución. ¿Cuántos días tardarían 4 docentes con ese mismo ritmo?",
+    "opciones": [
+      "12 días",
+      "8 días",
+      "20 días",
+      "15 días"
+    ],
+    "correcta": "D",
+    "explicacion": "La tarea completa equivale a 6 × 10 = 60 días-docente. Con 4 docentes: 60 ÷ 4 = 15 días. A menos docentes, más días: la relación es inversa, por eso no pueden ser menos de 10 días.",
+    "fuentes": "Proporcionalidad inversa",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Un libro para la biblioteca cuesta $45.000 y la librería ofrece un descuento del 20 %. ¿Cuánto se paga por el libro?",
+    "opciones": [
+      "$9.000",
+      "$36.000",
+      "$25.000",
+      "$54.000"
+    ],
+    "correcta": "B",
+    "explicacion": "El descuento es el 20 % de $45.000, es decir $9.000, así que se paga 45.000 − 9.000 = $36.000. $9.000 es el descuento, no el precio, y $54.000 sería el precio con un aumento del 20 %.",
+    "fuentes": "Descuentos porcentuales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "El precio de un kit escolar es $50.000. Primero sube un 10 % y, un mes después, el nuevo precio baja un 10 %. ¿Cuál es el precio final?",
+    "opciones": [
+      "$50.000",
+      "$45.000",
+      "$49.500",
+      "$55.000"
+    ],
+    "correcta": "C",
+    "explicacion": "Tras la subida, el precio es 50.000 × 1,10 = $55.000. La rebaja del 10 % se aplica sobre $55.000: 55.000 × 0,90 = $49.500. No vuelve a $50.000 porque los dos porcentajes se calculan sobre bases distintas.",
+    "fuentes": "Porcentajes sucesivos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En una institución hay 3 niñas por cada 2 niños. Si en total hay 450 estudiantes, ¿cuántas son niñas?",
+    "opciones": [
+      "180",
+      "300",
+      "225",
+      "270"
+    ],
+    "correcta": "D",
+    "explicacion": "La razón 3:2 reparte el total en 5 partes iguales: 450 ÷ 5 = 90 por parte. Las niñas son 3 × 90 = 270 y los niños 2 × 90 = 180.",
+    "fuentes": "Razones y proporciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Los 280 estudiantes de primaria de un colegio representan el 40 % de la matrícula total. ¿Cuántos estudiantes tiene el colegio?",
+    "opciones": [
+      "700",
+      "560",
+      "1.120",
+      "392"
+    ],
+    "correcta": "A",
+    "explicacion": "Si 280 es el 40 %, el 10 % es 70 y el 100 % es 700. Equivale a 280 ÷ 0,40 = 700. Calcular el 40 % de 280 (112) o sumarle ese valor (392) invierte la relación.",
+    "fuentes": "Cálculo de porcentajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Para preparar el refrigerio de 25 estudiantes se usan 2 kg de arroz. ¿Cuántos kilogramos se necesitan para 150 estudiantes?",
+    "opciones": [
+      "10 kg",
+      "12 kg",
+      "15 kg",
+      "6 kg"
+    ],
+    "correcta": "B",
+    "explicacion": "150 estudiantes son 6 veces 25 (150 ÷ 25 = 6), así que se necesitan 6 × 2 = 12 kg.",
+    "fuentes": "Proporcionalidad directa",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "La matrícula de una institución pasó de 1.250 a 1.400 estudiantes. ¿En qué porcentaje aumentó?",
+    "opciones": [
+      "15 %",
+      "10,7 %",
+      "12 %",
+      "150 %"
+    ],
+    "correcta": "C",
+    "explicacion": "El aumento fue de 150 estudiantes. Sobre el valor inicial: 150 ÷ 1.250 = 0,12, es decir, 12 %. Dividir entre el valor final (150 ÷ 1.400 ≈ 10,7 %) es un error frecuente: la variación se calcula sobre el valor de partida.",
+    "fuentes": "Variación porcentual",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En un mapa del municipio a escala 1:50.000, dos sedes de la institución están a 6 cm de distancia. ¿Cuál es la distancia real entre ellas?",
+    "opciones": [
+      "30 km",
+      "300 m",
+      "300 km",
+      "3 km"
+    ],
+    "correcta": "D",
+    "explicacion": "Cada centímetro del mapa equivale a 50.000 cm reales: 6 × 50.000 = 300.000 cm. Como 1 km = 100.000 cm, la distancia es 3 km. Las otras opciones resultan de errores al convertir unidades.",
+    "fuentes": "Escalas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "En una evaluación de 72 preguntas, un estudiante dejó 18 sin responder. ¿Qué porcentaje de la evaluación dejó sin responder?",
+    "opciones": [
+      "25 %",
+      "18 %",
+      "30 %",
+      "20 %"
+    ],
+    "correcta": "A",
+    "explicacion": "18 ÷ 72 = 0,25, es decir, 25 %: 18 es la cuarta parte de 72. El 18 % confunde la cantidad de preguntas con el porcentaje.",
+    "fuentes": "Cálculo de porcentajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "En una prueba, el 60 % de los estudiantes aprobó. De quienes aprobaron, el 25 % obtuvo desempeño superior. ¿Qué porcentaje del total de estudiantes obtuvo desempeño superior?",
+    "opciones": [
+      "25 %",
+      "35 %",
+      "85 %",
+      "15 %"
+    ],
+    "correcta": "D",
+    "explicacion": "Se calcula el 25 % del 60 %: 0,25 × 0,60 = 0,15, es decir, 15 % del total. El 25 % se refiere solo a los que aprobaron, no a todos; restar (35 %) o sumar (85 %) los porcentajes no tiene sentido aquí.",
+    "fuentes": "Porcentaje de un porcentaje",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Un estudiante ha leído 3/8 de un libro de 240 páginas. ¿Cuántas páginas le faltan por leer?",
+    "opciones": [
+      "150",
+      "90",
+      "160",
+      "120"
+    ],
+    "correcta": "A",
+    "explicacion": "3/8 de 240 es 240 ÷ 8 × 3 = 90 páginas leídas, así que le faltan 240 − 90 = 150. También se obtiene con 5/8 de 240. 90 son las páginas leídas, no las que faltan.",
+    "fuentes": "Fracciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En una encuesta, la razón entre los estudiantes que prefieren fútbol y los que prefieren voleibol es 5:3. Si 24 estudiantes prefieren voleibol, ¿cuántos prefieren fútbol?",
+    "opciones": [
+      "32",
+      "45",
+      "40",
+      "29"
+    ],
+    "correcta": "C",
+    "explicacion": "Si 3 partes son 24 estudiantes, cada parte es 8. El fútbol tiene 5 partes: 5 × 8 = 40. Sumar 8 a 24 (32) o sumar 5 (29) no respeta la proporción.",
+    "fuentes": "Razones y proporciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Una docente recibe un aumento del 8 % sobre un salario de $3.000.000. Luego se le aplica un descuento del 4 % sobre el nuevo salario. ¿Cuánto recibe finalmente?",
+    "opciones": [
+      "$3.120.000",
+      "$3.110.400",
+      "$3.240.000",
+      "$3.000.000"
+    ],
+    "correcta": "B",
+    "explicacion": "Con el aumento: 3.000.000 × 1,08 = $3.240.000. Con el descuento del 4 % sobre ese valor: 3.240.000 × 0,96 = $3.110.400. Restar 4 puntos al 8 % y aplicar un 4 % al salario original da $3.120.000, un error común.",
+    "fuentes": "Porcentajes sucesivos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-proporciones",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Una docente califica de 0 a 5,0 de forma proporcional al número de respuestas correctas. Si un estudiante respondió bien 14 de 20 preguntas, ¿qué nota obtiene?",
+    "opciones": [
+      "3,0",
+      "4,0",
+      "3,5",
+      "2,8"
+    ],
+    "correcta": "C",
+    "explicacion": "14 de 20 es el 70 % de las preguntas, y el 70 % de 5,0 es 3,5. También: 14 ÷ 20 × 5 = 3,5.",
+    "fuentes": "Proporcionalidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

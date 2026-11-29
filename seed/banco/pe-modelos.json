@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Según Vygotsky, la zona de desarrollo próximo es:",
+    "opciones": [
+      "la etapa de desarrollo en la que el niño empieza a razonar con conceptos abstractos",
+      "el conjunto de conocimientos previos con los que el estudiante llega a una clase",
+      "el espacio físico del aula organizado para que el niño explore con libertad",
+      "la distancia entre lo que el estudiante logra solo y lo que logra con ayuda de alguien más capaz"
+    ],
+    "correcta": "D",
+    "explicacion": "Vygotsky definió la zona de desarrollo próximo como la diferencia entre el nivel de desarrollo real (lo que el estudiante hace solo) y el potencial (lo que logra con la guía de un adulto o un compañero más capaz). La razón abstracta corresponde a una etapa de Piaget, los conocimientos previos son clave en Ausubel y el ambiente preparado es una idea de Montessori.",
+    "fuentes": "Vygotsky, teoría sociocultural",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Según Piaget, ¿en qué etapa del desarrollo cognitivo se encuentra, en general, un niño de entre 7 y 11 años?",
+    "opciones": [
+      "Operaciones formales",
+      "Preoperacional",
+      "Operaciones concretas",
+      "Sensoriomotora"
+    ],
+    "correcta": "C",
+    "explicacion": "Piaget ubicó aproximadamente entre los 7 y los 11 años la etapa de las operaciones concretas, en la que el niño razona lógicamente sobre situaciones y objetos concretos. La sensoriomotora va del nacimiento a los 2 años, la preoperacional de los 2 a los 7, y las operaciones formales empiezan hacia los 11 o 12 años.",
+    "fuentes": "Piaget, teoría del desarrollo cognitivo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para Ausubel, el aprendizaje es significativo cuando:",
+    "opciones": [
+      "la nueva información se relaciona de manera sustancial con lo que el estudiante ya sabe",
+      "el estudiante repite la información las veces necesarias hasta memorizarla por completo",
+      "el estudiante descubre por sí mismo el conocimiento, sin ninguna orientación del docente",
+      "el estudiante recibe un refuerzo positivo inmediato cada vez que responde correctamente"
+    ],
+    "correcta": "A",
+    "explicacion": "Ausubel sostiene que se aprende de forma significativa cuando lo nuevo se ancla en la estructura cognitiva previa del estudiante, de manera no arbitraria. La repetición produce aprendizaje memorístico, el descubrimiento sin guía no es su propuesta y el refuerzo inmediato es propio del conductismo.",
+    "fuentes": "Ausubel, aprendizaje significativo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué critica Paulo Freire con la expresión «educación bancaria»?",
+    "opciones": [
+      "Una educación centrada en el diálogo y en problematizar la realidad de los estudiantes",
+      "Una educación en la que el docente deposita conocimientos en estudiantes pasivos",
+      "Una educación que parte de los intereses y de las experiencias propias de los estudiantes",
+      "Una educación orientada sobre todo a preparar a los estudiantes para el mundo del trabajo"
+    ],
+    "correcta": "B",
+    "explicacion": "Freire llama «bancaria» a la educación en la que el docente «deposita» contenidos que los estudiantes reciben, memorizan y repiten sin cuestionar. Frente a ella propone una educación problematizadora y dialógica, que es justamente lo que describe la segunda opción. Las otras dos no corresponden a lo que critica con ese término.",
+    "fuentes": "Freire, Pedagogía del oprimido",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Un docente otorga un punto adicional cada vez que un estudiante entrega a tiempo sus tareas, con el fin de que esa conducta aumente. ¿En qué enfoque se basa esta estrategia?",
+    "opciones": [
+      "En la zona de desarrollo próximo de Vygotsky",
+      "En el refuerzo positivo, propio del conductismo",
+      "En el aprendizaje por descubrimiento de Bruner",
+      "En el conflicto cognitivo descrito por Piaget"
+    ],
+    "correcta": "B",
+    "explicacion": "Premiar una conducta para aumentar la probabilidad de que se repita es refuerzo positivo, un concepto central del condicionamiento operante de Skinner. Las demás teorías explican el aprendizaje como construcción de conocimiento, no como respuesta a consecuencias.",
+    "fuentes": "Conductismo (Skinner)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Un niño llama «perro» a todos los animales de cuatro patas. Al conocer una vaca y notar que es muy distinta, modifica su idea y crea una nueva categoría. Según Piaget, este cambio en su forma de pensar es un ejemplo de:",
+    "opciones": [
+      "asimilación",
+      "conservación",
+      "acomodación",
+      "egocentrismo"
+    ],
+    "correcta": "C",
+    "explicacion": "En la acomodación, el niño modifica sus esquemas cuando la nueva experiencia no encaja en ellos, como cuando crea la categoría «vaca». Llamar «perro» a todo animal de cuatro patas era asimilación (incorporar lo nuevo a un esquema existente). La conservación es la comprensión de que una cantidad no cambia aunque cambie su forma, y el egocentrismo es la dificultad para adoptar el punto de vista de otro: ambos son conceptos de Piaget, pero no describen este cambio.",
+    "fuentes": "Piaget, teoría del desarrollo cognitivo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Según Jerome Bruner, ¿cuáles son los modos de representación del conocimiento?",
+    "opciones": [
+      "Enactivo, icónico y simbólico",
+      "Sensoriomotor, preoperacional y formal",
+      "Cognitivo, emocional y comunicativo",
+      "Literal, inferencial y crítico"
+    ],
+    "correcta": "A",
+    "explicacion": "Bruner propuso tres modos de representación: enactivo (a través de la acción), icónico (mediante imágenes) y simbólico (con el lenguaje y los símbolos). La segunda opción mezcla etapas de Piaget, la tercera recuerda tipos de competencias ciudadanas y la cuarta corresponde a niveles de comprensión lectora.",
+    "fuentes": "Bruner, teoría de la instrucción",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿En qué consiste el currículo en espiral propuesto por Bruner?",
+    "opciones": [
+      "En enseñar cada concepto una sola vez, de forma completa, en el grado que le corresponde",
+      "En organizar los contenidos de lo más difícil a lo más fácil para desafiar al estudiante",
+      "En dejar que cada estudiante elija libremente el orden de los temas que quiere estudiar",
+      "En retomar los mismos conceptos varias veces en la escolaridad, con creciente profundidad"
+    ],
+    "correcta": "D",
+    "explicacion": "El currículo en espiral vuelve sobre las ideas fundamentales en distintos momentos, cada vez con mayor complejidad y formalización, adaptándolas al desarrollo del estudiante. Enseñar cada concepto una sola vez es lo opuesto a esa propuesta, y las otras dos opciones no corresponden a ella.",
+    "fuentes": "Bruner, currículo en espiral",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Qué rasgos caracterizan al modelo pedagógico tradicional?",
+    "opciones": [
+      "Docente mediador, trabajo en grupos y aprendizaje a partir de problemas",
+      "Estudiante protagonista que aprende a partir de sus intereses y experiencias",
+      "Diálogo entre docente y estudiantes para transformar la realidad social",
+      "Docente transmisor, estudiante receptor y énfasis en la memorización"
+    ],
+    "correcta": "D",
+    "explicacion": "El modelo tradicional se centra en la transmisión de contenidos por parte del docente, con un estudiante que recibe, memoriza y repite. La mediación y los problemas son propios de enfoques constructivistas, el protagonismo del estudiante corresponde a la escuela activa y la transformación social, a la pedagogía crítica.",
+    "fuentes": "Teorías del aprendizaje y modelos pedagógicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es una idea central de la escuela activa, asociada con autores como John Dewey?",
+    "opciones": [
+      "Se aprende recibiendo información organizada que el docente expone con claridad",
+      "Se aprende reforzando las respuestas correctas y extinguiendo las incorrectas",
+      "Se aprende haciendo, a partir de la experiencia y de los intereses del estudiante",
+      "Se aprende memorizando los contenidos básicos antes de intentar aplicarlos"
+    ],
+    "correcta": "C",
+    "explicacion": "La escuela activa propone que el aprendizaje surge de la experiencia, la actividad y los intereses del estudiante («aprender haciendo»). La exposición del docente es propia del modelo tradicional, el refuerzo es conductista y memorizar antes de aplicar contradice la idea de partir de la experiencia.",
+    "fuentes": "Dewey, escuela activa",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza la propuesta pedagógica de María Montessori?",
+    "opciones": [
+      "Un ambiente preparado con materiales que el niño elige y manipula con autonomía",
+      "Clases magistrales en las que el niño escucha y luego copia en el cuaderno",
+      "Un sistema de puntos y premios para moldear el comportamiento del niño",
+      "Debates sobre problemas sociales para que el niño transforme su realidad"
+    ],
+    "correcta": "A",
+    "explicacion": "Montessori propone un ambiente preparado, con materiales diseñados para que el niño explore, elija y aprenda con autonomía, mientras el adulto observa y guía. Las clases magistrales son del modelo tradicional, el sistema de premios es conductista y la discusión de problemas sociales se asocia con la pedagogía crítica.",
+    "fuentes": "Montessori",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Desde una perspectiva constructivista, ¿cuál es el papel principal del docente?",
+    "opciones": [
+      "Exponer la información de manera clara y completa para que los estudiantes la puedan repetir",
+      "Diseñar situaciones que desafíen las ideas de los estudiantes y acompañarlos a construir conocimiento",
+      "Dejar que los estudiantes aprendan solos, sin intervenir, para no interferir en su proceso",
+      "Premiar y sancionar las conductas para moldear el aprendizaje de los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "En el constructivismo, el conocimiento lo construye el estudiante, y el docente lo propicia con situaciones que pongan en juego sus ideas y con acompañamiento. Transmitir para que se repita es propio del modelo tradicional, no intervenir es un malentendido del constructivismo y premiar y sancionar es una estrategia conductista.",
+    "fuentes": "Teorías del aprendizaje y modelos pedagógicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Para Vygotsky, el aprendizaje es fundamentalmente:",
+    "opciones": [
+      "el resultado de la maduración biológica que ocurre por etapas fijas",
+      "una asociación entre estímulos y respuestas reforzada por el ambiente",
+      "un descubrimiento individual que ocurre sin intervención de los demás",
+      "un proceso social, mediado por el lenguaje y la interacción con otros"
+    ],
+    "correcta": "D",
+    "explicacion": "La teoría sociocultural de Vygotsky plantea que las funciones psicológicas superiores se originan en la interacción social y se apropian mediante herramientas culturales como el lenguaje. La maduración por etapas es central en Piaget, la asociación estímulo-respuesta es conductista y el descubrimiento individual sin otros contradice su enfoque.",
+    "fuentes": "Vygotsky, teoría sociocultural",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "¿Qué plantea Howard Gardner con su teoría de las inteligencias múltiples?",
+    "opciones": [
+      "Que la inteligencia es una sola capacidad general que se mide con una prueba de coeficiente intelectual",
+      "Que la inteligencia depende únicamente del refuerzo que la persona recibe de su entorno",
+      "Que las personas tienen distintas inteligencias, como la lingüística, la lógico-matemática o la musical",
+      "Que la inteligencia se desarrolla en cuatro etapas fijas que siguen un orden universal"
+    ],
+    "correcta": "C",
+    "explicacion": "Gardner propone que la inteligencia no es una capacidad única, sino un conjunto de inteligencias relativamente independientes (lingüística, lógico-matemática, musical, espacial, corporal, interpersonal, intrapersonal, naturalista). La segunda opción es la visión que critica, la tercera es conductista y la cuarta recuerda las etapas de Piaget.",
+    "fuentes": "Gardner, inteligencias múltiples",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Una docente presenta a sus estudiantes una situación de su barrio, los invita a dialogar sobre sus causas y a proponer acciones para transformarla. ¿Con qué enfoque pedagógico se relaciona más esta práctica?",
+    "opciones": [
+      "La pedagogía crítica de Paulo Freire",
+      "El conductismo de B. F. Skinner",
+      "El modelo pedagógico tradicional",
+      "La teoría de las etapas de Piaget"
+    ],
+    "correcta": "A",
+    "explicacion": "Partir de la realidad de los estudiantes, problematizarla mediante el diálogo y orientarse a transformarla son rasgos de la pedagogía crítica de Freire. El conductismo se centra en reforzar conductas, el modelo tradicional en transmitir contenidos y las etapas de Piaget describen el desarrollo cognitivo.",
+    "fuentes": "Teorías del aprendizaje y modelos pedagógicos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 2,
+    "enunciado": "Antes de iniciar un tema nuevo, el docente presenta un esquema general que conecta lo que los estudiantes ya saben con lo que van a aprender. ¿Qué concepto pedagógico está aplicando?",
+    "opciones": [
+      "El refuerzo positivo, descrito por Skinner",
+      "El organizador previo, propuesto por Ausubel",
+      "La acomodación, descrita por Piaget",
+      "La educación bancaria, criticada por Freire"
+    ],
+    "correcta": "B",
+    "explicacion": "Ausubel propuso los organizadores previos: materiales introductorios que sirven de puente entre lo que el estudiante sabe y lo que va a aprender, para facilitar el aprendizaje significativo. Las demás opciones son conceptos de otras teorías que no describen esta práctica.",
+    "fuentes": "Ausubel, aprendizaje significativo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 3,
+    "enunciado": "Una docente pide a sus estudiantes que predigan qué pasará en un experimento; al realizarlo, los resultados contradicen lo que la mayoría esperaba, y luego discuten por qué. ¿Qué busca principalmente con esta estrategia?",
+    "opciones": [
+      "Reforzar en la memoria de los estudiantes la respuesta correcta del experimento",
+      "Demostrarles a los estudiantes que sus ideas previas no tienen ningún valor",
+      "Obtener una nota sumativa del tema a partir de las predicciones de cada estudiante",
+      "Generar un conflicto cognitivo que lleve a los estudiantes a reestructurar sus ideas"
+    ],
+    "correcta": "D",
+    "explicacion": "Enfrentar a los estudiantes con resultados que contradicen sus predicciones produce un desequilibrio (conflicto cognitivo) que, con la discusión, los lleva a revisar y reorganizar sus ideas. No se trata de memorizar la respuesta ni de descalificar sus ideas previas, que son el punto de partida, y la predicción no tiene un fin sumativo.",
+    "fuentes": "Piaget, conflicto cognitivo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "pe-modelos",
+    "module": "pedagogia",
+    "dificultad": 1,
+    "enunciado": "Según Piaget, ¿en qué etapa aparece la capacidad de razonar con hipótesis y conceptos abstractos?",
+    "opciones": [
+      "Operaciones concretas",
+      "Operaciones formales",
+      "Preoperacional",
+      "Sensoriomotora"
+    ],
+    "correcta": "B",
+    "explicacion": "En la etapa de las operaciones formales, que empieza hacia los 11 o 12 años, el pensamiento puede trabajar con hipótesis, abstracciones y posibilidades, no solo con lo concreto. En las operaciones concretas el razonamiento lógico aún depende de situaciones concretas, y las etapas anteriores no tienen ese tipo de razonamiento.",
+    "fuentes": "Piaget, teoría del desarrollo cognitivo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

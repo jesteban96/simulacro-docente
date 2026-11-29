@@ -1,0 +1,240 @@
+[
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para diseñar un mapa del recorrido de la ruta escolar, los estudiantes deciden incluir solo las paradas y las calles principales, y omitir los colores de las casas y los nombres de los almacenes. ¿Qué habilidad del pensamiento computacional están aplicando?",
+    "opciones": [
+      "Descomposición",
+      "Depuración",
+      "Abstracción",
+      "Paralelismo"
+    ],
+    "correcta": "C",
+    "explicacion": "La abstracción consiste en identificar la información relevante para resolver un problema y omitir los detalles innecesarios. La descomposición divide un problema en partes, la depuración busca y corrige errores y el paralelismo ejecuta tareas de manera simultánea.",
+    "fuentes": "Pensamiento computacional: abstracción",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al resolver varios ejercicios de áreas de rectángulos, un estudiante nota que en todos debe multiplicar la base por la altura y decide escribir un único procedimiento que sirva para cualquier rectángulo. ¿Qué habilidad del pensamiento computacional se evidencia principalmente?",
+    "opciones": [
+      "Depuración de errores en el código",
+      "Descomposición del problema en partes",
+      "Representación de datos en binario",
+      "Reconocimiento de patrones y generalización"
+    ],
+    "correcta": "D",
+    "explicacion": "Reconocer que varios problemas comparten la misma estructura y construir un procedimiento general que los resuelva a todos es reconocimiento de patrones y generalización. No hay errores que depurar, no se divide un problema complejo en partes y no se trabaja con representación binaria.",
+    "fuentes": "Pensamiento computacional: reconocimiento de patrones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué características debe tener un algoritmo?",
+    "opciones": [
+      "Estar escrito en un lenguaje de programación y ejecutarse en un computador",
+      "Ser preciso, tener un orden definido y terminar en un número finito de pasos",
+      "Tener siempre una estructura repetitiva que se ejecute de forma indefinida",
+      "Tener varias interpretaciones posibles para adaptarse a cada usuario"
+    ],
+    "correcta": "B",
+    "explicacion": "Un algoritmo es una secuencia finita, ordenada y precisa de pasos para resolver un problema. Puede expresarse en lenguaje natural, pseudocódigo o diagramas, sin necesidad de un computador; no tiene por qué incluir ciclos, y no debe ser ambiguo.",
+    "fuentes": "Algoritmos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué escribe el siguiente pseudocódigo?\n\nx ← 7\nSi x mod 2 = 0 entonces\n    escribir \"par\"\nSino\n    escribir \"impar\"\nFinSi",
+    "opciones": [
+      "impar",
+      "par",
+      "par e impar",
+      "No escribe nada"
+    ],
+    "correcta": "A",
+    "explicacion": "La operación x mod 2 da el residuo de dividir x entre 2; para x = 7 el residuo es 1, así que la condición x mod 2 = 0 es falsa y se ejecuta la rama «Sino», que escribe «impar». En una estructura Si-Sino se ejecuta siempre una sola de las dos ramas.",
+    "fuentes": "Algoritmos: estructuras condicionales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué valor escribe el siguiente pseudocódigo?\n\nsuma ← 0\ni ← 1\nMientras i <= 4 hacer\n    suma ← suma + i\n    i ← i + 1\nFinMientras\nescribir suma",
+    "opciones": [
+      "10",
+      "4",
+      "15",
+      "6"
+    ],
+    "correcta": "A",
+    "explicacion": "El ciclo se ejecuta para i = 1, 2, 3 y 4, y acumula esos valores en suma: 1 + 2 + 3 + 4 = 10. Cuando i vale 5, la condición i <= 4 es falsa y el ciclo termina. El valor 15 incluiría el 5, y el 6 detendría el ciclo antes de sumar el 4.",
+    "fuentes": "Algoritmos: estructuras repetitivas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Cuáles son los valores finales de a y b después de ejecutar el siguiente pseudocódigo?\n\na ← 3\nb ← 5\na ← a + b\nb ← a − b\na ← a − b",
+    "opciones": [
+      "a = 3, b = 5",
+      "a = 8, b = 3",
+      "a = 8, b = 5",
+      "a = 5, b = 3"
+    ],
+    "correcta": "D",
+    "explicacion": "Con una prueba de escritorio: después de a ← a + b, a = 8; luego b ← 8 − 5 = 3; por último a ← 8 − 3 = 5. Al final, a = 5 y b = 3: el algoritmo intercambia los valores sin usar una variable auxiliar. El valor a = 8, b = 3 corresponde a detenerse antes de la última instrucción.",
+    "fuentes": "Algoritmos: prueba de escritorio",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En un diagrama de flujo, ¿qué representa el símbolo con forma de rombo?",
+    "opciones": [
+      "El inicio o el fin del algoritmo",
+      "Una decisión o condición",
+      "Una operación o proceso",
+      "La entrada o salida de datos"
+    ],
+    "correcta": "B",
+    "explicacion": "El rombo representa una decisión: se evalúa una condición y el flujo sigue por un camino u otro según el resultado. El inicio y el fin se representan con un óvalo, los procesos con un rectángulo y la entrada o salida de datos con un paralelogramo.",
+    "fuentes": "Diagramas de flujo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un programa que calcula el área de varios círculos, ¿cuál de los siguientes datos es más adecuado tratar como una constante?",
+    "opciones": [
+      "El radio de cada círculo",
+      "El área calculada",
+      "El valor de π",
+      "El número de círculos ingresados"
+    ],
+    "correcta": "C",
+    "explicacion": "Una constante es un valor que no cambia durante la ejecución del programa, como π. El radio, el área y el número de círculos cambian según los datos que se procesan, por lo que se almacenan en variables.",
+    "fuentes": "Programación: variables y constantes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el resultado de la suma binaria 101 + 011?",
+    "opciones": [
+      "1001",
+      "110",
+      "1110",
+      "1000"
+    ],
+    "correcta": "D",
+    "explicacion": "En binario, 1 + 1 = 10 (se escribe 0 y se lleva 1). Sumando de derecha a izquierda: 1 + 1 = 0 y se lleva 1; 0 + 1 + 1 = 0 y se lleva 1; 1 + 0 + 1 = 0 y se lleva 1; queda 1. El resultado es 1000. En decimal, 5 + 3 = 8; las demás opciones resultan de errores al llevar las cifras (1001 = 9, 110 = 6 y 1110 = 14).",
+    "fuentes": "Sistemas de numeración: operaciones en binario",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuántos valores distintos se pueden representar con 8 bits?",
+    "opciones": [
+      "8",
+      "16",
+      "256",
+      "255"
+    ],
+    "correcta": "C",
+    "explicacion": "Con n bits se representan 2ⁿ valores distintos: 2⁸ = 256 (por ejemplo, del 0 al 255). El 255 es el mayor valor que se puede representar empezando desde 0, no la cantidad de valores, y 16 corresponde a 4 bits.",
+    "fuentes": "Representación de la información: bits",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un programa que calcula el promedio de tres notas se ejecuta sin mostrar ningún mensaje de error, pero el resultado siempre es más alto de lo esperado porque divide la suma entre 2. ¿Qué tipo de error tiene?",
+    "opciones": [
+      "Un error lógico",
+      "Un error de sintaxis",
+      "Un error de hardware",
+      "Un error de conexión"
+    ],
+    "correcta": "A",
+    "explicacion": "Un error lógico ocurre cuando el programa se ejecuta, pero no hace lo que se espera porque el razonamiento del algoritmo es incorrecto (dividir entre 2 en vez de entre 3). Un error de sintaxis impediría ejecutar el programa, y el problema no está en el hardware ni en la conexión.",
+    "fuentes": "Programación: tipos de errores",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la principal ventaja de organizar un programa en funciones o procedimientos?",
+    "opciones": [
+      "Hace que el programa se ejecute sin necesidad de un computador",
+      "Permite reutilizar código y dividir el programa en partes más fáciles de entender y mantener",
+      "Elimina por completo la posibilidad de cometer errores en el programa",
+      "Hace innecesario probar el programa antes de entregarlo a los usuarios"
+    ],
+    "correcta": "B",
+    "explicacion": "Las funciones o procedimientos permiten agrupar instrucciones que cumplen una tarea, reutilizarlas cuantas veces se necesite y organizar el programa en módulos más fáciles de leer, probar y corregir. No eliminan los errores ni hacen innecesarias las pruebas.",
+    "fuentes": "Programación: modularidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué condición debe cumplir una lista para que se le pueda aplicar el algoritmo de búsqueda binaria?",
+    "opciones": [
+      "Que tenga un número par de elementos",
+      "Que todos sus elementos sean números",
+      "Que esté ordenada",
+      "Que no tenga más de cien elementos"
+    ],
+    "correcta": "C",
+    "explicacion": "La búsqueda binaria compara el valor buscado con el elemento central y descarta la mitad en la que no puede estar, lo que solo funciona si la lista está ordenada. No exige un número par de elementos, puede aplicarse a datos no numéricos que tengan un orden y es especialmente útil en listas grandes.",
+    "fuentes": "Algoritmos de búsqueda",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-computacional",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En Scratch, ¿qué tipo de estructura representa el bloque «por siempre»?",
+    "opciones": [
+      "Una condición que se evalúa una sola vez al inicio",
+      "Una variable que guarda un valor durante el programa",
+      "Un evento que se activa al hacer clic en la bandera",
+      "Un ciclo que repite las instrucciones de manera indefinida"
+    ],
+    "correcta": "D",
+    "explicacion": "El bloque «por siempre» es una estructura repetitiva que ejecuta las instrucciones que contiene una y otra vez, sin detenerse, hasta que se para el programa. Las condiciones se representan con bloques como «si… entonces», las variables tienen sus propios bloques y el clic en la bandera es un evento.",
+    "fuentes": "Programación por bloques: Scratch",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

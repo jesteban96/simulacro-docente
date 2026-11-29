@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "Una institución compra 35 cajas de marcadores a $18.000 cada una. ¿Cuánto paga en total?",
+    "opciones": [
+      "$530.000",
+      "$630.000",
+      "$603.000",
+      "$650.000"
+    ],
+    "correcta": "B",
+    "explicacion": "35 × 18.000 = 630.000. Puede calcularse como 35 × 18 = 630 y agregar los mil: $630.000.",
+    "fuentes": "Operaciones con números naturales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Para una salida se contratan buses de 42 puestos. Si van 250 estudiantes y cada uno debe ir sentado, ¿cuántos buses se necesitan como mínimo?",
+    "opciones": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "correcta": "A",
+    "explicacion": "250 ÷ 42 = 5 con residuo 40: cinco buses llevan 210 estudiantes y quedan 40 sin puesto, así que se necesita un sexto bus. Con 5 buses no alcanza, y 7 u 8 son más de los necesarios.",
+    "fuentes": "División con residuo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "La jornada empieza a las 6:30 a. m. y tiene 6 bloques de clase de 55 minutos y un descanso de 30 minutos, sin otros tiempos entre bloques. ¿A qué hora termina la jornada?",
+    "opciones": [
+      "12:00 m.",
+      "11:55 a. m.",
+      "1:00 p. m.",
+      "12:30 p. m."
+    ],
+    "correcta": "D",
+    "explicacion": "Las clases suman 6 × 55 = 330 minutos y, con el descanso, 360 minutos, que son exactamente 6 horas. 6:30 a. m. más 6 horas da 12:30 p. m.",
+    "fuentes": "Operaciones con unidades de tiempo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El piso de un salón rectangular mide 8 m de largo y 6 m de ancho. Se va a cubrir con baldosas cuadradas de 40 cm de lado. ¿Cuántas baldosas se necesitan, sin contar desperdicio?",
+    "opciones": [
+      "120",
+      "48",
+      "300",
+      "3.000"
+    ],
+    "correcta": "C",
+    "explicacion": "El área del piso es 8 × 6 = 48 m² y cada baldosa mide 0,40 × 0,40 = 0,16 m². 48 ÷ 0,16 = 300. También: caben 20 baldosas a lo largo (800 ÷ 40) y 15 a lo ancho (600 ÷ 40), y 20 × 15 = 300.",
+    "fuentes": "Áreas y conversión de unidades",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Un docente tiene tres cursos de 32, 28 y 36 estudiantes. Quiere formar grupos de trabajo del mismo tamaño en los tres cursos, lo más grandes posible y sin que sobre ningún estudiante. ¿De cuántos estudiantes debe ser cada grupo?",
+    "opciones": [
+      "4",
+      "2",
+      "8",
+      "12"
+    ],
+    "correcta": "A",
+    "explicacion": "El tamaño debe dividir exactamente a 32, 28 y 36, y ser el mayor posible: es el máximo común divisor, que es 4. Con 2 también se reparten sin sobrantes, pero los grupos no son los más grandes; 8 no divide a 28 ni a 36, y 12 no divide a 32 ni a 28.",
+    "fuentes": "Máximo común divisor",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Tres docentes hacen ronda de acompañamiento en el descanso: uno cada 4 días, otro cada 6 días y otro cada 10 días. Si hoy coincidieron los tres, ¿dentro de cuántos días volverán a coincidir por primera vez?",
+    "opciones": [
+      "20",
+      "60",
+      "240",
+      "30"
+    ],
+    "correcta": "B",
+    "explicacion": "Se busca el menor número que sea múltiplo de 4, 6 y 10: el mínimo común múltiplo, que es 60. 240 es el producto (también es múltiplo común, pero no el primero); 20 no es múltiplo de 6 y 30 no es múltiplo de 4.",
+    "fuentes": "Mínimo común múltiplo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "En el restaurante escolar, cada estudiante consume 150 g de arroz por almuerzo. Si almuerzan 320 estudiantes durante los 5 días de la semana, ¿cuántos kilogramos de arroz se necesitan por semana?",
+    "opciones": [
+      "48 kg",
+      "2.400 kg",
+      "240 kg",
+      "24 kg"
+    ],
+    "correcta": "C",
+    "explicacion": "150 × 320 = 48.000 g por día, y 48.000 × 5 = 240.000 g por semana. Como 1 kg = 1.000 g, son 240 kg. 48 kg es el consumo de un solo día.",
+    "fuentes": "Operaciones y conversión de unidades",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Un curso tiene $240.000 en su fondo. Destina la mitad a materiales y, de lo que resta, la tercera parte a transporte. ¿Cuánto dinero queda en el fondo?",
+    "opciones": [
+      "$40.000",
+      "$120.000",
+      "$60.000",
+      "$80.000"
+    ],
+    "correcta": "D",
+    "explicacion": "La mitad de $240.000 es $120.000 para materiales; quedan $120.000. La tercera parte de ese resto, $40.000, va a transporte. Quedan 120.000 − 40.000 = $80.000. $40.000 es lo de transporte, no lo que queda.",
+    "fuentes": "Fracciones de una cantidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Para la feria de la ciencia se vendieron 200 boletas: las de estudiante a $3.000 y las de adulto a $5.000. Si se recaudaron $740.000, ¿cuántas boletas de adulto se vendieron?",
+    "opciones": [
+      "70",
+      "130",
+      "148",
+      "100"
+    ],
+    "correcta": "A",
+    "explicacion": "Si todas fueran de estudiante se recaudarían 200 × 3.000 = $600.000. Cada boleta de adulto agrega $2.000 más, y faltan $140.000: 140.000 ÷ 2.000 = 70 boletas de adulto (y 130 de estudiante). Comprobación: 130 × 3.000 + 70 × 5.000 = 740.000.",
+    "fuentes": "Sistemas de ecuaciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Un estudiante camina al colegio a una velocidad constante de 4 km/h y tarda 45 minutos. ¿Qué distancia recorre?",
+    "opciones": [
+      "1,8 km",
+      "4,5 km",
+      "2,5 km",
+      "3 km"
+    ],
+    "correcta": "D",
+    "explicacion": "45 minutos son 3/4 de hora, así que la distancia es 4 × 0,75 = 3 km. Multiplicar 4 × 0,45 (1,8 km) es un error frecuente: 45 minutos no son 0,45 horas.",
+    "fuentes": "Velocidad, distancia y tiempo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Se van a imprimir 3 guías de 4 hojas cada una para 125 estudiantes. Si cada resma trae 500 hojas, ¿cuántas resmas se necesitan?",
+    "opciones": [
+      "2",
+      "3",
+      "4",
+      "12"
+    ],
+    "correcta": "B",
+    "explicacion": "Cada estudiante necesita 3 × 4 = 12 hojas, y los 125 estudiantes 12 × 125 = 1.500 hojas. 1.500 ÷ 500 = 3 resmas exactas.",
+    "fuentes": "Operaciones con números naturales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "El tanque de agua de una sede tiene capacidad para 2.000 litros y en este momento tiene 500 litros. Si una llave vierte 25 litros por minuto, ¿cuánto tarda en llenarse?",
+    "opciones": [
+      "80 minutos",
+      "20 minutos",
+      "60 minutos",
+      "75 minutos"
+    ],
+    "correcta": "C",
+    "explicacion": "Faltan 2.000 − 500 = 1.500 litros, y 1.500 ÷ 25 = 60 minutos. 80 minutos sería el tiempo para llenar el tanque vacío, sin descontar los 500 litros.",
+    "fuentes": "Razones y tiempo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "En una prueba de 50 preguntas, cada respuesta correcta suma 2 puntos, cada incorrecta resta 0,5 y las que no se responden valen 0. Un estudiante respondió 44 preguntas y obtuvo 73 puntos. ¿Cuántas respondió correctamente?",
+    "opciones": [
+      "36",
+      "40",
+      "38",
+      "34"
+    ],
+    "correcta": "C",
+    "explicacion": "Si c son las correctas, las incorrectas son 44 − c, y 2c − 0,5(44 − c) = 73, es decir 2,5c − 22 = 73, de donde c = 38. Comprobación: 38 × 2 = 76 y 6 × 0,5 = 3; 76 − 3 = 73.",
+    "fuentes": "Ecuaciones lineales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Se va a cercar con malla la huerta escolar, que es un rectángulo de 12 m por 7,5 m, dejando sin malla una entrada de 1,5 m. ¿Cuántos metros de malla se necesitan?",
+    "opciones": [
+      "37,5 m",
+      "39 m",
+      "90 m",
+      "19,5 m"
+    ],
+    "correcta": "A",
+    "explicacion": "El perímetro es 2 × 12 + 2 × 7,5 = 39 m, y sin la entrada quedan 39 − 1,5 = 37,5 m. 90 es el área en metros cuadrados y 19,5 es la suma de solo dos lados.",
+    "fuentes": "Perímetro",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Una docente revisa 4 portafolios por hora y dedica 2 horas diarias a esa tarea. Si tiene 70 portafolios, ¿cuántos días necesita para terminar?",
+    "opciones": [
+      "8",
+      "18",
+      "10",
+      "9"
+    ],
+    "correcta": "D",
+    "explicacion": "Revisa 4 × 2 = 8 portafolios por día. 70 ÷ 8 = 8,75: en 8 días revisa 64 y le quedan 6, que necesitan un día más. Son 9 días.",
+    "fuentes": "División con residuo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 1,
+    "enunciado": "La sala de sistemas tiene 18 computadores. Para una actividad se necesita un computador por cada 2 estudiantes. Si el curso tiene 40 estudiantes, ¿cuántos computadores faltan?",
+    "opciones": [
+      "22",
+      "2",
+      "4",
+      "0"
+    ],
+    "correcta": "B",
+    "explicacion": "Con un computador por cada 2 estudiantes, 40 estudiantes necesitan 40 ÷ 2 = 20 computadores. Hay 18, así que faltan 2. 22 resulta de restar 40 − 18 sin tener en cuenta la razón.",
+    "fuentes": "Razones y proporciones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 3,
+    "enunciado": "Una actividad de 2,5 horas se organiza en 5 estaciones de igual duración, con 5 minutos de traslado entre una estación y la siguiente. ¿Cuánto dura cada estación?",
+    "opciones": [
+      "30 minutos",
+      "25 minutos",
+      "22 minutos",
+      "26 minutos"
+    ],
+    "correcta": "D",
+    "explicacion": "2,5 horas son 150 minutos. Entre 5 estaciones hay 4 traslados, que suman 20 minutos, así que quedan 130 minutos para las estaciones: 130 ÷ 5 = 26 minutos. 30 minutos ignora los traslados y 25 minutos cuenta 5 traslados en lugar de 4.",
+    "fuentes": "Operaciones con unidades de tiempo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "rc-problemas",
+    "module": "razonamiento_cuantitativo",
+    "dificultad": 2,
+    "enunciado": "Una salida cuesta $1.200.000 de transporte más $15.000 por estudiante en entradas. Si van 60 estudiantes y el costo total se reparte por igual entre ellos, ¿cuánto paga cada uno?",
+    "opciones": [
+      "$20.000",
+      "$15.000",
+      "$35.000",
+      "$50.000"
+    ],
+    "correcta": "C",
+    "explicacion": "Las entradas suman 60 × 15.000 = $900.000 y el total es 1.200.000 + 900.000 = $2.100.000. Repartido entre 60: $35.000. $20.000 es solo la parte del transporte y $15.000 solo la entrada.",
+    "fuentes": "Operaciones combinadas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

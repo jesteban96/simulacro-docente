@@ -1,0 +1,308 @@
+[
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia hay entre técnica y tecnología?",
+    "opciones": [
+      "La técnica usa máquinas modernas y la tecnología se refiere solo a herramientas manuales antiguas",
+      "La técnica es exclusiva de la industria y la tecnología es exclusiva de la informática y la electrónica",
+      "La técnica es un saber hacer práctico; la tecnología lo integra con conocimientos para resolver problemas",
+      "No hay diferencia: son dos palabras distintas para nombrar exactamente la misma actividad"
+    ],
+    "correcta": "C",
+    "explicacion": "La técnica es el conjunto de procedimientos y habilidades prácticas para hacer algo; la tecnología integra ese saber hacer con conocimientos (incluidos los científicos) para diseñar y resolver problemas de manera sistemática y reflexiva. No se distinguen por la antigüedad de las herramientas ni se reduce la tecnología a la informática.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál es la diferencia principal entre ciencia y tecnología?",
+    "opciones": [
+      "La ciencia trabaja con computadores y la tecnología trabaja únicamente con herramientas y máquinas",
+      "La ciencia es una actividad práctica y la tecnología es una actividad puramente teórica",
+      "La ciencia surgió en el siglo XX y la tecnología existe desde la Antigüedad",
+      "La ciencia busca explicar los fenómenos; la tecnología busca resolver problemas y necesidades"
+    ],
+    "correcta": "D",
+    "explicacion": "La ciencia se orienta a producir conocimiento para comprender y explicar el mundo; la tecnología se orienta a transformar el entorno para resolver problemas y satisfacer necesidades, y se apoya en el conocimiento científico. Las demás opciones confunden sus propósitos o su historia.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una planta de tratamiento, el agua cruda pasa por coagulación, filtración y desinfección hasta convertirse en agua potable. En términos tecnológicos, esa secuencia de transformaciones es un ejemplo de:",
+    "opciones": [
+      "un artefacto",
+      "un proceso",
+      "una herramienta",
+      "un material"
+    ],
+    "correcta": "B",
+    "explicacion": "Un proceso es un conjunto de acciones o etapas ordenadas que transforman unos insumos en un resultado, como el tratamiento del agua. Un artefacto es un objeto elaborado (por ejemplo, una bomba de agua), una herramienta es un artefacto que se usa para hacer un trabajo y un material es la materia prima con que se fabrica algo.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia hay entre una invención y una innovación tecnológica?",
+    "opciones": [
+      "La invención crea algo que no existía; la innovación introduce mejoras o nuevos usos que se incorporan en la práctica",
+      "La invención es siempre un aparato electrónico; la innovación es siempre un procedimiento administrativo",
+      "La invención la realizan las empresas; la innovación la realizan solamente los científicos",
+      "No hay diferencia: los dos términos se refieren a la creación de un objeto completamente nuevo"
+    ],
+    "correcta": "A",
+    "explicacion": "Una invención es la creación de un artefacto, proceso o sistema que no existía; una innovación es la introducción de mejoras o nuevos usos que llegan a aplicarse en la práctica o en el mercado. La invención no se reduce a la electrónica, y ambas pueden venir de distintos actores.",
+    "fuentes": "Conceptos de la educación en tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿De qué género es la palanca que forman unas tijeras?",
+    "opciones": [
+      "Segundo género",
+      "Tercer género",
+      "Primer género",
+      "No es una palanca"
+    ],
+    "correcta": "C",
+    "explicacion": "En las tijeras, el punto de apoyo (el eje) está entre el punto donde se aplica la fuerza (los mangos) y la resistencia (lo que se corta): es una palanca de primer género, como el balancín. En la de segundo género la resistencia está entre el fulcro y la fuerza (carretilla) y en la de tercer género la fuerza está entre el fulcro y la resistencia (pinzas).",
+    "fuentes": "Operadores mecánicos: palancas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes objetos funciona como una palanca de segundo género?",
+    "opciones": [
+      "Una carretilla",
+      "Unas tijeras",
+      "Unas pinzas para cejas",
+      "Un balancín de parque"
+    ],
+    "correcta": "A",
+    "explicacion": "En la carretilla, la rueda es el punto de apoyo, la carga (resistencia) está en el medio y la fuerza se aplica en los mangos: es una palanca de segundo género. Las tijeras y el balancín son de primer género, y las pinzas son de tercer género.",
+    "fuentes": "Operadores mecánicos: palancas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Con una palanca se quiere levantar una carga de 600 N situada a 0,5 m del punto de apoyo. Si la fuerza se aplica a 1,5 m del punto de apoyo, ¿qué fuerza se necesita para equilibrar la carga?",
+    "opciones": [
+      "1.800 N",
+      "200 N",
+      "300 N",
+      "900 N"
+    ],
+    "correcta": "B",
+    "explicacion": "Por la ley de la palanca, F × brazo de la fuerza = R × brazo de la resistencia: F × 1,5 = 600 × 0,5, de donde F = 300 ÷ 1,5 = 200 N. Al aplicar la fuerza más lejos del punto de apoyo se necesita menos fuerza. El valor 1.800 N resulta de invertir los brazos.",
+    "fuentes": "Operadores mecánicos: ley de la palanca",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un engranaje motor de 20 dientes gira a 300 revoluciones por minuto y mueve un engranaje conducido de 60 dientes. ¿A qué velocidad gira el engranaje conducido?",
+    "opciones": [
+      "900 rpm",
+      "300 rpm",
+      "60 rpm",
+      "100 rpm"
+    ],
+    "correcta": "D",
+    "explicacion": "En un sistema de engranajes se cumple que n₁ × Z₁ = n₂ × Z₂: 300 × 20 = n₂ × 60, de donde n₂ = 100 rpm. Como el conducido tiene más dientes, gira más despacio. El valor 900 rpm resulta de invertir la relación.",
+    "fuentes": "Operadores mecánicos: engranajes",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si se usa una polea móvil ideal (sin rozamiento y de peso despreciable) para levantar una carga de 400 N, ¿qué fuerza se debe aplicar?",
+    "opciones": [
+      "400 N",
+      "100 N",
+      "800 N",
+      "200 N"
+    ],
+    "correcta": "D",
+    "explicacion": "En una polea móvil ideal, la carga queda sostenida por dos tramos de cuerda, así que la fuerza necesaria es la mitad del peso: 400 ÷ 2 = 200 N, a cambio de recorrer el doble de cuerda. Con una polea fija la fuerza sería igual a la carga (400 N), porque solo cambia la dirección.",
+    "fuentes": "Operadores mecánicos: poleas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Si se analiza una estufa eléctrica como un sistema tecnológico, ¿cuál es su entrada principal?",
+    "opciones": [
+      "El calor que produce",
+      "Los alimentos cocidos",
+      "La energía eléctrica",
+      "La resistencia que se calienta"
+    ],
+    "correcta": "C",
+    "explicacion": "En un sistema tecnológico, la entrada es lo que ingresa para ser transformado: en la estufa, la energía eléctrica. La resistencia es el elemento donde ocurre la transformación (proceso) y el calor es la salida; los alimentos cocidos son el resultado del uso del sistema.",
+    "fuentes": "Sistemas tecnológicos: entradas, procesos y salidas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué invención es considerada el símbolo de la primera Revolución Industrial?",
+    "opciones": [
+      "El motor de combustión interna",
+      "La máquina de vapor",
+      "La imprenta de tipos móviles",
+      "La bombilla incandescente"
+    ],
+    "correcta": "B",
+    "explicacion": "La máquina de vapor, perfeccionada en el siglo XVIII, impulsó la mecanización de la industria y del transporte durante la primera Revolución Industrial. La imprenta de tipos móviles es del siglo XV, y el motor de combustión interna y la bombilla incandescente se asocian con la segunda Revolución Industrial, a finales del siglo XIX.",
+    "fuentes": "Historia de la tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué invento del siglo XX permitió la miniaturización de los dispositivos electrónicos y el desarrollo de los computadores modernos?",
+    "opciones": [
+      "El transistor",
+      "La válvula de vacío",
+      "El telégrafo eléctrico",
+      "La bombilla incandescente"
+    ],
+    "correcta": "A",
+    "explicacion": "El transistor, desarrollado a mediados del siglo XX, reemplazó a las válvulas de vacío y permitió construir circuitos más pequeños, rápidos y eficientes, base de los circuitos integrados y de los computadores actuales. La válvula de vacío fue el componente electrónico anterior, voluminoso y de alto consumo, que el transistor reemplazó; el telégrafo y la bombilla son del siglo XIX.",
+    "fuentes": "Historia de la tecnología",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué propiedad del cobre lo hace adecuado para fabricar cables eléctricos?",
+    "opciones": [
+      "Su transparencia",
+      "Su alta conductividad eléctrica",
+      "Su fragilidad",
+      "Su baja temperatura de fusión"
+    ],
+    "correcta": "B",
+    "explicacion": "El cobre conduce muy bien la corriente eléctrica y además es dúctil (se puede estirar en hilos), por eso se usa en cables. La transparencia y la fragilidad no son propiedades del cobre, y una baja temperatura de fusión sería un inconveniente para un conductor que se calienta.",
+    "fuentes": "Materiales y sus propiedades",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de los siguientes es un material sintético?",
+    "opciones": [
+      "El algodón",
+      "La madera",
+      "La lana",
+      "El nailon"
+    ],
+    "correcta": "D",
+    "explicacion": "El nailon es un polímero sintético, obtenido mediante procesos químicos a partir de derivados del petróleo. El algodón y la madera son de origen vegetal y la lana es de origen animal: son materiales naturales.",
+    "fuentes": "Materiales: clasificación",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de las siguientes es una fuente de energía renovable?",
+    "opciones": [
+      "La energía solar",
+      "El carbón mineral",
+      "El petróleo",
+      "El gas natural"
+    ],
+    "correcta": "A",
+    "explicacion": "La energía solar proviene de una fuente que se renueva continuamente. El carbón, el petróleo y el gas natural son combustibles fósiles: se formaron durante millones de años y se consumen mucho más rápido de lo que se regeneran.",
+    "fuentes": "Fuentes de energía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la Guía 30 del MEN, ¿a qué se refiere el componente «naturaleza y evolución de la tecnología»?",
+    "opciones": [
+      "A la utilización adecuada y segura de herramientas y artefactos en la vida cotidiana",
+      "Al manejo de estrategias para identificar, formular y resolver problemas con tecnología",
+      "A los conceptos fundamentales de la tecnología, su relación con otras disciplinas y su evolución",
+      "A las actitudes críticas frente al impacto de la tecnología en la sociedad y el ambiente"
+    ],
+    "correcta": "C",
+    "explicacion": "En la Guía 30, este componente se refiere a las características y objetivos de la tecnología, a sus conceptos fundamentales (sistema, componente, estructura, función, recurso, optimización, proceso), a sus relaciones con otras disciplinas y a su evolución a través de la historia. Las demás opciones describen los componentes de apropiación y uso, solución de problemas, y tecnología y sociedad.",
+    "fuentes": "MEN, Guía 30: Ser competente en tecnología (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En la sala de sistemas se limpian cada mes los ventiladores y filtros de los computadores para evitar que se recalienten. ¿Qué tipo de mantenimiento es este?",
+    "opciones": [
+      "Correctivo",
+      "Preventivo",
+      "Predictivo",
+      "De emergencia"
+    ],
+    "correcta": "B",
+    "explicacion": "El mantenimiento preventivo se hace de forma programada para evitar fallas antes de que ocurran, como la limpieza periódica. El correctivo se realiza para reparar una falla que ya se presentó, y el predictivo se basa en el monitoreo del estado del equipo para anticipar cuándo intervenir.",
+    "fuentes": "Mantenimiento de equipos",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-tec-naturaleza",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Tres resistencias de 2 Ω, 3 Ω y 5 Ω se conectan en serie a una fuente de 10 V. ¿Qué corriente circula por el circuito?",
+    "opciones": [
+      "1 A",
+      "3,3 A",
+      "0,5 A",
+      "10 A"
+    ],
+    "correcta": "A",
+    "explicacion": "En serie, la resistencia total es la suma: 2 + 3 + 5 = 10 Ω. Por la ley de Ohm, I = V ÷ R = 10 ÷ 10 = 1 A. Dividir entre una sola resistencia (10 ÷ 3 ≈ 3,3 A) o tomar el voltaje como corriente (10 A) son errores frecuentes.",
+    "fuentes": "Electricidad: ley de Ohm",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
