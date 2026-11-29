@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según las Orientaciones pedagógicas para la Educación Artística en Básica y Media del MEN, ¿cuáles son las competencias específicas del área?",
+    "opciones": [
+      "Sensibilidad, apreciación estética y comunicación",
+      "Creatividad, técnica y exposición",
+      "Dibujo, pintura y escultura",
+      "Interpretación, argumentación y proposición"
+    ],
+    "correcta": "A",
+    "explicacion": "El Documento 16 del MEN plantea como competencias específicas de la educación artística la sensibilidad, la apreciación estética y la comunicación. Las demás opciones mezclan capacidades generales, técnicas o disciplinas artísticas, o competencias genéricas de otras áreas.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuáles son los colores primarios en la teoría tradicional del color pigmento usada en la escuela?",
+    "opciones": [
+      "Verde, naranja y violeta",
+      "Blanco, negro y gris",
+      "Amarillo, azul y rojo",
+      "Rojo, verde y azul"
+    ],
+    "correcta": "C",
+    "explicacion": "En la teoría tradicional del color pigmento, los primarios son amarillo, azul y rojo, a partir de los cuales se obtienen los demás. Verde, naranja y violeta son secundarios; blanco, negro y gris son acromáticos, y rojo, verde y azul son los primarios del color luz (síntesis aditiva).",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el círculo cromático tradicional de pigmentos (rojo, amarillo y azul), ¿cuál es el color complementario del azul?",
+    "opciones": [
+      "El verde",
+      "El naranja",
+      "El violeta",
+      "El amarillo"
+    ],
+    "correcta": "B",
+    "explicacion": "El complementario de un color primario es el secundario formado por los otros dos primarios; el del azul es el naranja (amarillo + rojo), ubicado en el lado opuesto del círculo. El verde y el violeta son colores análogos que contienen azul, y el amarillo es otro primario.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué técnica de la perspectiva, desarrollada en el Renacimiento, usa líneas que convergen en un punto de fuga para representar la profundidad?",
+    "opciones": [
+      "La perspectiva jerárquica",
+      "El claroscuro",
+      "El esgrafiado",
+      "La perspectiva lineal"
+    ],
+    "correcta": "D",
+    "explicacion": "La perspectiva lineal, sistematizada en el Renacimiento, representa la profundidad mediante líneas que convergen en uno o más puntos de fuga. La perspectiva jerárquica representa las figuras según su importancia, el claroscuro trabaja el contraste de luces y sombras, y el esgrafiado es una técnica de raspado sobre capas de color.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué movimiento artístico, con pintores como Claude Monet, buscaba captar los efectos cambiantes de la luz con pinceladas sueltas?",
+    "opciones": [
+      "El impresionismo",
+      "El cubismo",
+      "El barroco",
+      "El surrealismo"
+    ],
+    "correcta": "A",
+    "explicacion": "El impresionismo, con artistas como Claude Monet, buscaba captar la luz y sus cambios mediante pinceladas sueltas y colores puros, a menudo pintando al aire libre. El cubismo fragmenta las formas, el barroco usa el contraste dramático y el movimiento, y el surrealismo explora el mundo de los sueños.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué artista es reconocido, junto con Georges Braque, como iniciador del cubismo?",
+    "opciones": [
+      "Henri Matisse",
+      "Claude Monet",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "correcta": "C",
+    "explicacion": "Pablo Picasso y Georges Braque iniciaron el cubismo a comienzos del siglo XX, con la representación simultánea de varios puntos de vista y la fragmentación de las formas. Matisse es figura del fovismo, Monet del impresionismo y Dalí del surrealismo.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué artista colombiano es reconocido por sus figuras de volúmenes exagerados en pintura y escultura?",
+    "opciones": [
+      "Alejandro Obregón",
+      "Omar Rayo",
+      "Édgar Negret",
+      "Fernando Botero"
+    ],
+    "correcta": "D",
+    "explicacion": "Fernando Botero es reconocido internacionalmente por sus figuras de volúmenes exagerados, presentes en su pintura y escultura. Obregón es conocido por su pintura expresiva con temas como el cóndor y la violencia, Rayo por su obra geométrica y óptica, y Negret por sus esculturas metálicas abstractas.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué elemento del lenguaje visual se refiere a la cualidad de la superficie de un objeto, que puede ser lisa, rugosa o áspera?",
+    "opciones": [
+      "El punto",
+      "La textura",
+      "El plano",
+      "La línea"
+    ],
+    "correcta": "B",
+    "explicacion": "La textura es la cualidad de la superficie, que puede percibirse al tacto (textura táctil) o sugerirse visualmente (textura visual). El punto es el elemento mínimo, el plano es una superficie bidimensional y la línea es la huella de un punto en movimiento.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué técnica pictórica usa pigmentos disueltos en agua aplicados en capas transparentes sobre papel?",
+    "opciones": [
+      "La acuarela",
+      "El óleo",
+      "El fresco",
+      "La encáustica"
+    ],
+    "correcta": "A",
+    "explicacion": "La acuarela usa pigmentos disueltos en agua y se aplica en capas transparentes, aprovechando el blanco del papel. El óleo usa pigmentos aglutinados con aceite, el fresco se pinta sobre muro con el revoque húmedo y la encáustica usa cera caliente como aglutinante.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué artista colombiana fue criticada en su época por pintar desnudos femeninos y escenas de la realidad social y política del país?",
+    "opciones": [
+      "Beatriz González",
+      "Débora Arango",
+      "Doris Salcedo",
+      "Ana Mercedes Hoyos"
+    ],
+    "correcta": "B",
+    "explicacion": "Débora Arango generó polémica en las décadas de 1930 y 1940 por sus desnudos femeninos y sus críticas a la realidad social y política del país. Beatriz González, Doris Salcedo y Ana Mercedes Hoyos son artistas posteriores con otras búsquedas, como la crítica a la imagen popular, la memoria de la violencia y el arte pop o los temas afrocaribeños.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la composición visual, ¿qué es la regla de los tercios?",
+    "opciones": [
+      "Usar únicamente tres colores en cada obra que se realice",
+      "Dibujar la figura humana dividida en tres partes iguales",
+      "Dividir la imagen en una cuadrícula de 3 × 3 y ubicar lo importante en sus cruces",
+      "Ubicar siempre el elemento principal en el centro exacto de la obra"
+    ],
+    "correcta": "C",
+    "explicacion": "La regla de los tercios divide la imagen en una cuadrícula de tres por tres y ubica los elementos de interés en las líneas o en sus intersecciones, lo que genera composiciones más dinámicas. No se refiere al número de colores ni a proporciones de la figura humana, y propone justamente evitar el centro exacto.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué técnica de grabado consiste en tallar una plancha de madera para imprimir las zonas que quedan en relieve?",
+    "opciones": [
+      "La litografía",
+      "La serigrafía",
+      "El aguafuerte",
+      "La xilografía"
+    ],
+    "correcta": "D",
+    "explicacion": "La xilografía es el grabado en madera: se tallan las zonas que no se imprimirán y se entintan las que quedan en relieve. La litografía se basa en la repulsión entre grasa y agua sobre piedra, la serigrafía usa una malla o pantalla, y el aguafuerte usa ácido sobre una plancha de metal.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué se entiende por obra tridimensional en las artes plásticas?",
+    "opciones": [
+      "Un dibujo que representa la profundidad mediante la perspectiva",
+      "Una pintura que usa tres colores primarios",
+      "Una fotografía tomada desde tres ángulos",
+      "Una obra con volumen real, como una escultura"
+    ],
+    "correcta": "D",
+    "explicacion": "Una obra tridimensional tiene volumen real (alto, ancho y profundidad) y puede verse desde distintos puntos, como la escultura o la instalación. El dibujo en perspectiva sugiere profundidad en un soporte plano, y el número de colores o de ángulos fotográficos no determina la tridimensionalidad.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué movimiento artístico del siglo XX, con autores como Salvador Dalí y René Magritte, exploró el mundo de los sueños y el inconsciente?",
+    "opciones": [
+      "El impresionismo",
+      "El neoclasicismo",
+      "El surrealismo",
+      "El realismo"
+    ],
+    "correcta": "C",
+    "explicacion": "El surrealismo, con artistas como Dalí y Magritte, exploró los sueños, el inconsciente y las asociaciones inesperadas. El impresionismo estudió la luz, el neoclasicismo retomó los modelos de la Antigüedad clásica y el realismo representó la vida cotidiana de manera objetiva.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al mezclar un color con blanco se obtiene una variación más clara. ¿Cómo se llama esa propiedad del color que se modifica?",
+    "opciones": [
+      "El tono o matiz",
+      "El valor o luminosidad",
+      "La temperatura",
+      "La textura"
+    ],
+    "correcta": "B",
+    "explicacion": "Al agregar blanco o negro se modifica el valor o luminosidad del color, es decir, qué tan claro u oscuro es. El tono o matiz es la cualidad que distingue un color de otro (rojo, azul), la temperatura se refiere a la sensación cálida o fría y la textura es un elemento de la superficie, no una propiedad del color.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué se busca con el arte conceptual, desarrollado desde la segunda mitad del siglo XX?",
+    "opciones": [
+      "Que la idea de la obra importe más que su ejecución material",
+      "Que la obra reproduzca fielmente la realidad",
+      "Que el artista use únicamente técnicas tradicionales de pintura",
+      "Que la obra se realice solo con materiales costosos"
+    ],
+    "correcta": "A",
+    "explicacion": "En el arte conceptual, la idea o el concepto es lo central, y la ejecución material pasa a un segundo plano o puede incluso desaparecer. No busca reproducir la realidad, no se limita a técnicas tradicionales y no depende de materiales costosos.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tradición artesanal colombiana se asocia con las mochilas tejidas por los pueblos wayuu y arhuaco?",
+    "opciones": [
+      "La orfebrería precolombina en oro",
+      "La cerámica negra de La Chamba",
+      "La talla en madera del Pacífico",
+      "La tejeduría indígena"
+    ],
+    "correcta": "D",
+    "explicacion": "Las mochilas wayuu y arhuacas hacen parte de la tejeduría indígena, en la que los diseños y colores tienen significados culturales y simbólicos. La orfebrería precolombina, la cerámica negra de La Chamba y la talla en madera del Pacífico son otras tradiciones distintas.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un estudiante pinta un paisaje con naranjas, rojos y amarillos y evita los azules y verdes. ¿Qué recurso del color está usando?",
+    "opciones": [
+      "Una gama de colores cálidos",
+      "Una gama de colores fríos",
+      "Una armonía de colores complementarios",
+      "Una composición monocromática"
+    ],
+    "correcta": "A",
+    "explicacion": "Los naranjas, rojos y amarillos son colores cálidos, asociados a la sensación de calor y cercanía. Los fríos son azules, verdes y violetas; los complementarios son colores opuestos en el círculo y la composición monocromática usa variaciones de un solo color.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La balsa de oro hallada en Pasca (Cundinamarca), que se conserva en el Museo del Oro y se asocia con la ceremonia de El Dorado, ¿a qué cultura precolombina pertenece?",
+    "opciones": [
+      "A la cultura quimbaya",
+      "A la cultura tairona",
+      "A la cultura muisca",
+      "A la cultura zenú"
+    ],
+    "correcta": "C",
+    "explicacion": "La Balsa Muisca, que representa la ceremonia asociada a la leyenda de El Dorado, es una pieza emblemática de la orfebrería muisca, que se conserva en el Museo del Oro. Las culturas quimbaya, tairona y zenú también tuvieron una orfebrería destacada, pero se desarrollaron en otras regiones (el Eje Cafetero, la Sierra Nevada de Santa Marta y las llanuras del Caribe).",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué elemento del lenguaje visual es el más simple y puede generar formas, ritmos y texturas cuando se agrupa?",
+    "opciones": [
+      "El volumen",
+      "El punto",
+      "El color",
+      "El plano"
+    ],
+    "correcta": "B",
+    "explicacion": "El punto es el elemento más simple del lenguaje visual; agrupado, puede generar formas, texturas y ritmos, como en el puntillismo. El volumen, el color y el plano son elementos de mayor complejidad.",
+    "fuentes": "Artes plásticas y visuales: lenguaje visual e historia del arte; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

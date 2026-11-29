@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una clase de grado cuarto, varios estudiantes casi no participan porque en los juegos de eliminación salen primero. ¿Qué ajuste es el más adecuado?",
+    "opciones": [
+      "Dejar que los eliminados observen, porque así aprenden de los mejores",
+      "Cambiar a juegos en los que nadie quede eliminado",
+      "Organizar más juegos de eliminación para que se acostumbren a perder",
+      "Separar a los estudiantes con menos habilidad en un grupo aparte"
+    ],
+    "correcta": "B",
+    "explicacion": "Los juegos en los que nadie queda eliminado aumentan el tiempo de práctica motriz y la participación de todos, en especial de quienes tienen menos habilidad. Dejar a los eliminados observando, aumentar la eliminación o separarlos reduce su práctica y su motivación.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estilo de enseñanza permite que el estudiante encuentre por sí mismo diferentes soluciones motrices a un problema planteado por el docente?",
+    "opciones": [
+      "El mando directo",
+      "La asignación de tareas con modelo fijo",
+      "La resolución de problemas o descubrimiento guiado",
+      "La enseñanza recíproca de un único gesto técnico"
+    ],
+    "correcta": "C",
+    "explicacion": "En la resolución de problemas y el descubrimiento guiado, el docente plantea retos motrices y el estudiante explora y encuentra sus propias soluciones. El mando directo y la asignación de tareas con modelo fijo reproducen un modelo del docente, y la enseñanza recíproca centrada en un único gesto no busca soluciones diversas.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere evaluar la competencia motriz de sus estudiantes en el manejo del balón. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Observar su desempeño en situaciones de juego con una rúbrica",
+      "Aplicar un examen escrito sobre el reglamento del baloncesto",
+      "Calificar solo la asistencia y el uso del uniforme",
+      "Medir únicamente cuántos goles anota cada estudiante en un partido"
+    ],
+    "correcta": "A",
+    "explicacion": "La competencia motriz se evidencia en la acción: observar el desempeño en situaciones de juego con criterios claros permite valorar el progreso. El examen del reglamento evalúa conocimientos, la asistencia y el uniforme no son aprendizajes, y contar goles reduce la evaluación a un resultado aislado.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al planear una clase de educación física, ¿qué estructura es la más adecuada?",
+    "opciones": [
+      "Solo un partido libre durante toda la clase",
+      "Una explicación teórica larga y un breve momento de práctica al final",
+      "Ejercicios de máxima intensidad desde el inicio hasta el final",
+      "Calentamiento, fase central y vuelta a la calma con reflexión"
+    ],
+    "correcta": "D",
+    "explicacion": "Una clase estructurada incluye una fase inicial de activación, una fase central con las actividades de aprendizaje y una vuelta a la calma con reflexión sobre lo aprendido. El partido libre sin objetivos, la teoría extensa o la intensidad máxima continua no responden a una planeación adecuada.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con discapacidad motriz está matriculado en el curso. ¿Qué es lo más adecuado en la clase de educación física?",
+    "opciones": [
+      "Pedirle que lleve la planilla de asistencia mientras los demás practican",
+      "Eximirlo de la clase y asignarle un trabajo escrito",
+      "Ponerlo a hacer siempre ejercicios distintos, alejado del grupo",
+      "Adaptar tareas, materiales y reglas para que participe con el grupo"
+    ],
+    "correcta": "D",
+    "explicacion": "La educación física inclusiva adapta tareas, materiales, espacios y reglas para que todos los estudiantes participen y aprendan con sus compañeros. Asignarle tareas administrativas, eximirlo o aislarlo vulnera su derecho a participar de la clase.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué desarrolla principalmente la competencia axiológica corporal en la educación física?",
+    "opciones": [
+      "La técnica de ejecución de los gestos deportivos",
+      "Valores de cuidado de sí, del otro y del entorno desde el cuerpo",
+      "La capacidad de resistencia aeróbica",
+      "La memorización de los reglamentos deportivos"
+    ],
+    "correcta": "B",
+    "explicacion": "La competencia axiológica corporal se relaciona con los valores y actitudes de cuidado de sí mismo, de los demás y del entorno a partir de la experiencia corporal, como la convivencia, el respeto y los hábitos saludables. La técnica, la resistencia y los reglamentos corresponden a otros aprendizajes.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente observa que algunos estudiantes adolescentes se niegan a participar porque se sienten avergonzados de su cuerpo. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Crear un ambiente de respeto, sin comparaciones, y ofrecer opciones",
+      "Exigirles participar en las mismas condiciones y bajar la nota si no lo hacen",
+      "Permitirles no participar durante todo el año sin hablar con ellos",
+      "Usar a esos estudiantes como ejemplo para que superen la vergüenza"
+    ],
+    "correcta": "A",
+    "explicacion": "Un ambiente de respeto, sin comparaciones ni burlas, y con opciones de actividad, favorece que los adolescentes se sientan seguros para participar. Obligarlos con la nota, excluirlos sin diálogo o exponerlos ante el grupo aumenta la vergüenza y el rechazo.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica favorece el aprendizaje de un deporte de conjunto desde un enfoque comprensivo?",
+    "opciones": [
+      "Practicar durante meses los gestos técnicos aislados antes de jugar",
+      "Jugar partidos reglamentarios sin ninguna orientación del docente",
+      "Partir de juegos modificados con problemas tácticos y luego la técnica",
+      "Explicar el reglamento completo antes de cualquier práctica"
+    ],
+    "correcta": "C",
+    "explicacion": "El enfoque comprensivo de la iniciación deportiva parte de juegos modificados que plantean problemas tácticos, y trabaja la técnica a medida que el juego la requiere. Los gestos aislados durante meses, el partido sin orientación o el reglamento completo al inicio no favorecen la comprensión del juego.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo puede el docente de educación física promover hábitos de vida saludable más allá de la clase?",
+    "opciones": [
+      "Proponer retos de actividad física en familia y hablar de hábitos",
+      "Limitarse a la práctica física durante las horas de clase",
+      "Asignar ejercicios intensos para hacer solos en la casa sin orientación",
+      "Dejar ese tema en manos del área de ciencias naturales"
+    ],
+    "correcta": "A",
+    "explicacion": "Promover hábitos saludables implica trascender la clase: retos de actividad física en familia y reflexión sobre alimentación, descanso y sedentarismo. Limitarse a la clase, asignar ejercicios intensos sin orientación o delegar el tema en otra área reduce el impacto.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En la planeación de la clase, ¿qué debe orientar la elección de las actividades?",
+    "opciones": [
+      "Las actividades que más le gustan al docente",
+      "Los materiales que sobran en la bodega del colegio",
+      "Los propósitos de aprendizaje y las características de los estudiantes",
+      "Lo que se hizo el año anterior, sin revisión"
+    ],
+    "correcta": "C",
+    "explicacion": "Las actividades deben elegirse en función de los propósitos de aprendizaje y de las características, edades y necesidades de los estudiantes. Las preferencias del docente, los materiales sobrantes o la repetición sin revisión no garantizan la pertinencia.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la competencia expresiva corporal en estudiantes de primaria?",
+    "opciones": [
+      "Carreras de velocidad cronometradas",
+      "Juegos de imitación y creación de movimientos con música",
+      "Repetición de flexiones de brazos para medir la fuerza",
+      "Práctica del reglamento de fútbol"
+    ],
+    "correcta": "B",
+    "explicacion": "Los juegos de imitación, dramatización y creación de movimientos a partir de música o relatos favorecen la expresión de emociones e ideas con el cuerpo. Las carreras cronometradas, las flexiones o los reglamentos se orientan a otros aprendizajes.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el sentido de la retroalimentación del docente durante la práctica motriz?",
+    "opciones": [
+      "Señalar en público los errores de los estudiantes con menos habilidad",
+      "Felicitar solo a los estudiantes que ganan las competencias",
+      "Esperar al final del periodo para informar la nota",
+      "Dar información precisa sobre la ejecución para mejorarla"
+    ],
+    "correcta": "D",
+    "explicacion": "La retroalimentación ofrece información precisa y oportuna sobre la ejecución, para que el estudiante comprenda qué hacer y mejore. Exponer los errores en público, reconocer solo a los ganadores o esperar al final del periodo no favorece el aprendizaje.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un docente tiene un grupo de 40 estudiantes, un patio pequeño y solo cinco balones. ¿Qué organización es la más adecuada para aumentar el tiempo de práctica?",
+    "opciones": [
+      "Hacer una sola fila para que cada estudiante patee el balón por turnos",
+      "Dejar que solo practiquen los cinco estudiantes más hábiles",
+      "Suspender la práctica y dar una clase teórica en el salón",
+      "Organizar estaciones rotativas con tareas con y sin balón"
+    ],
+    "correcta": "D",
+    "explicacion": "Las estaciones rotativas con tareas distintas, combinando actividades con y sin balón, permiten que todos estén activos aunque haya pocos materiales y poco espacio. Las filas largas reducen el tiempo de práctica, seleccionar a unos pocos excluye a los demás y suspender la práctica no resuelve la limitación.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propósito tiene la reflexión al final de la clase de educación física?",
+    "opciones": [
+      "Llenar el tiempo restante cuando terminan antes las actividades",
+      "Señalar quiénes se portaron mal durante la clase",
+      "Que tomen conciencia de lo aprendido y de cómo se sintieron",
+      "Anunciar la nota de cada estudiante en voz alta"
+    ],
+    "correcta": "C",
+    "explicacion": "La reflexión final ayuda a que los estudiantes tomen conciencia de lo aprendido, de sus sensaciones y de los valores trabajados, y conecten la práctica con su vida. No es para llenar tiempo, señalar comportamientos ni anunciar notas en público.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es adecuada para trabajar el juego tradicional en la clase de educación física?",
+    "opciones": [
+      "Reemplazar todos los juegos tradicionales por deportes internacionales",
+      "Investigar con las familias juegos de la región y practicarlos",
+      "Prohibir los juegos tradicionales porque no tienen reglas oficiales",
+      "Mostrar un video sobre juegos de otros países sin practicarlos"
+    ],
+    "correcta": "B",
+    "explicacion": "Investigar con las familias los juegos tradicionales y practicarlos en clase valora el patrimonio cultural, fortalece la identidad y el vínculo con la comunidad. Reemplazarlos, prohibirlos o solo mostrarlos en video desaprovecha su valor formativo.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante se niega a jugar con un compañero de otro grupo étnico. ¿Qué debe hacer el docente?",
+    "opciones": [
+      "Intervenir, dialogar sobre la diversidad y proponer juegos cooperativos",
+      "Permitir que cada estudiante elija siempre con quién jugar, sin intervenir",
+      "Sancionar al estudiante sin conversar con él",
+      "Cambiar al compañero de grupo para evitar el problema"
+    ],
+    "correcta": "A",
+    "explicacion": "Ante una actitud discriminatoria, el docente debe intervenir, dialogar sobre el respeto a la diversidad y propiciar actividades cooperativas que favorezcan la integración. No intervenir, sancionar sin diálogo o apartar al compañero no aborda la discriminación.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recomendación es la más adecuada para el trabajo de fuerza con estudiantes de básica primaria?",
+    "opciones": [
+      "Usar el propio peso corporal en juegos, sin cargas máximas",
+      "Entrenar con pesas pesadas para aumentar la masa muscular",
+      "Evitar cualquier actividad que implique fuerza hasta la adolescencia",
+      "Hacer pruebas de fuerza máxima en cada clase"
+    ],
+    "correcta": "A",
+    "explicacion": "En la infancia, la fuerza se trabaja de manera lúdica, con el propio peso corporal en juegos, trepas y circuitos, sin cargas máximas. Las pesas pesadas y las pruebas de fuerza máxima no son adecuadas a la edad, y evitar toda actividad de fuerza priva a los niños de un desarrollo motor sano.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo debe considerarse la recreación en la planeación del área?",
+    "opciones": [
+      "Como un premio para los estudiantes que terminan rápido las actividades",
+      "Como el tiempo libre que el docente no necesita planear",
+      "Como una actividad exclusiva para las celebraciones del colegio",
+      "Como un componente formativo que promueve el disfrute y la convivencia"
+    ],
+    "correcta": "D",
+    "explicacion": "La recreación es un componente formativo del área que promueve el disfrute, la convivencia, la creatividad y el aprovechamiento del tiempo libre, y requiere planeación. No es un premio, un tiempo sin planear ni una actividad exclusiva de las celebraciones.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué instrumento permite al estudiante valorar su propio progreso en la condición física durante el año?",
+    "opciones": [
+      "Una tabla pública que compare a todos los estudiantes del curso",
+      "Un registro personal de sus pruebas, con metas propias",
+      "Una nota única asignada por el docente al final del año",
+      "La comparación con los récords de los deportistas profesionales"
+    ],
+    "correcta": "B",
+    "explicacion": "Un registro personal, con pruebas al inicio y al final y metas propias, permite al estudiante valorar su progreso y comprometerse con su condición física. Las tablas públicas comparativas, la nota única o la comparación con profesionales no favorecen la autoevaluación.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-educacion-fisica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué papel debe tener el juego en la educación física de la primera infancia y la básica primaria?",
+    "opciones": [
+      "Usarse solo como premio al final de la clase",
+      "Reemplazarse por ejercicios repetitivos de técnica deportiva",
+      "Ser el medio principal para desarrollar las habilidades motrices",
+      "Evitarse porque distrae del aprendizaje"
+    ],
+    "correcta": "C",
+    "explicacion": "En la infancia, el juego es el medio principal para desarrollar las habilidades motrices, la creatividad y la socialización. Usarlo solo como premio, reemplazarlo por ejercicios técnicos repetitivos o evitarlo desconoce su valor formativo.",
+    "fuentes": "MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

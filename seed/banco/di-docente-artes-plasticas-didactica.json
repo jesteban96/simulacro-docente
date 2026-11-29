@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente de artes plásticas pide a todos sus estudiantes de quinto copiar exactamente el mismo dibujo del tablero. ¿Qué limitación tiene esta práctica?",
+    "opciones": [
+      "Restringe la exploración y la expresión personal de los estudiantes",
+      "Ninguna, porque la copia exacta es la mejor forma de aprender arte",
+      "Que los estudiantes terminan demasiado rápido la actividad",
+      "Que se gasta mucho material en una sola clase"
+    ],
+    "correcta": "A",
+    "explicacion": "La copia exacta de un modelo único limita la exploración, la creatividad y la expresión personal, que las orientaciones del MEN consideran centrales en la educación artística. La copia puede tener un lugar puntual como ejercicio, pero no como práctica principal; el tiempo y el material no son el problema de fondo.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué significa desarrollar la competencia de apreciación estética en los estudiantes?",
+    "opciones": [
+      "Que memoricen los nombres de los artistas más famosos",
+      "Que solo produzcan obras con técnicas tradicionales",
+      "Que aprendan a percibir, interpretar y valorar obras y manifestaciones artísticas",
+      "Que imiten el estilo del docente en sus trabajos"
+    ],
+    "correcta": "C",
+    "explicacion": "La apreciación estética implica percibir, interpretar, comprender y valorar obras y manifestaciones artísticas, propias y de otros, en su contexto. Memorizar nombres, limitarse a técnicas tradicionales o imitar al docente no desarrollan esa competencia.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la forma más adecuada de iniciar el estudio de una obra de arte con estudiantes de octavo?",
+    "opciones": [
+      "Leer primero la biografía completa del artista",
+      "Memorizar la fecha y la técnica de la obra",
+      "Copiar la obra sin haberla analizado",
+      "Observarla y describir lo que ven antes de interpretarla"
+    ],
+    "correcta": "D",
+    "explicacion": "Partir de la observación y la descripción permite que los estudiantes construyan una mirada propia, que luego se enriquece con la interpretación y el contexto histórico. Empezar por la biografía, la memorización de datos o la copia sin análisis no desarrolla la apreciación.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia de evaluación es más coherente con la educación artística?",
+    "opciones": [
+      "Una prueba escrita final sobre la historia del arte",
+      "Un portafolio de procesos y productos con la reflexión del estudiante",
+      "Calificar solo la limpieza y el orden de los trabajos",
+      "Comparar los trabajos con el del estudiante más hábil del curso"
+    ],
+    "correcta": "B",
+    "explicacion": "El portafolio permite valorar el proceso y los productos, el avance de cada estudiante y su reflexión sobre lo que hace. La prueba escrita sola, calificar solo la limpieza o comparar con el más hábil no da cuenta del desarrollo de las competencias artísticas.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante dice que «no sabe dibujar» y se niega a participar. ¿Qué respuesta es la más adecuada del docente?",
+    "opciones": [
+      "Pedirle que observe a sus compañeros más hábiles mientras ellos trabajan",
+      "Proponer ejercicios exploratorios sin un resultado único",
+      "Asignarle una tarea escrita en lugar de la actividad práctica",
+      "Decirle que el arte no es para todos y aceptar que no participe"
+    ],
+    "correcta": "B",
+    "explicacion": "Las actividades de exploración, sin un resultado único esperado, reducen la presión y permiten que el estudiante descubra sus posibilidades; valorar su proceso fortalece su confianza. Ponerlo a observar, cambiar la actividad o aceptar su exclusión refuerza la idea de que no es capaz.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la competencia de comunicación en artes plásticas?",
+    "opciones": [
+      "Rellenar con color un dibujo ya impreso",
+      "Repetir planas de líneas rectas y curvas",
+      "Leer la definición de los elementos del lenguaje visual",
+      "Crear una obra que exprese una idea y explicar sus decisiones"
+    ],
+    "correcta": "D",
+    "explicacion": "La competencia de comunicación se desarrolla cuando el estudiante usa el lenguaje visual para expresar una idea o un sentimiento y comunica sus decisiones al presentar la obra. Rellenar un dibujo, repetir planas o leer definiciones no implica construir y comunicar un mensaje propio.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar el patrimonio cultural, un docente quiere vincular a los estudiantes con las artes de su región. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Invitar a artesanos locales y crear a partir de sus técnicas",
+      "Mostrar solo obras de los museos europeos más reconocidos",
+      "Pedir que copien de internet imágenes de artesanías de otros países",
+      "Evitar el tema porque no hace parte de las artes plásticas"
+    ],
+    "correcta": "A",
+    "explicacion": "El contacto con artesanos y artistas locales permite conocer técnicas, saberes y significados del patrimonio regional, y crear a partir de ellos. Limitarse a museos europeos, copiar imágenes ajenas o evitar el tema desaprovecha la riqueza cultural del contexto.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene trabajar con materiales reciclados en la clase de artes plásticas?",
+    "opciones": [
+      "Evita que los estudiantes aprendan técnicas tradicionales",
+      "Reemplaza la necesidad de planear la actividad artística",
+      "Permite explorar texturas y formas y promueve la conciencia ambiental",
+      "Garantiza que todos los trabajos queden iguales"
+    ],
+    "correcta": "C",
+    "explicacion": "Los materiales reciclados permiten explorar texturas, volúmenes y formas, reducen costos y promueven la conciencia ambiental. No impiden aprender técnicas tradicionales, no reemplazan la planeación y no buscan uniformidad en los resultados.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué papel tiene el error en el proceso creativo de las artes plásticas?",
+    "opciones": [
+      "Debe evitarse siempre, porque arruina el trabajo",
+      "Puede ser una oportunidad para explorar nuevas posibilidades y aprender",
+      "Es motivo para que el estudiante repita la obra desde cero",
+      "Indica que el estudiante no tiene talento artístico"
+    ],
+    "correcta": "B",
+    "explicacion": "En el proceso creativo, el error puede convertirse en una oportunidad para explorar alternativas, tomar decisiones y aprender. Considerarlo siempre negativo, obligar a repetir o asociarlo con falta de talento inhibe la exploración.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que sus estudiantes de noveno comprendan el cubismo. ¿Qué actividad es la más significativa?",
+    "opciones": [
+      "Memorizar las fechas de nacimiento de Picasso y Braque",
+      "Copiar exactamente una obra cubista en una hoja",
+      "Leer un texto sobre el cubismo sin observar obras",
+      "Representar un objeto desde varios puntos de vista a la vez"
+    ],
+    "correcta": "D",
+    "explicacion": "Representar un objeto desde varios puntos de vista en una misma composición permite vivir el principio central del cubismo y comprenderlo desde la práctica. Memorizar fechas, copiar sin comprender o leer sin observar obras no favorece esa comprensión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué debe tener en cuenta el docente al proponer actividades artísticas para niños de primer grado?",
+    "opciones": [
+      "Que sean exploratorias y lúdicas, con materiales variados",
+      "Que exijan precisión técnica similar a la de un adulto",
+      "Que se basen en la teoría del color antes de cualquier práctica",
+      "Que tengan un único resultado correcto"
+    ],
+    "correcta": "A",
+    "explicacion": "En los primeros grados, las actividades deben ser exploratorias, lúdicas y con materiales variados y seguros, que respondan al desarrollo de los niños. La precisión técnica adulta, la teoría antes de la práctica o un único resultado correcto no son adecuados para la edad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece la sensibilidad en la educación artística?",
+    "opciones": [
+      "Aplicar evaluaciones escritas sobre los conceptos de la sensibilidad",
+      "Pedir que reproduzcan obras sin relación con sus experiencias",
+      "Proponer experiencias para percibir el entorno con los sentidos",
+      "Dar instrucciones técnicas sin espacio para la exploración"
+    ],
+    "correcta": "C",
+    "explicacion": "La sensibilidad se desarrolla a través de experiencias que invitan a percibir el entorno con los sentidos, reconocer las emociones que suscita y expresarlas. Las evaluaciones escritas de conceptos, la reproducción sin relación con la experiencia o las instrucciones técnicas cerradas no la favorecen.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un docente observa que en las exposiciones sus estudiantes solo describen «me gusta» o «no me gusta». ¿Qué estrategia ayuda a profundizar su apreciación?",
+    "opciones": [
+      "Prohibir que expresen sus gustos personales",
+      "Dar la interpretación correcta de cada obra para que la repitan",
+      "Usar preguntas guía sobre lo que ven y lo que creen que significa",
+      "Suspender las exposiciones porque no aportan"
+    ],
+    "correcta": "C",
+    "explicacion": "Las preguntas guía (qué ven, qué creen que significa, en qué se basan) ayudan a pasar de la opinión a la interpretación argumentada. Prohibir los gustos, imponer una interpretación o suspender las exposiciones no desarrolla la apreciación estética.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué forma de relacionar las artes plásticas con otras áreas del currículo es la más adecuada?",
+    "opciones": [
+      "Proyectos integrados, como ilustrar un tema de ciencias",
+      "Ninguna, porque el arte debe mantenerse separado de las demás áreas",
+      "Usar la clase de artes para que los estudiantes terminen tareas de otras materias",
+      "Limitar las artes a la decoración de los salones para las fechas especiales"
+    ],
+    "correcta": "A",
+    "explicacion": "Los proyectos integrados permiten que las artes dialoguen con otras áreas, como la ilustración científica o la representación de hechos históricos, sin perder su especificidad. Aislarlas, usarlas para terminar otras tareas o reducirlas a la decoración desconoce su valor formativo.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica ayuda a los estudiantes a reflexionar sobre su propio proceso creativo?",
+    "opciones": [
+      "Entregar solo la obra final sin ningún comentario",
+      "Una bitácora con ideas, bocetos y decisiones",
+      "Calificar el trabajo sin dar explicaciones al estudiante",
+      "Comparar públicamente las obras de todos los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "La bitácora permite registrar ideas, bocetos, decisiones y dificultades, lo que favorece la metacognición y la conciencia del proceso creativo. Entregar solo el producto, calificar sin explicar o comparar públicamente no promueve esa reflexión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante propone una obra con un tema que incomoda a algunos compañeros, como la violencia en su barrio. ¿Qué actitud es la más adecuada del docente?",
+    "opciones": [
+      "Prohibir el tema porque puede generar conflictos",
+      "Pedirle que cambie la obra por un paisaje",
+      "Exponer la obra sin conversar sobre ella",
+      "Acompañar con respeto el proceso y propiciar un diálogo cuidadoso"
+    ],
+    "correcta": "D",
+    "explicacion": "El arte permite elaborar experiencias difíciles; el docente puede acompañar con respeto, orientar el tratamiento del tema y propiciar un diálogo cuidadoso, atento a posibles situaciones que requieran apoyo. Prohibirlo, imponer otro tema o exponerlo sin mediación no es adecuado.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la función del boceto en el proceso de creación plástica?",
+    "opciones": [
+      "Reemplazar la obra final cuando no hay tiempo",
+      "Explorar y planear ideas antes de la obra definitiva",
+      "Evaluar la caligrafía del estudiante",
+      "Copiar una obra famosa con exactitud"
+    ],
+    "correcta": "B",
+    "explicacion": "El boceto permite explorar y planear ideas, composiciones y alternativas antes de la obra definitiva. No reemplaza la obra final, no evalúa la caligrafía y no tiene como fin la copia exacta.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso tecnológico puede enriquecer la clase de artes plásticas?",
+    "opciones": [
+      "Juegos en línea sin relación con los propósitos de la clase",
+      "Videos de entretenimiento para ocupar el tiempo de la clase",
+      "Programas que hacen la obra por el estudiante sin su intervención",
+      "Recorridos virtuales por museos para observar y comentar obras"
+    ],
+    "correcta": "D",
+    "explicacion": "Los recorridos virtuales por museos permiten acceder a obras de todo el mundo, observarlas y comentarlas, lo que enriquece la apreciación. Los juegos o videos sin propósito y los programas que reemplazan la creación del estudiante no aportan al aprendizaje.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué criterio es el más pertinente para valorar una obra de un estudiante de séptimo?",
+    "opciones": [
+      "Su parecido con una obra de un artista famoso",
+      "El costo de los materiales que utilizó",
+      "La coherencia entre su intención y los recursos que usó",
+      "El tiempo que tardó en terminarla"
+    ],
+    "correcta": "C",
+    "explicacion": "Un criterio pertinente es la coherencia entre lo que el estudiante quería expresar y los recursos visuales que eligió (color, composición, técnica), junto con su proceso. El parecido con un artista, el costo de los materiales o el tiempo empleado no reflejan el aprendizaje artístico.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-artes-plasticas-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué espacio favorece la socialización de los procesos artísticos de los estudiantes?",
+    "opciones": [
+      "Una exposición en la que los estudiantes presenten sus obras",
+      "Guardar los trabajos en un archivador sin mostrarlos",
+      "Enviar las obras a la casa sin ningún comentario",
+      "Mostrar solo los trabajos de los estudiantes más hábiles"
+    ],
+    "correcta": "A",
+    "explicacion": "Una exposición, en la que los estudiantes presenten sus obras, reconoce su trabajo, desarrolla la comunicación y abre el diálogo con la comunidad. Guardar o enviar los trabajos sin socializarlos, o mostrar solo los de unos pocos, desaprovecha esa oportunidad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

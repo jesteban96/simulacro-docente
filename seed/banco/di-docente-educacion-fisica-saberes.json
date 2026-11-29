@@ -12,7 +12,9 @@
     ],
     "correcta": "C",
     "explicacion": "El Documento 15 del MEN plantea tres competencias específicas para el área: la motriz, la expresiva corporal y la axiológica corporal. Las demás opciones mezclan términos del entrenamiento deportivo o de otras áreas.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "D",
     "explicacion": "La resistencia es la capacidad de sostener un esfuerzo durante un tiempo prolongado y de recuperarse de la fatiga. La velocidad es la capacidad de realizar acciones en el menor tiempo, la flexibilidad la amplitud de movimiento de las articulaciones y la fuerza la capacidad de vencer o soportar una resistencia.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "B",
     "explicacion": "El equilibrio es una capacidad coordinativa, junto con otras como la orientación espacial, el ritmo y la diferenciación. La fuerza, la resistencia y la velocidad son capacidades condicionales, que dependen principalmente de los procesos energéticos del organismo.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "A",
     "explicacion": "En el ejercicio aeróbico moderado y prolongado, la energía se obtiene principalmente por la oxidación de carbohidratos y grasas con presencia de oxígeno. El sistema de fosfágenos predomina en esfuerzos muy cortos e intensos, la glucólisis anaeróbica en esfuerzos intensos de corta duración y las proteínas son una fuente secundaria.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -72,7 +80,9 @@
     ],
     "correcta": "A",
     "explicacion": "El calentamiento prepara al organismo para el esfuerzo: eleva la temperatura corporal, activa los sistemas cardiovascular y muscular y reduce el riesgo de lesiones. No busca agotar, no reemplaza la parte principal de la clase ni pretende desarrollar la fuerza máxima.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -87,7 +97,9 @@
     ],
     "correcta": "D",
     "explicacion": "La Ley 181 de 1995 dicta disposiciones para el fomento del deporte, la recreación, el aprovechamiento del tiempo libre y la educación física, y crea el Sistema Nacional del Deporte. La Ley 115 es la Ley General de Educación, la 1620 crea el sistema de convivencia escolar y la 715 regula el Sistema General de Participaciones.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -102,7 +114,9 @@
     ],
     "correcta": "B",
     "explicacion": "La Ley 115 de 1994 incluye la educación física, recreación y deportes entre las áreas obligatorias y fundamentales, por lo que hace parte del plan de estudios de la educación básica y media. No depende de la práctica deportiva, no se reemplaza por actividades voluntarias y no se limita al preescolar.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -113,11 +127,13 @@
       "Estiramiento balístico",
       "Estiramiento pliométrico",
       "Estiramiento estático",
-      "Estiramiento explosivo"
+      "Estiramiento dinámico"
     ],
     "correcta": "C",
-    "explicacion": "El estiramiento estático consiste en llevar el músculo a una posición de estiramiento y mantenerla durante varios segundos, sin rebotes. El balístico usa rebotes o impulsos, y los términos pliométrico y explosivo se refieren a trabajos de fuerza y potencia, no a tipos de estiramiento.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "explicacion": "El estiramiento estático consiste en llevar el músculo a una posición de estiramiento y mantenerla durante varios segundos, sin rebotes. El balístico usa rebotes o impulsos, el dinámico se hace con movimientos controlados sin mantener la posición, y el pliométrico es un trabajo de fuerza y potencia.",
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -132,7 +148,9 @@
     ],
     "correcta": "B",
     "explicacion": "En los juegos cooperativos los participantes colaboran para lograr un objetivo común, lo que favorece la inclusión, la comunicación y la convivencia. Los juegos de eliminación, los enfrentamientos uno contra uno o la participación selectiva responden a otras lógicas.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -147,7 +165,9 @@
     ],
     "correcta": "D",
     "explicacion": "Las habilidades motrices básicas o fundamentales, como correr, saltar, lanzar y atrapar, se desarrollan principalmente en la niñez temprana, aproximadamente entre los 2 y los 7 años. En etapas posteriores se refinan y se combinan en habilidades específicas o deportivas.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -162,22 +182,26 @@
     ],
     "correcta": "C",
     "explicacion": "Ante un esguince, la primera atención incluye reposo, aplicación de frío, compresión y elevación de la extremidad, además de informar para su valoración. Seguir corriendo, masajear con fuerza o aplicar calor en la fase aguda puede agravar la lesión.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "¿Qué indica la frecuencia cardíaca en reposo como indicador de la condición física?",
+    "enunciado": "En un adolescente sano, ¿qué suele indicar una frecuencia cardíaca en reposo más baja que la de sus compañeros?",
     "opciones": [
-      "Una frecuencia en reposo más baja suele indicar mejor condición",
-      "Una frecuencia en reposo más alta indica siempre una mejor condición física",
-      "La frecuencia en reposo no tiene ninguna relación con la condición física",
-      "La frecuencia en reposo es igual en todas las personas"
+      "Una mejor condición cardiovascular",
+      "Una menor capacidad pulmonar",
+      "Un mayor riesgo de lesiones musculares",
+      "Una menor resistencia aeróbica"
     ],
     "correcta": "A",
-    "explicacion": "En términos generales, una frecuencia cardíaca en reposo más baja se asocia con una mejor condición cardiovascular, porque el corazón bombea más sangre en cada latido. Una frecuencia alta no indica mejor condición, sí hay relación con la condición física y la frecuencia varía entre personas.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "explicacion": "En términos generales, una frecuencia cardíaca en reposo más baja se asocia con una mejor condición cardiovascular, porque el corazón bombea más sangre en cada latido. No indica una menor capacidad pulmonar ni un mayor riesgo de lesiones, y se asocia con mayor, no menor, resistencia aeróbica.",
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -192,7 +216,9 @@
     ],
     "correcta": "D",
     "explicacion": "La expresión corporal es el uso intencional del cuerpo y el movimiento para comunicar emociones, ideas y sentimientos; se relaciona con la competencia expresiva corporal del área. Las técnicas deportivas, las mediciones o los reglamentos corresponden a otros contenidos.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -207,7 +233,9 @@
     ],
     "correcta": "A",
     "explicacion": "La vuelta a la calma busca que el organismo recupere gradualmente su estado de reposo, con ejercicios de baja intensidad, respiración y estiramientos. No aumenta la intensidad, no sustituye el calentamiento y no es un momento de evaluación de la fuerza máxima.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -222,7 +250,9 @@
     ],
     "correcta": "C",
     "explicacion": "La OMS recomienda que los niños y adolescentes de 5 a 17 años realicen en promedio al menos 60 minutos diarios de actividad física moderada a vigorosa, principalmente aeróbica, con actividades que fortalezcan músculos y huesos. Una sesión semanal o la actividad solo en vacaciones es insuficiente, y no se recomienda evitar la actividad vigorosa.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -231,13 +261,15 @@
     "enunciado": "¿Qué habilidad motriz se trabaja principalmente cuando el estudiante recibe un balón que le lanza un compañero?",
     "opciones": [
       "La locomoción",
-      "La recepción o manipulación de objetos",
+      "La manipulación de objetos",
       "El equilibrio estático",
       "La flexibilidad articular"
     ],
     "correcta": "B",
     "explicacion": "Recibir un balón es una habilidad de manipulación de objetos (recepción), que exige coordinación óculo-manual. La locomoción incluye desplazamientos como correr o saltar, el equilibrio estático es mantener una postura sin moverse y la flexibilidad es una capacidad física, no una habilidad motriz.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -252,7 +284,9 @@
     ],
     "correcta": "B",
     "explicacion": "La recreación se orienta al disfrute, el bienestar y el aprovechamiento del tiempo libre, mientras que el deporte competitivo se orienta al rendimiento, el resultado y la competencia reglamentada. Las reglas internacionales son propias del deporte, ambas actividades se practican a cualquier edad y no son lo mismo.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -267,7 +301,9 @@
     ],
     "correcta": "D",
     "explicacion": "Con la fórmula estimativa 220 − edad, la frecuencia cardíaca máxima aproximada es 220 − 15 = 205 latidos por minuto. Sumar la edad da 235, restar otro valor da 195, y 220 es el valor base de la fórmula, no el resultado.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -282,7 +318,9 @@
     ],
     "correcta": "C",
     "explicacion": "La corporeidad se refiere a la vivencia integral del cuerpo como dimensión de la persona, que integra lo físico, lo emocional, lo social y lo cultural. No se reduce al tamaño, al sistema musculoesquelético ni al rendimiento deportivo.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-educacion-fisica-saberes",
@@ -297,6 +335,8 @@
     ],
     "correcta": "A",
     "explicacion": "La práctica regular de actividad física es un hábito saludable que ayuda a prevenir enfermedades no transmisibles, como la obesidad, la diabetes y las enfermedades cardiovasculares. Las bebidas azucaradas, el sedentarismo frente a pantallas y la falta de sueño son factores de riesgo.",
-    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)"
+    "fuentes": "Educación física: fundamentos del área; MEN, Documento 15: Orientaciones pedagógicas para la Educación Física, Recreación y Deporte (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]
