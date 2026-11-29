@@ -12,7 +12,9 @@
     ],
     "correcta": "D",
     "explicacion": "Las cualidades del sonido son la altura (grave o agudo), la duración (largo o corto), la intensidad (fuerte o suave) y el timbre (la cualidad que distingue una fuente sonora de otra). Ritmo, melodía, armonía y forma son elementos de la música, y pulso, acento, compás y tempo son elementos del ritmo.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "B",
     "explicacion": "El timbre es la cualidad que permite distinguir la fuente sonora, aun cuando la nota (altura), la duración y la intensidad sean iguales; depende de los armónicos que produce cada instrumento. Las otras cualidades son iguales en la situación planteada.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "A",
     "explicacion": "En un compás de 4/4, la negra vale un tiempo, por lo que la blanca vale dos tiempos y la redonda cuatro. La corchea vale medio tiempo.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "C",
     "explicacion": "En la cifra de compás, el numerador indica el número de tiempos de cada compás (tres, en 3/4) y el denominador la figura que vale un tiempo (la negra, representada por el 4). No indica partes de la canción ni notas por tiempo.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -72,22 +80,26 @@
     ],
     "correcta": "C",
     "explicacion": "El bambuco es un aire de la región andina que suele escribirse en 3/4 o 6/8 y es considerado uno de los ritmos emblemáticos del país. La cumbia es de la región Caribe, el currulao del Pacífico y el joropo de los Llanos Orientales.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "¿Qué instrumento es característico de la música de marimba del Pacífico sur colombiano, junto con cununos, bombos y guasás?",
+    "enunciado": "En las músicas tradicionales del Pacífico sur colombiano, ¿qué instrumentos de percusión de membrana acompañan a la marimba de chonta y los guasás?",
     "opciones": [
-      "La marimba de chonta",
-      "El tiple",
-      "El acordeón",
-      "El arpa llanera"
+      "Los cununos y los bombos",
+      "La caja vallenata y la tambora",
+      "El tiple y la bandola",
+      "Las maracas y el cuatro"
     ],
     "correcta": "A",
-    "explicacion": "La marimba de chonta, junto con cununos, bombos y guasás, es característica de las músicas de marimba y cantos tradicionales del Pacífico sur, reconocidas por la UNESCO como patrimonio cultural inmaterial. El tiple es andino, el acordeón es característico del vallenato y el arpa llanera de la música de los Llanos.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "explicacion": "Los cununos y los bombos, tambores de membrana, acompañan a la marimba de chonta y a los guasás en las músicas de marimba y cantos tradicionales del Pacífico sur, reconocidas por la UNESCO como patrimonio cultural inmaterial. La caja vallenata y la tambora son del Caribe, el tiple y la bandola de la región andina, y las maracas y el cuatro de los Llanos; además, el tiple y el cuatro son de cuerda.",
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -102,7 +114,9 @@
     ],
     "correcta": "B",
     "explicacion": "Las siete notas naturales a partir de do forman la escala de do mayor. La de la menor armónica tiene sol sostenido, la cromática incluye los doce semitonos y la pentatónica tiene solo cinco notas.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -117,7 +131,9 @@
     ],
     "correcta": "D",
     "explicacion": "El pulso es la unidad de tiempo regular que se percibe como un latido constante en la música y sobre la cual se organiza el ritmo. La nota más aguda se refiere a la altura, el volumen a la intensidad y la combinación de notas simultáneas a la armonía.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -132,7 +148,9 @@
     ],
     "correcta": "B",
     "explicacion": "El violín, la viola, el violonchelo y el contrabajo son instrumentos de cuerda frotada, porque el sonido se produce al frotar las cuerdas con un arco. Los vientos madera incluyen flautas, clarinetes u oboes, los vientos metal trompetas o trombones, y la percusión tambores o timbales.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -147,7 +165,9 @@
     ],
     "correcta": "C",
     "explicacion": "Crescendo indica aumentar gradualmente la intensidad (de suave a fuerte). Disminuir la velocidad es ritardando o rallentando, tocar notas cortas y separadas es staccato y la repetición se indica con signos de repetición.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -162,7 +182,9 @@
     ],
     "correcta": "D",
     "explicacion": "La música vallenata tradicional del Caribe colombiano fue inscrita por la UNESCO en 2015 en la lista de patrimonio cultural inmaterial que requiere medidas urgentes de salvaguardia. El pasillo, el torbellino y la guabina son aires de la región andina.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -177,7 +199,9 @@
     ],
     "correcta": "A",
     "explicacion": "La clave de sol, en segunda línea, se usa para instrumentos y voces de registro medio y agudo, como la flauta dulce y el violín. La clave de fa se usa para registros graves, la de do en cuarta para algunos instrumentos de registro medio-grave y la de percusión para instrumentos sin altura definida.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -185,14 +209,16 @@
     "dificultad": 3,
     "enunciado": "Una pieza tiene una sección A, luego una sección B contrastante y finalmente regresa a la sección A. ¿Qué forma musical tiene?",
     "opciones": [
-      "Forma ternaria (ABA)",
-      "Forma binaria (AB)",
-      "Forma rondó (ABACA)",
+      "Forma ternaria",
+      "Forma binaria",
+      "Forma rondó",
       "Forma de tema y variaciones"
     ],
     "correcta": "A",
     "explicacion": "La estructura A–B–A, con regreso a la sección inicial, corresponde a la forma ternaria. La binaria tiene dos secciones (AB), el rondó alterna un estribillo con varias secciones distintas (ABACA) y el tema con variaciones transforma una misma idea.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -207,7 +233,9 @@
     ],
     "correcta": "D",
     "explicacion": "Un intervalo es la distancia de altura entre dos notas, que puede medirse en tonos y semitonos (por ejemplo, una tercera o una quinta). No es un silencio entre piezas, la duración de una obra ni el número de instrumentos.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -222,7 +250,9 @@
     ],
     "correcta": "C",
     "explicacion": "Mozart, compositor del periodo clásico, es autor de óperas como La flauta mágica y Las bodas de Fígaro. Bach y Vivaldi son compositores del barroco, y Debussy, del impresionismo musical de finales del siglo XIX y comienzos del XX.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -237,7 +267,9 @@
     ],
     "correcta": "B",
     "explicacion": "El tiple colombiano, característico de la música andina, tiene tradicionalmente cuatro órdenes de tres cuerdas. El cuatro llanero tiene cuatro cuerdas simples, la bandola llanera es propia de los Llanos y el charango es un instrumento de la región andina de Bolivia y Perú.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -252,7 +284,9 @@
     ],
     "correcta": "A",
     "explicacion": "La textura musical se refiere a cómo se combinan las líneas o voces: monofonía (una sola línea), homofonía (melodía con acompañamiento) y polifonía (varias líneas independientes). No se refiere al tacto, a los materiales ni a la velocidad, que es el tempo.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -267,7 +301,9 @@
     ],
     "correcta": "B",
     "explicacion": "Una octava contiene doce semitonos, que conforman la escala cromática. Las escalas mayores y menores tienen siete notas distintas, y el nombre de «octava» se debe a que la octava nota repite la primera.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -282,7 +318,9 @@
     ],
     "correcta": "D",
     "explicacion": "El joropo es el ritmo representativo de los Llanos Orientales, interpretado con arpa, cuatro y maracas. El currulao es del Pacífico, la cumbia del Caribe y el bambuco de la región andina.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-musica-saberes",
@@ -297,6 +335,8 @@
     ],
     "correcta": "C",
     "explicacion": "La corchea dura la mitad de una negra. La blanca dura el doble, la redonda cuatro veces más y la semicorchea la cuarta parte de una negra.",
-    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+    "fuentes": "Música: teoría, lenguaje musical y músicas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]

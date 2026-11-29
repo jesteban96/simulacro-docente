@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué director y pedagogo ruso desarrolló un sistema de formación actoral basado en la verdad escénica, la memoria emotiva y las circunstancias dadas?",
+    "opciones": [
+      "Bertolt Brecht",
+      "Jerzy Grotowski",
+      "Konstantin Stanislavski",
+      "Antonin Artaud"
+    ],
+    "correcta": "C",
+    "explicacion": "Stanislavski desarrolló un sistema de formación actoral basado en la verdad escénica, las circunstancias dadas y la memoria emotiva. Brecht propuso el distanciamiento, Grotowski el teatro pobre centrado en el actor, y Artaud el teatro de la crueldad.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propone el efecto de distanciamiento de Bertolt Brecht?",
+    "opciones": [
+      "Que el actor viva por completo las emociones del personaje",
+      "Que el espectador no se identifique del todo y mantenga una mirada crítica",
+      "Que el público participe actuando dentro de la obra",
+      "Que la obra no tenga ningún contenido social o político"
+    ],
+    "correcta": "B",
+    "explicacion": "Con el distanciamiento, Brecht busca que el espectador no se identifique emocionalmente por completo con los personajes y reflexione críticamente sobre lo que ve, en un teatro épico con intención social. Vivir por completo las emociones se asocia con Stanislavski y la participación del público con otras corrientes.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué género dramático clásico presenta a un héroe que enfrenta un destino inevitable y termina generalmente en desgracia?",
+    "opciones": [
+      "La tragedia",
+      "La comedia",
+      "La farsa",
+      "El sainete"
+    ],
+    "correcta": "A",
+    "explicacion": "La tragedia presenta a un héroe que enfrenta un destino inevitable o un conflicto irresoluble y termina en desgracia, buscando la catarsis del espectador. La comedia tiene un desenlace feliz y tono humorístico, la farsa exagera situaciones cómicas y el sainete es una pieza breve y cómica de costumbres.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué dramaturgo y director colombiano fundó el Teatro Experimental de Cali (TEC) y es referente de la creación colectiva?",
+    "opciones": [
+      "Santiago García",
+      "Gabriel García Márquez",
+      "Fanny Mikey",
+      "Enrique Buenaventura"
+    ],
+    "correcta": "D",
+    "explicacion": "Enrique Buenaventura fundó el Teatro Experimental de Cali y desarrolló el método de la creación colectiva. Santiago García fundó el Teatro La Candelaria en Bogotá, García Márquez fue escritor de narrativa y Fanny Mikey impulsó el Festival Iberoamericano de Teatro de Bogotá.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué grupo teatral bogotano, dirigido por Santiago García, es reconocido por la creación colectiva y obras como Guadalupe años sin cuenta?",
+    "opciones": [
+      "El Teatro Experimental de Cali",
+      "El Teatro Colón",
+      "El Teatro Libre",
+      "El Teatro La Candelaria"
+    ],
+    "correcta": "D",
+    "explicacion": "El Teatro La Candelaria, fundado en Bogotá y dirigido por Santiago García, es un referente de la creación colectiva, con obras como Guadalupe años sin cuenta. El TEC es de Cali, el Teatro Colón es un edificio teatral y el Teatro Libre es otro grupo bogotano.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un texto dramático, ¿qué son las acotaciones?",
+    "opciones": [
+      "Los diálogos que dicen los personajes",
+      "Los aplausos del público al final de la obra",
+      "Las indicaciones del autor sobre la escena y los movimientos",
+      "Los nombres de los actores que interpretan la obra"
+    ],
+    "correcta": "C",
+    "explicacion": "Las acotaciones son indicaciones del autor, generalmente entre paréntesis o en cursiva, sobre el espacio, la iluminación, los gestos o los movimientos de los personajes. Los diálogos son el texto que pronuncian los personajes, y los aplausos o el reparto no hacen parte del texto dramático.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es un monólogo en el teatro?",
+    "opciones": [
+      "Un parlamento extenso de un personaje que habla solo",
+      "Un diálogo rápido entre dos personajes",
+      "Una escena sin palabras, solo con gestos",
+      "Una canción interpretada por el coro"
+    ],
+    "correcta": "A",
+    "explicacion": "El monólogo es un parlamento extenso de un personaje que habla solo, para sí mismo o dirigiéndose a un interlocutor que no responde. El diálogo involucra a varios personajes, la escena sin palabras corresponde a la pantomima y el canto coral es otro recurso.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué se entiende por la «cuarta pared» en el teatro?",
+    "opciones": [
+      "La pared del fondo del escenario",
+      "La pared imaginaria que separa el escenario del público",
+      "Las cortinas laterales del teatro",
+      "El techo de la sala de teatro"
+    ],
+    "correcta": "B",
+    "explicacion": "La cuarta pared es la pared imaginaria entre el escenario y el público, que en el teatro realista permite que los actores actúen como si no fueran observados. Romperla es dirigirse directamente al público. No es la pared del fondo, las cortinas ni el techo.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué técnica teatral comunica una historia solo con gestos y movimientos corporales, sin palabras?",
+    "opciones": [
+      "El monólogo",
+      "La pantomima",
+      "La lectura dramática",
+      "El radioteatro"
+    ],
+    "correcta": "B",
+    "explicacion": "La pantomima comunica una historia mediante gestos y movimientos corporales, sin palabras. El monólogo y la lectura dramática se basan en la palabra, y el radioteatro usa solo la voz y los efectos sonoros.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la estructura dramática clásica de una obra?",
+    "opciones": [
+      "Introducción, tesis y conclusión",
+      "Presentación, entrevista y debate",
+      "Saludo, cuerpo y despedida",
+      "Planteamiento, nudo o conflicto y desenlace"
+    ],
+    "correcta": "D",
+    "explicacion": "La estructura dramática clásica comprende el planteamiento (presentación de personajes y situación), el nudo (desarrollo del conflicto) y el desenlace. La estructura con tesis corresponde al texto argumentativo, y las demás describen otros géneros.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la creación colectiva en el teatro colombiano?",
+    "opciones": [
+      "Un método en el que el grupo construye la obra improvisando e investigando",
+      "La lectura de una obra escrita por un solo autor sin modificaciones",
+      "La presentación de una obra por un actor que hace todos los papeles",
+      "La adaptación de una película al teatro"
+    ],
+    "correcta": "A",
+    "explicacion": "La creación colectiva, desarrollada por grupos como el TEC y La Candelaria, es un método en el que el grupo construye la obra a partir de la improvisación, la investigación y la discusión conjunta. No es la lectura de una obra de autor, un unipersonal ni una adaptación cinematográfica.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propuso Augusto Boal con el Teatro del Oprimido?",
+    "opciones": [
+      "Un teatro reservado para actores profesionales con formación académica",
+      "Un teatro sin contenido social, centrado solo en el entretenimiento",
+      "Un teatro en el que el espectador interviene para transformar situaciones de opresión",
+      "Un teatro basado únicamente en obras clásicas griegas"
+    ],
+    "correcta": "C",
+    "explicacion": "Augusto Boal propuso el Teatro del Oprimido, en el que el espectador se convierte en «espect-actor» que interviene para analizar y transformar situaciones de opresión, como en el teatro foro. No está reservado a profesionales, tiene contenido social y no se basa en las obras clásicas.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué elemento de la puesta en escena se refiere al conjunto de decorados y objetos que crean el espacio de la acción?",
+    "opciones": [
+      "El vestuario",
+      "La escenografía",
+      "La dramaturgia",
+      "La dirección actoral"
+    ],
+    "correcta": "B",
+    "explicacion": "La escenografía es el conjunto de decorados, objetos y elementos que crean el espacio de la acción. El vestuario se refiere a la ropa de los personajes, la dramaturgia al texto o la estructura de la obra y la dirección actoral al trabajo con los actores.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de teatro usa figuras manipuladas por titiriteros para contar historias?",
+    "opciones": [
+      "El teatro de calle",
+      "El teatro musical",
+      "El teatro foro",
+      "El teatro de títeres"
+    ],
+    "correcta": "D",
+    "explicacion": "El teatro de títeres cuenta historias mediante figuras manipuladas por titiriteros, como guantes, marionetas de hilo o varillas. El teatro de calle se presenta en espacios públicos, el musical combina actuación con canto y danza, y el teatro foro es una técnica del Teatro del Oprimido.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué autor griego es autor de la tragedia Edipo rey?",
+    "opciones": [
+      "Sófocles",
+      "Aristófanes",
+      "Homero",
+      "Platón"
+    ],
+    "correcta": "A",
+    "explicacion": "Edipo rey es una tragedia de Sófocles, uno de los grandes trágicos griegos junto con Esquilo y Eurípides. Aristófanes escribió comedias, Homero es autor de poemas épicos y Platón fue filósofo.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En una improvisación, un estudiante rechaza todas las propuestas de su compañero y la escena no avanza. ¿Qué principio de la improvisación está incumpliendo?",
+    "opciones": [
+      "Hablar siempre en voz muy alta",
+      "Mirar al público durante toda la escena",
+      "Aceptar la propuesta del otro y construir sobre ella",
+      "Memorizar el texto antes de improvisar"
+    ],
+    "correcta": "C",
+    "explicacion": "Un principio básico de la improvisación es aceptar las propuestas del compañero y construir sobre ellas («sí, y...»), lo que permite que la escena avance. Hablar fuerte, mirar al público o memorizar un texto no resuelven el bloqueo y no son principios de la improvisación.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué función cumple la iluminación en una obra de teatro?",
+    "opciones": [
+      "Solo permitir que el público vea a los actores",
+      "Reemplazar la escenografía",
+      "Indicar el final de cada acto con apagones obligatorios",
+      "Crear atmósferas y marcar cambios de tiempo o lugar"
+    ],
+    "correcta": "D",
+    "explicacion": "La iluminación crea atmósferas, destaca acciones o personajes y puede marcar cambios de tiempo o lugar; tiene una función expresiva, además de visibilizar. No reemplaza la escenografía y no se limita a apagones.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué se entiende por personaje en el teatro?",
+    "opciones": [
+      "El actor como persona real fuera del escenario",
+      "El director de la obra",
+      "El ser ficticio que el actor encarna, con sus deseos y conflictos",
+      "El lugar donde ocurre la acción"
+    ],
+    "correcta": "C",
+    "explicacion": "El personaje es el ser ficticio que el actor encarna, con su historia, características, deseos y conflictos. El actor es la persona que lo interpreta, el director coordina la puesta en escena y el lugar de la acción es el espacio dramático.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué festival de teatro, creado en Bogotá en 1988, es uno de los más grandes de América Latina?",
+    "opciones": [
+      "El Festival Iberoamericano de Teatro de Bogotá",
+      "El Festival de la Leyenda Vallenata",
+      "El Festival Petronio Álvarez",
+      "El Festival Rock al Parque"
+    ],
+    "correcta": "A",
+    "explicacion": "El Festival Iberoamericano de Teatro de Bogotá, creado en 1988 por Fanny Mikey y Ramiro Osorio, es uno de los festivales de teatro más grandes de América Latina. El Festival Vallenato, el Petronio Álvarez y Rock al Parque son festivales musicales.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  },
+  {
+    "topic": "di-docente-teatro-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué elemento es esencial para que exista una situación dramática?",
+    "opciones": [
+      "Un escenario con telón",
+      "Un conflicto entre personajes, deseos o fuerzas",
+      "Un vestuario de época",
+      "Una orquesta en vivo"
+    ],
+    "correcta": "B",
+    "explicacion": "El conflicto, entre personajes, deseos o fuerzas, es el motor de la situación dramática y de la acción. El telón, el vestuario de época o la orquesta son recursos de la puesta en escena que no son indispensables.",
+    "fuentes": "Teatro: historia, géneros y lenguaje teatral; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)"
+  }
+]

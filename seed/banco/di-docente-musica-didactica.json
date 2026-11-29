@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué método de pedagogía musical integra la palabra rítmica, el movimiento, la improvisación y la práctica con instrumentos de placas y pequeña percusión?",
+    "opciones": [
+      "El método Suzuki",
+      "El método Orff (Orff-Schulwerk)",
+      "El método Kodály",
+      "El método Martenot"
+    ],
+    "correcta": "B",
+    "explicacion": "El Orff-Schulwerk integra la palabra, el movimiento, el canto y la práctica con instrumentos, especialmente de percusión de placas y pequeña percusión, a partir de la improvisación. El método Suzuki se centra en el aprendizaje temprano de un instrumento por imitación, el Kodály en el canto y la fononimia, y el Martenot en la relajación y el desarrollo auditivo.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué método de enseñanza musical se basa en el canto, la música folclórica propia y el uso de signos manuales para las alturas (fononimia)?",
+    "opciones": [
+      "El método Dalcroze",
+      "El método Orff",
+      "El método Willems",
+      "El método Kodály"
+    ],
+    "correcta": "D",
+    "explicacion": "El método Kodály se basa en el canto, el repertorio folclórico de la propia cultura y el solfeo relativo apoyado en signos manuales (fononimia). Dalcroze se centra en el movimiento corporal (rítmica), Orff en la palabra y la percusión, y Willems en el desarrollo auditivo y la psicología del niño.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué propone principalmente el método de Émile Jaques-Dalcroze?",
+    "opciones": [
+      "Aprender el ritmo y la expresión mediante el movimiento corporal",
+      "Aprender música exclusivamente mediante la lectura de partituras",
+      "Aprender un instrumento por imitación desde los tres años",
+      "Aprender música solo a partir de la teoría y la armonía"
+    ],
+    "correcta": "A",
+    "explicacion": "La rítmica de Dalcroze propone vivir el ritmo y la expresión musical a través del movimiento corporal, con la escucha y la improvisación. La lectura exclusiva de partituras y la teoría sin práctica se oponen a su enfoque, y el aprendizaje por imitación desde muy pequeños es propio de Suzuki.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente de primaria quiere iniciar a sus estudiantes en el ritmo. ¿Qué actividad es la más adecuada?",
+    "opciones": [
+      "Explicar la teoría de las figuras musicales antes de cualquier práctica",
+      "Pedirles que copien partituras en el cuaderno",
+      "Juegos de percusión corporal y palabras rítmicas",
+      "Hacer un examen escrito sobre los compases"
+    ],
+    "correcta": "C",
+    "explicacion": "En la iniciación, el ritmo se vive primero con el cuerpo y la palabra (percusión corporal, rimas, juegos), y luego se representa con símbolos. Empezar por la teoría, copiar partituras o evaluar por escrito invierte la secuencia de vivencia a representación.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué secuencia es la más adecuada para el aprendizaje del lenguaje musical en la básica primaria?",
+    "opciones": [
+      "Leer primero los símbolos, luego memorizarlos y después escuchar",
+      "Vivenciar, reconocer auditivamente y luego representar",
+      "Escribir partituras y luego interpretarlas sin escucharlas",
+      "Escuchar obras sin practicar ni representar"
+    ],
+    "correcta": "B",
+    "explicacion": "Diversos métodos activos coinciden en que la experiencia sonora precede al símbolo: primero se vive la música, luego se reconoce auditivamente y después se representa con notación. Empezar por el símbolo o limitarse a la escucha sin práctica dificulta la comprensión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que sus estudiantes valoren las músicas tradicionales de su región. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Escuchar únicamente música académica europea",
+      "Pedirles que busquen en internet la definición de música tradicional",
+      "Prohibir la música popular en clase",
+      "Invitar a músicos de la comunidad y aprender con ellos"
+    ],
+    "correcta": "D",
+    "explicacion": "Aprender con músicos tradicionales de la comunidad permite conocer repertorios, instrumentos y saberes vivos, y valorarlos. Limitarse a la música académica europea, buscar definiciones o prohibir la música popular desaprovecha el patrimonio local.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es una práctica adecuada para el cuidado de la voz infantil en la clase de música?",
+    "opciones": [
+      "Cantar en un registro cómodo, sin gritar ni forzar la voz",
+      "Pedir que canten lo más fuerte posible para que se escuchen",
+      "Elegir canciones en el registro grave de la voz adulta",
+      "Cantar durante toda la clase sin pausas"
+    ],
+    "correcta": "A",
+    "explicacion": "El cuidado de la voz infantil implica cantar en un registro cómodo, con intensidad moderada, sin gritar ni forzar, y con pausas. Cantar muy fuerte, en registros graves de adulto o sin descanso puede lastimar la voz.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece la creatividad musical de los estudiantes?",
+    "opciones": [
+      "Repetir siempre la misma canción hasta que quede perfecta",
+      "Copiar partituras sin interpretarlas",
+      "Proponer ejercicios de improvisación y creación",
+      "Escuchar las obras sin comentarlas"
+    ],
+    "correcta": "C",
+    "explicacion": "La improvisación y la creación de pequeñas piezas permiten a los estudiantes explorar, tomar decisiones y expresar ideas musicales propias. Repetir una canción sin variación, copiar partituras o escuchar sin comentar no estimula la creatividad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué instrumento suele usarse en la escuela para iniciar la práctica instrumental melódica por su bajo costo y facilidad?",
+    "opciones": [
+      "El piano de cola",
+      "El arpa de concierto",
+      "El contrabajo",
+      "La flauta dulce"
+    ],
+    "correcta": "D",
+    "explicacion": "La flauta dulce se usa con frecuencia en la escuela para la iniciación instrumental melódica por su bajo costo, su tamaño y su facilidad de ejecución inicial. El piano de cola, el arpa de concierto y el contrabajo son instrumentos costosos y de difícil acceso escolar.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere evaluar la competencia de apreciación en música. ¿Qué actividad es la más adecuada?",
+    "opciones": [
+      "Escuchar una pieza y describir sus elementos y su carácter",
+      "Responder un cuestionario sobre fechas de nacimiento de compositores",
+      "Copiar la letra de una canción",
+      "Calificar solo la puntualidad en la entrega de tareas"
+    ],
+    "correcta": "A",
+    "explicacion": "La apreciación se evalúa cuando el estudiante escucha y describe elementos musicales, interpreta el carácter de la obra y la relaciona con su contexto. Las fechas, la copia de letras o la puntualidad no evidencian esa competencia.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué papel cumple la práctica de conjunto, como el coro o la banda escolar, en la formación musical?",
+    "opciones": [
+      "Reemplaza el trabajo individual de cada estudiante",
+      "Desarrolla la escucha del otro y el trabajo colaborativo",
+      "Solo sirve para presentaciones en las celebraciones",
+      "Es exclusiva para los estudiantes con talento"
+    ],
+    "correcta": "B",
+    "explicacion": "La práctica de conjunto desarrolla la escucha del otro, la afinación y la coordinación, y el trabajo colaborativo. No reemplaza el trabajo individual, no se limita a las presentaciones y debe abrirse a todos los estudiantes.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En una clase, varios estudiantes desafinan al cantar en grupo. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Pedirles que no canten para no afectar al grupo",
+      "Señalarlos en público para que se esfuercen más",
+      "Hacer ejercicios de escucha y entonación con modelos claros",
+      "Subir el volumen del acompañamiento para tapar las voces"
+    ],
+    "correcta": "C",
+    "explicacion": "La afinación se desarrolla con ejercicios de escucha y entonación, modelos vocales claros y un ambiente de confianza. Excluir, exponer en público o tapar las voces no ayuda a mejorar y puede generar rechazo hacia la música.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene incluir la música que escuchan los estudiantes en su vida cotidiana como punto de partida?",
+    "opciones": [
+      "Evita tener que enseñar otros géneros musicales",
+      "Reduce la necesidad de planear la clase",
+      "Conecta con sus intereses y parte de lo conocido",
+      "Asegura que todos tengan los mismos gustos"
+    ],
+    "correcta": "C",
+    "explicacion": "Partir de la música que escuchan conecta con sus intereses y permite analizar elementos (ritmo, forma, timbre) desde lo conocido, para ampliar luego su repertorio. No reemplaza la enseñanza de otros géneros, no reduce la planeación ni busca uniformar los gustos.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso es útil para trabajar el timbre con niños de primer grado?",
+    "opciones": [
+      "Explicar la física de los armónicos de cada instrumento",
+      "Leer la definición de timbre del diccionario",
+      "Copiar el nombre de los instrumentos de la orquesta",
+      "Juegos de reconocer sonidos con los ojos cerrados"
+    ],
+    "correcta": "D",
+    "explicacion": "Los juegos de reconocimiento auditivo de sonidos del entorno y de instrumentos permiten vivir y discriminar el timbre de manera lúdica. La física de los armónicos, las definiciones o las listas de nombres no son adecuadas para la edad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo puede el docente de música atender a un estudiante con discapacidad auditiva parcial?",
+    "opciones": [
+      "Eximirlo de la clase de música porque no puede escuchar",
+      "Usar apoyos visuales y táctiles, como la vibración",
+      "Pedirle que solo observe a sus compañeros",
+      "Asignarle trabajos escritos de historia de la música"
+    ],
+    "correcta": "B",
+    "explicacion": "La percepción de la vibración, los apoyos visuales y una ubicación cercana a la fuente sonora permiten que el estudiante participe activamente. Eximirlo, ponerlo solo a observar o reemplazar la práctica por trabajos escritos lo excluye.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere enseñar la forma musical en grado sexto. ¿Qué actividad es la más significativa?",
+    "opciones": [
+      "Escuchar una canción y representar sus secciones con movimiento",
+      "Leer la definición de las formas musicales",
+      "Memorizar la lista de formas del periodo clásico",
+      "Copiar la partitura de una sinfonía"
+    ],
+    "correcta": "A",
+    "explicacion": "Escuchar, identificar las secciones (por ejemplo, con letras o colores) y representarlas con el movimiento permite comprender la forma desde la experiencia. Las definiciones, las listas o la copia de partituras no desarrollan la escucha estructural.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece la lectura musical en estudiantes que se inician?",
+    "opciones": [
+      "Leer partituras complejas desde la primera clase",
+      "Leer patrones breves ya vividos con el cuerpo y la voz",
+      "Memorizar las notas sin relacionarlas con su sonido",
+      "Evitar cualquier lectura musical en la educación básica"
+    ],
+    "correcta": "B",
+    "explicacion": "La lectura se facilita cuando los estudiantes leen patrones breves que ya han vivido con el cuerpo y la voz, de modo que el símbolo se asocia con el sonido. Las partituras complejas al inicio, la memorización sin sonido o la eliminación de la lectura no favorecen el aprendizaje.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de evaluación es más coherente con el aprendizaje musical?",
+    "opciones": [
+      "Una evaluación continua del proceso y de la creación",
+      "Un único examen teórico al final del año",
+      "Calificar solo si el estudiante tiene talento natural",
+      "Evaluar únicamente la asistencia a los ensayos"
+    ],
+    "correcta": "A",
+    "explicacion": "La evaluación continua del proceso, que incluye interpretación, creación, apreciación y reflexión, da cuenta del desarrollo musical. Un único examen teórico, valorar el talento natural o la asistencia no reflejan el aprendizaje.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene la construcción de instrumentos con materiales del entorno en la clase de música?",
+    "opciones": [
+      "Evita tener que tocar instrumentos reales",
+      "Sustituye la práctica musical de los estudiantes",
+      "Garantiza instrumentos con afinación profesional",
+      "Permite explorar cómo se produce el sonido"
+    ],
+    "correcta": "D",
+    "explicacion": "Construir instrumentos con materiales del entorno permite explorar la producción del sonido, las cualidades sonoras y los materiales, y promueve la creatividad y el reciclaje. No reemplaza la práctica con instrumentos ni garantiza afinación profesional.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-musica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué papel cumple el juego en la educación musical de la primera infancia?",
+    "opciones": [
+      "Distrae del aprendizaje y debe evitarse",
+      "Solo sirve como premio al final de la clase",
+      "Es el medio principal para explorar el sonido",
+      "Debe reemplazarse por clases teóricas"
+    ],
+    "correcta": "C",
+    "explicacion": "En la primera infancia, el juego es el medio principal para explorar el sonido, el ritmo, el canto y el movimiento. Evitarlo, usarlo solo como premio o reemplazarlo por teoría desconoce cómo aprenden los niños.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010); métodos de pedagogía musical",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

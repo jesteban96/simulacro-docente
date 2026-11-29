@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente de danzas quiere enseñar el mapalé a estudiantes de sexto. ¿Cuál es el punto de partida más adecuado?",
+    "opciones": [
+      "Enseñar la coreografía completa desde el primer día para presentarla pronto",
+      "Pedir a los estudiantes que copien los pasos de un video sin explicación",
+      "Explorar el ritmo con el cuerpo y conocer el origen de la danza",
+      "Explicar únicamente la historia de la danza sin bailarla"
+    ],
+    "correcta": "C",
+    "explicacion": "Iniciar con la exploración del ritmo en el cuerpo y el conocimiento del origen y el sentido cultural de la danza permite apropiarla con comprensión. La coreografía completa de inmediato, la copia sin explicación o la teoría sin práctica no favorecen un aprendizaje significativo.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes adolescentes se niegan a bailar en pareja por timidez. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Iniciar con juegos grupales y avanzar poco a poco a la pareja",
+      "Obligarlos a bailar en pareja frente a todo el curso",
+      "Bajarles la nota por no participar",
+      "Excluirlos de la clase hasta que quieran bailar"
+    ],
+    "correcta": "A",
+    "explicacion": "Los ejercicios grupales y lúdicos generan confianza y permiten avanzar gradualmente hacia el trabajo en pareja. Obligarlos ante el grupo, sancionar con la nota o excluirlos aumenta la inseguridad y el rechazo a la danza.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece la creatividad en la clase de danza?",
+    "opciones": [
+      "Repetir siempre la misma coreografía sin variaciones",
+      "Copiar exactamente los movimientos del docente en todas las clases",
+      "Bailar solo las danzas que ya conocen los estudiantes",
+      "Proponer improvisación y composición de secuencias propias"
+    ],
+    "correcta": "D",
+    "explicacion": "La improvisación y la composición de secuencias propias permiten explorar, tomar decisiones y crear. Repetir sin variación, copiar siempre al docente o limitarse a lo conocido restringe la creatividad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué criterio es el más adecuado para evaluar el aprendizaje en danza?",
+    "opciones": [
+      "La comparación con el estudiante que mejor baila en el curso",
+      "El avance de cada estudiante en el movimiento y la expresión",
+      "Solo el resultado de la presentación final",
+      "La asistencia a los ensayos y el uso del vestuario"
+    ],
+    "correcta": "B",
+    "explicacion": "La evaluación en danza debe valorar el avance de cada estudiante en el movimiento, la expresión, el trabajo en grupo y la comprensión del sentido cultural. La comparación con el mejor, la presentación final aislada o la asistencia y el vestuario no reflejan el proceso.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que sus estudiantes comprendan la relación entre la danza y el contexto cultural. ¿Qué actividad es la más significativa?",
+    "opciones": [
+      "Memorizar los nombres de las danzas de todos los departamentos",
+      "Ver un video de danzas de otros países sin comentarlo",
+      "Copiar en el cuaderno la definición de folclor",
+      "Investigar con sus familias las danzas de su región"
+    ],
+    "correcta": "D",
+    "explicacion": "Investigar con las familias y la comunidad las danzas de su región y su significado vincula la danza con la identidad y el contexto. Memorizar nombres, ver videos sin análisis o copiar definiciones no permite comprender esa relación.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué debe tener en cuenta el docente al iniciar cada clase de danza?",
+    "opciones": [
+      "Un calentamiento que prepare el cuerpo y prevenga lesiones",
+      "Empezar de inmediato con los pasos más exigentes",
+      "Saltar el calentamiento si el tiempo es corto",
+      "Iniciar con la evaluación de la coreografía"
+    ],
+    "correcta": "A",
+    "explicacion": "El calentamiento prepara las articulaciones, los músculos y la atención, y previene lesiones. Empezar con los pasos más exigentes, omitirlo por falta de tiempo o iniciar con la evaluación aumenta el riesgo y afecta el aprendizaje.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante con discapacidad motriz quiere participar en la muestra de danza. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Asignarle solo la tarea de cuidar el vestuario",
+      "Adaptar la coreografía para que participe con su grupo",
+      "Explicarle que la danza no es para él",
+      "Incluirlo solo en la foto final de la presentación"
+    ],
+    "correcta": "B",
+    "explicacion": "La educación artística inclusiva adapta la coreografía, los desplazamientos y los roles para que el estudiante participe según sus posibilidades junto a su grupo. Asignarle tareas secundarias, excluirlo o incluirlo solo de manera simbólica vulnera su derecho a participar.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso ayuda a los estudiantes a comprender el uso del espacio en una coreografía?",
+    "opciones": [
+      "Memorizar el nombre de cada paso",
+      "Ensayar siempre en el mismo lugar del salón sin desplazarse",
+      "Dibujar en un plano las figuras antes de ensayarlas",
+      "Leer la biografía del coreógrafo"
+    ],
+    "correcta": "C",
+    "explicacion": "Representar en un plano las figuras y trayectorias permite visualizar y comprender el uso del espacio antes de ensayar. Memorizar nombres, no desplazarse o leer biografías no desarrolla esa comprensión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene la danza para el desarrollo integral de los estudiantes?",
+    "opciones": [
+      "Integra lo corporal, lo emocional, lo social y lo cultural",
+      "Solo desarrolla la fuerza física",
+      "Reemplaza la clase de educación física",
+      "Sirve únicamente para las presentaciones del colegio"
+    ],
+    "correcta": "A",
+    "explicacion": "La danza integra dimensiones corporales, emocionales, sociales y culturales: desarrolla la expresión, la coordinación, el trabajo en grupo y la identidad. No se limita a la fuerza, no reemplaza la educación física y su valor va más allá de las presentaciones.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En la preparación de una muestra, el docente nota que los estudiantes repiten los pasos de forma mecánica, sin expresión. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Aumentar las horas de ensayo de los mismos pasos",
+      "Cambiar a una danza más fácil sin hablar con ellos",
+      "Trabajar el sentido y la intención de cada movimiento",
+      "Calificar más bajo a quienes no expresen nada"
+    ],
+    "correcta": "C",
+    "explicacion": "La expresión surge cuando los estudiantes comprenden el sentido de la danza y las intenciones de cada movimiento; trabajar las emociones, las imágenes y el contexto ayuda a superar la repetición mecánica. Más ensayo del mismo tipo, cambiar sin diálogo o sancionar no lo resuelve.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es adecuada para enseñar una danza tradicional respetando su sentido cultural?",
+    "opciones": [
+      "Modificar libremente todos sus elementos sin conocer su origen",
+      "Conocer su contexto y aprender con portadores de la tradición",
+      "Enseñarla solo como una secuencia de pasos sin historia",
+      "Cambiar su música por canciones de moda"
+    ],
+    "correcta": "B",
+    "explicacion": "Conocer el contexto de la danza y, cuando es posible, aprender con portadores de la tradición permite enseñarla con respeto por su sentido cultural. Modificarla sin conocerla, reducirla a pasos o cambiar su música desconoce su valor patrimonial.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad favorece la apreciación estética en la clase de danza?",
+    "opciones": [
+      "Bailar sin observar nunca a otros grupos",
+      "Memorizar la lista de danzas del país",
+      "Calificar las presentaciones solo con un número",
+      "Observar presentaciones y argumentar sus impresiones"
+    ],
+    "correcta": "D",
+    "explicacion": "Observar presentaciones, describir lo que transmiten y argumentar las impresiones desarrolla la apreciación estética. Bailar sin observar, memorizar listas o calificar solo con un número no favorece la reflexión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo pueden integrarse la danza y la música en la clase?",
+    "opciones": [
+      "Bailando sin prestar atención a la música",
+      "Usando siempre la misma canción para todas las danzas",
+      "Escuchando la música solo el día de la presentación",
+      "Reconociendo el pulso y las frases musicales al moverse"
+    ],
+    "correcta": "D",
+    "explicacion": "La danza se apoya en la música: reconocer el pulso, los acentos y las frases musicales permite organizar el movimiento y comprender la relación entre ambos lenguajes. Ignorar la música, usar siempre la misma canción o escucharla solo el día de la presentación dificulta esa integración.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué tipo de actividades son más adecuadas para la danza en la primera infancia?",
+    "opciones": [
+      "Coreografías largas y complejas con pasos exactos",
+      "Ensayos repetitivos para presentaciones formales",
+      "Juegos de movimiento libre e imitación con música",
+      "Explicaciones teóricas sobre la historia de la danza"
+    ],
+    "correcta": "C",
+    "explicacion": "En la primera infancia, la danza se trabaja mediante juegos de movimiento libre, imitación, exploración del espacio y respuesta a la música. Las coreografías complejas, los ensayos repetitivos o la teoría no son adecuados para esa edad.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia ayuda a desarrollar la conciencia corporal en los estudiantes?",
+    "opciones": [
+      "Correr sin parar durante toda la clase",
+      "Ejercicios de respiración, relajación y exploración del cuerpo",
+      "Copiar los movimientos sin pensar en ellos",
+      "Bailar siempre en el mismo nivel y velocidad"
+    ],
+    "correcta": "B",
+    "explicacion": "Los ejercicios de respiración, relajación y exploración consciente de las partes del cuerpo en movimiento desarrollan la conciencia corporal. Correr sin parar, copiar sin atención o mantener siempre el mismo nivel y velocidad no la favorece.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que sus estudiantes creen una coreografía en grupo. ¿Qué secuencia es la más adecuada?",
+    "opciones": [
+      "Definir una idea, explorar y organizar movimientos y ensayar",
+      "Ensayar una coreografía del docente y luego ponerle nombre",
+      "Presentar la coreografía sin haberla ensayado",
+      "Elegir el vestuario antes de pensar en el movimiento"
+    ],
+    "correcta": "A",
+    "explicacion": "La creación coreográfica parte de una idea, explora movimientos, selecciona y organiza secuencias, y se ajusta mediante el ensayo. Usar la coreografía del docente, presentar sin ensayo o empezar por el vestuario no corresponde a un proceso de creación.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece la convivencia en la clase de danza?",
+    "opciones": [
+      "Permitir que siempre bailen juntos los mismos amigos",
+      "Separar a los estudiantes según su habilidad",
+      "Burlarse de los errores para que los estudiantes se esfuercen",
+      "Rotar parejas y acordar normas de respeto y cuidado"
+    ],
+    "correcta": "D",
+    "explicacion": "Rotar parejas y grupos y acordar normas de respeto y cuidado favorece la integración, la confianza y la convivencia. Mantener siempre los mismos grupos, separar por habilidad o permitir las burlas genera exclusión.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué papel tiene la reflexión después de una presentación de danza?",
+    "opciones": [
+      "Analizar lo logrado y lo que se puede mejorar",
+      "No es necesaria, porque la presentación ya terminó",
+      "Sirve solo para felicitar a los mejores bailarines",
+      "Debe enfocarse únicamente en los errores de cada estudiante"
+    ],
+    "correcta": "A",
+    "explicacion": "La reflexión después de una presentación permite analizar logros, dificultades y aspectos por mejorar, y fortalece la autoevaluación. Omitirla, usarla solo para felicitar a unos pocos o centrarse solo en los errores desaprovecha su valor formativo.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso tecnológico puede apoyar el aprendizaje de la danza?",
+    "opciones": [
+      "Reemplazar las clases presenciales por videos sin práctica",
+      "Proyectar videos durante toda la clase sin bailar",
+      "Grabar los ensayos para que analicen su propio movimiento",
+      "Publicar los ensayos sin permiso de los estudiantes"
+    ],
+    "correcta": "C",
+    "explicacion": "Grabar los ensayos, con autorización, permite que los estudiantes observen y analicen su propio movimiento, lo que favorece la autoevaluación. Reemplazar la práctica por videos o publicar sin permiso no es adecuado.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es adecuada para trabajar la danza contemporánea en la media?",
+    "opciones": [
+      "Copiar exactamente una coreografía de un grupo profesional",
+      "Partir de sus intereses y explorar formas propias de movimiento",
+      "Evitarla porque no es una danza tradicional",
+      "Enseñar solo pasos de ballet clásico"
+    ],
+    "correcta": "B",
+    "explicacion": "La danza contemporánea permite explorar formas propias de movimiento a partir de temas de interés de los estudiantes, lo que favorece la expresión y la creación. Copiar coreografías profesionales, evitarla o reducirla al ballet clásico desconoce sus posibilidades.",
+    "fuentes": "MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

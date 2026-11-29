@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza de la región Caribe colombiana se caracteriza por el cortejo de la pareja, con la mujer que porta velas encendidas y movimientos de pies arrastrados?",
+    "opciones": [
+      "La cumbia",
+      "El mapalé",
+      "El garabato",
+      "El bullerengue"
+    ],
+    "correcta": "A",
+    "explicacion": "En la cumbia, danza de cortejo del Caribe, la mujer suele portar un manojo de velas encendidas y se desplaza con pasos cortos y arrastrados, mientras el hombre la corteja. El mapalé es una danza rápida y enérgica, el garabato representa la lucha entre la vida y la muerte, y el bullerengue es una danza cantada en rueda, con protagonismo de las cantadoras.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza es característica de los Llanos Orientales, con zapateo vigoroso y escobillado?",
+    "opciones": [
+      "El bambuco",
+      "El joropo",
+      "El mapalé",
+      "La guabina"
+    ],
+    "correcta": "B",
+    "explicacion": "El joropo, danza de los Llanos Orientales, se caracteriza por el zapateo y el escobillado al ritmo del arpa, el cuatro y las maracas. El bambuco y la guabina son danzas andinas, y el mapalé es una danza del Caribe de origen afrodescendiente.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza de origen afrodescendiente del Caribe colombiano se caracteriza por movimientos rápidos y enérgicos, acompañados de tambores?",
+    "opciones": [
+      "El pasillo",
+      "El torbellino",
+      "El mapalé",
+      "La contradanza"
+    ],
+    "correcta": "C",
+    "explicacion": "El mapalé es una danza afrodescendiente del Caribe colombiano, de movimientos rápidos, enérgicos y sensuales, acompañada por tambores y palmas. El pasillo y el torbellino son danzas andinas, y la contradanza es de origen europeo.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza del Pacífico sur colombiano, asociada a la marimba, recrea un cortejo con el uso de pañuelos?",
+    "opciones": [
+      "El abozao",
+      "La cumbia",
+      "El bambuco",
+      "El currulao"
+    ],
+    "correcta": "D",
+    "explicacion": "El currulao es la danza emblemática del Pacífico sur, acompañada de marimba, cununos, bombos y guasás, en la que la pareja realiza un cortejo con el uso de pañuelos. El abozao es propio del Pacífico norte (Chocó) y se acompaña con chirimía, no con marimba; la cumbia es caribeña y el bambuco andino.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza, emblema del Huila, se baila en las fiestas de San Pedro y representa el cortejo de la pareja campesina en varias figuras, como el coqueteo y el arrodillado?",
+    "opciones": [
+      "El torbellino",
+      "El sanjuanero",
+      "La guabina",
+      "El pasillo"
+    ],
+    "correcta": "B",
+    "explicacion": "El sanjuanero, danza emblema del Huila, se baila en las fiestas de San Pedro y representa en varias figuras el enamoramiento y cortejo de la pareja campesina. El torbellino, la guabina y el pasillo son también danzas andinas, pero se asocian más a Boyacá, Santander o Antioquia y tienen otras estructuras.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el lenguaje de la danza, ¿qué se entiende por espacio personal o kinesfera?",
+    "opciones": [
+      "El escenario completo donde se presenta una obra",
+      "La distancia entre el público y los bailarines",
+      "El salón donde se ensaya la coreografía",
+      "El espacio que se alcanza con las extremidades sin desplazarse"
+    ],
+    "correcta": "D",
+    "explicacion": "La kinesfera, concepto desarrollado por Rudolf Laban, es el espacio que rodea al cuerpo y que puede alcanzarse con las extremidades sin desplazarse. El escenario, la distancia con el público o el salón de ensayo corresponden al espacio general.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué teórico del movimiento propuso un sistema de análisis basado en los factores de peso, tiempo, espacio y flujo?",
+    "opciones": [
+      "Konstantin Stanislavski",
+      "Carl Orff",
+      "Rudolf Laban",
+      "Jean Piaget"
+    ],
+    "correcta": "C",
+    "explicacion": "Rudolf Laban desarrolló un sistema de análisis del movimiento que considera los factores de esfuerzo peso, tiempo, espacio y flujo. Stanislavski es un referente del teatro, Orff de la pedagogía musical y Piaget de la psicología del desarrollo.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué carnaval colombiano, proclamado en 2003 obra maestra del patrimonio oral e inmaterial de la humanidad por la UNESCO, incluye danzas como el congo, el garabato y el mapalé?",
+    "opciones": [
+      "El Carnaval de Barranquilla",
+      "El Carnaval de Negros y Blancos de Pasto",
+      "La Feria de las Flores de Medellín",
+      "El Festival de la Leyenda Vallenata"
+    ],
+    "correcta": "A",
+    "explicacion": "El Carnaval de Barranquilla, proclamado por la UNESCO en 2003, incluye danzas como el congo, el garabato, el mapalé y la cumbia. El Carnaval de Negros y Blancos también es patrimonio inmaterial, pero sus expresiones son otras; la Feria de las Flores y el Festival Vallenato no tienen esa declaratoria.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una coreografía, ¿qué son las figuras?",
+    "opciones": [
+      "Los diseños que forman los bailarines en el espacio",
+      "Los trajes típicos que usan los bailarines",
+      "La música que acompaña la danza",
+      "Los instrumentos que tocan los músicos"
+    ],
+    "correcta": "A",
+    "explicacion": "Las figuras coreográficas son los diseños o trayectorias que forman los bailarines en el espacio, como círculos, filas, cruces u ochos. Los trajes, la música y los instrumentos son otros elementos de la puesta en escena.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza andina colombiana se baila en parejas, con pañuelo, y suele representar el cortejo con figuras como los ochos y el codo a codo?",
+    "opciones": [
+      "El mapalé",
+      "El joropo",
+      "El bambuco",
+      "El pasillo"
+    ],
+    "correcta": "C",
+    "explicacion": "El bambuco, danza andina en pareja con pañuelo, representa el cortejo mediante figuras como los ochos, el codo a codo y el arrodillado. El mapalé es del Caribe, el joropo de los Llanos y el pasillo, también andino, es una danza de pareja más rápida y de origen en el vals.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia a la danza folclórica de la danza contemporánea?",
+    "opciones": [
+      "La folclórica no tiene música; la contemporánea siempre usa orquesta",
+      "La folclórica solo se baila en el escenario; la contemporánea solo en la calle",
+      "No hay diferencia: son nombres distintos para lo mismo",
+      "La folclórica conserva tradiciones; la contemporánea explora nuevas formas"
+    ],
+    "correcta": "D",
+    "explicacion": "La danza folclórica expresa y conserva las tradiciones de una comunidad, mientras que la contemporánea explora nuevas formas de movimiento y de expresión, a menudo rompiendo códigos establecidos. Ambas pueden tener música variada y presentarse en distintos espacios.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué elemento del movimiento se trabaja al variar entre niveles alto, medio y bajo?",
+    "opciones": [
+      "El tiempo",
+      "El espacio",
+      "La energía",
+      "El ritmo"
+    ],
+    "correcta": "B",
+    "explicacion": "Los niveles alto, medio y bajo son una dimensión del espacio en el movimiento, junto con las direcciones y las trayectorias. El tiempo se refiere a la velocidad o duración, la energía a la fuerza o calidad del movimiento y el ritmo a su organización temporal.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza del Caribe colombiano, propia del Carnaval de Barranquilla, representa la lucha entre la vida y la muerte?",
+    "opciones": [
+      "El bambuco",
+      "La danza del garabato",
+      "El joropo",
+      "El pasillo"
+    ],
+    "correcta": "B",
+    "explicacion": "La danza del garabato, tradicional del Carnaval de Barranquilla, representa la lucha entre la vida y la muerte; los danzantes portan un garabato, un palo con un gancho en el extremo. El bambuco y el pasillo son danzas andinas y el joropo es llanero.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la improvisación en danza?",
+    "opciones": [
+      "Crear movimiento espontáneo a partir de un estímulo",
+      "Repetir con exactitud una coreografía aprendida",
+      "Copiar los pasos del bailarín que está adelante",
+      "Bailar sin música en ninguna circunstancia"
+    ],
+    "correcta": "A",
+    "explicacion": "La improvisación es la creación espontánea de movimiento a partir de un estímulo (una imagen, una música, una consigna), sin una secuencia fija. Repetir una coreografía o copiar pasos no es improvisar, y la improvisación puede hacerse con o sin música.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza, de origen europeo y adaptada en Colombia, se bailaba en salones de la región Caribe y del interior en el siglo XIX?",
+    "opciones": [
+      "El currulao",
+      "El mapalé",
+      "El joropo",
+      "La contradanza"
+    ],
+    "correcta": "D",
+    "explicacion": "La contradanza, de origen europeo, se difundió en América y se bailó en salones del Caribe y del interior colombiano en el siglo XIX, influyendo en otras danzas. El currulao y el mapalé son de raíz afrodescendiente, y el joropo es llanero.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un coreógrafo pide a los bailarines que hagan un movimiento lento, suave y continuo. Según los factores de Laban, ¿qué combinación describe ese movimiento?",
+    "opciones": [
+      "Tiempo súbito, peso fuerte y flujo contenido",
+      "Tiempo súbito, peso ligero y flujo contenido",
+      "Tiempo sostenido, peso ligero y flujo libre",
+      "Tiempo sostenido, peso fuerte y flujo contenido"
+    ],
+    "correcta": "C",
+    "explicacion": "Un movimiento lento corresponde a un tiempo sostenido, uno suave a un peso ligero y uno continuo a un flujo libre. El tiempo súbito indica rapidez, el peso fuerte firmeza y el flujo contenido un movimiento controlado o interrumpido.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué función cumple el vestuario en la danza folclórica?",
+    "opciones": [
+      "Reemplaza la técnica de los bailarines",
+      "Solo tiene una función decorativa sin significado",
+      "Debe ser igual para todas las danzas del país",
+      "Aporta información sobre la región, la época y el contexto"
+    ],
+    "correcta": "D",
+    "explicacion": "El vestuario en la danza folclórica aporta información sobre la región, la época, el oficio y el contexto cultural, y complementa la expresión del movimiento. No reemplaza la técnica, tiene significado y varía de una danza a otra.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es una coreografía?",
+    "opciones": [
+      "El vestuario de los bailarines",
+      "El lugar donde se presenta la danza",
+      "La organización de movimientos y figuras de una danza",
+      "La biografía del autor de la música"
+    ],
+    "correcta": "C",
+    "explicacion": "La coreografía es la composición y organización de movimientos, figuras, desplazamientos y relaciones entre bailarines en una danza. El vestuario, el lugar o la biografía del compositor son otros elementos.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué danza andina, de origen campesino, se baila en Boyacá y Santander con desplazamientos en círculo y giros constantes de las parejas?",
+    "opciones": [
+      "El torbellino",
+      "El mapalé",
+      "El currulao",
+      "La cumbia"
+    ],
+    "correcta": "A",
+    "explicacion": "El torbellino es una danza campesina de Boyacá, Santander y Cundinamarca, en la que las parejas se desplazan en círculos y giran de manera constante. El mapalé y la cumbia son del Caribe y el currulao del Pacífico.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-danzas-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué capacidad del bailarín se relaciona con la sincronización del movimiento con la música?",
+    "opciones": [
+      "La flexibilidad",
+      "El ritmo",
+      "La fuerza",
+      "La resistencia"
+    ],
+    "correcta": "B",
+    "explicacion": "El ritmo es la capacidad de organizar y sincronizar el movimiento con la música y sus acentos. La flexibilidad, la fuerza y la resistencia son capacidades físicas que también usa el bailarín, pero no se refieren a esa sincronización.",
+    "fuentes": "Danza: lenguaje del movimiento y danzas de Colombia; MEN, Documento 16: Orientaciones pedagógicas para la Educación Artística en Básica y Media (2010)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
