@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Guía 34, ¿cuál de los siguientes es un proceso del área de gestión administrativa y financiera?",
+    "opciones": [
+      "La administración de la planta física y de los recursos",
+      "El diseño pedagógico curricular",
+      "El gobierno escolar",
+      "La prevención de riesgos psicosociales"
+    ],
+    "correcta": "A",
+    "explicacion": "La gestión administrativa y financiera comprende procesos como el apoyo a la gestión académica, la administración de la planta física y de los recursos, la administración de servicios complementarios, el talento humano y el apoyo financiero y contable. El diseño pedagógico es de la gestión académica, el gobierno escolar de la directiva y la prevención de riesgos de la gestión de la comunidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué son los Fondos de Servicios Educativos de las instituciones educativas oficiales?",
+    "opciones": [
+      "Entidades privadas que pagan el salario de los docentes de la institución",
+      "Cuentas contables, sin personería jurídica, para administrar los recursos destinados al funcionamiento de la institución",
+      "Cuentas bancarias personales del rector para los gastos de la institución",
+      "Recursos que aportan las familias de forma obligatoria para el funcionamiento"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Fondos de Servicios Educativos son cuentas contables creadas por la ley, sin personería jurídica, para administrar los recursos financieros de la institución destinados a su funcionamiento. No pagan salarios docentes (que se pagan con recursos del Sistema General de Participaciones a través de la entidad territorial), no son cuentas personales y no dependen de aportes obligatorios de las familias.",
+    "fuentes": "Ley 715 de 2001; Decreto 4791 de 2008 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el manejo del Fondo de Servicios Educativos de una institución oficial, ¿quién tiene la función de ordenador del gasto?",
+    "opciones": [
+      "El tesorero de la secretaría de educación",
+      "El presidente del consejo de padres",
+      "El contador de la institución",
+      "El rector o director rural"
+    ],
+    "correcta": "D",
+    "explicacion": "En la administración del Fondo de Servicios Educativos, el rector o director rural es el ordenador del gasto, en coordinación con el consejo directivo, que cumple funciones como aprobar el presupuesto. El tesorero de la secretaría, el consejo de padres o el contador no ejercen esa función.",
+    "fuentes": "Ley 715 de 2001; Decreto 4791 de 2008 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué órgano aprueba el presupuesto de ingresos y gastos del Fondo de Servicios Educativos de una institución oficial?",
+    "opciones": [
+      "El consejo académico",
+      "La asociación de padres de familia",
+      "El consejo directivo",
+      "El comité escolar de convivencia"
+    ],
+    "correcta": "C",
+    "explicacion": "El consejo directivo aprueba el presupuesto de ingresos y gastos del Fondo de Servicios Educativos, y el rector, como ordenador del gasto, lo ejecuta. El consejo académico tiene funciones pedagógicas, la asociación de padres es una entidad distinta y el comité de convivencia atiende la convivencia escolar.",
+    "fuentes": "Ley 715 de 2001; Decreto 4791 de 2008 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según la Ley 715 de 2001, ¿cómo pueden contratar los Fondos de Servicios Educativos los bienes y servicios cuyo valor sea inferior a 20 salarios mínimos mensuales legales vigentes?",
+    "opciones": [
+      "Sin ningún procedimiento, a criterio exclusivo del rector",
+      "Según el procedimiento que establezca el reglamento del consejo directivo, respetando los principios de la contratación pública",
+      "Solo mediante licitación pública abierta a nivel nacional",
+      "A través del consejo de padres, que escoge al proveedor"
+    ],
+    "correcta": "B",
+    "explicacion": "La Ley 715 de 2001 prevé que los contratos de los Fondos de Servicios Educativos de cuantía inferior a 20 salarios mínimos se rigen por el procedimiento que reglamente el consejo directivo, respetando los principios de la contratación pública. No quedan a criterio exclusivo del rector, no requieren licitación pública nacional y no los decide el consejo de padres.",
+    "fuentes": "Ley 715 de 2001, art. 13",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estableció el Decreto 4807 de 2011 para las instituciones educativas oficiales?",
+    "opciones": [
+      "El cobro obligatorio de matrícula a todos los estudiantes",
+      "La creación del Programa de Alimentación Escolar",
+      "La escala de valoración nacional de los aprendizajes",
+      "La gratuidad educativa para los estudiantes de transición a grado once"
+    ],
+    "correcta": "D",
+    "explicacion": "El Decreto 4807 de 2011 reglamentó la gratuidad educativa en las instituciones oficiales para los estudiantes de transición a grado once, por lo que no se pueden cobrar derechos académicos ni servicios complementarios. No estableció cobros obligatorios, no creó el PAE y la escala de valoración corresponde al Decreto 1290 de 2009.",
+    "fuentes": "Decreto 4807 de 2011 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿En qué sistema de información registran las instituciones educativas oficiales la matrícula de sus estudiantes?",
+    "opciones": [
+      "En el Sistema Integrado de Matrícula (SIMAT)",
+      "En el Sistema de Información Unificado de Convivencia Escolar",
+      "En el registro de la Comisión Nacional del Servicio Civil",
+      "En el sistema de evaluación del ICFES"
+    ],
+    "correcta": "A",
+    "explicacion": "El SIMAT es el sistema en el que se registra la matrícula de los estudiantes de las instituciones oficiales; de él depende, entre otras cosas, la asignación de recursos. El sistema de convivencia registra casos de violencia y acoso, la CNSC administra la carrera de los servidores públicos y el ICFES registra los resultados de sus pruebas.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué proceso de la gestión administrativa y financiera incluye servicios como el transporte escolar, el restaurante escolar y la enfermería?",
+    "opciones": [
+      "El seguimiento académico",
+      "La gestión estratégica",
+      "La administración de servicios complementarios",
+      "La proyección a la comunidad"
+    ],
+    "correcta": "C",
+    "explicacion": "La administración de servicios complementarios incluye servicios como el transporte, el restaurante escolar, la cafetería y la salud, que apoyan el bienestar y la permanencia de los estudiantes. El seguimiento académico es de la gestión académica, la gestión estratégica de la directiva y la proyección a la comunidad de la gestión de la comunidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito principal del Programa de Alimentación Escolar (PAE)?",
+    "opciones": [
+      "Reemplazar la alimentación que los estudiantes reciben en sus hogares",
+      "Generar ingresos para el Fondo de Servicios Educativos de la institución",
+      "Contribuir con el acceso y la permanencia de los estudiantes en el sistema educativo oficial",
+      "Premiar a los estudiantes con mejor rendimiento académico"
+    ],
+    "correcta": "C",
+    "explicacion": "El PAE suministra un complemento alimentario a los estudiantes del sector oficial con el fin de contribuir a su acceso y permanencia en el sistema educativo, y a su bienestar. No reemplaza la alimentación del hogar, no genera ingresos para la institución y no es un premio por rendimiento.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al proceso de talento humano en la gestión administrativa y financiera?",
+    "opciones": [
+      "Organizar la inducción del personal nuevo y gestionar programas de formación y bienestar",
+      "Definir el plan de estudios y el enfoque metodológico de cada área",
+      "Elegir al personero y al representante de los estudiantes",
+      "Organizar la escuela de padres y las actividades con la comunidad"
+    ],
+    "correcta": "A",
+    "explicacion": "El proceso de talento humano incluye la inducción, la formación y capacitación, la evaluación del desempeño, el bienestar y la convivencia laboral del personal. El plan de estudios es de la gestión académica, el gobierno escolar de la directiva y la escuela de padres de la gestión de la comunidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente recién nombrado llega a la institución a mitad de año. ¿Qué es lo más adecuado desde la gestión del talento humano?",
+    "opciones": [
+      "Asignarle de inmediato la carga académica sin ninguna información",
+      "Hacer un proceso de inducción sobre el PEI, el manual de convivencia y las funciones de su cargo",
+      "Pedirle que aprenda el funcionamiento de la institución por su cuenta",
+      "Esperar a que inicie el siguiente año para presentarle la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "La inducción permite que el nuevo docente conozca el PEI, el manual de convivencia, el SIEE, sus funciones y la organización de la institución, lo que facilita su integración y su desempeño. Asignarle la carga sin información, dejarlo solo o esperar al año siguiente dificulta su trabajo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica es la más adecuada para la administración de los bienes de la institución?",
+    "opciones": [
+      "Registrar los bienes solo cuando se pierden o se dañan",
+      "Permitir que cada docente lleve a su casa los equipos que necesite",
+      "Dar de baja los equipos dañados botándolos en la basura común",
+      "Mantener un inventario actualizado y un plan de mantenimiento preventivo de los bienes y la planta física"
+    ],
+    "correcta": "D",
+    "explicacion": "La administración de los recursos exige un inventario actualizado, controles sobre su uso, un plan de mantenimiento preventivo y procedimientos adecuados para dar de baja los bienes. Registrar solo las pérdidas, permitir el uso personal de los equipos o desecharlos sin procedimiento es inadecuado.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al proceso de apoyo a la gestión académica, dentro de la gestión administrativa y financiera?",
+    "opciones": [
+      "Diseñar las secuencias didácticas de cada una de las áreas",
+      "Hacer el acompañamiento en el aula a los docentes nuevos",
+      "Analizar los resultados de las pruebas de Estado con los docentes",
+      "Organizar el proceso de matrícula, el archivo académico y la expedición de certificados e informes"
+    ],
+    "correcta": "D",
+    "explicacion": "El apoyo a la gestión académica incluye procesos administrativos como la matrícula, el archivo académico y la elaboración de boletines, certificados e informes. Diseñar secuencias, acompañar en el aula o analizar resultados son acciones propiamente pedagógicas de la gestión académica.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué debe garantizar la institución en la custodia del archivo académico de los estudiantes?",
+    "opciones": [
+      "Su conservación, organización y confidencialidad, para expedir certificados y constancias cuando se requieran",
+      "Que cualquier persona pueda consultarlo libremente en la secretaría",
+      "Que se destruya al finalizar cada año escolar para ahorrar espacio",
+      "Que solo se conserven las notas de los estudiantes que se graduaron"
+    ],
+    "correcta": "A",
+    "explicacion": "El archivo académico debe conservarse, organizarse y protegerse con confidencialidad, porque contiene información de los estudiantes y es la base para expedir certificados y constancias. No debe ser de consulta libre ni destruirse, y debe incluir la información de todos los estudiantes, no solo de los graduados.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al formular el presupuesto anual del Fondo de Servicios Educativos, ¿qué debe orientar la asignación de los recursos?",
+    "opciones": [
+      "Las preferencias personales del rector y de los coordinadores",
+      "La distribución en partes iguales entre todas las áreas, sin análisis",
+      "Las prioridades del PEI y del plan de mejoramiento institucional",
+      "Los gastos que se hicieron el año anterior, sin ninguna revisión"
+    ],
+    "correcta": "C",
+    "explicacion": "El presupuesto debe responder a las prioridades del PEI y del plan de mejoramiento, de modo que los recursos apoyen los objetivos institucionales. Las preferencias personales, la distribución mecánica o la repetición del gasto anterior sin revisión no garantizan un uso pertinente de los recursos.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece la transparencia en el manejo de los recursos de la institución?",
+    "opciones": [
+      "Manejar la información financiera solo entre el rector y el contador",
+      "Publicar la información sobre el presupuesto y su ejecución, y presentarla a la comunidad educativa",
+      "Presentar la información financiera únicamente ante los organismos de control",
+      "Evitar dar información para no generar debates en la comunidad"
+    ],
+    "correcta": "B",
+    "explicacion": "La transparencia implica publicar la información sobre el presupuesto y su ejecución y presentarla a la comunidad educativa, además de rendirla ante los organismos de control. Restringirla a unas pocas personas o evitar darla debilita la confianza y el control social.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción es la más adecuada para la gestión del riesgo en la planta física de la institución?",
+    "opciones": [
+      "Esperar a que ocurra una emergencia para decidir cómo actuar",
+      "Delegar toda la responsabilidad en los organismos de socorro del municipio",
+      "Identificar los riesgos, elaborar un plan escolar de gestión del riesgo y realizar simulacros de evacuación",
+      "Cerrar las zonas de riesgo sin informar a la comunidad educativa"
+    ],
+    "correcta": "C",
+    "explicacion": "La gestión del riesgo requiere identificar las amenazas y vulnerabilidades, elaborar un plan escolar de gestión del riesgo con rutas y responsables, y realizar simulacros periódicos. Esperar a la emergencia, delegarlo todo en los organismos de socorro o actuar sin informar a la comunidad es inadecuado.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica favorece la convivencia laboral y el bienestar del personal de la institución?",
+    "opciones": [
+      "Ignorar los conflictos entre el personal para no intervenir en asuntos privados",
+      "Reconocer únicamente al personal con más antigüedad en la institución",
+      "Aumentar la carga de trabajo para evitar los conflictos por falta de ocupación",
+      "Promover espacios de reconocimiento, comunicación y atención oportuna de los conflictos laborales"
+    ],
+    "correcta": "D",
+    "explicacion": "El bienestar y la convivencia laboral se fortalecen con reconocimiento, comunicación abierta y atención oportuna de los conflictos. Ignorarlos, reconocer solo por antigüedad o aumentar la carga de trabajo deterioran el clima laboral.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué criterio es el más adecuado para asignar los espacios físicos de la institución, como laboratorios y salas de informática?",
+    "opciones": [
+      "El orden de llegada de los docentes cada mañana a la institución",
+      "Un horario de uso acordado según las necesidades pedagógicas de las áreas y los grados",
+      "Las preferencias del docente con más antigüedad en la institución",
+      "Mantenerlos cerrados para evitar su deterioro"
+    ],
+    "correcta": "B",
+    "explicacion": "Los espacios especializados se asignan con un horario acordado según las necesidades pedagógicas, de modo que todos los grados y áreas puedan usarlos. El orden de llegada, las preferencias por antigüedad o mantenerlos cerrados impiden su aprovechamiento equitativo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-administrativa",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué documento es indispensable para planear las compras de bienes y servicios de la institución durante el año?",
+    "opciones": [
+      "Un plan anual de adquisiciones articulado con el presupuesto aprobado",
+      "Una lista de deseos elaborada por cada docente sin relación con el presupuesto",
+      "El inventario del año anterior, sin ninguna actualización",
+      "Un listado de proveedores recomendados por los padres de familia"
+    ],
+    "correcta": "A",
+    "explicacion": "El plan anual de adquisiciones organiza las compras de bienes y servicios de acuerdo con las necesidades institucionales y con el presupuesto aprobado, lo que permite planear y controlar el gasto. Una lista sin relación con el presupuesto, un inventario desactualizado o una lista de proveedores no cumplen esa función.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión administrativa y financiera",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, ¿en qué nivel son áreas fundamentales obligatorias las ciencias económicas y políticas?",
+    "opciones": [
+      "En la educación preescolar",
+      "En la básica primaria",
+      "En la educación media académica",
+      "Solo en la educación superior"
+    ],
+    "correcta": "C",
+    "explicacion": "La Ley 115 de 1994 establece que en la educación media académica son obligatorias las mismas áreas de la básica, en un nivel más avanzado, además de las ciencias económicas, políticas y la filosofía. No son áreas fundamentales específicas del preescolar ni de la primaria, y la ley general no regula la educación superior.",
+    "fuentes": "Ley 115 de 1994, art. 31",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En economía, ¿qué se entiende por escasez?",
+    "opciones": [
+      "La situación en la que los recursos disponibles son limitados frente a necesidades ilimitadas",
+      "La falta total de dinero en una economía durante una crisis",
+      "La reducción del número de empresas en un sector productivo",
+      "El aumento generalizado de los precios de los bienes"
+    ],
+    "correcta": "A",
+    "explicacion": "La escasez es el problema económico fundamental: los recursos son limitados frente a necesidades y deseos ilimitados, lo que obliga a elegir. No es la falta total de dinero, no se refiere al número de empresas y el aumento generalizado de precios es la inflación.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante tiene una tarde libre y decide estudiar para un examen en lugar de trabajar y ganar $40.000. En economía, ¿cómo se llama ese valor que dejó de recibir?",
+    "opciones": [
+      "Costo fijo",
+      "Costo de oportunidad",
+      "Costo marginal",
+      "Costo hundido"
+    ],
+    "correcta": "B",
+    "explicacion": "El costo de oportunidad es el valor de la mejor alternativa a la que se renuncia al elegir; aquí, los $40.000 que dejó de ganar. El costo fijo no varía con la producción, el costo marginal es el de producir una unidad adicional y el costo hundido es un gasto ya realizado que no se puede recuperar.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Si el precio de un bien sube y lo demás permanece constante, ¿qué ocurre normalmente con la cantidad demandada de ese bien?",
+    "opciones": [
+      "Aumenta",
+      "No cambia",
+      "Aumenta en la misma proporción que el precio",
+      "Disminuye"
+    ],
+    "correcta": "D",
+    "explicacion": "Según la ley de la demanda, cuando el precio de un bien sube y lo demás permanece constante (ceteris paribus), la cantidad demandada disminuye. No aumenta ni se mantiene igual en la generalidad de los casos.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué mide el producto interno bruto (PIB) de un país?",
+    "opciones": [
+      "El total de dinero que el Gobierno tiene en sus cuentas bancarias",
+      "El valor de los bienes y servicios finales producidos en el país durante un periodo",
+      "La cantidad de exportaciones que el país vende al exterior",
+      "El nivel de vida promedio de las familias del país"
+    ],
+    "correcta": "B",
+    "explicacion": "El PIB mide el valor de mercado de los bienes y servicios finales producidos dentro del territorio de un país en un periodo determinado. No es el dinero del Gobierno, no se limita a las exportaciones y, aunque se relaciona con él, no mide directamente el nivel de vida.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En Colombia, ¿qué entidad tiene como función principal mantener la estabilidad del poder adquisitivo de la moneda?",
+    "opciones": [
+      "El Departamento Nacional de Planeación",
+      "La Contraloría General de la República",
+      "La Registraduría Nacional del Estado Civil",
+      "El Banco de la República"
+    ],
+    "correcta": "D",
+    "explicacion": "La Constitución de 1991 asigna al Banco de la República, como banca central, la función de mantener la capacidad adquisitiva de la moneda, es decir, controlar la inflación. Planeación elabora el plan de desarrollo, la Contraloría ejerce el control fiscal y la Registraduría organiza las elecciones y el registro civil.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la inflación?",
+    "opciones": [
+      "La disminución del número de personas empleadas en un país",
+      "El aumento de la producción de bienes y servicios de un país",
+      "El aumento sostenido y generalizado del nivel de precios en una economía",
+      "La diferencia entre lo que un país exporta e importa"
+    ],
+    "correcta": "C",
+    "explicacion": "La inflación es el aumento sostenido y generalizado del nivel de precios, que reduce el poder adquisitivo del dinero. La disminución del empleo se relaciona con el desempleo, el aumento de la producción con el crecimiento económico y la diferencia entre exportaciones e importaciones es la balanza comercial.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Constitución de 1991, ¿cuáles son las ramas del poder público en Colombia?",
+    "opciones": [
+      "Legislativa, ejecutiva y judicial",
+      "Legislativa, electoral y de control",
+      "Ejecutiva, militar y judicial",
+      "Ejecutiva, legislativa y económica"
+    ],
+    "correcta": "A",
+    "explicacion": "La Constitución de 1991 establece que son ramas del poder público la legislativa, la ejecutiva y la judicial; además existen órganos autónomos e independientes, como los de control y la organización electoral, que no son ramas. Las fuerzas militares hacen parte de la rama ejecutiva y no existe una rama «económica».",
+    "fuentes": "Constitución Política de Colombia de 1991",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes es un mecanismo de participación ciudadana reconocido por la Constitución de 1991?",
+    "opciones": [
+      "El referendo",
+      "El decreto legislativo",
+      "La moción de censura",
+      "El control de constitucionalidad"
+    ],
+    "correcta": "A",
+    "explicacion": "La Constitución de 1991 reconoce como mecanismos de participación del pueblo el voto, el plebiscito, el referendo, la consulta popular, el cabildo abierto, la iniciativa legislativa y la revocatoria del mandato. El decreto legislativo lo expide el Gobierno, la moción de censura la ejerce el Congreso y el control de constitucionalidad lo hace la Corte Constitucional.",
+    "fuentes": "Constitución Política de Colombia de 1991",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia a un impuesto directo de uno indirecto?",
+    "opciones": [
+      "El directo lo pagan las empresas; el indirecto, las personas naturales",
+      "El directo se cobra en efectivo; el indirecto, por medios electrónicos",
+      "El directo lo cobra el municipio; el indirecto, el departamento",
+      "El directo grava la renta o el patrimonio; el indirecto grava el consumo"
+    ],
+    "correcta": "D",
+    "explicacion": "Los impuestos directos gravan la renta o el patrimonio de quien paga, como el impuesto de renta, mientras que los indirectos gravan el consumo, como el IVA, y se trasladan al consumidor en el precio. La diferencia no está en quién los paga, la forma de pago ni el nivel territorial que los cobra.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un mercado con muchos vendedores y compradores y un producto homogéneo, ningún vendedor puede fijar el precio por sí solo. ¿Qué tipo de mercado es?",
+    "opciones": [
+      "Monopolio",
+      "Oligopolio",
+      "Competencia perfecta",
+      "Monopsonio"
+    ],
+    "correcta": "C",
+    "explicacion": "La competencia perfecta se caracteriza por muchos compradores y vendedores, productos homogéneos e información disponible, de modo que ningún agente puede fijar el precio. En el monopolio hay un solo vendedor, en el oligopolio unos pocos y en el monopsonio un solo comprador.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué plantea, en términos generales, el liberalismo económico clásico?",
+    "opciones": [
+      "Que el Estado debe ser dueño de todos los medios de producción",
+      "Que el mercado, con poca intervención estatal, asigna bien los recursos",
+      "Que los precios deben fijarse por decreto del Gobierno",
+      "Que el comercio internacional debe prohibirse para proteger la industria"
+    ],
+    "correcta": "B",
+    "explicacion": "El liberalismo económico clásico, asociado a autores como Adam Smith, sostiene que el libre mercado, con una intervención limitada del Estado, tiende a asignar eficientemente los recursos. La propiedad estatal de los medios de producción es propia del socialismo, y la fijación de precios por decreto y el cierre comercial se oponen a esa corriente.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una economía presenta una caída de la producción, aumento del desempleo y reducción del consumo durante varios trimestres. ¿Qué fase del ciclo económico describe?",
+    "opciones": [
+      "Expansión",
+      "Auge",
+      "Recesión",
+      "Recuperación"
+    ],
+    "correcta": "C",
+    "explicacion": "La recesión es la fase del ciclo en la que caen la producción, el empleo y el consumo de forma sostenida. En la expansión y el auge la actividad económica crece, y la recuperación es la salida de la recesión, con un nuevo crecimiento.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué significa que Colombia sea un Estado social de derecho, según la Constitución de 1991?",
+    "opciones": [
+      "Que el Estado solo debe garantizar la seguridad y no intervenir en la economía",
+      "Que el Estado se somete a la ley y debe garantizar condiciones de vida digna",
+      "Que las decisiones del Gobierno están por encima de la Constitución",
+      "Que solo los ciudadanos con propiedad tienen derechos sociales"
+    ],
+    "correcta": "B",
+    "explicacion": "El Estado social de derecho combina el sometimiento del poder a la ley con el compromiso de garantizar condiciones materiales de vida digna, como la salud, la educación y la seguridad social. No se limita a la seguridad, no pone al Gobierno sobre la Constitución y no restringe los derechos según la propiedad.",
+    "fuentes": "Constitución Política de Colombia de 1991",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una empresa produce 100 unidades con un costo total de $500.000 y 101 unidades con un costo total de $503.000. ¿Cuál es el costo marginal de la unidad 101?",
+    "opciones": [
+      "$5.000",
+      "$4.980",
+      "$503.000",
+      "$3.000"
+    ],
+    "correcta": "D",
+    "explicacion": "El costo marginal es el aumento del costo total al producir una unidad adicional: $503.000 − $500.000 = $3.000. $5.000 es el costo promedio de las primeras 100 unidades, $4.980 es aproximadamente el costo promedio de las 101 unidades y $503.000 es el costo total.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué es la globalización económica?",
+    "opciones": [
+      "La creciente integración de mercados, producción y finanzas entre países",
+      "La decisión de un país de cerrar sus fronteras al comercio exterior",
+      "La creación de una moneda única obligatoria para todos los países",
+      "La eliminación de todas las empresas nacionales de un país"
+    ],
+    "correcta": "A",
+    "explicacion": "La globalización económica es el proceso de integración creciente de los mercados de bienes, servicios, capitales y de la producción entre países, impulsado por el comercio y la tecnología. Cerrar fronteras es lo opuesto, no implica una moneda única mundial ni la eliminación de las empresas nacionales.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué diferencia hay entre el desarrollo económico y el crecimiento económico?",
+    "opciones": [
+      "Son lo mismo: ambos se miden únicamente con el PIB",
+      "El desarrollo es más producción; el crecimiento suma bienestar y equidad",
+      "El crecimiento es más producción; el desarrollo suma bienestar y equidad",
+      "El crecimiento solo ocurre en los países ricos y el desarrollo en los pobres"
+    ],
+    "correcta": "C",
+    "explicacion": "El crecimiento económico se refiere al aumento de la producción (por ejemplo, del PIB), mientras que el desarrollo es un concepto más amplio que incluye mejoras en salud, educación, equidad y bienestar. No son sinónimos, la definición no se invierte y ambos pueden darse en cualquier país.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza a la democracia participativa, que inspira la Constitución de 1991?",
+    "opciones": [
+      "Los ciudadanos solo participan eligiendo a sus representantes cada cuatro años",
+      "Los ciudadanos eligen y además intervienen directamente en decisiones",
+      "Las decisiones públicas las toman exclusivamente los expertos del Gobierno",
+      "Solo pueden participar los ciudadanos que pertenecen a un partido político"
+    ],
+    "correcta": "B",
+    "explicacion": "La democracia participativa amplía la representativa: los ciudadanos no solo eligen, sino que intervienen directamente en decisiones mediante mecanismos como el referendo, la consulta popular o el cabildo abierto, y ejercen control social. No se limita al voto, no excluye a los ciudadanos ni exige afiliación partidista.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un mercado, el precio de un bien está por encima del precio de equilibrio. ¿Qué situación se presenta?",
+    "opciones": [
+      "Un excedente: la cantidad ofrecida es mayor que la demandada",
+      "Una escasez: la cantidad demandada es mayor que la ofrecida",
+      "Un equilibrio: las cantidades ofrecida y demandada son iguales",
+      "Un monopolio: un solo vendedor controla el mercado"
+    ],
+    "correcta": "A",
+    "explicacion": "Si el precio está por encima del equilibrio, los productores ofrecen más de lo que los consumidores quieren comprar y se genera un excedente, que tiende a presionar el precio a la baja. La escasez ocurre con precios por debajo del equilibrio, y el monopolio es una estructura de mercado, no un efecto del precio.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-economia-politica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué función cumple el presupuesto general de la Nación en Colombia?",
+    "opciones": [
+      "Fijar los precios de los bienes de la canasta familiar cada año",
+      "Registrar las deudas de las personas con los bancos del país",
+      "Determinar el salario de todos los trabajadores del sector privado",
+      "Estimar los ingresos y autorizar los gastos del Estado para una vigencia fiscal"
+    ],
+    "correcta": "D",
+    "explicacion": "El presupuesto general de la Nación estima los ingresos y autoriza los gastos del Estado para una vigencia fiscal; lo aprueba el Congreso. No fija precios de la canasta, no registra deudas privadas ni determina los salarios del sector privado.",
+    "fuentes": "Ciencias económicas y políticas: conceptos básicos; MEN, Lineamientos curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

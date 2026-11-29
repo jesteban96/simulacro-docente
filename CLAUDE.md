@@ -31,8 +31,8 @@ Terminado el 28-nov-2026: los 35 ejes de los módulos comunes (lc-*, rc-*, cb-*,
 - Fuente durable: `seed/banco/<eje>.json` (incluye `estado` y `notas_revision`). `pe-modelos-b.json` y `di-tec-problemas-10.json` son complementos de sus ejes.
 - Las herramientas de armado (borradores .mjs, revisiones ciegas) vivían en el scratchpad de la sesión y no se conservan.
 - Fase 2 (desde el 29-nov-2026), en este orden: preescolar y primaria → lengua castellana → inglés → ciencias naturales (biología, física, química) → ciencias sociales → orientador (di-ori-*) → directivos (di-dir-*) → demás áreas (economía y política, filosofía, educación física, artes plásticas, música, danzas, teatro, ética, religión).
-- Hecho en fase 2: preescolar, primaria, lengua castellana, inglés, ciencias naturales (biología, física, química), ciencias sociales (saberes y didáctica) y orientador (di-ori-*), 20 c/u.
-- En curso: directivos (di-dir-directiva en revisión).
+- Hecho en fase 2: preescolar, primaria, lengua castellana, inglés, ciencias naturales (biología, física, química), ciencias sociales (saberes y didáctica), orientador (di-ori-*) y directivos (di-dir-*), 20 c/u. Economía y política: saberes cargado.
+- En curso: economía y política, didáctica (en revisión); luego filosofía y el resto de las demás áreas.
 
 ## Comandos
 - `npm run dev`, `npm run build`, `npm run lint`, `npx tsc --noEmit`.

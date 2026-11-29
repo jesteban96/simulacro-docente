@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Guía 34, ¿cuáles son los procesos del área de gestión académica?",
+    "opciones": [
+      "Diseño pedagógico (curricular), prácticas pedagógicas, gestión de clases y seguimiento académico",
+      "Direccionamiento estratégico, gobierno escolar, cultura institucional y clima escolar",
+      "Apoyo financiero, talento humano, planta física y servicios complementarios",
+      "Inclusión, proyección a la comunidad, participación y prevención de riesgos"
+    ],
+    "correcta": "A",
+    "explicacion": "La gestión académica comprende el diseño pedagógico (curricular), las prácticas pedagógicas, la gestión de clases y el seguimiento académico. La segunda opción corresponde a procesos de la gestión directiva, la tercera a la administrativa y financiera, y la cuarta a la gestión de la comunidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes componentes hace parte del proceso de seguimiento académico, según la Guía 34?",
+    "opciones": [
+      "La administración de la planta física y de los recursos",
+      "La elección del personero y del contralor estudiantil",
+      "El uso pedagógico de los resultados de las evaluaciones externas",
+      "El manejo contable y presupuestal del fondo de servicios educativos"
+    ],
+    "correcta": "C",
+    "explicacion": "El seguimiento académico incluye, entre otros componentes, el seguimiento a los resultados académicos, el uso pedagógico de las evaluaciones externas, el seguimiento a la asistencia, las actividades de recuperación, el apoyo pedagógico a estudiantes con dificultades y el seguimiento a egresados. Las demás opciones corresponden a otras áreas de gestión.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un coordinador académico quiere mejorar las prácticas de aula de los docentes. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Revisar los cuadernos de los estudiantes sin avisar a los docentes y sancionar las fallas",
+      "Observar clases con acuerdos previos y dar retroalimentación formativa",
+      "Pedir a los docentes que entreguen planeaciones extensas cada semana",
+      "Comparar públicamente los resultados de los cursos de cada docente"
+    ],
+    "correcta": "B",
+    "explicacion": "El acompañamiento de aula, con observación acordada y retroalimentación formativa, permite reflexionar sobre la práctica y mejorarla en un ambiente de confianza. La revisión sorpresiva con sanciones, la carga documental o las comparaciones públicas generan desconfianza y no mejoran la enseñanza.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué órgano del gobierno escolar tiene entre sus funciones estudiar el currículo y organizar el plan de estudios?",
+    "opciones": [
+      "El consejo directivo",
+      "El comité escolar de convivencia",
+      "El consejo de padres de familia",
+      "El consejo académico"
+    ],
+    "correcta": "D",
+    "explicacion": "El consejo académico es la instancia que orienta lo pedagógico: estudia el currículo, propicia su mejoramiento y organiza el plan de estudios, entre otras funciones. El consejo directivo es la instancia de dirección, el comité de convivencia atiende la convivencia escolar y el consejo de padres es un órgano de participación.",
+    "fuentes": "Decreto 1860 de 1994 (compilado en el Decreto 1075 de 2015)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al proceso de diseño pedagógico (curricular) de la gestión académica?",
+    "opciones": [
+      "Organizar la asignación del personal administrativo y de servicios generales",
+      "Gestionar los convenios con las empresas del sector productivo",
+      "Definir el plan de estudios, el enfoque metodológico y la evaluación",
+      "Elaborar el presupuesto anual del fondo de servicios educativos"
+    ],
+    "correcta": "C",
+    "explicacion": "El diseño pedagógico (curricular) define lo que se enseña, cómo y cómo se evalúa: el plan de estudios, el enfoque metodológico, los recursos, la jornada y la evaluación. La asignación del personal y el presupuesto son de la gestión administrativa y financiera, y los convenios con empresas se relacionan con las relaciones con el entorno.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los resultados del primer periodo muestran que el 40 % de los estudiantes de sexto tiene desempeño bajo en matemáticas. ¿Qué es lo más adecuado desde la coordinación académica?",
+    "opciones": [
+      "Esperar el resultado del segundo periodo antes de tomar alguna decisión",
+      "Atribuir los resultados a la falta de esfuerzo de los estudiantes del grado",
+      "Aumentar el número de evaluaciones para presionar a los estudiantes",
+      "Analizar las causas con los docentes y diseñar estrategias de apoyo"
+    ],
+    "correcta": "D",
+    "explicacion": "Un resultado tan alto de desempeño bajo exige analizar con los docentes las causas (prácticas, saberes previos, evaluación) y diseñar estrategias de apoyo y ajustes pedagógicos. Esperar, culpar a los estudiantes o aumentar las evaluaciones no aborda el problema.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece la coherencia del plan de estudios entre los grados de la institución?",
+    "opciones": [
+      "Revisar en equipo la secuencia de aprendizajes entre grados",
+      "Permitir que cada docente defina sus temas sin coordinarse con los demás",
+      "Usar el índice del texto escolar como único criterio para organizar los contenidos",
+      "Repetir en cada grado los mismos contenidos para asegurar que se aprendan"
+    ],
+    "correcta": "A",
+    "explicacion": "La coherencia vertical del plan de estudios se logra cuando los equipos revisan la progresión de los aprendizajes entre grados, con base en referentes como los Estándares y los DBA. Trabajar sin coordinación, depender del texto escolar o repetir contenidos rompe esa coherencia.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito del seguimiento a egresados en la gestión académica?",
+    "opciones": [
+      "Cobrar a los egresados los certificados de estudios que soliciten",
+      "Conocer las trayectorias de los egresados para retroalimentar el currículo",
+      "Invitar a los egresados únicamente a las celebraciones de aniversario",
+      "Publicar la lista de egresados que no continuaron estudiando"
+    ],
+    "correcta": "B",
+    "explicacion": "El seguimiento a egresados permite conocer qué hacen después de graduarse (estudios, trabajo) y usar esa información para revisar el currículo y la pertinencia de la formación. No tiene fines de cobro, no se limita a las celebraciones y no busca exponer a los egresados.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En el proceso de gestión de clases, ¿qué componente se refiere a la forma en que el docente organiza el trabajo, se relaciona con los estudiantes y orienta el aprendizaje?",
+    "opciones": [
+      "El estilo pedagógico",
+      "El presupuesto institucional",
+      "El manual de funciones",
+      "El inventario de recursos"
+    ],
+    "correcta": "A",
+    "explicacion": "La Guía 34 incluye en la gestión de clases componentes como la relación pedagógica, la planeación de clases, el estilo pedagógico y la evaluación en el aula; el estilo pedagógico se refiere a cómo el docente organiza el trabajo y orienta el aprendizaje. El presupuesto, el manual de funciones y el inventario corresponden a otros procesos.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la función más adecuada de las actividades de recuperación en el seguimiento académico?",
+    "opciones": [
+      "Aplicar al final del año un examen idéntico al que el estudiante reprobó",
+      "Asignar trabajos extensos como castigo por el bajo rendimiento",
+      "Subir la nota a todos los estudiantes para evitar la reprobación",
+      "Ofrecer oportunidades de apoyo para que los estudiantes alcancen los aprendizajes pendientes"
+    ],
+    "correcta": "D",
+    "explicacion": "Las actividades de recuperación y apoyo buscan que los estudiantes superen sus dificultades con estrategias diferenciadas y acompañamiento, durante el año. Repetir el mismo examen al final, castigar con trabajos o subir notas sin evidencias no garantizan el aprendizaje.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un coordinador nota que varios docentes dejan tareas extensas que los estudiantes no pueden resolver solos. ¿Qué acción es la más adecuada desde la gestión académica?",
+    "opciones": [
+      "Prohibir de manera definitiva cualquier tarea para la casa en la institución",
+      "Dejar que cada docente decida, porque las tareas son un asunto de su autonomía",
+      "Construir acuerdos institucionales sobre el propósito y la frecuencia de las tareas",
+      "Pedir a las familias que resuelvan las tareas que los estudiantes no entienden"
+    ],
+    "correcta": "C",
+    "explicacion": "La Guía 34 incluye en las prácticas pedagógicas las estrategias para las tareas escolares; construir acuerdos institucionales sobre su propósito, frecuencia y tipo da coherencia y equidad. Prohibirlas del todo, dejarlo a criterio individual o trasladar la carga a las familias no resuelve el problema.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica favorece el uso pedagógico de los resultados de las pruebas Saber en la institución?",
+    "opciones": [
+      "Entrenar a los estudiantes solo con simulacros de selección múltiple durante el año",
+      "Analizar los resultados por competencias y relacionarlos con el plan de estudios",
+      "Publicar el puesto de la institución en la clasificación nacional",
+      "Responsabilizar a los docentes de los grados evaluados por los resultados"
+    ],
+    "correcta": "B",
+    "explicacion": "El uso pedagógico de las evaluaciones externas implica analizar los resultados por competencias y aprendizajes, y relacionarlos con el currículo y las prácticas de aula para mejorar. Entrenar solo para la prueba, centrarse en la clasificación o culpar a algunos docentes no mejora el aprendizaje.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "La institución adoptó un modelo pedagógico constructivista en su PEI, pero las observaciones de aula muestran clases mayoritariamente expositivas. ¿Qué debe hacer la coordinación académica?",
+    "opciones": [
+      "Cambiar el PEI para que describa el modelo tradicional que realmente se aplica",
+      "Sancionar a los docentes que dicten clases expositivas",
+      "Generar formación y reflexión para alinear las prácticas con el PEI",
+      "Ignorar la diferencia, porque cada docente es autónomo en su aula"
+    ],
+    "correcta": "C",
+    "explicacion": "Cuando las prácticas no coinciden con el enfoque del PEI, la gestión académica debe propiciar formación, acompañamiento y reflexión colectiva para cerrar esa brecha, o revisar participativamente el enfoque si es necesario. Cambiar el PEI sin análisis, sancionar o ignorar la situación no resuelve la incoherencia.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para el seguimiento a la asistencia de los estudiantes?",
+    "opciones": [
+      "Sancionar con nota baja a los estudiantes que falten a clase",
+      "Registrar las inasistencias, analizar sus causas y contactar a las familias",
+      "Registrar la asistencia solo al final de cada periodo académico",
+      "Considerar las inasistencias un asunto exclusivo de las familias"
+    ],
+    "correcta": "B",
+    "explicacion": "El seguimiento a la asistencia permite detectar a tiempo riesgos de deserción: registrar, analizar causas y comunicarse con las familias para actuar. Sancionar con notas, registrar solo al final del periodo o desentenderse no previenen el abandono escolar.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es la principal función de las comisiones de evaluación y promoción, cuando el SIEE de la institución las contempla?",
+    "opciones": [
+      "Definir el salario de los docentes según los resultados de sus estudiantes",
+      "Sancionar a los estudiantes que cometen faltas de convivencia",
+      "Elaborar el presupuesto de la institución para el año siguiente",
+      "Analizar casos de desempeño bajo y recomendar apoyos y decisiones de promoción"
+    ],
+    "correcta": "D",
+    "explicacion": "Las comisiones de evaluación y promoción, cuando la institución las establece en su SIEE, analizan los casos de estudiantes con dificultades, recomiendan estrategias de apoyo y participan en las decisiones de promoción. No fijan salarios, no son instancias disciplinarias de convivencia ni elaboran presupuestos.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué decisión sobre el uso de los tiempos escolares favorece más el aprendizaje?",
+    "opciones": [
+      "Proteger el tiempo efectivo de clase y reducir las interrupciones",
+      "Programar muchas actividades extracurriculares dentro de las horas de clase",
+      "Usar las primeras semanas del año solo para organizar los salones",
+      "Suspender las clases cada vez que hay una reunión administrativa"
+    ],
+    "correcta": "A",
+    "explicacion": "El uso eficiente del tiempo escolar es un componente de las prácticas pedagógicas: proteger el tiempo de aprendizaje y reducir las interrupciones mejora los resultados. Las actividades sin propósito pedagógico, los inicios de año improductivos o las suspensiones frecuentes reducen ese tiempo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece el trabajo colaborativo de los docentes en la gestión académica?",
+    "opciones": [
+      "Asignar a cada docente la responsabilidad exclusiva de sus cursos, sin espacios comunes",
+      "Realizar reuniones de área solo para informar decisiones administrativas",
+      "Fomentar la competencia entre docentes con premios a los mejores resultados",
+      "Organizar equipos de área que analicen prácticas y resultados"
+    ],
+    "correcta": "D",
+    "explicacion": "Las comunidades de aprendizaje y los equipos de área permiten compartir prácticas, analizar resultados y construir estrategias comunes, lo que mejora la enseñanza. El trabajo aislado, las reuniones solo informativas o la competencia individual no favorecen la colaboración.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al componente de apoyo pedagógico a estudiantes con dificultades de aprendizaje?",
+    "opciones": [
+      "Identificar a los estudiantes con dificultades y diseñar apoyos diferenciados",
+      "Agrupar a los estudiantes con dificultades en un curso aparte durante todo el año",
+      "Recomendar a las familias que busquen otra institución más adecuada",
+      "Esperar a que los estudiantes superen solos sus dificultades"
+    ],
+    "correcta": "A",
+    "explicacion": "El apoyo pedagógico implica identificar a tiempo a los estudiantes con dificultades y diseñar estrategias diferenciadas, en coordinación con los docentes, la orientación y las familias. Separarlos, sugerir el cambio de institución o esperar sin intervenir no responde a sus necesidades.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué debe tener en cuenta la coordinación académica al revisar la planeación de clases de los docentes?",
+    "opciones": [
+      "El número de páginas y la presentación del documento de planeación",
+      "La coherencia entre propósitos, actividades y evaluación",
+      "Que todas las planeaciones de la institución sean exactamente iguales",
+      "Que las planeaciones se entreguen con un mismo tipo de letra"
+    ],
+    "correcta": "B",
+    "explicacion": "Lo importante en la planeación es la coherencia entre propósitos de aprendizaje, actividades y evaluación, y su relación con el plan de estudios. La extensión, la presentación o la uniformidad formal no garantizan la calidad de la planeación.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-academica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un rector quiere mejorar los resultados de lectura en toda la institución. ¿Qué estrategia es la más integral desde la gestión académica?",
+    "opciones": [
+      "Encargar el tema exclusivamente a los docentes del área de lenguaje",
+      "Comprar libros para la biblioteca sin ninguna estrategia para usarlos",
+      "Un plan institucional de lectura con todas las áreas, formación y seguimiento",
+      "Aplicar un examen de lectura al final del año para conocer los resultados"
+    ],
+    "correcta": "C",
+    "explicacion": "Mejorar la lectura requiere una estrategia institucional que comprometa a todas las áreas, con tiempos dedicados, recursos, formación docente y seguimiento a los avances. Delegarla en un área, comprar libros sin estrategia o limitarse a evaluar al final no produce el cambio.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión académica",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

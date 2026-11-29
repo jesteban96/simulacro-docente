@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Guía 34, ¿cuáles son los procesos del área de gestión de la comunidad?",
+    "opciones": [
+      "Direccionamiento estratégico, gestión estratégica, gobierno escolar y clima escolar",
+      "Inclusión, proyección a la comunidad, participación y convivencia, y prevención de riesgos",
+      "Diseño pedagógico, prácticas pedagógicas, gestión de clases y seguimiento académico",
+      "Talento humano, apoyo financiero, planta física y servicios complementarios"
+    ],
+    "correcta": "B",
+    "explicacion": "La gestión de la comunidad comprende los procesos de inclusión (accesibilidad), proyección a la comunidad, participación y convivencia, y prevención de riesgos. La segunda opción corresponde a la gestión directiva, la tercera a la académica y la cuarta a la administrativa y financiera.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción corresponde al proceso de proyección a la comunidad?",
+    "opciones": [
+      "Diseñar el plan de estudios de cada una de las áreas de la institución",
+      "Elaborar el presupuesto del Fondo de Servicios Educativos",
+      "Organizar los horarios y la asignación académica de los docentes",
+      "Ofrecer a la comunidad espacios y programas como la escuela de padres"
+    ],
+    "correcta": "D",
+    "explicacion": "La proyección a la comunidad incluye la escuela de padres, la oferta de servicios a la comunidad, el uso de la planta física y de los medios por parte de la comunidad y el servicio social estudiantil. El plan de estudios, el presupuesto y la asignación académica corresponden a otras áreas de gestión.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "A un municipio llegan muchas familias víctimas del desplazamiento forzado, con hijos en edad escolar. ¿Qué acción es la más adecuada desde el proceso de inclusión de la gestión de la comunidad?",
+    "opciones": [
+      "Matricular a los niños solo si traen todos los documentos y certificados",
+      "Ubicarlos en una jornada separada para que no afecten a los demás estudiantes",
+      "Garantizar el acceso y la permanencia de los niños con estrategias de acogida",
+      "Remitirlos a otra institución que tenga menos estudiantes matriculados"
+    ],
+    "correcta": "C",
+    "explicacion": "El proceso de inclusión busca garantizar el acceso y la permanencia de poblaciones vulnerables, como las víctimas del conflicto, con estrategias de acogida, flexibilización y apoyo. Condicionar la matrícula a documentos, separarlos o remitirlos a otra institución vulnera su derecho a la educación.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué componente hace parte del proceso de prevención de riesgos, según la Guía 34?",
+    "opciones": [
+      "La prevención de riesgos físicos y psicosociales, y los programas de seguridad",
+      "La evaluación anual del desempeño de los docentes",
+      "El seguimiento a los resultados de las pruebas de Estado",
+      "La elaboración del plan de adquisiciones del año"
+    ],
+    "correcta": "A",
+    "explicacion": "El proceso de prevención de riesgos incluye la prevención de riesgos físicos (desastres, accidentes) y psicosociales (consumo de sustancias, violencia, embarazo adolescente, entre otros), y los programas de seguridad. La evaluación de desempeño, el seguimiento a resultados y el plan de adquisiciones pertenecen a otras áreas.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica fortalece la participación de los estudiantes en la vida de la institución?",
+    "opciones": [
+      "Que los directivos tomen todas las decisiones sin consultar a los estudiantes",
+      "Limitar la participación estudiantil a la elección anual del personero",
+      "Promover el consejo de estudiantes, el personero y proyectos propios",
+      "Permitir la participación solo a los estudiantes con mejores notas"
+    ],
+    "correcta": "C",
+    "explicacion": "La participación se fortalece cuando los estudiantes cuentan con espacios reales de incidencia: consejo de estudiantes, personería, contraloría escolar y proyectos propios, con acompañamiento institucional. Excluirlos, reducir la participación a una elección o restringirla por rendimiento académico la debilita.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito del servicio social estudiantil obligatorio desde la gestión de la comunidad?",
+    "opciones": [
+      "Vincular a los estudiantes con necesidades de la comunidad mediante proyectos",
+      "Que los estudiantes realicen labores de aseo y oficina en la institución",
+      "Que los estudiantes cumplan horas sin ningún propósito pedagógico",
+      "Reemplazar el trabajo del personal de servicios generales"
+    ],
+    "correcta": "A",
+    "explicacion": "El servicio social estudiantil busca que los estudiantes de la media se vinculen con su comunidad a través de proyectos pedagógicos que respondan a necesidades reales y desarrollen valores de solidaridad y responsabilidad social. No es para hacer aseo, cumplir horas sin propósito ni reemplazar al personal de la institución.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un director rural quiere que la escuela sea un centro de la vida comunitaria. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Mantener la escuela cerrada fuera de la jornada escolar para proteger sus bienes",
+      "Abrir la escuela a actividades culturales y productivas con la comunidad",
+      "Limitar la relación con la comunidad a las reuniones de entrega de informes",
+      "Pedir a la comunidad que no intervenga en las decisiones de la escuela"
+    ],
+    "correcta": "B",
+    "explicacion": "En el contexto rural, la escuela puede ser un centro comunitario que acoge actividades culturales, productivas y formativas, en alianza con las juntas de acción comunal y otras organizaciones. Cerrarla, limitar la relación a los informes o excluir a la comunidad desaprovecha su papel social.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción es la más adecuada para prevenir los riesgos psicosociales en la institución?",
+    "opciones": [
+      "Aplicar sanciones más fuertes a los estudiantes que presenten conductas de riesgo",
+      "Intervenir solo cuando un caso llega a las autoridades externas",
+      "Dejar la prevención exclusivamente en manos de las familias",
+      "Desarrollar programas de habilidades para la vida con orientación y las familias"
+    ],
+    "correcta": "D",
+    "explicacion": "La prevención de riesgos psicosociales se basa en fortalecer factores protectores (habilidades para la vida, proyecto de vida, vínculos), con la participación de orientación, docentes y familias. Endurecer las sanciones, actuar solo ante casos graves o delegar la prevención en las familias es insuficiente.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La institución recibe estudiantes de una comunidad indígena de la región. ¿Qué acción corresponde mejor a un enfoque inclusivo e intercultural?",
+    "opciones": [
+      "Exigir que los estudiantes dejen de usar su lengua dentro de la institución",
+      "Matricularlos en un grado inferior hasta que se adapten a la institución",
+      "Tratar a todos los estudiantes igual, sin tener en cuenta su cultura",
+      "Reconocer su lengua y su cultura y dialogar con sus autoridades"
+    ],
+    "correcta": "D",
+    "explicacion": "Un enfoque inclusivo e intercultural reconoce la lengua, los saberes y la cultura de los pueblos indígenas, y construye acuerdos con sus autoridades. Prohibir su lengua, bajarlos de grado o desconocer su cultura vulnera su derecho a una educación que respete su identidad.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción favorece la participación de las familias en la gestión de la institución?",
+    "opciones": [
+      "Citar a las familias solo cuando sus hijos tienen problemas de convivencia",
+      "Pedir a las familias que se limiten a firmar los informes académicos",
+      "Fortalecer el consejo de padres y consultar a las familias en las decisiones",
+      "Excluir a las familias de los órganos del gobierno escolar"
+    ],
+    "correcta": "C",
+    "explicacion": "La participación de las familias se fortalece con un consejo de padres activo, información oportuna y consulta en las decisiones importantes, así como con su representación en el consejo directivo. Limitar la relación a los problemas o a firmar informes, o excluirlas del gobierno escolar, la debilita.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia contribuye más a la permanencia de los estudiantes en el sistema educativo?",
+    "opciones": [
+      "Identificar a tiempo a los estudiantes en riesgo y articular apoyos",
+      "Esperar a que los estudiantes retirados soliciten de nuevo el cupo",
+      "Retirar del sistema a los estudiantes que acumulen muchas inasistencias",
+      "Dejar el seguimiento de la deserción a cargo de la secretaría de educación"
+    ],
+    "correcta": "A",
+    "explicacion": "La permanencia se favorece con alertas tempranas, seguimiento a la asistencia y al rendimiento, y articulación de apoyos (alimentación, transporte, acompañamiento psicosocial) con las familias y otras entidades. Esperar, retirar estudiantes o delegar el seguimiento no previene la deserción.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica corresponde al proceso de participación y convivencia en la gestión de la comunidad?",
+    "opciones": [
+      "Definir el presupuesto del Fondo de Servicios Educativos",
+      "Fortalecer la asamblea y el consejo de padres de familia",
+      "Diseñar las mallas curriculares de cada área del plan de estudios",
+      "Elaborar el inventario de los bienes muebles de la institución"
+    ],
+    "correcta": "B",
+    "explicacion": "El proceso de participación y convivencia comprende componentes como la participación de los estudiantes, la asamblea y el consejo de padres de familia, y la participación de las familias. El presupuesto, las mallas curriculares y el inventario pertenecen a otras áreas de gestión.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué alianza es la más pertinente para ampliar las oportunidades de los estudiantes de la media técnica?",
+    "opciones": [
+      "Con empresas e instituciones de formación para el trabajo",
+      "Con almacenes de ropa, para conseguir descuentos en uniformes escolares",
+      "Con un partido político, para financiar las actividades del colegio",
+      "Con una empresa de publicidad, para promocionar la institución en redes"
+    ],
+    "correcta": "A",
+    "explicacion": "Las alianzas con empresas e instituciones de formación para el trabajo o de educación superior permiten prácticas, articulación de programas y mayores oportunidades para los estudiantes de la media técnica. Las alianzas comerciales menores o publicitarias no responden a ese propósito, y las alianzas con partidos políticos son inadecuadas para una institución oficial.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un rector quiere prevenir los riesgos físicos en una institución ubicada cerca de un río que suele desbordarse. ¿Qué acción es la más adecuada?",
+    "opciones": [
+      "Suspender las clases cada vez que llueve en el municipio",
+      "Esperar a que la secretaría de educación traslade la institución",
+      "Pedir a las familias que asuman la vigilancia del río",
+      "Elaborar un plan escolar de gestión del riesgo y hacer simulacros"
+    ],
+    "correcta": "D",
+    "explicacion": "Ante una amenaza conocida, como el desbordamiento de un río, la institución debe elaborar un plan escolar de gestión del riesgo, con identificación de amenazas, rutas de evacuación, responsables y simulacros periódicos, en articulación con las autoridades. Suspender las clases ante cualquier lluvia, esperar un traslado o delegar la vigilancia no gestiona el riesgo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué papel pueden cumplir los egresados en la gestión de la comunidad?",
+    "opciones": [
+      "Ninguno, porque una vez graduados dejan de tener relación con la institución",
+      "Solo participar en la celebración anual del aniversario del colegio",
+      "Participar en el consejo directivo y apoyar proyectos institucionales",
+      "Reemplazar a los docentes cuando estos no pueden asistir a clase"
+    ],
+    "correcta": "C",
+    "explicacion": "Los egresados hacen parte de la comunidad educativa: tienen un representante en el consejo directivo y pueden apoyar proyectos, orientar a los estudiantes y fortalecer el vínculo con el entorno. No pierden su relación con la institución, su papel no se limita a las celebraciones y no reemplazan a los docentes.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un grupo de familias pide usar el salón comunal de la institución los fines de semana para un programa de alfabetización de adultos. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Negar la solicitud, porque los espacios de la institución son solo para los estudiantes",
+      "Estudiar la solicitud y establecer acuerdos de uso y cuidado del espacio",
+      "Permitir el uso sin ningún acuerdo sobre horarios, responsables ni cuidado",
+      "Cobrar un arriendo a las familias por el uso del salón"
+    ],
+    "correcta": "B",
+    "explicacion": "El uso de la planta física por parte de la comunidad, en especial para fines educativos como la alfabetización de adultos, hace parte de la proyección a la comunidad; conviene establecer acuerdos de uso, responsabilidades y cuidado. Negarlo desaprovecha el papel social de la escuela, permitirlo sin acuerdos genera riesgos y cobrar arriendo no es lo adecuado para un fin comunitario.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué acción es la más adecuada para atender a los estudiantes con discapacidad desde la gestión de la comunidad?",
+    "opciones": [
+      "Matricularlos solo si la institución tiene docente de apoyo asignado",
+      "Ubicarlos en un aula especial, separados de los demás estudiantes",
+      "Identificar y eliminar las barreras de acceso y participación",
+      "Recomendar a las familias que busquen una institución especializada"
+    ],
+    "correcta": "C",
+    "explicacion": "La atención a los estudiantes con discapacidad implica eliminar barreras (físicas, actitudinales, pedagógicas), en coordinación con la gestión académica y las familias, para garantizar su acceso, permanencia y participación. Condicionar la matrícula, segregarlos o remitirlos a instituciones especializadas contradice la educación inclusiva.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia ayuda a mejorar la convivencia en el entorno de la institución, por ejemplo en las calles cercanas a la salida?",
+    "opciones": [
+      "Prohibir a los estudiantes salir de la institución hasta que lleguen sus padres",
+      "Ignorar lo que ocurre fuera de la institución porque no es su responsabilidad",
+      "Contratar vigilancia privada sin coordinar con las autoridades locales",
+      "Articular acciones con la Policía, la alcaldía y las juntas comunales"
+    ],
+    "correcta": "D",
+    "explicacion": "Un entorno escolar protector se construye en articulación con las autoridades locales, la Policía y las organizaciones comunitarias, con acciones de prevención y seguimiento. Retener a los estudiantes sin necesidad, desentenderse del entorno o actuar sin coordinar con las autoridades no resuelve el problema.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué actividad de la escuela de padres es más pertinente desde la gestión de la comunidad?",
+    "opciones": [
+      "Conferencias sobre temas elegidos solo por los directivos, sin consultar",
+      "Talleres sobre temas que las propias familias identifican como necesarios",
+      "Reuniones para informar a las familias las faltas de sus hijos",
+      "Encuentros en horario laboral para que asistan solo quienes puedan"
+    ],
+    "correcta": "B",
+    "explicacion": "La escuela de padres es más pertinente cuando trabaja temas que las familias identifican como necesarios, con metodologías participativas y horarios accesibles. Las conferencias sin consulta, las reuniones centradas en faltas o los horarios que excluyen a muchas familias reducen su impacto.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-dir-comunidad",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica refleja una gestión de la comunidad orientada a la inclusión de toda la población del territorio?",
+    "opciones": [
+      "Identificar a los niños por fuera del sistema y gestionar su vinculación",
+      "Esperar a que las familias interesadas soliciten el cupo en la institución",
+      "Matricular únicamente a los estudiantes que viven cerca de la institución",
+      "Dar prioridad en la matrícula a los estudiantes con mejores resultados"
+    ],
+    "correcta": "A",
+    "explicacion": "Una gestión inclusiva busca activamente a los niños y jóvenes que están por fuera del sistema educativo en su área de influencia, para vincularlos con apoyo de otras entidades. Esperar a que soliciten cupo, limitar la matrícula por cercanía o seleccionar por resultados no garantiza el derecho a la educación.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008), gestión de la comunidad",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

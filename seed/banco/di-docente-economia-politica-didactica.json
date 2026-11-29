@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente de grado décimo quiere que sus estudiantes comprendan el concepto de inflación. ¿Qué estrategia es la más adecuada?",
+    "opciones": [
+      "Dictar la definición de inflación y pedir que la memoricen para el examen",
+      "Mostrar la fórmula del índice de precios sin relacionarla con ninguna situación",
+      "Pedir que copien del libro la historia de la inflación en Europa",
+      "Comparar precios de la canasta familiar en distintos años y analizar el cambio"
+    ],
+    "correcta": "D",
+    "explicacion": "Partir de datos cercanos, como los precios de la canasta familiar en distintos años, permite construir el concepto de inflación desde la experiencia y analizar sus efectos en el poder adquisitivo. Memorizar definiciones, usar fórmulas sin contexto o copiar textos no favorece la comprensión.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué enfoque proponen los Lineamientos curriculares de Ciencias Sociales para organizar la enseñanza del área?",
+    "opciones": [
+      "Un enfoque problémico y en espiral, con ejes generadores y preguntas problematizadoras",
+      "Una lista de temas cronológicos que se estudian una sola vez en cada grado",
+      "La separación estricta entre historia, geografía y economía, sin relación entre ellas",
+      "La memorización de fechas, nombres y conceptos como objetivo principal"
+    ],
+    "correcta": "A",
+    "explicacion": "Los Lineamientos de Ciencias Sociales proponen una estructura abierta, flexible, integrada y en espiral, organizada en ejes generadores, preguntas problematizadoras y ámbitos conceptuales, con un enfoque problémico e interdisciplinario. No proponen listas cronológicas, separación estricta de disciplinas ni la memorización como fin.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente quiere que los estudiantes de undécimo comprendan los mecanismos de participación ciudadana. ¿Qué actividad es la más significativa?",
+    "opciones": [
+      "Copiar la lista de mecanismos de participación de la Constitución",
+      "Diseñar una propuesta ante un problema del municipio con un mecanismo de participación",
+      "Responder un cuestionario con las definiciones de cada mecanismo",
+      "Ver un video sobre elecciones de otro país sin discutirlo"
+    ],
+    "correcta": "B",
+    "explicacion": "Aplicar los mecanismos de participación a un problema real del municipio permite comprender su sentido y desarrollar competencias ciudadanas. Copiar listas, responder definiciones o ver un video sin análisis no promueven la comprensión ni la participación.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia ayuda a los estudiantes a comprender la ley de la oferta y la demanda?",
+    "opciones": [
+      "Una exposición del docente sobre la historia de la economía clásica",
+      "Una lectura individual del capítulo del libro sin discusión posterior",
+      "Una simulación de mercado en el aula para analizar cómo se forma el precio",
+      "Un dictado de la definición de equilibrio de mercado"
+    ],
+    "correcta": "C",
+    "explicacion": "Una simulación de mercado permite vivir el proceso de formación del precio y analizar cómo cambian las cantidades ofrecidas y demandadas, lo que facilita la comprensión del modelo. Las exposiciones, lecturas sin discusión o dictados no permiten experimentar el fenómeno.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente de ciencias políticas va a trabajar un tema polémico de actualidad nacional. ¿Qué actitud es la más adecuada?",
+    "opciones": [
+      "Explicar su posición política personal y pedir a los estudiantes que la adopten",
+      "Evitar cualquier tema polémico para no generar conflictos en el aula",
+      "Presentar diversas posiciones y promover el debate, sin imponer su opinión",
+      "Calificar mejor a los estudiantes que piensen como el docente"
+    ],
+    "correcta": "C",
+    "explicacion": "Al tratar temas polémicos, el docente debe presentar distintas posiciones, promover el análisis de argumentos y el debate respetuoso, y favorecer que los estudiantes construyan su propio criterio. Imponer su posición, evitar los temas o premiar la coincidencia vulnera el pluralismo.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso es el más adecuado para que los estudiantes analicen el comportamiento del desempleo en Colombia?",
+    "opciones": [
+      "Opiniones publicadas en redes sociales sin fuente identificable",
+      "Gráficas con datos oficiales del DANE para interpretar tendencias",
+      "Una lista de definiciones de tipos de desempleo para memorizar",
+      "Un relato de ficción sobre el desempleo en otro país"
+    ],
+    "correcta": "B",
+    "explicacion": "Los datos oficiales del DANE permiten trabajar con evidencia, interpretar tendencias y plantear explicaciones, lo que desarrolla el pensamiento crítico y la alfabetización estadística. Las opiniones sin fuente, las definiciones para memorizar o los relatos de ficción no permiten analizar el fenómeno real.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia favorece el desarrollo del pensamiento crítico en el estudio de la economía?",
+    "opciones": [
+      "Analizar un problema económico desde distintas corrientes de pensamiento",
+      "Presentar una única teoría económica como verdad indiscutible",
+      "Pedir que los estudiantes memoricen las biografías de los economistas",
+      "Resolver solo ejercicios numéricos sin interpretar sus resultados"
+    ],
+    "correcta": "A",
+    "explicacion": "Contrastar las explicaciones de distintas corrientes (por ejemplo, liberal, keynesiana o estructuralista) ante un mismo problema desarrolla el pensamiento crítico y la argumentación. Presentar una sola teoría como verdad, memorizar biografías o calcular sin interpretar no lo favorece.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere evaluar si los estudiantes comprendieron la relación entre el presupuesto público y los derechos sociales. ¿Qué instrumento es el más pertinente?",
+    "opciones": [
+      "Una prueba de falso o verdadero sobre las definiciones de presupuesto",
+      "Un crucigrama con los nombres de las entidades del Estado",
+      "Una lista de chequeo de la asistencia a clase",
+      "Un análisis del presupuesto municipal frente a las necesidades de la comunidad"
+    ],
+    "correcta": "D",
+    "explicacion": "Analizar el presupuesto municipal y relacionarlo con las necesidades de la comunidad exige aplicar los conceptos y argumentar, lo que evidencia la comprensión. Las pruebas de definiciones o los crucigramas evalúan memoria, y la asistencia no evalúa aprendizajes.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué es una pregunta problematizadora en la enseñanza de las ciencias sociales?",
+    "opciones": [
+      "Una pregunta cerrada que se responde con un dato exacto del libro",
+      "Una pregunta abierta que plantea un problema y orienta la indagación",
+      "Una pregunta que el docente formula para sancionar a quien no estudió",
+      "Una pregunta de opción múltiple tomada de un examen anterior"
+    ],
+    "correcta": "B",
+    "explicacion": "Las preguntas problematizadoras, propuestas en los Lineamientos de Ciencias Sociales, son preguntas abiertas que plantean problemas significativos, movilizan la indagación y articulan los contenidos. No son preguntas cerradas de dato, ni instrumentos de sanción, ni ítems de exámenes anteriores.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un grupo de estudiantes cree que «la economía es un tema solo de los ricos y los bancos». ¿Qué estrategia ayuda a transformar esa idea previa?",
+    "opciones": [
+      "Decirles que su idea es incorrecta y continuar con el programa",
+      "Pedirles que lean la biografía de un banquero famoso",
+      "Analizar decisiones económicas cotidianas, como el presupuesto del hogar",
+      "Evitar hablar de dinero en clase para no incomodar a nadie"
+    ],
+    "correcta": "C",
+    "explicacion": "Relacionar los conceptos con las decisiones económicas cotidianas, como el presupuesto familiar, muestra que la economía tiene que ver con la vida de todos y permite transformar la idea previa. Descalificarla sin trabajarla, leer biografías o evitar el tema no produce el cambio conceptual.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para que los estudiantes comprendan la separación de poderes?",
+    "opciones": [
+      "Analizar un caso real en que una rama del poder controló a otra",
+      "Copiar el organigrama del Estado colombiano en el cuaderno",
+      "Memorizar el nombre de los ministerios y de sus titulares",
+      "Escuchar una conferencia sobre la historia de Montesquieu"
+    ],
+    "correcta": "A",
+    "explicacion": "Estudiar un caso real de control entre ramas (por ejemplo, un fallo de la Corte sobre una ley o un debate de control político) permite comprender el sentido de los pesos y contrapesos. Copiar organigramas, memorizar nombres o escuchar una conferencia no permite analizar su funcionamiento.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un proyecto de aula, los estudiantes diseñan un pequeño emprendimiento para la feria del colegio. ¿Qué aprendizajes económicos favorece principalmente esta estrategia?",
+    "opciones": [
+      "La memorización de la historia del comercio en Colombia",
+      "El análisis de la política monetaria del Banco de la República",
+      "La interpretación del comportamiento del mercado internacional del petróleo",
+      "Conceptos como costos, precios, ingresos y ganancia"
+    ],
+    "correcta": "D",
+    "explicacion": "Un emprendimiento escolar permite aplicar conceptos de costos, precios, ingresos y ganancia en una situación vivida, lo que favorece el aprendizaje significativo. No se orienta a memorizar historia, ni a analizar la política monetaria o los mercados internacionales.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia contribuye a formar estudiantes con capacidad de deliberación pública?",
+    "opciones": [
+      "Organizar debates con reglas, en los que se argumente con evidencias",
+      "Pedir que cada estudiante escriba su opinión sin conocer la de sus compañeros",
+      "Hacer que los estudiantes repitan las posiciones de los medios de comunicación",
+      "Evitar las discusiones en clase para mantener el orden"
+    ],
+    "correcta": "A",
+    "explicacion": "Los debates con roles, reglas y exigencia de evidencias desarrollan la argumentación, la escucha y la deliberación, competencias centrales para la ciudadanía. Escribir opiniones aisladas, repetir posiciones ajenas o evitar la discusión no favorecen la deliberación.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un docente observa que sus estudiantes resuelven bien los ejercicios de cálculo del PIB, pero no saben explicar qué significa que el PIB de Colombia haya crecido. ¿Qué debe ajustar?",
+    "opciones": [
+      "Aumentar el número de ejercicios de cálculo para que practiquen más",
+      "Eliminar los cálculos y dedicarse solo a la historia económica",
+      "Cambiar la evaluación por una de selección múltiple sobre definiciones",
+      "Incluir actividades de interpretación del significado de los resultados"
+    ],
+    "correcta": "D",
+    "explicacion": "El problema está en la interpretación: los estudiantes calculan, pero no comprenden el significado del indicador. Conviene incluir actividades de interpretación y relación con la realidad económica. Más ejercicios de cálculo, eliminar los cálculos o evaluar definiciones no resuelven la dificultad.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad favorece la comprensión de la Constitución de 1991 en los estudiantes de la media?",
+    "opciones": [
+      "Transcribir el preámbulo de la Constitución en el cuaderno",
+      "Memorizar el número de artículos que tiene la Constitución",
+      "Analizar casos en los que se protegieron derechos mediante la acción de tutela",
+      "Leer la Constitución completa en voz alta durante varias clases"
+    ],
+    "correcta": "C",
+    "explicacion": "Estudiar casos de protección de derechos mediante la tutela permite ver la Constitución como un instrumento vivo y comprender su sentido. Transcribir, memorizar cifras o leerla completa sin análisis no favorece la comprensión.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia de evaluación es coherente con el desarrollo de competencias en ciencias económicas y políticas?",
+    "opciones": [
+      "Evaluar únicamente la memorización de definiciones al final del periodo",
+      "Proponer situaciones problema en las que analicen y argumenten",
+      "Calificar solo la presentación y la ortografía de los trabajos",
+      "Aplicar una sola prueba final que determine toda la nota"
+    ],
+    "correcta": "B",
+    "explicacion": "La evaluación por competencias propone situaciones problema que exigen analizar información, usar conceptos y argumentar. Evaluar solo definiciones, la presentación o una única prueba final no da cuenta del desarrollo de competencias.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para enseñar el concepto de globalización, ¿qué punto de partida es el más significativo para los estudiantes?",
+    "opciones": [
+      "Leer la definición del concepto en un diccionario de economía",
+      "Memorizar la lista de los tratados de libre comercio firmados por Colombia",
+      "Rastrear el origen de los productos que usan a diario",
+      "Ver un mapa mundial sin relacionarlo con su vida cotidiana"
+    ],
+    "correcta": "C",
+    "explicacion": "Rastrear el origen de objetos cotidianos muestra de manera concreta cómo se integran la producción y el comercio entre países, y abre la discusión sobre efectos de la globalización. Las definiciones, las listas de tratados o los mapas sin relación con su vida son puntos de partida menos significativos.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere articular la formación económica con las competencias ciudadanas. ¿Qué proyecto es el más pertinente?",
+    "opciones": [
+      "Un proyecto de control social a una obra pública del municipio",
+      "Un concurso de memorización de los nombres de los ministros de Hacienda",
+      "Una investigación sobre la vida de un empresario famoso",
+      "Una exposición individual sobre la historia de la moneda"
+    ],
+    "correcta": "A",
+    "explicacion": "Un proyecto de control social a una obra pública integra conceptos económicos (presupuesto, gasto público) con competencias ciudadanas (participación, veeduría, responsabilidad). Los concursos de memoria, las biografías o las exposiciones históricas no articulan ambas dimensiones.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para trabajar las noticias económicas en clase?",
+    "opciones": [
+      "Leer la noticia del día y pedir un resumen sin discusión",
+      "Contrastar noticias de distintos medios e identificar sus sesgos",
+      "Usar solo noticias de un medio para evitar confusiones",
+      "Evitar las noticias porque contienen información compleja"
+    ],
+    "correcta": "B",
+    "explicacion": "Contrastar noticias de distintos medios, identificar fuentes, datos y sesgos desarrolla la lectura crítica de la información económica. Resumir sin discutir, usar una sola fuente o evitar las noticias limita esa competencia.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  },
+  {
+    "topic": "di-docente-economia-politica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué papel debe cumplir el docente en el aprendizaje de las ciencias económicas y políticas?",
+    "opciones": [
+      "Transmisor que dicta conceptos que los estudiantes deben repetir",
+      "Observador que no interviene en el trabajo de los estudiantes",
+      "Evaluador que solo califica los exámenes finales del periodo",
+      "Mediador que plantea problemas y orienta la indagación"
+    ],
+    "correcta": "D",
+    "explicacion": "El docente cumple un papel de mediador: plantea problemas, orienta la búsqueda y el análisis de información, y promueve la argumentación y el debate. Limitarse a transmitir, observar sin intervenir o solo calificar no favorece el desarrollo de competencias.",
+    "fuentes": "MEN, Lineamientos curriculares de Ciencias Sociales (2002); MEN, Estándares Básicos de Competencias en Ciencias Sociales (2004)"
+  }
+]

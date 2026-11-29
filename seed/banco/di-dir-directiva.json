@@ -6,13 +6,15 @@
     "enunciado": "Según la Guía 34 del Ministerio de Educación, ¿cuáles son las cuatro áreas de gestión de una institución educativa?",
     "opciones": [
       "Directiva, académica, administrativa y financiera, y de la comunidad",
-      "Pedagógica, disciplinaria, financiera y de infraestructura",
-      "Curricular, evaluativa, convivencial y tecnológica",
-      "Rectoral, docente, estudiantil y familiar"
+      "Directiva, pedagógica, administrativa y de convivencia",
+      "Académica, financiera, de talento humano y de la comunidad",
+      "Directiva, académica, de convivencia y de proyección social"
     ],
     "correcta": "A",
-    "explicacion": "La Guía 34 organiza la gestión institucional en cuatro áreas: directiva, académica, administrativa y financiera, y de la comunidad. Cada una agrupa procesos y componentes que se autoevalúan para formular el plan de mejoramiento. Las demás opciones no corresponden a esa organización.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "explicacion": "La Guía 34 organiza la gestión institucional en cuatro áreas: directiva, académica, administrativa y financiera, y de la comunidad. Cada una agrupa procesos y componentes que se autoevalúan para formular el plan de mejoramiento. Las demás opciones mezclan áreas reales con otras que en la Guía 34 son procesos o componentes (como el talento humano o la convivencia), no áreas de gestión.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-dir-directiva",
@@ -20,14 +22,16 @@
     "dificultad": 2,
     "enunciado": "Según la Guía 34, ¿cuáles son las etapas de la ruta del mejoramiento institucional?",
     "opciones": [
-      "Planeación, ejecución, premiación y cierre del año escolar",
-      "Diagnóstico externo, sanción a los responsables y reestructuración",
+      "Autoevaluación institucional, plan de mejoramiento y certificación de calidad",
+      "Diagnóstico externo de la secretaría, plan de acción y evaluación final",
       "Autoevaluación institucional, elaboración del plan de mejoramiento y seguimiento permanente",
-      "Inscripción, matrícula, evaluación y promoción de los estudiantes"
+      "Plan de mejoramiento, autoevaluación institucional y rendición de cuentas"
     ],
     "correcta": "C",
-    "explicacion": "La Guía 34 plantea la ruta del mejoramiento en tres etapas: la autoevaluación institucional, la elaboración del plan de mejoramiento y el seguimiento permanente a los resultados de ese plan. Las demás opciones no describen esa ruta.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "explicacion": "La Guía 34 plantea la ruta del mejoramiento en tres etapas: la autoevaluación institucional, la elaboración del plan de mejoramiento y el seguimiento permanente a los resultados de ese plan. El orden importa: el plan se formula a partir de la autoevaluación, y la ruta no termina en una certificación ni parte de un diagnóstico externo.",
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-dir-directiva",
@@ -42,7 +46,9 @@
     ],
     "correcta": "D",
     "explicacion": "La gestión directiva incluye procesos como el direccionamiento estratégico y el horizonte institucional, la gestión estratégica, el gobierno escolar, la cultura institucional, el clima escolar y las relaciones con el entorno. El diseño pedagógico es de la gestión académica, la planta física de la administrativa y la prevención de riesgos de la gestión de la comunidad.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -57,7 +63,9 @@
     ],
     "correcta": "B",
     "explicacion": "El horizonte institucional expresa la identidad y el rumbo de la institución: su misión, su visión, sus principios y valores, y sus metas. El presupuesto, el horario o los resultados en pruebas son insumos o componentes de otros procesos, no el horizonte institucional.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -72,7 +80,9 @@
     ],
     "correcta": "D",
     "explicacion": "La Ley 715 de 2001 asigna al rector, entre otras funciones, realizar la evaluación anual del desempeño de los docentes, directivos docentes y administrativos a su cargo. El nombramiento en carrera se hace por concurso, los salarios los fija el Gobierno nacional y el calendario académico lo define la entidad territorial certificada.",
-    "fuentes": "Ley 715 de 2001, art. 10"
+    "fuentes": "Ley 715 de 2001, art. 10",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
   },
   {
     "topic": "di-dir-directiva",
@@ -81,13 +91,15 @@
     "enunciado": "Según la Ley 715 de 2001, ¿con qué periodicidad mínima debe el rector rendir un informe al consejo directivo de la institución?",
     "opciones": [
       "Al menos cada seis meses",
-      "Una vez cada tres años",
-      "Solo cuando el consejo lo solicite por escrito",
-      "Al finalizar el periodo de gobierno del rector"
+      "Al menos una vez al año",
+      "Al menos cada tres meses",
+      "Al final de cada periodo académico"
     ],
     "correcta": "A",
-    "explicacion": "La Ley 715 de 2001 establece que el rector debe rendir un informe al consejo directivo al menos cada seis meses. Es una función de rendición de cuentas periódica, que no depende de una solicitud del consejo ni del final de su gestión.",
-    "fuentes": "Ley 715 de 2001, art. 10"
+    "explicacion": "La Ley 715 de 2001 establece que el rector debe rendir un informe al consejo directivo al menos cada seis meses. Es una función de rendición de cuentas periódica, con una frecuencia semestral fijada por la ley.",
+    "fuentes": "Ley 715 de 2001, art. 10",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta. | VERIFICAR ARTÍCULO: cita un número de artículo; contrastar con el PDF de la norma."
   },
   {
     "topic": "di-dir-directiva",
@@ -102,7 +114,9 @@
     ],
     "correcta": "B",
     "explicacion": "Un diagnóstico participativo permite comprender la situación, construir confianza y orientar decisiones con información. Los cambios masivos sin análisis, las imposiciones sin consulta o la espera pasiva no responden a los problemas y pueden agravar el clima laboral.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -117,7 +131,9 @@
     ],
     "correcta": "C",
     "explicacion": "El liderazgo pedagógico orienta la gestión hacia el aprendizaje: acompaña y retroalimenta las prácticas de aula, promueve el trabajo colaborativo de los docentes y usa la información de los resultados para mejorar. Concentrarse en lo administrativo, delegar todo lo académico o limitarse a la disciplina no corresponde a ese liderazgo.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -132,7 +148,9 @@
     ],
     "correcta": "D",
     "explicacion": "Un gobierno escolar fuerte requiere procesos democráticos y transparentes, información a la comunidad y seguimiento a las decisiones de sus órganos (consejo directivo, consejo académico, entre otros). Concentrar las decisiones en el rector, reunirse solo ante crisis o elegir por recomendación del directivo lo debilitan.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -147,7 +165,9 @@
     ],
     "correcta": "C",
     "explicacion": "La autoevaluación institucional es el proceso por el que la propia institución recoge, sistematiza y analiza información sobre su desempeño en las áreas de gestión, para identificar fortalezas y oportunidades de mejoramiento y elaborar el plan de mejoramiento. No es una evaluación externa sancionatoria, una prueba a los docentes ni una revisión de notas.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -162,7 +182,9 @@
     ],
     "correcta": "B",
     "explicacion": "El plan de mejoramiento organiza las acciones con objetivos, metas, responsables, recursos, cronograma e indicadores que permitan hacer seguimiento a su cumplimiento. No se reduce a nombres y fechas, no busca culpables y no es solo una lista de solicitudes de recursos.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -177,7 +199,9 @@
     ],
     "correcta": "A",
     "explicacion": "El clima escolar mejora cuando hay comunicación abierta, reconocimiento, participación y colaboración entre estudiantes, docentes, familias y directivos. Sancionar los desacuerdos, limitar la comunicación o decidir sin consultar deteriora la confianza y el clima institucional.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -192,7 +216,9 @@
     ],
     "correcta": "B",
     "explicacion": "La apropiación del PEI se logra cuando la comunidad participa en su construcción y revisión, y cuando sus principios se ven reflejados en las decisiones y prácticas cotidianas. Entregar copias, memorizar la misión o encargarlo a un externo no generan esa apropiación.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -207,7 +233,9 @@
     ],
     "correcta": "D",
     "explicacion": "La rendición de cuentas es la práctica de informar de manera transparente a la comunidad educativa sobre la gestión institucional, el uso de los recursos y los resultados obtenidos, y abrir espacios para el diálogo. No se reduce a los organismos de control ni consiste en publicar datos de estudiantes o sanciones.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -222,7 +250,9 @@
     ],
     "correcta": "A",
     "explicacion": "Las relaciones con el entorno incluyen las alianzas y los vínculos con autoridades, entidades, empresas, universidades y organizaciones, que amplían las oportunidades de los estudiantes y fortalecen el PEI. Cerrarse al entorno o limitarse a la secretaría desaprovecha esas posibilidades.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -237,7 +267,9 @@
     ],
     "correcta": "C",
     "explicacion": "El rector debe gestionar el conflicto con diálogo, criterios transparentes y apego a la normatividad, buscando acuerdos que privilegien el interés de los estudiantes. Decidir sin explicar, favorecer a un grupo por antigüedad o esperar sin actuar deteriora el clima y la confianza.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -252,7 +284,9 @@
     ],
     "correcta": "B",
     "explicacion": "Los resultados externos son un insumo para la autoevaluación: analizados con los docentes, permiten identificar dificultades y orientar acciones del plan de mejoramiento. Exponer a los docentes, usarlos solo como publicidad o ignorarlos desaprovecha esa información.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -267,7 +301,9 @@
     ],
     "correcta": "A",
     "explicacion": "La cultura institucional se refiere a los valores, creencias, prácticas, mecanismos de comunicación y formas de reconocimiento que comparte la comunidad educativa y que le dan identidad. No se reduce a los eventos culturales, a un reglamento ni a un calendario de celebraciones.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -282,7 +318,9 @@
     ],
     "correcta": "C",
     "explicacion": "La gestión del cambio requiere dar a conocer la propuesta, escuchar las preocupaciones, construir confianza y probarla con quienes deseen participar, para luego ampliar lo que funcione. Imponerla, rechazarla por temor al conflicto o sancionar a quienes disienten no favorece la innovación.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-dir-directiva",
@@ -297,6 +335,8 @@
     ],
     "correcta": "D",
     "explicacion": "Una comunicación institucional efectiva establece canales claros, oportunos y de doble vía con todos los estamentos. Limitarse a lo verbal, comunicar solo en crisis o dejar la información a criterio de cada docente genera confusión y desconfianza.",
-    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)"
+    "fuentes": "MEN, Guía 34: Guía para el mejoramiento institucional (2008)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   }
 ]
