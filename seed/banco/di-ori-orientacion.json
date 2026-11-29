@@ -1,0 +1,302 @@
+[
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el alcance del trabajo del docente orientador frente a un estudiante que presenta síntomas de un posible trastorno de salud mental?",
+    "opciones": [
+      "Diagnosticar el trastorno y formular un tratamiento psicológico dentro de la institución",
+      "Esperar a que los síntomas desaparezcan antes de informar a la familia",
+      "Acompañarlo, activar la ruta institucional y remitirlo a valoración en salud",
+      "Comentar el caso con los docentes del curso para que lo vigilen de cerca"
+    ],
+    "correcta": "C",
+    "explicacion": "El orientador acompaña al estudiante desde el contexto escolar, activa las rutas institucionales, informa a la familia y remite a los servicios de salud, que son los competentes para diagnosticar y tratar. No le corresponde emitir diagnósticos clínicos ni tratamientos, esperar sin actuar o difundir el caso entre los docentes.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Una estudiante le cuenta al orientador que ha pensado en quitarse la vida y que tiene un plan. ¿Cuál es la actuación más adecuada?",
+    "opciones": [
+      "Guardar el secreto, porque la estudiante lo contó en confianza",
+      "Citarla para la próxima semana y observar si su estado de ánimo mejora",
+      "Pedirle que escriba una carta sobre lo que siente y entregarla al día siguiente",
+      "No dejarla sola, informar de inmediato a la familia y activar la atención en salud"
+    ],
+    "correcta": "D",
+    "explicacion": "Una ideación suicida con plan es una situación de riesgo alto que exige actuar de inmediato: acompañar a la estudiante, informar a la familia y a las directivas y activar la atención en salud (incluida la urgencia si es necesario). La confidencialidad tiene un límite cuando hay riesgo para la vida, y aplazar la atención puede ser fatal.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿En qué consisten los primeros auxilios psicológicos que puede brindar el orientador ante una crisis emocional?",
+    "opciones": [
+      "En hacer una evaluación psicológica completa y emitir un diagnóstico",
+      "En escuchar, contener, dar seguridad y conectar con redes de apoyo y servicios",
+      "En dar consejos sobre lo que la persona debería haber hecho en la situación",
+      "En pedirle que se calme y continúe con sus clases de inmediato"
+    ],
+    "correcta": "B",
+    "explicacion": "Los primeros auxilios psicológicos son una intervención breve para el momento de la crisis: escuchar sin juzgar, contener, brindar seguridad y conectar a la persona con su red de apoyo y con los servicios especializados. No implican diagnosticar, juzgar ni minimizar la situación.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la orientación vocacional, el modelo de John Holland clasifica los intereses y entornos en seis tipos. ¿Cuál de las siguientes opciones corresponde a esos tipos?",
+    "opciones": [
+      "Realista, investigador, artístico, social, emprendedor y convencional",
+      "Introvertido, extrovertido, sensorial, intuitivo, racional y emocional",
+      "Lingüístico, lógico, espacial, musical, corporal e interpersonal",
+      "Visual, auditivo, kinestésico, verbal, lógico y social"
+    ],
+    "correcta": "A",
+    "explicacion": "El modelo RIASEC de Holland propone seis tipos: realista, investigador, artístico, social, emprendedor y convencional, que sirven para relacionar intereses con ocupaciones. La tercera opción recuerda las inteligencias múltiples de Gardner, y las otras mezclan categorías de otras propuestas.",
+    "fuentes": "Holland, teoría de los tipos de personalidad vocacional"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para acompañar la construcción del proyecto de vida de los estudiantes de grado décimo?",
+    "opciones": [
+      "Una charla única sobre las carreras mejor pagadas del país",
+      "Talleres de autoconocimiento, exploración de opciones y toma de decisiones",
+      "La aplicación de un test vocacional que defina la carrera de cada estudiante",
+      "Una lista de universidades para que cada estudiante escoja una"
+    ],
+    "correcta": "B",
+    "explicacion": "El proyecto de vida se construye en un proceso que integra el autoconocimiento, la exploración de opciones (educativas, laborales, de emprendimiento) y el desarrollo de habilidades para decidir. Una charla única, un test que «define» la carrera o una lista de universidades reducen ese proceso.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 1620 de 2013, ¿qué papel tiene el docente con función de orientación en el comité escolar de convivencia?",
+    "opciones": [
+      "Es uno de los integrantes del comité",
+      "Es quien lo preside",
+      "No hace parte del comité",
+      "Solo asiste cuando hay situaciones tipo III"
+    ],
+    "correcta": "A",
+    "explicacion": "La Ley 1620 de 2013 incluye al docente con función de orientación entre los integrantes del comité escolar de convivencia, que preside el rector. Participa de manera permanente, no solo en situaciones tipo III.",
+    "fuentes": "Ley 1620 de 2013, art. 12"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un orientador nota que varios estudiantes de un curso tienen dificultades para manejar la frustración y el enojo. ¿Qué intervención es la más adecuada?",
+    "opciones": [
+      "Remitir a todos los estudiantes del curso a un servicio de psiquiatría",
+      "Pedir a los docentes que sancionen cada manifestación de enojo",
+      "Un programa de habilidades socioemocionales con el curso y el director de grupo",
+      "Esperar a que los estudiantes maduren y resuelvan solos sus dificultades"
+    ],
+    "correcta": "C",
+    "explicacion": "Las dificultades socioemocionales comunes en un grupo se abordan mejor con intervenciones preventivas y formativas, como programas de habilidades socioemocionales articulados con el director de grupo. La remisión masiva a psiquiatría, las sanciones o la espera pasiva no responden a la necesidad.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué caracteriza a un enfoque preventivo en la orientación escolar frente al consumo de sustancias psicoactivas?",
+    "opciones": [
+      "Basarse en charlas que muestren imágenes impactantes para generar miedo",
+      "Intervenir solo cuando se detecta que un estudiante ya consume",
+      "Requisar periódicamente los morrales de todos los estudiantes",
+      "Fortalecer factores protectores, como las habilidades para la vida, los vínculos y el proyecto de vida"
+    ],
+    "correcta": "D",
+    "explicacion": "La prevención se centra en fortalecer factores protectores (habilidades para la vida, vínculos con la familia y la escuela, proyecto de vida) y reducir los de riesgo. Las campañas basadas en el miedo tienen poca efectividad, actuar solo cuando ya hay consumo no es prevención y las requisas generalizadas pueden vulnerar derechos.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de noveno falta con frecuencia y su rendimiento ha bajado mucho. ¿Qué es lo primero que debe hacer el orientador para prevenir su deserción?",
+    "opciones": [
+      "Informar a la secretaría de educación para que lo retiren del sistema",
+      "Conversar con el estudiante y su familia para identificar las causas y acordar un plan de acompañamiento",
+      "Esperar hasta el final del año para ver si el estudiante recupera el ritmo",
+      "Pedir a los docentes que le pongan más tareas para nivelarlo"
+    ],
+    "correcta": "B",
+    "explicacion": "La prevención de la deserción comienza por comprender las causas (económicas, familiares, académicas, emocionales) mediante el diálogo con el estudiante y su familia, y por acordar un acompañamiento. Retirarlo, esperar o sobrecargarlo de tareas no atiende el problema.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente le pide al orientador información detallada sobre la situación familiar que un estudiante contó en una sesión. ¿Cómo debe proceder el orientador?",
+    "opciones": [
+      "Entregarle la información completa, porque el docente también trabaja con el estudiante",
+      "Negarse a darle cualquier tipo de orientación sobre cómo apoyar al estudiante",
+      "Compartir solo lo necesario para que el docente apoye al estudiante",
+      "Publicar el caso en la reunión de profesores para que todos estén informados"
+    ],
+    "correcta": "C",
+    "explicacion": "El orientador maneja la información con reserva: puede dar al docente orientaciones o la información estrictamente necesaria para apoyar al estudiante, sin revelar detalles íntimos. Entregar toda la información o divulgarla vulnera la confidencialidad, y negarse a orientar al docente impide un trabajo conjunto.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el Decreto 1421 de 2017, ¿cómo puede participar el orientador en el Plan Individual de Ajustes Razonables (PIAR)?",
+    "opciones": [
+      "Puede participar en su diseño, junto con los docentes de aula, el docente de apoyo, la familia y el estudiante",
+      "Es el único responsable de elaborarlo y firmarlo con la familia",
+      "No tiene ninguna participación, porque el PIAR es un documento médico",
+      "Solo interviene cuando el estudiante tiene problemas de convivencia"
+    ],
+    "correcta": "A",
+    "explicacion": "El Decreto 1421 de 2017 dispone que el PIAR lo elaboran los docentes de aula con el docente de apoyo, la familia y el estudiante, y que, según la organización escolar, pueden participar los directivos docentes y el orientador. No es un documento médico ni responsabilidad exclusiva del orientador.",
+    "fuentes": "Decreto 1421 de 2017"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de sexto está muy afectado por la muerte reciente de su abuelo. ¿Qué acompañamiento es el más adecuado desde la orientación escolar?",
+    "opciones": [
+      "Pedirle que no hable del tema en el colegio para no afectar a sus compañeros",
+      "Exigirle que cumpla con todas sus tareas como si nada hubiera pasado",
+      "Remitirlo de inmediato a psiquiatría porque el duelo es una enfermedad",
+      "Ofrecerle escucha, informar con su acuerdo a sus docentes y vigilar señales de alarma"
+    ],
+    "correcta": "D",
+    "explicacion": "El duelo es una respuesta natural a la pérdida: el acompañamiento incluye escucha, flexibilidad académica temporal (coordinando con los docentes, con el acuerdo del estudiante) y atención a señales de alarma que indiquen un duelo complicado. Silenciarlo, ignorarlo o tratarlo como enfermedad no es adecuado.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál es el propósito principal de la orientación socio-ocupacional en la educación media?",
+    "opciones": [
+      "Que todos los estudiantes ingresen a la universidad pública al graduarse",
+      "Que los estudiantes tomen decisiones informadas sobre su trayectoria educativa y laboral al terminar el colegio",
+      "Que los estudiantes elijan la carrera que sus padres consideren más conveniente",
+      "Que los estudiantes consigan empleo antes de terminar el grado once"
+    ],
+    "correcta": "B",
+    "explicacion": "La orientación socio-ocupacional busca que los estudiantes conozcan sus intereses y capacidades, exploren opciones (educación superior, formación para el trabajo, emprendimiento) y tomen decisiones informadas. No pretende imponer un camino único ni que los padres decidan por ellos.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué rol cumple el orientador en el acompañamiento a los docentes de la institución?",
+    "opciones": [
+      "Supervisar la calidad de sus clases y reportar sus fallas al rector",
+      "Reemplazarlos cuando no pueden asistir a dictar sus clases",
+      "Asesorarlos en estrategias para atender situaciones socioemocionales y de convivencia en el aula",
+      "Calificar a los estudiantes en las áreas que presentan dificultades"
+    ],
+    "correcta": "C",
+    "explicacion": "El orientador asesora a los docentes en el manejo de situaciones socioemocionales, de convivencia y de aprendizaje, y en el diseño de estrategias de aula. Su rol no es supervisar ni reportar a los docentes, reemplazarlos o calificar a los estudiantes.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué concepto se refiere a la capacidad de una persona para sobreponerse a situaciones adversas y salir fortalecida?",
+    "opciones": [
+      "La resiliencia",
+      "La asertividad",
+      "La empatía",
+      "La autoestima"
+    ],
+    "correcta": "A",
+    "explicacion": "La resiliencia es la capacidad de afrontar la adversidad, adaptarse y salir fortalecido de ella; la escuela puede favorecerla con vínculos de apoyo y oportunidades de participación. La asertividad es comunicar con respeto lo que se piensa, la empatía es ponerse en el lugar del otro y la autoestima es la valoración de uno mismo.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al realizar una entrevista inicial con un estudiante que fue remitido a orientación, ¿qué actitud es la más adecuada?",
+    "opciones": [
+      "Empezar por señalarle las faltas que cometió y las sanciones previstas",
+      "Hacerle muchas preguntas seguidas para obtener rápido toda la información",
+      "Tomar decisiones por él sobre lo que debe hacer para resolver su situación",
+      "Escuchar sin juzgar y explicar los límites de la confidencialidad"
+    ],
+    "correcta": "D",
+    "explicacion": "En la entrevista, el orientador escucha sin juzgar, explica qué información se mantendrá en reserva y cuándo debe compartirse (por ejemplo, ante un riesgo), y construye confianza. Empezar con sanciones, interrogarlo o decidir por él dificulta la relación de ayuda.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Varios estudiantes de grado once manifiestan ansiedad por las pruebas de Estado. ¿Qué estrategia es la más adecuada desde la orientación?",
+    "opciones": [
+      "Recomendarles que no presenten las pruebas para evitar la presión",
+      "Decirles que la ansiedad es normal y que no hay nada que hacer al respecto",
+      "Remitirlos a todos a un servicio de urgencias de salud mental",
+      "Talleres sobre manejo de la ansiedad, hábitos de estudio y planeación del tiempo"
+    ],
+    "correcta": "D",
+    "explicacion": "La ansiedad ante evaluaciones importantes es frecuente y puede trabajarse con estrategias de manejo emocional, hábitos de estudio y organización del tiempo. Recomendar no presentarlas, minimizarla o remitirlos a urgencias sin una situación de riesgo no es adecuado.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Un orientador quiere identificar los principales problemas de convivencia de la institución para planear su trabajo del año. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Basarse en su impresión personal de los años anteriores en la institución",
+      "Copiar el plan de trabajo de otra institución de la ciudad",
+      "Hacer un diagnóstico con estudiantes, docentes, familias y registros de casos",
+      "Esperar a que se presenten los casos para atenderlos uno por uno"
+    ],
+    "correcta": "C",
+    "explicacion": "Un diagnóstico participativo, con información de los distintos actores y con los registros de casos, permite planear intervenciones pertinentes y preventivas. La impresión personal, la copia de otro plan o la atención solo reactiva no responden a las necesidades reales de la institución.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para prevenir el embarazo en la adolescencia desde la orientación escolar?",
+    "opciones": [
+      "Prohibir que los estudiantes hablen de sexualidad en la institución",
+      "Una educación para la sexualidad con enfoque de derechos y de proyecto de vida",
+      "Limitarse a informar sobre los riesgos de salud del embarazo temprano",
+      "Dejar el tema exclusivamente en manos de las familias de los estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "La prevención del embarazo adolescente se apoya en una educación para la sexualidad con enfoque de derechos, que brinde información, fortalezca el proyecto de vida y desarrolle habilidades para decidir de manera autónoma y responsable. Prohibir el tema, limitarse a los riesgos o delegarlo solo a las familias es insuficiente.",
+    "fuentes": "Orientación escolar"
+  },
+  {
+    "topic": "di-ori-orientacion",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica caracteriza un enfoque inclusivo en la orientación escolar?",
+    "opciones": [
+      "Reconocer la diversidad y eliminar las barreras que limitan la participación",
+      "Atender solo a los estudiantes con diagnóstico médico o con discapacidad",
+      "Separar a los estudiantes con dificultades en grupos de atención aparte",
+      "Concentrar el trabajo en los estudiantes con mejor rendimiento académico"
+    ],
+    "correcta": "A",
+    "explicacion": "Un enfoque inclusivo reconoce y valora la diversidad de todos los estudiantes y se orienta a eliminar las barreras (actitudinales, pedagógicas, físicas) que limitan su aprendizaje y participación. Limitarse a quienes tienen diagnóstico, separar o privilegiar a algunos no corresponde a ese enfoque.",
+    "fuentes": "Orientación escolar"
+  }
+]

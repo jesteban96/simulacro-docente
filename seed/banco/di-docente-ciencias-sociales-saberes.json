@@ -12,7 +12,9 @@
     ],
     "correcta": "B",
     "explicacion": "Los Lineamientos de Ciencias Sociales proponen una estructura abierta, flexible e integrada, organizada en ejes generadores, preguntas problematizadoras y ámbitos conceptuales, con un enfoque interdisciplinario y problematizador. Las demás opciones describen enfoques tradicionales, centrados en asignaturas separadas o en la memorización, que los Lineamientos buscan superar.",
-    "fuentes": "MEN, Lineamientos Curriculares de Ciencias Sociales (2002)"
+    "fuentes": "MEN, Lineamientos Curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -27,7 +29,9 @@
     ],
     "correcta": "D",
     "explicacion": "En los Estándares de Ciencias Sociales, el manejo de conocimientos propios del área se organiza en relaciones con la historia y las culturas, relaciones espaciales y ambientales, y relaciones ético-políticas. Las demás opciones no corresponden a esa organización.",
-    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Sociales (2006)"
+    "fuentes": "MEN, Estándares Básicos de Competencias en Ciencias Sociales (2006)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -42,7 +46,9 @@
     ],
     "correcta": "C",
     "explicacion": "La Batalla de Boyacá, el 7 de agosto de 1819, aseguró la independencia de la Nueva Granada frente a España. El grito de independencia en Santafé ocurrió el 20 de julio de 1810, la Constitución de Cúcuta es de 1821 y la Batalla de Ayacucho (1824) tuvo lugar en el Perú.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -57,7 +63,9 @@
     ],
     "correcta": "A",
     "explicacion": "El Bogotazo fue la revuelta que siguió al asesinato de Jorge Eliécer Gaitán en Bogotá, el 9 de abril de 1948, y marcó la intensificación de la llamada época de La Violencia. El Frente Nacional se acordó a finales de la década de 1950, la toma del Palacio de Justicia ocurrió en 1985 y la Constitución de 1886 es muy anterior.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -72,7 +80,9 @@
     ],
     "correcta": "B",
     "explicacion": "El Frente Nacional (1958-1974) fue un pacto entre los partidos Liberal y Conservador para alternarse la presidencia cada cuatro años y repartirse por igual los cargos públicos, con el fin de poner término a la violencia bipartidista. No fue una alianza comercial, un movimiento guerrillero ni la Asamblea Constituyente.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -87,7 +97,9 @@
     ],
     "correcta": "D",
     "explicacion": "La Constitución de 1991 fue elaborada por una Asamblea Nacional Constituyente, convocada tras un proceso que incluyó el movimiento estudiantil de la «séptima papeleta». No la redactaron el Congreso ni las altas cortes.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -102,7 +114,9 @@
     ],
     "correcta": "A",
     "explicacion": "La Guerra de los Mil Días (1899-1902) fue una guerra civil entre liberales y conservadores que dejó una profunda crisis en el país y precedió a la separación de Panamá en 1903. La Guerra de los Supremos fue anterior (1839-1841), la del Pacífico enfrentó a Chile con Perú y Bolivia, y la Patria Boba es el periodo de 1810 a 1816.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -117,7 +131,9 @@
     ],
     "correcta": "C",
     "explicacion": "En 2016, el Gobierno nacional y las FARC-EP firmaron el Acuerdo Final para la Terminación del Conflicto y la Construcción de una Paz Estable y Duradera. El M-19 se desmovilizó en 1990, las AUC en la década de 2000 y con el ELN no se firmó ese acuerdo.",
-    "fuentes": "Historia de Colombia"
+    "fuentes": "Historia de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -125,20 +141,22 @@
     "dificultad": 1,
     "enunciado": "¿Cuáles son las tres cordilleras en que se divide la cordillera de los Andes en Colombia?",
     "opciones": [
-      "Norte, Centro y Sur",
-      "Pacífica, Andina y Caribe",
-      "Alta, Media y Baja",
+      "Occidental, Central y del Pacífico",
+      "Central, Oriental y de la Sierra Nevada",
+      "Oriental, Andina y del Caribe",
       "Occidental, Central y Oriental"
     ],
     "correcta": "D",
-    "explicacion": "En Colombia, los Andes se dividen en tres ramales: las cordilleras Occidental, Central y Oriental, separadas por los valles de los ríos Cauca y Magdalena. Las demás opciones no corresponden a esa división.",
-    "fuentes": "Geografía de Colombia"
+    "explicacion": "En Colombia, los Andes se dividen en tres ramales: las cordilleras Occidental, Central y Oriental, separadas por los valles de los ríos Cauca y Magdalena. La Sierra Nevada de Santa Marta es un macizo aislado de los Andes, y «Pacífico» o «Caribe» nombran regiones, no cordilleras.",
+    "fuentes": "Geografía de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
     "module": "disciplinar",
     "dificultad": 1,
-    "enunciado": "¿Cuál es el río más importante de Colombia por su extensión y por su papel histórico en la comunicación y el comercio del país?",
+    "enunciado": "¿Cuál es el principal río que recorre íntegramente el territorio colombiano y que tuvo un papel histórico en la comunicación y el comercio del país?",
     "opciones": [
       "El río Amazonas",
       "El río Atrato",
@@ -146,8 +164,10 @@
       "El río Meta"
     ],
     "correcta": "C",
-    "explicacion": "El río Magdalena recorre buena parte del país de sur a norte, hasta desembocar en el mar Caribe, y fue durante siglos la principal vía de comunicación y comercio. El Amazonas solo atraviesa una pequeña parte del territorio colombiano, y el Atrato y el Meta tienen menor importancia en esos aspectos.",
-    "fuentes": "Geografía de Colombia"
+    "explicacion": "El río Magdalena recorre buena parte del país de sur a norte, hasta desembocar en el mar Caribe, y fue durante siglos la principal vía de comunicación y comercio. El Amazonas solo atraviesa una pequeña parte del territorio colombiano, el Meta desemboca en el Orinoco, ya en Venezuela, y el Atrato, aunque navegable, tiene un papel regional.",
+    "fuentes": "Geografía de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -162,7 +182,9 @@
     ],
     "correcta": "B",
     "explicacion": "En Colombia, por su ubicación en la zona intertropical, la temperatura varía principalmente con la altitud: a mayor altura, menor temperatura. Eso da lugar a los pisos térmicos (cálido, templado, frío y páramo). La distancia al mar, la población o la duración de la noche no son el factor determinante.",
-    "fuentes": "Geografía de Colombia"
+    "fuentes": "Geografía de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -177,7 +199,9 @@
     ],
     "correcta": "A",
     "explicacion": "La latitud es la distancia angular de un punto respecto al ecuador, medida hacia el norte o hacia el sur. La distancia respecto al meridiano de Greenwich es la longitud, la altura sobre el nivel del mar es la altitud y la hora oficial depende del huso horario.",
-    "fuentes": "Geografía: coordenadas geográficas"
+    "fuentes": "Geografía: coordenadas geográficas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -192,13 +216,15 @@
     ],
     "correcta": "C",
     "explicacion": "Los muiscas habitaron el altiplano cundiboyacense, explotaron la sal, desarrollaron una notable orfebrería y se organizaron en cacicazgos. Los taironas vivieron en la Sierra Nevada de Santa Marta y los zenúes en las llanuras del Caribe; los incas tuvieron su centro en el actual Perú.",
-    "fuentes": "Historia prehispánica de Colombia"
+    "fuentes": "Historia prehispánica de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "¿Qué hecho histórico, iniciado en 1789, difundió los principios de libertad, igualdad y fraternidad y tuvo gran influencia en los procesos de independencia de América?",
+    "enunciado": "¿Qué proceso histórico, iniciado en Europa en 1789, difundió ideas políticas que influyeron en los movimientos de independencia de América?",
     "opciones": [
       "La Revolución industrial",
       "La Revolución francesa",
@@ -207,7 +233,9 @@
     ],
     "correcta": "B",
     "explicacion": "La Revolución francesa, iniciada en 1789, proclamó los principios de libertad, igualdad y fraternidad y la Declaración de los Derechos del Hombre y del Ciudadano, que influyeron en las independencias americanas. La Revolución industrial fue un proceso económico y técnico, la Reforma protestante ocurrió en el siglo XVI y la Revolución rusa en 1917.",
-    "fuentes": "Historia universal"
+    "fuentes": "Historia universal",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -216,13 +244,15 @@
     "enunciado": "Si la demanda de un producto aumenta y la oferta se mantiene igual, ¿qué ocurre generalmente con su precio?",
     "opciones": [
       "Tiende a subir",
-      "Tiende a bajar",
-      "Se mantiene siempre igual",
-      "Se vuelve gratuito"
+      "Tiende a bajar, porque se venden más unidades",
+      "Se mantiene, porque la oferta no cambió",
+      "Tiende a bajar, porque hay más compradores"
     ],
     "correcta": "A",
     "explicacion": "Según la ley de la oferta y la demanda, si más personas quieren un producto y la cantidad disponible no cambia, el precio tiende a subir. Si la oferta aumentara y la demanda se mantuviera, el precio tendería a bajar.",
-    "fuentes": "Economía: oferta y demanda"
+    "fuentes": "Economía: oferta y demanda",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -237,7 +267,9 @@
     ],
     "correcta": "D",
     "explicacion": "La Constitución define al municipio como la entidad fundamental de la división político-administrativa del Estado. Los departamentos, distritos, municipios y territorios indígenas son entidades territoriales; las regiones y los corregimientos tienen otras características.",
-    "fuentes": "Constitución Política de Colombia: organización territorial"
+    "fuentes": "Constitución Política de Colombia: organización territorial",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -252,7 +284,9 @@
     ],
     "correcta": "B",
     "explicacion": "La tasa de natalidad expresa el número de nacimientos por cada mil habitantes en un periodo, generalmente un año. El número de muertes corresponde a la tasa de mortalidad, la diferencia entre inmigrantes y emigrantes al saldo migratorio y el promedio de vida a la esperanza de vida.",
-    "fuentes": "Demografía"
+    "fuentes": "Demografía",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -267,7 +301,9 @@
     ],
     "correcta": "C",
     "explicacion": "La encomienda asignaba a un encomendero un grupo de indígenas que le debían tributo o trabajo, con la obligación formal de protegerlos y evangelizarlos. La mita era un sistema de trabajo forzado por turnos, el resguardo una tierra asignada a comunidades indígenas y el cabildo una institución de gobierno local.",
-    "fuentes": "Historia de América: colonización"
+    "fuentes": "Historia de América: colonización",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
@@ -282,21 +318,25 @@
     ],
     "correcta": "D",
     "explicacion": "Una fuente primaria es un documento producido en la época que se estudia o por un testigo directo, como una carta de un vecino del momento de la fundación. Las fuentes secundarias son análisis o interpretaciones posteriores, como los libros de historia, y las terciarias recopilan o resumen fuentes secundarias.",
-    "fuentes": "Ciencias sociales: fuentes históricas"
+    "fuentes": "Ciencias sociales: fuentes históricas",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
   },
   {
     "topic": "di-docente-ciencias-sociales-saberes",
     "module": "disciplinar",
     "dificultad": 2,
-    "enunciado": "¿En qué región natural de Colombia se encuentra la Sierra Nevada de Santa Marta?",
+    "enunciado": "¿En qué región natural de Colombia se encuentra el desierto de la Tatacoa?",
     "opciones": [
+      "Andina",
       "Caribe",
-      "Pacífica",
       "Orinoquía",
-      "Amazonía"
+      "Pacífica"
     ],
     "correcta": "A",
-    "explicacion": "La Sierra Nevada de Santa Marta es un macizo montañoso aislado de la cordillera de los Andes, ubicado en la región Caribe, cerca de la costa. Es la formación montañosa litoral más alta del mundo.",
-    "fuentes": "Geografía: relieve y regiones"
+    "explicacion": "El desierto de la Tatacoa es una zona árida del departamento del Huila, en el valle alto del río Magdalena, dentro de la región Andina. Aunque la palabra «desierto» se asocia con la península de La Guajira, en el Caribe, la Tatacoa está en el interior andino.",
+    "fuentes": "Geografía: relieve y regiones",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: coincidió en la segunda revisión, tras corregir la pregunta."
   }
 ]

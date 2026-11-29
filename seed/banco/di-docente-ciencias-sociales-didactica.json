@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según los Lineamientos Curriculares de Ciencias Sociales, ¿qué función cumplen las preguntas problematizadoras en la planeación del área?",
+    "opciones": [
+      "Sirven para evaluar al final del periodo qué datos memorizaron los estudiantes",
+      "Movilizan la investigación y articulan varias disciplinas alrededor de un problema",
+      "Reemplazan la necesidad de trabajar con fuentes y con el contexto de los estudiantes",
+      "Organizan los temas en orden cronológico, desde la prehistoria hasta la actualidad"
+    ],
+    "correcta": "B",
+    "explicacion": "Los Lineamientos proponen las preguntas problematizadoras como motor de la enseñanza: plantean problemas relevantes que invitan a investigar y que integran aportes de distintas disciplinas sociales. No son un instrumento de evaluación memorística, no reemplazan las fuentes ni organizan los temas cronológicamente.",
+    "fuentes": "MEN, Lineamientos Curriculares de Ciencias Sociales (2002)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes de noveno comprendan la vida cotidiana durante la Colonia, ¿qué actividad desarrolla mejor el pensamiento histórico?",
+    "opciones": [
+      "Copiar del libro de texto las fechas de fundación de las principales ciudades",
+      "Memorizar la lista de virreyes de la Nueva Granada en orden cronológico",
+      "Ver una película sobre la Colonia sin ninguna actividad posterior",
+      "Analizar fuentes primarias de la época, como cartas o documentos, y contrastarlas con textos históricos"
+    ],
+    "correcta": "D",
+    "explicacion": "Trabajar con fuentes primarias y contrastarlas con interpretaciones históricas desarrolla habilidades del pensamiento histórico: interrogar fuentes, contextualizar y construir explicaciones. Copiar fechas, memorizar listas o ver una película sin análisis no desarrollan esas habilidades.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿En qué consiste la cartografía social como estrategia didáctica?",
+    "opciones": [
+      "En elaborar mapas colectivos del territorio con sus vivencias, problemas y relaciones",
+      "En copiar con precisión los mapas oficiales del Instituto Geográfico Agustín Codazzi",
+      "En memorizar los nombres de los departamentos y sus capitales en un mapa mudo",
+      "En colorear mapas físicos del país según las indicaciones del docente"
+    ],
+    "correcta": "A",
+    "explicacion": "La cartografía social es una herramienta participativa en la que se construyen mapas colectivos del territorio para representar cómo se vive, qué problemas tiene y qué relaciones se dan en él. No consiste en copiar mapas oficiales, memorizar división política ni colorear mapas.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Al abordar el conflicto armado colombiano en clase, ¿cuál es la actuación más adecuada del docente?",
+    "opciones": [
+      "Presentar una única versión de los hechos y pedir que los estudiantes la acepten sin discusión",
+      "Evitar el tema en clase porque puede generar conflictos entre los estudiantes",
+      "Presentar diversas perspectivas y fuentes, con respeto por las víctimas, y deliberar",
+      "Expresar su preferencia política y pedir que los estudiantes la apoyen"
+    ],
+    "correcta": "C",
+    "explicacion": "Los temas socialmente vivos, como el conflicto armado, se trabajan con multiperspectividad, uso crítico de fuentes, enfoque de derechos y respeto por las víctimas, y con espacios de deliberación. Imponer una versión, evitar el tema o hacer proselitismo no corresponden a una enseñanza formativa y plural.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad favorece mejor la comprensión de la causalidad histórica?",
+    "opciones": [
+      "Memorizar la fecha exacta en la que ocurrió cada uno de los acontecimientos",
+      "Analizar las causas económicas, políticas y sociales de un proceso y su relación",
+      "Responder un cuestionario con los nombres de los protagonistas del proceso",
+      "Copiar un resumen del capítulo del libro sobre el tema estudiado"
+    ],
+    "correcta": "B",
+    "explicacion": "Comprender la causalidad histórica implica reconocer que los procesos tienen múltiples causas, de distinto tipo y duración, que se relacionan entre sí. Memorizar fechas o nombres y copiar resúmenes no desarrollan esa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para que los estudiantes de séptimo comprendan el funcionamiento del concejo municipal, ¿qué estrategia es la más adecuada?",
+    "opciones": [
+      "Dictar las funciones del concejo municipal para que las copien en el cuaderno",
+      "Pedir que memoricen el número de concejales que tiene cada municipio del país",
+      "Leer el capítulo del libro sobre la organización del Estado en silencio",
+      "Organizar una simulación en la que asuman roles y debatan un proyecto real del municipio"
+    ],
+    "correcta": "D",
+    "explicacion": "La simulación de una sesión del concejo, con roles y un problema real, permite comprender cómo funciona esa instancia, desarrollar competencias ciudadanas y argumentativas, y relacionar los contenidos con la vida local. Dictar, memorizar cifras o leer sin actividad no producen esa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué utilidad tiene la línea de tiempo en la enseñanza de la historia?",
+    "opciones": [
+      "Ayuda a ubicar los hechos en el tiempo y a reconocer simultaneidades, cambios y continuidades",
+      "Reemplaza la necesidad de explicar las causas y consecuencias de los hechos",
+      "Sirve solo para que los estudiantes memoricen las fechas para el examen",
+      "Es un recurso decorativo para las paredes del salón de clase"
+    ],
+    "correcta": "A",
+    "explicacion": "La línea de tiempo es una herramienta para ubicar los acontecimientos, comparar duraciones, identificar hechos simultáneos y reconocer cambios y continuidades. No reemplaza el análisis de causas y consecuencias ni se reduce a un instrumento de memorización o de decoración.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente pide a sus estudiantes entrevistar a personas mayores de su barrio sobre cómo era la vida hace cincuenta años. ¿Qué desarrolla principalmente esta actividad?",
+    "opciones": [
+      "La memorización de los nombres de los habitantes más antiguos del barrio",
+      "La práctica de la caligrafía al transcribir las entrevistas en el cuaderno",
+      "El trabajo con fuentes orales y la comprensión del cambio social en el entorno cercano",
+      "La evaluación de la ortografía de las respuestas de los entrevistados"
+    ],
+    "correcta": "C",
+    "explicacion": "Las entrevistas a personas mayores son fuentes orales que permiten reconstruir la historia local y comprender cómo ha cambiado la vida social, vinculando la historia con el entorno de los estudiantes. No se trata de memorizar nombres ni de practicar caligrafía u ortografía.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué recurso tecnológico es especialmente útil para trabajar las relaciones espaciales en ciencias sociales?",
+    "opciones": [
+      "Los procesadores de texto, para copiar definiciones de conceptos geográficos",
+      "Las calculadoras, para resolver operaciones relacionadas con el tema de la clase",
+      "Los juegos de video de entretenimiento, sin relación con los contenidos del área",
+      "Los mapas e imágenes satelitales, para analizar las transformaciones del territorio"
+    ],
+    "correcta": "D",
+    "explicacion": "Las herramientas de mapas y de imágenes satelitales permiten explorar territorios, comparar cambios en el tiempo (como la deforestación o el crecimiento urbano) y relacionar fenómenos espaciales. Copiar definiciones o usar herramientas ajenas al propósito no desarrolla el pensamiento espacial.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al estudiar la llegada de los europeos a América, una docente pide analizar el hecho desde el punto de vista de los indígenas, de los conquistadores y de los africanos esclavizados. ¿Qué principio didáctico aplica?",
+    "opciones": [
+      "La memorización cronológica",
+      "La multiperspectividad",
+      "La historia de los grandes héroes",
+      "La enseñanza transmisiva"
+    ],
+    "correcta": "B",
+    "explicacion": "La multiperspectividad consiste en examinar un hecho desde distintos puntos de vista, lo que permite comprender su complejidad y desarrollar empatía histórica y pensamiento crítico. La memorización cronológica, la historia centrada en los héroes o la transmisión de una sola versión no permiten esa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad desarrolla mejor la lectura crítica de noticias en la clase de ciencias sociales?",
+    "opciones": [
+      "Comparar cómo varios medios presentan un hecho y analizar sus enfoques",
+      "Pegar recortes de noticias en el cuaderno sin ningún análisis",
+      "Leer en voz alta las noticias del día sin comentarlas con el curso",
+      "Memorizar los titulares de las noticias más importantes de la semana"
+    ],
+    "correcta": "A",
+    "explicacion": "Comparar el tratamiento de un mismo hecho en diferentes medios permite identificar enfoques, fuentes, intereses y omisiones, y desarrolla el pensamiento crítico. Pegar recortes, leer sin discutir o memorizar titulares no implican análisis.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar la memoria histórica en el marco de la Cátedra de la Paz, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Pedir a los estudiantes víctimas que cuenten su experiencia frente a todo el curso",
+      "Evitar cualquier referencia al conflicto armado para no afectar a los estudiantes",
+      "Investigar el conflicto en la región con fuentes diversas y respeto por las víctimas",
+      "Memorizar la lista de los grupos armados que han existido en el país"
+    ],
+    "correcta": "C",
+    "explicacion": "La memoria histórica se trabaja investigando con fuentes y testimonios diversos, con cuidado ético y respeto por las víctimas, para comprender lo ocurrido y aportar a la no repetición. Exponer a estudiantes víctimas sin su consentimiento puede revictimizarlos, evitar el tema impide comprenderlo y memorizar listas no tiene sentido formativo.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia es la más adecuada para que los estudiantes comprendan los pisos térmicos de Colombia?",
+    "opciones": [
+      "Relacionar los pisos térmicos con cultivos y formas de vida de distintos lugares",
+      "Memorizar las temperaturas exactas de cada piso térmico para el examen",
+      "Copiar del tablero un cuadro con los pisos térmicos y sus alturas",
+      "Dibujar los pisos térmicos sin relacionarlos con ninguna región del país"
+    ],
+    "correcta": "A",
+    "explicacion": "Relacionar los pisos térmicos con cultivos, climas y formas de vida concretas (por ejemplo, el café en el templado o la papa en el frío) da sentido al concepto y desarrolla el pensamiento espacial. Memorizar temperaturas, copiar cuadros o dibujar sin contexto no favorece esa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Al evaluar una unidad sobre la Constitución de 1991, ¿qué tarea evidencia mejor la competencia ciudadana de los estudiantes?",
+    "opciones": [
+      "Escribir de memoria el número de artículos que tiene la Constitución Política",
+      "Analizar un caso de su comunidad: qué derechos están en juego y qué mecanismo usar",
+      "Responder un examen sobre la fecha y el lugar en que se promulgó la Constitución",
+      "Copiar el preámbulo de la Constitución con buena letra y sin errores"
+    ],
+    "correcta": "B",
+    "explicacion": "Aplicar la Constitución a un caso real, identificando derechos y mecanismos de protección o participación, evidencia la competencia ciudadana. Recordar el número de artículos o la fecha de promulgación evalúa memoria, y copiar el preámbulo no evalúa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué ventaja tiene el estudio de casos en la enseñanza de las ciencias sociales?",
+    "opciones": [
+      "Evita que los estudiantes tengan que leer o investigar sobre el tema",
+      "Reemplaza la necesidad de enseñar conceptos de historia y geografía",
+      "Permite analizar situaciones reales desde varias disciplinas",
+      "Garantiza que todos los estudiantes lleguen a la misma conclusión"
+    ],
+    "correcta": "C",
+    "explicacion": "El estudio de casos acerca a los estudiantes a situaciones reales que pueden analizarse desde la historia, la geografía, la economía y la política, y les exige aplicar conceptos y argumentar. No elimina la investigación, no reemplaza los conceptos y no busca una única conclusión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para iniciar el estudio de la organización territorial con estudiantes de quinto, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Empezar por la organización territorial de los continentes y llegar al final al municipio",
+      "Dictar la lista de departamentos y capitales del país para memorizarla",
+      "Copiar del libro el mapa político de Colombia sin ninguna explicación",
+      "Partir del barrio o la vereda y avanzar hacia el municipio, el departamento y el país"
+    ],
+    "correcta": "D",
+    "explicacion": "Partir de los espacios cercanos y conocidos por los estudiantes y avanzar hacia escalas más amplias facilita la comprensión de la organización territorial. Empezar por lo lejano, dictar listas o copiar mapas sin explicación no aprovecha la experiencia de los estudiantes.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante afirma que «en la época de la Colonia la gente era tonta porque no sabía nada». ¿Qué habilidad del pensamiento histórico conviene trabajar?",
+    "opciones": [
+      "La memorización de los inventos que no existían en la época colonial",
+      "La empatía histórica: comprender a las personas del pasado desde su propio contexto",
+      "La comparación de la tecnología actual con la de la Colonia para reírse de ella",
+      "La enumeración de las fechas más importantes del periodo colonial"
+    ],
+    "correcta": "B",
+    "explicacion": "El comentario juzga el pasado con los valores y conocimientos del presente (presentismo). La empatía histórica ayuda a comprender por qué las personas pensaban y actuaban como lo hacían, según su contexto. Memorizar inventos o fechas, o burlarse del pasado, no desarrollan esa comprensión.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo puede articularse la clase de ciencias sociales con el Proyecto Ambiental Escolar (PRAE)?",
+    "opciones": [
+      "Dejando el proyecto ambiental exclusivamente a cargo del área de ciencias naturales",
+      "Celebrando una sola vez al año el día del medio ambiente con carteleras",
+      "Pidiendo a los estudiantes que memoricen los parques nacionales del país",
+      "Analizando las causas sociales de un problema ambiental local y proponiendo acciones"
+    ],
+    "correcta": "D",
+    "explicacion": "Las ciencias sociales aportan al PRAE el análisis de las dimensiones sociales, económicas y políticas de los problemas ambientales y la formulación de propuestas ciudadanas, de manera interdisciplinaria. Delegarlo en otra área, reducirlo a una celebración o memorizar listas no lo articulan.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué tipo de evaluación es más coherente con el enfoque problémico de los Lineamientos de Ciencias Sociales?",
+    "opciones": [
+      "Un examen de selección múltiple con fechas, nombres y definiciones",
+      "Un dictado de conceptos geográficos y políticos del libro de texto",
+      "Un proyecto de investigación sobre un problema social, con retroalimentación",
+      "Una prueba oral en la que los estudiantes recitan las capitales del mundo"
+    ],
+    "correcta": "C",
+    "explicacion": "Si la enseñanza se organiza alrededor de problemas, la evaluación debe permitir que los estudiantes investiguen, argumenten y propongan, con seguimiento durante el proceso. Los exámenes de datos, los dictados o las recitaciones evalúan memoria, no la comprensión de problemas sociales.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-ciencias-sociales-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Una docente lleva a sus estudiantes a visitar el centro histórico de su ciudad para estudiar la arquitectura colonial y republicana. ¿Qué es lo más importante para que la salida sea formativa?",
+    "opciones": [
+      "Preparar preguntas de observación antes de la visita y analizar después lo observado",
+      "Pedir que tomen la mayor cantidad posible de fotografías sin ningún propósito",
+      "Dejar que los estudiantes recorran el lugar libremente sin ninguna orientación",
+      "Evaluar la salida solo con la asistencia de los estudiantes ese día"
+    ],
+    "correcta": "A",
+    "explicacion": "Una salida de campo es formativa cuando se prepara con preguntas y criterios de observación, y cuando después se analiza y se relaciona lo observado con los contenidos. Tomar fotos sin propósito, recorrer sin orientación o evaluar solo la asistencia la convierte en un paseo.",
+    "fuentes": "Didáctica de las ciencias sociales",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
