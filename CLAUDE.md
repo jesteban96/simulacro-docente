@@ -36,5 +36,6 @@ Terminado el 28-nov-2026: los 35 ejes de los módulos comunes (lc-*, rc-*, cb-*,
 
 ## Comandos
 - `npm run dev`, `npm run build`, `npm run lint`, `npx tsc --noEmit`.
+- Si `npm run dev` puede estar corriendo, no ejecutes `npm run build` (escribe sobre `.next` y rompe el servidor de desarrollo). Para verificar usa `npx tsc --noEmit` y `npm run lint`; si hace falta un build completo, avisa primero al usuario para que detenga el servidor.
 - Conteo del banco por eje: `node --env-file=.env.local scripts/conteo-banco.mjs` (`--faltan 20`, `--modulo`, `--empleo`).
 - Secretos en `.env.local`; nunca imprimas sus valores.
