@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según Immanuel Kant, ¿cuándo tiene valor moral una acción?",
+    "opciones": [
+      "Cuando produce la mayor felicidad posible para el mayor número",
+      "Cuando expresa el término medio entre dos vicios opuestos",
+      "Cuando se hace por deber, según una máxima que podría ser universal",
+      "Cuando responde a los sentimientos espontáneos de quien actúa"
+    ],
+    "correcta": "C",
+    "explicacion": "Para Kant, la acción moral se hace por deber y sigue una máxima que el agente podría querer como ley universal (imperativo categórico). La mayor felicidad para el mayor número es el criterio del utilitarismo, el término medio es propio de Aristóteles y los sentimientos espontáneos no son, para Kant, fundamento de la moralidad.",
+    "fuentes": "Kant, Fundamentación de la metafísica de las costumbres; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En el consejo estudiantil, un representante afirma que la mejor decisión es la que beneficie al mayor número de compañeros. ¿Con qué corriente ética coincide su criterio?",
+    "opciones": [
+      "El utilitarismo de Bentham y Mill",
+      "La ética del deber de Kant",
+      "La ética de la virtud de Aristóteles",
+      "El existencialismo de Sartre"
+    ],
+    "correcta": "A",
+    "explicacion": "El utilitarismo juzga las acciones por sus consecuencias y busca el mayor bienestar para el mayor número. La ética kantiana se centra en el deber y no en las consecuencias, la aristotélica en el carácter virtuoso y el existencialismo en la libertad y la responsabilidad individual.",
+    "fuentes": "Bentham, Mill, El utilitarismo; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para Aristóteles, ¿por qué la valentía es una virtud?",
+    "opciones": [
+      "Porque es un mandato universal que dicta la razón pura",
+      "Porque produce el mayor bienestar para la comunidad",
+      "Porque es una elección libre sin referencia a normas",
+      "Porque es el término medio entre la cobardía y la temeridad"
+    ],
+    "correcta": "D",
+    "explicacion": "En la Ética a Nicómaco, la virtud es un hábito que consiste en un término medio entre dos extremos viciosos: la valentía está entre la cobardía (defecto) y la temeridad (exceso). El mandato universal de la razón es kantiano, el mayor bienestar es utilitarista y la elección sin normas se acerca al existencialismo.",
+    "fuentes": "Aristóteles, Ética a Nicómaco; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de sexto dice que no copia en los exámenes porque, si lo descubren, lo castigan. Según Lawrence Kohlberg, ¿en qué nivel se ubica su razonamiento moral?",
+    "opciones": [
+      "Convencional, orientado a la aprobación del grupo",
+      "Preconvencional, orientado a evitar el castigo",
+      "Posconvencional, orientado al contrato social",
+      "Posconvencional, orientado a principios universales"
+    ],
+    "correcta": "B",
+    "explicacion": "En el nivel preconvencional, lo correcto se define por las consecuencias para uno mismo, como evitar el castigo. En el convencional se busca la aprobación o el cumplimiento de las normas del grupo, y en el posconvencional se razona desde el contrato social o desde principios éticos universales.",
+    "fuentes": "Kohlberg, teoría del desarrollo moral; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según Jean Piaget, el paso de la moral heterónoma a la moral autónoma implica que el niño:",
+    "opciones": [
+      "Acepta las normas porque las impone un adulto con autoridad",
+      "Entiende las normas como acuerdos que pueden revisarse en común",
+      "Juzga los actos solo por el tamaño del daño material causado",
+      "Deja de necesitar normas para convivir con los demás"
+    ],
+    "correcta": "B",
+    "explicacion": "En la moral autónoma, las normas se entienden como acuerdos basados en la cooperación y el respeto mutuo, que pueden discutirse y modificarse. Aceptarlas por la autoridad del adulto y juzgar por el daño material son rasgos de la heteronomía; la autonomía no elimina las normas.",
+    "fuentes": "Piaget, El criterio moral en el niño; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Una estudiante respeta el turno en la fila del restaurante escolar aunque no haya docentes mirando, porque considera que es lo justo con los demás. Su conducta refleja principalmente:",
+    "opciones": [
+      "Heteronomía moral",
+      "Relativismo moral",
+      "Conformismo social",
+      "Autonomía moral"
+    ],
+    "correcta": "D",
+    "explicacion": "Actuar según una norma que se comprende y se asume como justa, sin vigilancia externa, es propio de la autonomía moral. La heteronomía depende del control o la autoridad externa, el relativismo niega criterios comunes y el conformismo consiste en seguir al grupo para no desentonar.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Qué sostiene la ética discursiva de Jürgen Habermas y Karl-Otto Apel?",
+    "opciones": [
+      "Una norma es válida si todos los afectados podrían aceptarla en un diálogo libre",
+      "Una norma es válida si la respalda la tradición de cada comunidad",
+      "Una norma es válida si aumenta el placer de quien la cumple",
+      "Una norma es válida si la establece la autoridad legítima del Estado"
+    ],
+    "correcta": "A",
+    "explicacion": "La ética discursiva fundamenta la validez de las normas en el acuerdo que podrían alcanzar todos los afectados en un diálogo en condiciones de igualdad y libertad. No se basa en la tradición, en el placer individual ni en la sola autoridad del Estado.",
+    "fuentes": "Habermas, Conciencia moral y acción comunicativa; Apel, ética del discurso",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "La filósofa Adela Cortina distingue entre una ética de mínimos y una ética de máximos. ¿A qué se refiere la ética de mínimos?",
+    "opciones": [
+      "A los ideales de felicidad propios de cada religión o proyecto de vida",
+      "A las normas básicas que fija el manual de convivencia de cada colegio",
+      "A los valores de justicia compartidos que permiten convivir en una sociedad plural",
+      "A los deberes que cada persona tiene únicamente consigo misma"
+    ],
+    "correcta": "C",
+    "explicacion": "La ética de mínimos reúne los valores de justicia que comparte una sociedad pluralista (libertad, igualdad, solidaridad, respeto, diálogo) y que hacen posible la convivencia. Los ideales de felicidad de cada religión o proyecto de vida forman las éticas de máximos; no se trata de un reglamento escolar ni de deberes solo consigo mismo.",
+    "fuentes": "Adela Cortina, Ética mínima y Ética de la razón cordial",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué aporte hizo Carol Gilligan a la reflexión sobre el desarrollo moral?",
+    "opciones": [
+      "Formuló seis estadios del juicio moral basados en la idea de justicia",
+      "Planteó el imperativo categórico como fundamento de toda la moral",
+      "Definió lo moral como un cálculo de los placeres y los dolores",
+      "Propuso la ética del cuidado, centrada en las relaciones y la responsabilidad"
+    ],
+    "correcta": "D",
+    "explicacion": "Carol Gilligan, en «La moral y la teoría» (In a Different Voice), propuso la ética del cuidado, que atiende a las relaciones, la responsabilidad y la atención al otro, como complemento a la ética de la justicia. Los seis estadios son de Kohlberg, el imperativo categórico es de Kant y el cálculo de placeres y dolores es de Bentham.",
+    "fuentes": "Gilligan, La moral y la teoría; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En la teoría de la justicia de John Rawls, ¿para qué sirve el «velo de ignorancia»?",
+    "opciones": [
+      "Para ocultar a los ciudadanos las decisiones que toma el gobierno",
+      "Para elegir principios de justicia sin saber qué lugar se ocupará en la sociedad",
+      "Para justificar que cada persona persiga solo su propio interés",
+      "Para mostrar que la justicia depende de la cultura de cada pueblo"
+    ],
+    "correcta": "B",
+    "explicacion": "Rawls imagina una posición original en la que las personas eligen los principios de justicia sin conocer su posición social, sus talentos ni sus creencias; así eligen principios imparciales. No se refiere a ocultar información del gobierno, no justifica el egoísmo y busca principios válidos más allá de cada cultura.",
+    "fuentes": "Rawls, Teoría de la justicia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Según la Ley 115 de 1994, la educación ética y en valores humanos es:",
+    "opciones": [
+      "Un área obligatoria y fundamental del plan de estudios",
+      "Una asignatura optativa que define cada institución",
+      "Un proyecto transversal sin intensidad horaria propia",
+      "Una cátedra que se ofrece solo en la educación media"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 23 de la Ley 115 de 1994 incluye la educación ética y en valores humanos entre las áreas obligatorias y fundamentales de la educación básica. No es optativa, no es solo un proyecto transversal y no se limita a la media.",
+    "fuentes": "Ley 115 de 1994, art. 23",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuáles son los tres grupos en que los Estándares Básicos de Competencias Ciudadanas organizan la formación ciudadana?",
+    "opciones": [
+      "Convivencia y paz; derechos y deberes ciudadanos; emprendimiento, economía solidaria y cuidado del ambiente",
+      "Autoestima y autocuidado; participación democrática; conocimiento de la Constitución y de las leyes del país",
+      "Convivencia y paz; participación y responsabilidad democrática; pluralidad, identidad y valoración de las diferencias",
+      "Urbanidad y buenos modales; participación en el gobierno escolar; pluralidad e identidad cultural regional"
+    ],
+    "correcta": "C",
+    "explicacion": "La Guía 6 del MEN organiza los estándares en tres grupos: convivencia y paz; participación y responsabilidad democrática; y pluralidad, identidad y valoración de las diferencias. Las demás combinaciones mezclan temas que no corresponden a esa organización.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En los Estándares Básicos de Competencias Ciudadanas, la capacidad de identificar las emociones propias y las de los demás y de responder ante ellas de manera constructiva corresponde a las competencias:",
+    "opciones": [
+      "Cognitivas",
+      "Emocionales",
+      "Comunicativas",
+      "Integradoras"
+    ],
+    "correcta": "B",
+    "explicacion": "La Guía 6 define las competencias emocionales como las capacidades para identificar y responder constructivamente ante las emociones propias y las de los demás. Las cognitivas son procesos mentales como la toma de perspectiva, las comunicativas permiten dialogar y las integradoras articulan todas en la acción.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Antes de opinar sobre una pelea entre dos compañeros, un estudiante intenta entender cómo vivió la situación cada uno. ¿Qué tipo de competencia ciudadana pone en juego principalmente?",
+    "opciones": [
+      "Emocional, porque regula la rabia que le causó la pelea",
+      "Comunicativa, porque expresa su opinión con asertividad",
+      "De conocimiento, porque recuerda las normas del manual",
+      "Cognitiva, porque se pone en el lugar de cada parte"
+    ],
+    "correcta": "D",
+    "explicacion": "La toma de perspectiva, es decir, comprender la situación desde el punto de vista de los demás, es una competencia cognitiva en la Guía 6. El caso no describe la regulación de una emoción propia, ni la expresión asertiva de una opinión, ni el recuerdo de normas.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué es un dilema moral?",
+    "opciones": [
+      "Un problema que tiene una única respuesta correcta según la norma escrita",
+      "Una discusión en la que el propósito es ganarle al contrincante",
+      "Una situación en la que chocan dos valores y cualquier decisión sacrifica uno",
+      "Una conducta que va en contra del manual de convivencia escolar"
+    ],
+    "correcta": "C",
+    "explicacion": "En un dilema moral entran en conflicto dos valores o deberes, de modo que elegir uno implica renunciar al otro; por eso exige razonar y justificar. No tiene una única respuesta dada por la norma, no es una competencia para ganar y no equivale a una falta disciplinaria.",
+    "fuentes": "Kohlberg, teoría del desarrollo moral; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La postura según la cual lo bueno y lo malo dependen solo de cada cultura, sin criterios comunes para juzgar entre ellas, se denomina:",
+    "opciones": [
+      "Relativismo moral",
+      "Universalismo ético",
+      "Iusnaturalismo",
+      "Ética deontológica"
+    ],
+    "correcta": "A",
+    "explicacion": "El relativismo moral sostiene que no hay criterios éticos comunes más allá de cada cultura o grupo. El universalismo afirma lo contrario, el iusnaturalismo defiende derechos que derivan de la naturaleza humana y la ética deontológica se basa en deberes universales.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿En qué año la Asamblea General de las Naciones Unidas adoptó la Declaración Universal de los Derechos Humanos?",
+    "opciones": [
+      "1948",
+      "1945",
+      "1966",
+      "1991"
+    ],
+    "correcta": "A",
+    "explicacion": "La Declaración Universal de los Derechos Humanos fue adoptada el 10 de diciembre de 1948. En 1945 se fundó la ONU, en 1966 se adoptaron los Pactos Internacionales de derechos civiles y políticos y de derechos económicos, sociales y culturales, y 1991 es el año de la Constitución colombiana.",
+    "fuentes": "Declaración Universal de los Derechos Humanos (1948)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 1 de la Constitución Política de 1991, Colombia es un Estado social de derecho fundado en:",
+    "opciones": [
+      "La soberanía del Congreso, la protección de la propiedad privada y la tradición religiosa del país",
+      "La autoridad del presidente, la conservación del orden público y la unidad de la nación",
+      "La libertad de mercado, la iniciativa privada y la descentralización de los departamentos",
+      "El respeto de la dignidad humana, el trabajo, la solidaridad y la prevalencia del interés general"
+    ],
+    "correcta": "D",
+    "explicacion": "El artículo 1 de la Constitución dice que Colombia está fundada en el respeto de la dignidad humana, en el trabajo y la solidaridad de las personas que la integran y en la prevalencia del interés general. Las otras listas mezclan elementos que no forman ese fundamento.",
+    "fuentes": "Constitución Política de 1991, art. 1",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para Jean-Paul Sartre, ¿qué significa que el ser humano está «condenado a ser libre»?",
+    "opciones": [
+      "Que su conducta está determinada por su naturaleza biológica",
+      "Que debe obedecer las normas sociales sin cuestionarlas",
+      "Que no puede dejar de elegir y responde por lo que hace de sí mismo",
+      "Que la libertad es un castigo divino por la desobediencia"
+    ],
+    "correcta": "C",
+    "explicacion": "Para Sartre, la existencia precede a la esencia: el ser humano no tiene una naturaleza fija, siempre está obligado a elegir y es responsable de lo que hace de sí. Su postura niega el determinismo biológico, no defiende la obediencia sin crítica y no tiene un fundamento religioso.",
+    "fuentes": "Sartre, El existencialismo es un humanismo",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué creó la Ley 1620 de 2013?",
+    "opciones": [
+      "La Cátedra de la Paz en los colegios",
+      "El Sistema Nacional de Convivencia Escolar",
+      "El Código de la Infancia y la Adolescencia",
+      "El sistema de evaluación de estudiantes"
+    ],
+    "correcta": "B",
+    "explicacion": "La Ley 1620 de 2013 creó el Sistema Nacional de Convivencia Escolar y Formación para el Ejercicio de los Derechos Humanos, la Educación para la Sexualidad y la Prevención y Mitigación de la Violencia Escolar. La Cátedra de la Paz es de la Ley 1732 de 2014, el Código de la Infancia es la Ley 1098 de 2006 y la evaluación de estudiantes la regula el Decreto 1290 de 2009.",
+    "fuentes": "Ley 1620 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

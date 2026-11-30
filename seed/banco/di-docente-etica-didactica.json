@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Un docente de ética quiere desarrollar el juicio moral de sus estudiantes de noveno. ¿Qué estrategia es la más pertinente?",
+    "opciones": [
+      "Dictar una lista de valores para que la memoricen",
+      "Leer en voz alta el manual de convivencia del colegio",
+      "Discutir dilemas morales en los que argumenten su postura",
+      "Premiar a quienes den la respuesta que espera el docente"
+    ],
+    "correcta": "C",
+    "explicacion": "La discusión de dilemas morales exige razonar, justificar y escuchar otras posturas, lo que desarrolla el juicio moral. Memorizar valores, leer el manual o premiar la respuesta esperada no estimulan el razonamiento propio.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Dos estudiantes de octavo tienen un conflicto por un rumor que uno difundió sobre el otro. Desde la clase de ética, ¿qué estrategia formativa es la más adecuada?",
+    "opciones": [
+      "Facilitar un diálogo mediado en el que cada uno exprese su versión y busquen acuerdos",
+      "Pedir al curso que vote cuál de los dos tiene la razón en el conflicto",
+      "Ignorar la situación porque el rumor empezó fuera del salón de clase",
+      "Separar a los dos estudiantes de curso sin conversar con ninguno de ellos"
+    ],
+    "correcta": "A",
+    "explicacion": "La mediación permite que cada parte exprese su versión, reconozca el daño y construya acuerdos, lo que forma en la resolución pacífica de conflictos. Votar quién tiene la razón, ignorar el conflicto o separarlos sin diálogo no lo resuelven ni educan.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004); Ley 1620 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Por qué es importante la coherencia entre lo que el docente de ética enseña y lo que hace en el aula?",
+    "opciones": [
+      "Porque así el docente no necesita planear las clases del área de ética",
+      "Porque la nota de ética depende sobre todo de la conducta del docente",
+      "Porque las normas solo se cumplen cuando el docente está vigilando",
+      "Porque los estudiantes también aprenden valores del ejemplo y del clima diario"
+    ],
+    "correcta": "D",
+    "explicacion": "La formación ética ocurre también en las relaciones cotidianas, el trato y el clima del aula; si el docente actúa en contra de lo que enseña, sus palabras pierden sentido. La coherencia no reemplaza la planeación, no define la nota y no busca vigilancia, sino ejemplo.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué forma de evaluación es más coherente con la formación ética?",
+    "opciones": [
+      "Calificar según el número de anotaciones del estudiante en el observador",
+      "Valorar la argumentación y la reflexión con rúbricas y autoevaluación",
+      "Aplicar exámenes de memoria sobre las definiciones de los valores",
+      "Asignar la nota según qué tan obediente parezca el estudiante"
+    ],
+    "correcta": "B",
+    "explicacion": "En ética interesa valorar la capacidad de argumentar, reflexionar y participar, con criterios claros (rúbricas) y espacios de autoevaluación. Las anotaciones disciplinarias, la memoria de definiciones o la apariencia de obediencia no muestran el desarrollo ético.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998); Decreto 1290 de 2009",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para desarrollar la empatía en un curso de quinto, ¿qué actividad es la más adecuada?",
+    "opciones": [
+      "Una sopa de letras con palabras relacionadas con los valores",
+      "Un juego de roles en el que cada uno asuma la perspectiva de otro",
+      "Una exposición del docente sobre la definición de empatía",
+      "Una tarea de copiar frases célebres sobre la amistad"
+    ],
+    "correcta": "B",
+    "explicacion": "El juego de roles lleva a ponerse en el lugar del otro y a sentir y pensar desde su situación, que es la base de la empatía. La sopa de letras, la exposición o la copia de frases no implican tomar la perspectiva de otra persona.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere que su curso construya las normas del salón al iniciar el año. ¿Qué procedimiento es el más formativo?",
+    "opciones": [
+      "Entregar las normas ya escritas para que el curso las firme",
+      "Copiar las normas que redactó otro curso el año anterior",
+      "Dejar que el representante del curso las decida por su cuenta",
+      "Debatirlas en asamblea y acordar entre todos las consecuencias"
+    ],
+    "correcta": "D",
+    "explicacion": "Construir las normas en asamblea, con deliberación y acuerdos sobre las consecuencias, forma en la participación democrática y favorece que las normas se comprendan y se asuman. Entregarlas hechas, copiarlas o delegarlas en una sola persona no permite esa apropiación.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cómo se relaciona el área de ética con el resto de la vida escolar?",
+    "opciones": [
+      "La formación ética también ocurre en las demás áreas y espacios del colegio",
+      "La formación ética se limita a las horas asignadas a la asignatura",
+      "La formación ética es tarea exclusiva del orientador y el coordinador",
+      "La formación ética debe evitar los temas que se tratan en otras áreas"
+    ],
+    "correcta": "A",
+    "explicacion": "Aunque el área tenga horas propias, la formación ética es transversal: ocurre en todas las áreas, en el recreo, en el gobierno escolar y en las relaciones cotidianas. No se reduce a la asignatura, no es tarea de unos pocos y se enriquece al dialogar con otras áreas.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Con estudiantes de segundo grado, ¿qué estrategia es más adecuada para trabajar el respeto?",
+    "opciones": [
+      "Lecturas de fragmentos de tratados de filosofía moral",
+      "Debates formales con reglas estrictas de oratoria",
+      "Cuentos y situaciones cotidianas que se comentan en grupo",
+      "Exámenes escritos sobre las definiciones de los valores"
+    ],
+    "correcta": "C",
+    "explicacion": "En los primeros grados, los cuentos y las situaciones cercanas permiten identificar conductas respetuosas y conversar sobre ellas de forma concreta. Los tratados filosóficos, los debates formales o los exámenes de definiciones no corresponden a esa edad.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante de tercero reacciona con golpes cuando pierde en un juego. ¿Qué estrategia favorece mejor su competencia emocional?",
+    "opciones": [
+      "Retirarlo de todos los juegos durante el resto del periodo",
+      "Decirle que un buen estudiante nunca debe sentir rabia",
+      "Pedir a sus compañeros que lo dejen ganar para evitar peleas",
+      "Ayudarlo a reconocer su emoción y practicar formas de calmarse"
+    ],
+    "correcta": "D",
+    "explicacion": "Las competencias emocionales incluyen identificar las propias emociones y manejarlas de forma constructiva; por eso se le ayuda a nombrar lo que siente y a practicar estrategias para calmarse. Excluirlo, negar la emoción o dejarlo ganar no le enseña a manejar la frustración.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un curso hay estudiantes de distintas regiones del país y con distintas creencias. ¿Qué actividad promueve mejor la valoración de las diferencias?",
+    "opciones": [
+      "Una actividad para que todos adopten las costumbres de la mayoría del curso",
+      "Un proyecto en el que cada uno comparta costumbres de su familia y se reconozcan sus aportes",
+      "Evitar hablar de las diferencias para que no se generen conflictos en clase",
+      "Organizar el trabajo en grupos separados según la región de origen"
+    ],
+    "correcta": "B",
+    "explicacion": "Compartir y reconocer las costumbres de cada familia valora la diversidad y fortalece la identidad, como plantea el grupo de pluralidad, identidad y valoración de las diferencias. Imponer las costumbres de la mayoría, silenciar las diferencias o separar por región no la promueven.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una clase de ética basada en el diálogo, ¿qué función cumple la pregunta del docente?",
+    "opciones": [
+      "Llevar a examinar las razones y los supuestos de las propias creencias",
+      "Comprobar que los estudiantes memorizaron la definición de cada valor",
+      "Permitir que el docente presente su opinión como la única válida",
+      "Evitar que los estudiantes expresen sus desacuerdos durante la clase"
+    ],
+    "correcta": "A",
+    "explicacion": "En el diálogo de tipo socrático, la pregunta lleva a revisar razones, supuestos y consecuencias de lo que se cree, y así desarrolla el pensamiento crítico. No se usa para verificar memoria, imponer la opinión del docente ni silenciar desacuerdos.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente de ética de undécimo quiere trabajar el proyecto de vida. ¿Qué enfoque es el más pertinente?",
+    "opciones": [
+      "Indicar a cada estudiante qué carrera debe estudiar según sus calificaciones",
+      "Pedir que copien un modelo de proyecto de vida encontrado en internet",
+      "Acompañar la reflexión sobre metas, valores y contexto, con un plan que puedan revisar",
+      "Calificar si las metas del estudiante coinciden con las que propone el docente"
+    ],
+    "correcta": "C",
+    "explicacion": "El proyecto de vida se construye con autonomía: el docente acompaña la reflexión sobre intereses, valores, posibilidades y contexto, y el estudiante formula un plan que puede revisar. Decidir por él, copiar un modelo o calificar según las preferencias del docente contradicen ese propósito.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al discutir un tema moral controvertido, un estudiante defiende con buenos argumentos una postura distinta a la del docente. ¿Qué debe hacer el docente?",
+    "opciones": [
+      "Bajarle la nota por no coincidir con la postura que se considera correcta",
+      "Reconocer la calidad de sus argumentos y contrastarlos con otras razones",
+      "Cortar la discusión para evitar que el tema genere más polémica",
+      "Pedirle que cambie de opinión antes de continuar con la clase"
+    ],
+    "correcta": "B",
+    "explicacion": "En la formación ética se valora la calidad de la argumentación y el diálogo respetuoso, no la coincidencia con el docente. Reconocer los argumentos y contrastarlos con otras razones enriquece el debate; sancionar, cortar la discusión o exigir el cambio de opinión lo impiden.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "La Ley 1732 de 2014 estableció la Cátedra de la Paz. ¿Cómo puede el docente de ética contribuir a ella?",
+    "opciones": [
+      "Con una única clase al año sobre la historia del conflicto armado",
+      "Con la lectura de las leyes de paz sin relacionarlas con el aula",
+      "Con una sanción mayor para los estudiantes que tengan conflictos",
+      "Con actividades de memoria, reconciliación y manejo pacífico de los conflictos"
+    ],
+    "correcta": "D",
+    "explicacion": "La Cátedra de la Paz busca crear espacios de reflexión sobre la cultura de paz, la memoria, la reconciliación y la resolución pacífica de conflictos, lo que exige un trabajo continuo y conectado con la vida escolar. Una clase aislada, la lectura descontextualizada o el aumento de sanciones no cumplen ese propósito.",
+    "fuentes": "Ley 1732 de 2014; MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué estrategia vincula la formación ética con la acción en la comunidad?",
+    "opciones": [
+      "Un taller de lectura de frases motivacionales sobre la importancia de los valores",
+      "Una exposición sobre la biografía de un personaje famoso por su generosidad",
+      "Un proyecto de servicio en el que el curso identifique y atienda una necesidad del entorno",
+      "Un concurso de carteles con frases sobre valores para decorar los pasillos"
+    ],
+    "correcta": "C",
+    "explicacion": "El aprendizaje-servicio lleva a los estudiantes a identificar una necesidad real del entorno y actuar para atenderla, poniendo en práctica la solidaridad y la responsabilidad. Las frases motivacionales, las biografías o los carteles no implican una acción en la comunidad.",
+    "fuentes": "MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según las propuestas pedagógicas derivadas de la teoría de Kohlberg, la discusión de dilemas favorece el desarrollo moral sobre todo cuando los estudiantes:",
+    "opciones": [
+      "Se confrontan con razonamientos de un estadio un poco más avanzado que el suyo",
+      "Reciben del docente, al final, la respuesta correcta a cada dilema discutido",
+      "Votan la solución y todos aceptan la que eligió la mayoría del curso",
+      "Resuelven el dilema solos para no recibir la influencia de otros compañeros"
+    ],
+    "correcta": "A",
+    "explicacion": "Las investigaciones de Blatt y Kohlberg mostraron que la discusión de dilemas estimula el avance cuando los estudiantes se enfrentan a argumentos de un estadio ligeramente superior, lo que genera conflicto cognitivo. Recibir la respuesta del docente, votar o trabajar aislados no producen ese efecto.",
+    "fuentes": "Kohlberg, teoría del desarrollo moral; MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué práctica contribuye más a que los estudiantes se apropien del manual de convivencia?",
+    "opciones": [
+      "Analizarlo en clase con casos y proponer ajustes por el gobierno escolar",
+      "Pedir que lo firmen el primer día sin leerlo para cumplir el requisito",
+      "Leerlo solo cuando un estudiante comete una falta para sancionarlo",
+      "Pedir que lo copien completo en el cuaderno durante el primer periodo"
+    ],
+    "correcta": "A",
+    "explicacion": "Analizar el manual a partir de casos y participar en su actualización por los canales del gobierno escolar permite comprender las normas y asumirlas como propias, como plantea la Ley 1620 de 2013. Firmarlo sin leer, usarlo solo para sancionar o copiarlo no genera apropiación.",
+    "fuentes": "Ley 1620 de 2013; MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un grupo de séptimo comparte memes que ridiculizan a una compañera. Además de activar la ruta institucional, ¿qué intervención pedagógica es la más pertinente en la clase de ética?",
+    "opciones": [
+      "Prohibir el uso del celular en el colegio sin explicar los motivos de la medida",
+      "Esperar a que el tema se olvide para no darle más importancia en el curso",
+      "Pedir a la compañera afectada que no tome las bromas tan en serio",
+      "Analizar con el curso el daño que causan y la responsabilidad de quien los comparte"
+    ],
+    "correcta": "D",
+    "explicacion": "Analizar el daño y la responsabilidad de quien crea o comparte contenido que ridiculiza a otro forma en la ciudadanía digital y en el respeto por la dignidad. La prohibición sin explicación, el silencio o minimizar el daño a la víctima no educan y pueden agravar la situación.",
+    "fuentes": "Ley 1620 de 2013; MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuál de los siguientes es un desempeño adecuado para el área de ética en grado octavo?",
+    "opciones": [
+      "Recita de memoria la definición de los diez valores institucionales",
+      "Mantiene su cuaderno de ética limpio, ordenado y con buena letra",
+      "Argumenta su postura ante un dilema y considera los puntos de vista de otros",
+      "Asiste a todas las clases del área con el uniforme completo"
+    ],
+    "correcta": "C",
+    "explicacion": "Un desempeño de ética debe reflejar competencias como argumentar, tomar perspectiva y dialogar. Recitar definiciones, la presentación del cuaderno o el uniforme no muestran desarrollo ético.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998); MEN, Estándares Básicos de Competencias Ciudadanas, Guía 6 (2004)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-etica-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué actividad favorece el sentido crítico en la clase de ética?",
+    "opciones": [
+      "Copiar en el cuaderno el decálogo de valores de la institución",
+      "Analizar los valores que transmite un anuncio y discutir sus efectos",
+      "Ver un video motivacional sin una conversación posterior",
+      "Responder un cuestionario de opción única sobre los valores"
+    ],
+    "correcta": "B",
+    "explicacion": "Analizar los mensajes y valores de la publicidad y discutir sus efectos desarrolla el sentido crítico frente a lo que se recibe. Copiar el decálogo, ver un video sin discusión o responder un cuestionario cerrado no exigen análisis.",
+    "fuentes": "MEN, Lineamientos Curriculares de Educación Ética y Valores Humanos (1998)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

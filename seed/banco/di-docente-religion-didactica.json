@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En un colegio oficial con estudiantes de distintas creencias, ¿qué enfoque es el más adecuado para la educación religiosa escolar?",
+    "opciones": [
+      "Preparar a todos los estudiantes para recibir los sacramentos",
+      "Presentar como verdadera solo la religión que profesa el docente",
+      "Estudiar el hecho religioso con respeto por la diversidad de creencias",
+      "Dedicar las horas del área a reforzar contenidos de otras áreas"
+    ],
+    "correcta": "C",
+    "explicacion": "En un colegio oficial, la educación religiosa debe respetar la libertad de conciencia y de cultos, por lo que conviene abordar el hecho religioso con apertura a la diversidad. La preparación sacramental corresponde a las comunidades de fe, imponer la religión del docente vulnera la libertad religiosa y reemplazar el área desconoce que es obligatoria.",
+    "fuentes": "Constitución Política de 1991, art. 68; Ley 115 de 1994, art. 24",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante dice en clase que no cree en ninguna religión y algunos compañeros se burlan. ¿Qué debe hacer el docente?",
+    "opciones": [
+      "Detener las burlas y recordar que la libertad de conciencia incluye no creer",
+      "Pedirle que no exprese esa opinión durante la clase de religión",
+      "Explicarle al estudiante por qué su postura está equivocada",
+      "Ignorar la situación para no darle más importancia al tema"
+    ],
+    "correcta": "A",
+    "explicacion": "La libertad de conciencia protege también a quienes no profesan ninguna religión, y la burla vulnera la dignidad y la convivencia; el docente debe detenerla y aprovechar la situación para formar en el respeto. Silenciarlo, descalificar su postura o ignorar las burlas va en contra de esos principios.",
+    "fuentes": "Constitución Política de 1991, arts. 18 y 19; Ley 133 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Para trabajar la diversidad religiosa en séptimo grado, ¿qué actividad es la más pertinente?",
+    "opciones": [
+      "Una prueba escrita para identificar cuál de las religiones es la verdadera",
+      "La copia en el cuaderno de las oraciones de la tradición mayoritaria",
+      "Un debate en el que cada estudiante demuestre que su religión es la mejor",
+      "Un proyecto de indagación sobre las celebraciones de distintas tradiciones de la comunidad"
+    ],
+    "correcta": "D",
+    "explicacion": "Indagar las celebraciones de distintas tradiciones presentes en la comunidad permite conocer, comparar y valorar la diversidad religiosa. Determinar cuál es la verdadera, copiar oraciones de una sola tradición o competir por cuál es mejor no corresponde a un enfoque de respeto y comprensión.",
+    "fuentes": "Ley 133 de 1994; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Al leer un relato bíblico en clase, ¿qué estrategia favorece mejor la comprensión del texto?",
+    "opciones": [
+      "Leerlo de forma literal sin tener en cuenta su género ni su contexto",
+      "Ubicarlo en su contexto histórico y literario y relacionarlo con la vida actual",
+      "Memorizarlo palabra por palabra para recitarlo en la evaluación",
+      "Leerlo sin comentarios para que no surjan preguntas en el curso"
+    ],
+    "correcta": "B",
+    "explicacion": "Comprender un texto religioso exige conocer su contexto histórico, su género literario y su sentido, y relacionarlo con preguntas y experiencias actuales. La lectura literal descontextualizada, la memorización o la lectura sin diálogo limitan la comprensión.",
+    "fuentes": "La Biblia; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué actividad permite identificar valores compartidos por distintas tradiciones religiosas?",
+    "opciones": [
+      "Escoger la religión con más fieles en el mundo y estudiar solo sus enseñanzas",
+      "Comparar las versiones de la regla de oro en varias religiones y discutir su sentido",
+      "Hacer una lista de las diferencias entre religiones para resaltar sus conflictos",
+      "Pedir a cada estudiante que explique por qué su religión supera a las demás"
+    ],
+    "correcta": "B",
+    "explicacion": "La regla de oro («trata a los demás como quieres que te traten») aparece con distintas formulaciones en muchas tradiciones; compararlas permite reconocer valores comunes y abrir el diálogo. Estudiar solo la religión mayoritaria, enfocarse en los conflictos o jerarquizar las religiones no cumple ese propósito.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué forma de evaluación es coherente con la educación religiosa escolar en un contexto plural?",
+    "opciones": [
+      "Calificar según la asistencia del estudiante a celebraciones religiosas",
+      "Evaluar el número de oraciones que el estudiante sabe de memoria",
+      "Dar mejor nota a quienes comparten la fe que profesa el docente",
+      "Valorar la comprensión, la argumentación y el respeto, no la adhesión a una fe"
+    ],
+    "correcta": "D",
+    "explicacion": "En un contexto plural, la evaluación valora aprendizajes como la comprensión del hecho religioso, la argumentación y el respeto, sin exigir una práctica o creencia. Calificar la asistencia a ritos, la memorización de oraciones o la coincidencia con la fe del docente vulnera la libertad religiosa.",
+    "fuentes": "Decreto 1290 de 2009; Constitución Política de 1991, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Con niños de primer grado, ¿qué estrategia es adecuada en la educación religiosa escolar?",
+    "opciones": [
+      "Relatos, imágenes y conversaciones sobre la vida, la familia y el cuidado de otros",
+      "Lecturas de documentos doctrinales extensos y de difícil comprensión",
+      "Debates sobre teología comparada entre las grandes religiones",
+      "Exámenes escritos sobre las fechas de los concilios de la Iglesia"
+    ],
+    "correcta": "A",
+    "explicacion": "En los primeros grados se parte de relatos, imágenes y conversaciones sobre experiencias cercanas, como la vida, la familia y el cuidado de los demás. Los documentos doctrinales extensos, los debates teológicos y los exámenes de fechas no corresponden a esa edad.",
+    "fuentes": "Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Durante la clase de religión, un estudiante exento por decisión escrita de su familia queda solo en el pasillo, sin actividad. ¿Qué ajuste corresponde?",
+    "opciones": [
+      "Obligarlo a entrar a la clase para que no permanezca solo afuera",
+      "Enviarlo a su casa durante las horas de educación religiosa",
+      "Ofrecerle una actividad formativa alternativa prevista por la institución",
+      "Registrarle una valoración baja en el área por no asistir"
+    ],
+    "correcta": "C",
+    "explicacion": "La institución debe respetar la decisión de la familia y garantizar que el estudiante tenga una actividad formativa durante esas horas, sin dejarlo desatendido. Obligarlo a asistir vulnera su libertad religiosa, enviarlo a casa lo deja sin atención escolar y calificarlo bajo lo sanciona por ejercer un derecho.",
+    "fuentes": "Constitución Política de 1991, art. 68; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un docente quiere invitar a representantes de distintas tradiciones religiosas a un conversatorio con el curso. ¿Qué condición es la más importante?",
+    "opciones": [
+      "Permitir que cada invitado intente convencer al curso de adoptar su fe",
+      "Limitar la asistencia a los estudiantes que se declaren creyentes",
+      "Pedir al curso que elija al final cuál de los invitados tenía la razón",
+      "Acordar un marco de respeto, sin proselitismo, en el que todos puedan preguntar"
+    ],
+    "correcta": "D",
+    "explicacion": "Un encuentro interreligioso formativo requiere reglas de respeto, sin proselitismo, y espacio para que los estudiantes pregunten y comprendan. Buscar conversiones, excluir a quienes no creen o declarar un ganador desvirtúa el diálogo.",
+    "fuentes": "Ley 133 de 1994; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué pregunta orientadora es más apropiada para una unidad sobre el sentido de la vida en grado décimo?",
+    "opciones": [
+      "¿Por qué la religión del docente es la única que da sentido a la vida humana?",
+      "¿Qué respuestas han dado distintas tradiciones y personas a la pregunta por el sentido?",
+      "¿En qué años se celebraron las sesiones del Concilio de Trento en Europa?",
+      "¿Cuántos libros componen el Antiguo Testamento en la Biblia protestante?"
+    ],
+    "correcta": "B",
+    "explicacion": "Una buena pregunta orientadora es abierta, conecta con los intereses de los estudiantes y permite explorar diversas respuestas, como las de distintas tradiciones religiosas y filosóficas. Las demás opciones imponen una respuesta o piden datos puntuales que no desarrollan la reflexión.",
+    "fuentes": "Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cómo puede usarse el arte en la educación religiosa escolar?",
+    "opciones": [
+      "Analizando obras, músicas y templos como expresiones culturales de la fe",
+      "Copiando imágenes religiosas para decorar el salón de clase",
+      "Evitando las obras de arte para no distraer a los estudiantes",
+      "Usando solo las obras de la tradición que prefiere el docente"
+    ],
+    "correcta": "A",
+    "explicacion": "El arte religioso (pintura, música, arquitectura) permite comprender cómo las tradiciones expresan sus creencias y cómo estas han influido en la cultura. Copiar imágenes como decoración, evitar el arte o restringirlo a una sola tradición desaprovecha su valor formativo.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Un estudiante afirma en clase que todos los musulmanes son violentos. ¿Qué estrategia es la más formativa?",
+    "opciones": [
+      "Sancionar al estudiante de inmediato sin explicarle por qué su afirmación es un problema",
+      "Aceptar la afirmación sin comentarios para que no se genere un debate en el curso",
+      "Contrastar la generalización con información y testimonios diversos y analizar el estereotipo",
+      "Pedirle que no hable de religiones distintas a la suya durante el resto del año"
+    ],
+    "correcta": "C",
+    "explicacion": "Las generalizaciones sobre grupos religiosos son estereotipos que alimentan la discriminación; contrastarlas con información y testimonios diversos permite que el estudiante revise su idea. La sanción sin explicación, el silencio o prohibir el tema no transforman el prejuicio.",
+    "fuentes": "Ley 133 de 1994; Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En una institución con estudiantes de un pueblo indígena, ¿qué enfoque es pertinente para la educación religiosa?",
+    "opciones": [
+      "Sustituir su espiritualidad tradicional por la religión mayoritaria del país",
+      "Reconocer su espiritualidad propia y abordarla con el acompañamiento de su comunidad",
+      "Presentar sus creencias como supersticiones sin valor para la clase",
+      "Excluir a esos estudiantes de la clase hasta que se adapten al grupo"
+    ],
+    "correcta": "B",
+    "explicacion": "La Constitución reconoce y protege la diversidad étnica y cultural; por eso se reconoce la espiritualidad propia de los pueblos indígenas y se aborda con el acompañamiento de sus autoridades y sabedores. Sustituirla, descalificarla o excluir a los estudiantes vulnera esos derechos.",
+    "fuentes": "Constitución Política de 1991, arts. 7 y 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cómo puede la educación religiosa escolar aportar a la convivencia en el colegio?",
+    "opciones": [
+      "Separando a los estudiantes en grupos según su religión",
+      "Evitando cualquier conversación sobre las creencias de cada uno",
+      "Estableciendo una sola religión como norma de la institución",
+      "Promoviendo el respeto por la diversidad de creencias y el diálogo"
+    ],
+    "correcta": "D",
+    "explicacion": "Al formar en el respeto por la diversidad de creencias y en el diálogo, la educación religiosa ayuda a prevenir la discriminación y a convivir con quienes piensan distinto. Separar por religión, silenciar el tema o imponer una sola religión no favorecen la convivencia.",
+    "fuentes": "Ley 133 de 1994; Ley 1620 de 2013",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Tras la muerte de un familiar, un estudiante de undécimo pregunta en clase por qué existe el sufrimiento. ¿Cómo debe actuar el docente?",
+    "opciones": [
+      "Explicarle que esa pregunta no corresponde a los contenidos del área de religión",
+      "Darle la respuesta de su propia fe como la única válida para su situación",
+      "Acoger la pregunta, escucharlo y presentar respuestas de distintas tradiciones sin imponer una",
+      "Remitirlo de inmediato a orientación escolar sin escuchar lo que quiere decir"
+    ],
+    "correcta": "C",
+    "explicacion": "La pregunta por el sufrimiento es central en la experiencia religiosa y humana; el docente debe acogerla con sensibilidad, escuchar y mostrar cómo distintas tradiciones la han abordado, sin imponer una respuesta. Si hay señales de un duelo difícil, puede apoyarse en orientación, pero después de escuchar.",
+    "fuentes": "Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Dónde debe quedar definido el enfoque de la educación religiosa de una institución educativa?",
+    "opciones": [
+      "En el PEI y el plan de estudios, con participación de la comunidad educativa",
+      "En la decisión que tome cada docente del área al comenzar el año escolar",
+      "En el reglamento interno de la iglesia a la que pertenece el rector",
+      "En el manual de funciones del personal administrativo de la institución"
+    ],
+    "correcta": "A",
+    "explicacion": "La educación religiosa, como área obligatoria, se incorpora al PEI y al plan de estudios, que se construyen con participación de la comunidad educativa. No depende de la decisión individual de cada docente, del reglamento de una iglesia ni de manuales administrativos.",
+    "fuentes": "Ley 115 de 1994; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Para comprender el origen de las grandes religiones del mundo, ¿qué estrategia es útil en el aula?",
+    "opciones": [
+      "Construir en grupos una línea de tiempo con su origen, fundadores y expansión",
+      "Copiar del tablero la definición de religión que da el docente",
+      "Ver un documental sin pausas y sin conversación posterior",
+      "Resolver un crucigrama con nombres de dioses de varias culturas"
+    ],
+    "correcta": "A",
+    "explicacion": "La línea de tiempo construida en grupo organiza la información sobre el origen, los fundadores y la expansión de las religiones y permite compararlas. Copiar una definición, ver un documental sin análisis o resolver un crucigrama no permiten comprender esos procesos.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Los estudiantes consultan en internet sobre una religión y traen datos contradictorios. ¿Qué debe hacer el docente?",
+    "opciones": [
+      "Aceptar como válida la información de la primera página que muestre el buscador",
+      "Prohibir las consultas en internet para el resto de las unidades del área",
+      "Decidir por su cuenta cuál dato es verdadero sin explicar las razones",
+      "Enseñar a contrastar fuentes y a preferir las académicas y las de la propia tradición"
+    ],
+    "correcta": "D",
+    "explicacion": "Contrastar fuentes y valorar su confiabilidad, prefiriendo las académicas y las que provienen de la propia tradición estudiada, desarrolla el pensamiento crítico y evita estereotipos. Aceptar la primera fuente, prohibir la consulta o decidir sin explicar no forma a los estudiantes.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "En una salida pedagógica, el curso visitará un templo de una tradición distinta a la de la mayoría. ¿Qué preparación previa es la más adecuada?",
+    "opciones": [
+      "Preparar preguntas para demostrar a los anfitriones que están equivocados",
+      "Pedir que los estudiantes eviten hablar con las personas de esa comunidad",
+      "Conocer el sentido del lugar y las normas de respeto que pide esa comunidad",
+      "Dejar que cada uno se comporte como quiera, porque se trata de un paseo"
+    ],
+    "correcta": "C",
+    "explicacion": "Preparar la visita conociendo el sentido del lugar y las normas de respeto de la comunidad anfitriona permite aprender de ella y valorarla. Buscar refutar a los anfitriones, evitar el diálogo o no preparar la visita desaprovechan su valor y pueden ofender a la comunidad.",
+    "fuentes": "Ley 133 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-didactica",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "¿Qué distingue la educación religiosa escolar de la catequesis?",
+    "opciones": [
+      "La primera se ofrece solo en la parroquia; la segunda, en los colegios oficiales del Estado",
+      "La primera es un área escolar con fines formativos; la segunda educa en la fe de una comunidad",
+      "Son la misma actividad, solo que con un nombre distinto según la institución",
+      "La primera se evalúa por la práctica religiosa; la segunda, por las notas del curso"
+    ],
+    "correcta": "B",
+    "explicacion": "La educación religiosa escolar es un área del currículo con finalidades formativas y académicas, que en los colegios oficiales respeta la libertad de conciencia; la catequesis es la educación en la fe que una comunidad creyente ofrece a sus miembros. No son lo mismo, la catequesis no es propia de los colegios oficiales y la ERE no se evalúa por la práctica religiosa.",
+    "fuentes": "Decreto 4500 de 2006; Ley 115 de 1994, art. 24",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]

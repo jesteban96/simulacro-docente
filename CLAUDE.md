@@ -31,8 +31,8 @@ Terminado el 28-nov-2026: los 35 ejes de los módulos comunes (lc-*, rc-*, cb-*,
 - Fuente durable: `seed/banco/<eje>.json` (incluye `estado` y `notas_revision`). `pe-modelos-b.json` y `di-tec-problemas-10.json` son complementos de sus ejes.
 - Las herramientas de armado (borradores .mjs, revisiones ciegas) vivían en el scratchpad de la sesión y no se conservan.
 - Fase 2 (desde el 29-nov-2026), en este orden: preescolar y primaria → lengua castellana → inglés → ciencias naturales (biología, física, química) → ciencias sociales → orientador (di-ori-*) → directivos (di-dir-*) → demás áreas (economía y política, filosofía, educación física, artes plásticas, música, danzas, teatro, ética, religión).
-- Hecho en fase 2: preescolar, primaria, lengua castellana, inglés, ciencias naturales (biología, física, química), ciencias sociales (saberes y didáctica), orientador (di-ori-*) y directivos (di-dir-*), 20 c/u. Demás áreas: economía y política, filosofía, educación física, artes plásticas, música y danzas (saberes y didáctica), 20 c/u.
-- En curso (pausado el 29-nov-2026 por límite de uso): teatro. `seed/banco/di-docente-teatro-saberes.json` está armado y revisado (20/20), pero NO cargado: las preguntas 5 y 19 cambiaron de fondo y falta su segunda revisión ciega. `seed/banco/di-docente-teatro-didactica.json` está armado pero sin revisión ciega ni carga. Faltan después ética y religión (saberes y didáctica).
+- Hecho en fase 2: preescolar, primaria, lengua castellana, inglés, ciencias naturales (biología, física, química), ciencias sociales (saberes y didáctica), orientador (di-ori-*) y directivos (di-dir-*), 20 c/u. Demás áreas: economía y política, filosofía, educación física, artes plásticas, música, danzas, teatro, ética y religión (saberes y didáctica), 20 c/u.
+- Fase 2 terminada el 29-nov-2026: `conteo-banco.mjs --faltan 20` no lista ningún eje (1540 preguntas en la base). Todas aprobadas tras revisión ciega.
 
 ## Comandos
 - `npm run dev`, `npm run build`, `npm run lint`, `npx tsc --noEmit`.

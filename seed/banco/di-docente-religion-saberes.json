@@ -1,0 +1,342 @@
+[
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué garantiza el artículo 19 de la Constitución Política de 1991?",
+    "opciones": [
+      "La educación religiosa obligatoria en todos los colegios oficiales",
+      "La religión católica como religión oficial del Estado colombiano",
+      "La libertad de cultos y el derecho a profesar y difundir la propia religión",
+      "La prohibición de expresar creencias religiosas en lugares públicos"
+    ],
+    "correcta": "C",
+    "explicacion": "El artículo 19 garantiza la libertad de cultos: toda persona puede profesar libremente su religión y difundirla, y todas las confesiones e iglesias son igualmente libres ante la ley. La Constitución de 1991 no impone educación religiosa obligatoria, no tiene religión oficial y no prohíbe expresar creencias.",
+    "fuentes": "Constitución Política de 1991, art. 19",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según el artículo 68 de la Constitución Política, en los establecimientos del Estado:",
+    "opciones": [
+      "Ninguna persona puede ser obligada a recibir educación religiosa",
+      "Todos deben recibir educación en la religión de la mayoría",
+      "Está prohibido ofrecer cualquier forma de educación religiosa",
+      "El rector define la religión que se enseña según sus creencias"
+    ],
+    "correcta": "A",
+    "explicacion": "El artículo 68 establece que en los establecimientos del Estado ninguna persona podrá ser obligada a recibir educación religiosa. Eso no impone la religión de la mayoría, no prohíbe ofrecerla y no deja su definición a las creencias personales del rector.",
+    "fuentes": "Constitución Política de 1991, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué desarrolla la Ley 133 de 1994?",
+    "opciones": [
+      "La Ley General de Educación del país",
+      "El estatuto de profesionalización docente",
+      "El Código de la Infancia y la Adolescencia",
+      "El derecho de libertad religiosa y de cultos"
+    ],
+    "correcta": "D",
+    "explicacion": "La Ley 133 de 1994, Ley Estatutaria de Libertad Religiosa, desarrolla el derecho de libertad religiosa y de cultos reconocido en el artículo 19 de la Constitución. La Ley General de Educación es la Ley 115 de 1994, el estatuto de profesionalización es el Decreto 1278 de 2002 y el Código de la Infancia es la Ley 1098 de 2006.",
+    "fuentes": "Ley 133 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "Según la Ley 115 de 1994, la educación religiosa:",
+    "opciones": [
+      "Es una asignatura optativa que no hace parte de las áreas obligatorias",
+      "Es un área obligatoria que se ofrece respetando la libertad de conciencia y de cultos",
+      "Solo puede impartirse en los colegios privados de carácter confesional",
+      "Debe orientarse en todos los colegios a la catequesis de una iglesia"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 23 de la Ley 115 incluye la educación religiosa entre las áreas obligatorias y fundamentales, y el artículo 24 garantiza el derecho a recibirla sin perjuicio de la libertad de conciencia y de cultos. No está excluida de las áreas obligatorias, no es exclusiva de los colegios confesionales y no se confunde con la catequesis.",
+    "fuentes": "Ley 115 de 1994, arts. 23 y 24",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué regula el Decreto 4500 de 2006?",
+    "opciones": [
+      "La evaluación de los aprendizajes de los estudiantes",
+      "La educación religiosa en preescolar, básica y media",
+      "La carrera docente de quienes ingresaron desde 2002",
+      "La convivencia escolar y la ruta de atención integral"
+    ],
+    "correcta": "B",
+    "explicacion": "El Decreto 4500 de 2006 establece normas sobre la educación religiosa en los establecimientos de educación preescolar, básica y media. La evaluación de los estudiantes la regula el Decreto 1290 de 2009, la carrera de los docentes vinculados desde 2002 el Decreto 1278 de 2002 y la convivencia escolar la Ley 1620 de 2013.",
+    "fuentes": "Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuáles son las tres grandes religiones monoteístas que reconocen a Abraham como patriarca?",
+    "opciones": [
+      "Hinduismo, budismo y jainismo",
+      "Judaísmo, hinduismo y sintoísmo",
+      "Cristianismo, budismo y taoísmo",
+      "Judaísmo, cristianismo e islam"
+    ],
+    "correcta": "D",
+    "explicacion": "El judaísmo, el cristianismo y el islam son monoteístas y reconocen a Abraham como padre en la fe, por eso se llaman abrahámicas. El hinduismo, el budismo, el jainismo, el sintoísmo y el taoísmo tienen otros orígenes y no son abrahámicas.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Cuál de los siguientes es uno de los cinco pilares del islam?",
+    "opciones": [
+      "El ayuno durante el mes de Ramadán",
+      "La celebración anual de la Pascua judía",
+      "La meditación en las cuatro nobles verdades",
+      "El bautismo de los niños recién nacidos"
+    ],
+    "correcta": "A",
+    "explicacion": "Los cinco pilares del islam son la profesión de fe (shahada), la oración, la limosna (zakat), el ayuno en Ramadán y la peregrinación a La Meca. La Pascua judía es del judaísmo, las cuatro nobles verdades del budismo y el bautismo es un sacramento cristiano.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "Las cuatro nobles verdades enseñadas por Siddhartha Gautama son fundamentales en:",
+    "opciones": [
+      "El hinduismo",
+      "El islam",
+      "El budismo",
+      "El judaísmo"
+    ],
+    "correcta": "C",
+    "explicacion": "Siddhartha Gautama, el Buda, enseñó las cuatro nobles verdades (el sufrimiento, su origen, su cese y el camino que lleva a él), base del budismo. El hinduismo, el islam y el judaísmo tienen otras enseñanzas fundamentales.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué pareja relaciona correctamente una religión con su texto sagrado principal?",
+    "opciones": [
+      "Judaísmo y Vedas",
+      "Hinduismo y Torá",
+      "Sijismo y Tripitaka",
+      "Islam y Corán"
+    ],
+    "correcta": "D",
+    "explicacion": "El Corán es el texto sagrado del islam. Los Vedas pertenecen al hinduismo, la Torá al judaísmo y el Tripitaka al budismo; el texto sagrado del sijismo es el Guru Granth Sahib.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Cuántos libros conforman el Nuevo Testamento en las Biblias cristianas?",
+    "opciones": [
+      "39",
+      "27",
+      "46",
+      "73"
+    ],
+    "correcta": "B",
+    "explicacion": "El Nuevo Testamento tiene 27 libros tanto en las Biblias católicas como en las protestantes. El Antiguo Testamento tiene 39 libros en la tradición protestante y 46 en la católica, que suma 73 libros en total.",
+    "fuentes": "La Biblia; Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Por qué los evangelios de Mateo, Marcos y Lucas se llaman sinópticos?",
+    "opciones": [
+      "Porque narran la vida de Jesús con estructura y contenidos muy parecidos",
+      "Porque fueron escritos por un mismo autor en épocas distintas",
+      "Porque recogen solo los discursos de Jesús, sin narrar hechos",
+      "Porque se escribieron después del evangelio atribuido a Juan"
+    ],
+    "correcta": "A",
+    "explicacion": "Se llaman sinópticos porque, puestos en columnas paralelas, coinciden en gran parte de su estructura, relatos y orden, y pueden verse «de un vistazo». Tienen autores distintos, combinan discursos y narraciones, y la mayoría de los estudiosos considera que el de Juan es posterior a ellos.",
+    "fuentes": "La Biblia; Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué concilio de la Iglesia católica, celebrado entre 1962 y 1965, impulsó el diálogo ecuménico e interreligioso?",
+    "opciones": [
+      "El Concilio de Trento",
+      "El Concilio Vaticano I",
+      "El Concilio Vaticano II",
+      "El Concilio de Nicea"
+    ],
+    "correcta": "C",
+    "explicacion": "El Concilio Vaticano II (1962-1965) promovió el ecumenismo y el diálogo con otras religiones, por ejemplo en la declaración Nostra aetate. Trento (siglo XVI) respondió a la Reforma protestante, el Vaticano I se celebró en 1869-1870 y Nicea en el año 325.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En sentido estricto, ¿a qué se refiere el término «ecumenismo»?",
+    "opciones": [
+      "Al conjunto de normas que regulan la relación entre Iglesia y Estado",
+      "A la búsqueda de la unidad entre las distintas iglesias cristianas",
+      "A la tarea de convertir a quienes no pertenecen a ninguna religión",
+      "A la reunión de los obispos de una región para elegir autoridades"
+    ],
+    "correcta": "B",
+    "explicacion": "El ecumenismo es el movimiento que busca la unidad entre las iglesias cristianas; el diálogo con religiones no cristianas se llama diálogo interreligioso. No designa las relaciones Iglesia-Estado, la conversión de no creyentes ni una reunión episcopal.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 1,
+    "enunciado": "¿Qué acontecimiento conmemora la fiesta judía de Pésaj?",
+    "opciones": [
+      "La revelación del Corán al profeta Mahoma",
+      "La iluminación de Buda bajo el árbol bodhi",
+      "El nacimiento de Jesús en la ciudad de Belén",
+      "La salida del pueblo hebreo de la esclavitud en Egipto"
+    ],
+    "correcta": "D",
+    "explicacion": "Pésaj, la Pascua judía, recuerda la liberación del pueblo hebreo de la esclavitud en Egipto, narrada en el libro del Éxodo. La revelación del Corán se asocia al islam, la iluminación de Buda al budismo y el nacimiento de Jesús a la Navidad cristiana.",
+    "fuentes": "La Biblia, libro del Éxodo; Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "A partir de la Constitución Política de 1991, ¿cómo se caracteriza el Estado colombiano en materia religiosa?",
+    "opciones": [
+      "Como un Estado confesional que protege de manera especial a la religión católica",
+      "Como un Estado ateo que prohíbe las manifestaciones religiosas públicas",
+      "Como un Estado laico y pluralista que trata por igual a todas las confesiones",
+      "Como un Estado que delega en las iglesias la dirección de la educación pública"
+    ],
+    "correcta": "C",
+    "explicacion": "La Constitución de 1991 reconoce la libertad de cultos y la igualdad de todas las confesiones ante la ley (art. 19), y la Corte Constitucional ha caracterizado al Estado como laico y pluralista. La Constitución de 1886 era confesional; la de 1991 no es atea ni prohíbe las expresiones religiosas, y la educación pública no depende de las iglesias.",
+    "fuentes": "Constitución Política de 1991, art. 19; Ley 133 de 1994",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "En el hinduismo y el budismo, ¿cómo se llama la ley según la cual las acciones de una persona tienen consecuencias en esta vida y en las siguientes?",
+    "opciones": [
+      "Karma",
+      "Dharma",
+      "Nirvana",
+      "Samsara"
+    ],
+    "correcta": "A",
+    "explicacion": "El karma es la ley de causa y efecto de las acciones, que influye en las existencias futuras. El dharma es el deber o el orden moral, el samsara es el ciclo de nacimientos y muertes, y el nirvana es la liberación de ese ciclo en el budismo.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "¿Qué hecho de 1517 se considera el inicio de la Reforma protestante?",
+    "opciones": [
+      "La publicación de las 95 tesis de Martín Lutero",
+      "La clausura del Concilio de Trento en Roma",
+      "La firma de la Paz de Westfalia en Europa",
+      "La separación entre Roma y Constantinopla"
+    ],
+    "correcta": "A",
+    "explicacion": "En 1517 Martín Lutero dio a conocer sus 95 tesis contra la venta de indulgencias, hecho que se toma como inicio de la Reforma. El Concilio de Trento (1545-1563) fue la respuesta católica, la Paz de Westfalia es de 1648 y la separación entre Roma y Constantinopla ocurrió en 1054.",
+    "fuentes": "Historia de las religiones (fuente general)",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En las cosmovisiones de los pueblos de la Sierra Nevada de Santa Marta, como los kogui y los arhuacos, ¿cómo se concibe la naturaleza?",
+    "opciones": [
+      "Como un recurso que puede explotarse sin restricciones de ningún tipo",
+      "Como un espacio separado de la vida espiritual de la comunidad",
+      "Como una propiedad del Estado que define todas sus formas de uso",
+      "Como un territorio sagrado con el que debe mantenerse el equilibrio"
+    ],
+    "correcta": "D",
+    "explicacion": "Para estos pueblos, el territorio es sagrado y está regido por la Ley de Origen; el ser humano debe cuidarlo y mantener el equilibrio con él, en lo que tiene un papel central la orientación de los mamos. Las demás opciones contradicen esa visión, que une naturaleza y espiritualidad.",
+    "fuentes": "Historia de las religiones (fuente general); cosmovisiones indígenas de Colombia",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 2,
+    "enunciado": "En la educación religiosa escolar, ¿qué significa estudiar el «hecho religioso»?",
+    "opciones": [
+      "Aceptar como verdaderas las creencias personales del docente del área",
+      "Memorizar las oraciones y los ritos propios de una sola confesión",
+      "Analizar la experiencia religiosa como dimensión humana, cultural e histórica",
+      "Demostrar que una religión es superior a las demás tradiciones"
+    ],
+    "correcta": "C",
+    "explicacion": "Estudiar el hecho religioso es comprender la experiencia religiosa como una dimensión presente en las personas, las culturas y la historia, con sus creencias, ritos, textos y símbolos. No implica adherir a las creencias del docente, limitarse a una confesión ni jerarquizar las religiones.",
+    "fuentes": "Ley 115 de 1994, art. 24; Decreto 4500 de 2006",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  },
+  {
+    "topic": "di-docente-religion-saberes",
+    "module": "disciplinar",
+    "dificultad": 3,
+    "enunciado": "Según la Ley 115 de 1994, la educación religiosa se ofrece sin perjuicio, entre otras garantías, del derecho de:",
+    "opciones": [
+      "Los docentes de enseñar en el aula solo su propia confesión",
+      "Los padres de escoger el tipo de educación para sus hijos menores",
+      "Los rectores de definir la religión oficial de la institución",
+      "Las iglesias de nombrar a los docentes de los colegios oficiales"
+    ],
+    "correcta": "B",
+    "explicacion": "El artículo 24 de la Ley 115 establece que la educación religiosa se ofrece sin perjuicio de las garantías constitucionales de libertad de conciencia, libertad de cultos y del derecho de los padres de familia a escoger el tipo de educación para sus hijos menores. Las demás opciones no son derechos que reconozca esa norma.",
+    "fuentes": "Ley 115 de 1994, art. 24; Constitución Política de 1991, art. 68",
+    "estado": "aprobada",
+    "notas_revision": "Revisión ciega: el revisor resolvió la pregunta sin ver la clave y coincidió."
+  }
+]
