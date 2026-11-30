@@ -13,15 +13,18 @@ Stack: Next.js 15 (App Router) + Tailwind 4 + Supabase (Auth, Postgres, RLS). No
    - `supabase/002_datos_base.sql`
    - `supabase/003_preguntas_semilla.sql`
 3. **Authentication → URL Configuration**: Site URL = la URL de Vercel (paso 3). Agrega en Redirect URLs: `https://TU-DOMINIO/auth/callback` y `http://localhost:3000/auth/callback`.
-4. **Authentication → Email Templates → Magic Link**: reemplaza el cuerpo por:
-   ```html
-   <h2>Tu código para entrar</h2>
-   <p style="font-size:28px;letter-spacing:6px"><strong>{{ .Token }}</strong></p>
-   <p>O entra con este enlace: <a href="{{ .ConfirmationURL }}">Entrar</a></p>
-   <p style="font-size:12px;color:#666">Herramienta independiente de práctica. No está vinculada a la CNSC ni garantiza aprobar el concurso.</p>
-   ```
-   Haz lo mismo en la plantilla **Confirm signup**.
-5. Para producción, configura un SMTP propio en **Project Settings → Authentication → SMTP** (el correo incluido de Supabase tiene un límite bajo de envíos por hora).
+4. **Código de 6 dígitos en el correo.** La app pide el código en `/entrar` y lo verifica con `verifyOtp({ type: "email" })`, que sirve tanto para usuarios nuevos como para los que ya existen. Supabase solo incluye el código si la plantilla tiene `{{ .Token }}`; sin él, el correo trae solo el enlace y la persona no tiene qué escribir.
+   1. **Authentication → Email Templates → Magic Link** (lo reciben los usuarios que ya existen): reemplaza el cuerpo por:
+      ```html
+      <h2>Tu código para entrar</h2>
+      <p style="font-size:28px;letter-spacing:6px"><strong>{{ .Token }}</strong></p>
+      <p>O entra con este enlace: <a href="{{ .ConfirmationURL }}">Entrar</a></p>
+      <p style="font-size:12px;color:#666">Herramienta independiente de práctica. No está vinculada a la CNSC ni garantiza aprobar el concurso.</p>
+      ```
+   2. **Authentication → Email Templates → Confirm signup** (lo recibe quien entra por primera vez): pega el mismo cuerpo. Si solo cambias Magic Link, los usuarios nuevos reciben un correo sin código.
+   3. **Authentication → Providers → Email**: deja **Email OTP Length** en `6` (el campo de la app espera 6 dígitos) y una expiración razonable (por ejemplo, 3600 s).
+   4. Prueba: entra con un correo nuevo y con uno existente; en ambos casos el correo debe mostrar el código y el enlace, y el código debe abrir `/inicio`.
+5. Para producción, configura un SMTP propio en **Project Settings → Authentication → SMTP**. Sin él, el correo incluido de Supabase tiene un límite bajo de envíos por hora (error `over_email_send_rate_limit`) y solo envía a correos del equipo del proyecto (error `email_address_not_authorized`). La app muestra un mensaje claro para cada caso y escribe en la consola del servidor solo el código del error (`[entrar] signInWithOtp falló: code=...`), sin el correo.
 
 ### 2. Variables
 Copia `.env.example` como `.env.local` y llena los valores (Supabase → Project Settings → API).

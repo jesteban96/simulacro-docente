@@ -3,8 +3,9 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { crearClienteNavegador } from "@/lib/supabase/client";
 import { AVISO_ACEPTAR } from "@/lib/aviso";
+import { enviarCodigo, type ResultadoEnvio } from "./acciones";
 
-export default function FormEntrar() {
+export default function FormEntrar({ errorInicial = "" }: { errorInicial?: string }) {
   const supabase = crearClienteNavegador();
   const router = useRouter();
   const [email, setEmail] = useState("");
@@ -12,19 +13,21 @@ export default function FormEntrar() {
   const [acepto, setAcepto] = useState(false);
   const [paso, setPaso] = useState<"correo" | "codigo">("correo");
   const [cargando, setCargando] = useState(false);
-  const [error, setError] = useState("");
+  const [error, setError] = useState(errorInicial);
 
   async function enviar(e: React.FormEvent) {
     e.preventDefault();
     setError("");
     if (!acepto) return setError("Debes aceptar el aviso para continuar.");
     setCargando(true);
-    const { error } = await supabase.auth.signInWithOtp({
-      email: email.trim().toLowerCase(),
-      options: { emailRedirectTo: `${window.location.origin}/auth/callback` },
-    });
+    let r: ResultadoEnvio;
+    try {
+      r = await enviarCodigo(email);
+    } catch {
+      r = { ok: false, mensaje: "No pudimos conectar con el servidor. Revisa tu conexión e intenta de nuevo." };
+    }
     setCargando(false);
-    if (error) return setError("No pudimos enviar el correo. Revisa la dirección e intenta de nuevo.");
+    if (!r.ok) return setError(r.mensaje);
     try { localStorage.setItem("acepto_aviso", new Date().toISOString()); } catch {}
     setPaso("codigo");
   }
@@ -33,7 +36,7 @@ export default function FormEntrar() {
     e.preventDefault();
     setError("");
     setCargando(true);
-    const { error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: codigo.trim(), type: "email" });
+    const { error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: codigo.replace(/\D/g, ""), type: "email" });
     setCargando(false);
     if (error) return setError("El código no es válido o ya venció. Pide uno nuevo.");
     router.replace("/inicio");
